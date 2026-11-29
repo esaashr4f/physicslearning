@@ -2786,7 +2786,7 @@ function DefDrill({ data, open }) {
   useEffect(() => { setTxt(""); setShown(false); }, [cur?.id]);
   if (!D) return null;
   const topics = [...new Set(D.items.map(d => d.topic))];
-  const refsFor = (d) => all.filter(q => !q.withdrawn && (q.type === "define-state" || (q.moves || []).includes("definition")) && (q.spec_points || []).some(c => d.spec.includes(c))).sort((a, b) => SESSIONS.findIndex(s => s.slug === b.slug) - SESSIONS.findIndex(s => s.slug === a.slug));
+  const refsFor = (d) => Array.isArray(d.ms_refs) ? d.ms_refs.map(r => all.find(q => q.paper == r.paper && q.slug === r.slug && q.q === r.q)).filter(Boolean).sort((a, b) => SESSIONS.findIndex(s => s.slug === b.slug) - SESSIONS.findIndex(s => s.slug === a.slug)) : all.filter(q => !q.withdrawn && (q.type === "define-state" || (q.moves || []).includes("definition")) && (q.spec_points || []).some(c => d.spec.includes(c))).sort((a, b) => SESSIONS.findIndex(s => s.slug === b.slug) - SESSIONS.findIndex(s => s.slug === a.slug));
   const low = txt.toLowerCase();
   const highlight = (d) => {
     let parts = [d.model];
