@@ -1063,7 +1063,9 @@ const SESSIONS = [
 ];
 const SLABEL = Object.fromEntries(SESSIONS.map(s => [s.slug, s.label]));
 const COVER = { slug: "cover", y: "Claude", m: "Paper", label: "Claude Paper" };
-const RAIL = [...SESSIONS, COVER]; SLABEL.cover = COVER.label;
+const SUPP = { slug: "supp", y: "Claude", m: "Practicals", label: "Claude Paper: practical methods", only: 1 };
+const RAIL = [...SESSIONS, COVER, SUPP]; SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label;
+const railFor = paper => RAIL.filter(s => !s.only || s.only === paper);
 const goQuestion = (paper, slug, q) => dispatchEvent(new CustomEvent("h156-open", { detail: { paper, slug, q } }));
 const ER_AVAIL = new Set(["jun2018", "jun2019", "nov2020", "jun2022", "jun2023", "jun2024", "jun2025"]);
 const PAPERS = { 1: { name: "Paper 1", sub: "Breadth in physics" }, 2: { name: "Paper 2", sub: "Depth in physics" } };
@@ -1504,7 +1506,7 @@ function QBench({ data, sel }) {
       if (el) lenis.current ? lenis.current.scrollTo(el, { offset: -12 }) : el.scrollIntoView();
     }, 350);
   }, [sel.nonce, qs.length]);
-  const q = qs[Math.min(cur, qs.length - 1)];
+  const ci = Math.max(0, Math.min(cur, qs.length - 1)); const q = qs[ci];
   const swipe = useRef(null);
   const goQ = useCallback((i) => {
     if (i < 0 || i >= qs.length) return;
@@ -1522,7 +1524,7 @@ function QBench({ data, sel }) {
   }, [cur, q, goQ, key]);
 
   const secA = qs.filter(x => x.mcq), secB = qs.filter(x => !x.mcq);
-  const navBtn = (x) => { const i = qs.indexOf(x); return html`<button key=${x.n} class=${"qn" + (i === cur ? " on" : "")} onClick=${() => goQ(i)} aria-current=${i === cur ? "true" : null} title=${`Question ${x.n} · ${x.marks} marks`}>
+  const navBtn = (x) => { const i = qs.indexOf(x); return html`<button key=${x.n} class=${"qn" + (i === ci ? " on" : "")} onClick=${() => goQ(i)} aria-current=${i === ci ? "true" : null} title=${`Question ${x.n} · ${x.marks} marks`}>
     <span>${x.mcq ? x.n : "Q" + x.n}${x.lor ? html`<i> ★</i>` : null}</span>${x.mcq ? null : html`<small>${x.marks}m</small>`}</button>`; };
 
   if (!reg) return html`<div class="qempty" style=${{ padding: "40px var(--gutter-r) 40px var(--gutter-l)" }}>The question index for this paper is missing. Switch to Whole paper to read it page by page.</div>`;
@@ -1549,8 +1551,8 @@ function QBench({ data, sel }) {
           <div class="nav">
             <button class="ib" aria-pressed=${practice} onClick=${() => setPractice(v => !v)} title="Hide each mark scheme until you reveal it">Practice mode</button>
             ${practice && html`<button class="ib" onClick=${revealAll} title="Reveal every mark scheme for this question (R)">Reveal all</button>`}
-            <button class="ib" onClick=${() => goQ(cur - 1)} disabled=${cur === 0} aria-label="Previous question">←</button>
-            <button class="ib" onClick=${() => goQ(cur + 1)} disabled=${cur >= qs.length - 1} aria-label="Next question">→</button>
+            <button class="ib" onClick=${() => goQ(ci - 1)} disabled=${ci === 0} aria-label="Previous question">←</button>
+            <button class="ib" onClick=${() => goQ(ci + 1)} disabled=${ci >= qs.length - 1} aria-label="Next question">→</button>
           </div>
         </div>
         <div class="colhead"><span>Question</span><span>Mark scheme</span></div>
@@ -1575,8 +1577,8 @@ function QBench({ data, sel }) {
           </div>`;
         })}
         <div class="qfoot">
-          <button class="ib" onClick=${() => goQ(cur - 1)} disabled=${cur === 0}>← ${cur > 0 ? "Question " + qs[cur - 1].n : ""}</button>
-          <button class="ib" onClick=${() => goQ(cur + 1)} disabled=${cur >= qs.length - 1}>${cur < qs.length - 1 ? "Question " + qs[cur + 1].n : ""} →</button>
+          <button class="ib" onClick=${() => goQ(ci - 1)} disabled=${ci === 0}>← ${ci > 0 ? "Question " + qs[ci - 1].n : ""}</button>
+          <button class="ib" onClick=${() => goQ(ci + 1)} disabled=${ci >= qs.length - 1}>${ci < qs.length - 1 ? "Question " + qs[ci + 1].n : ""} →</button>
         </div>` : html`<div class="qempty">No questions found for this paper.</div>`}
     </div></div>
   </div>`;
@@ -2496,17 +2498,17 @@ function MockExam({ data, onSaved }) {
   const qs = useMemo(() => buildQuestions(reg, parts), [reg, parts]);
   useEffect(() => { if (!running) return; const id = setInterval(() => setElapsed(e => e + 1), 1000); return () => clearInterval(id); }, [running]);
   const max = parts.filter(p => !p.withdrawn).reduce((t, p) => t + (+p.marks || 0), 0); const got = Object.values(scores).reduce((a, b) => a + b, 0);
-  const mm = String(Math.floor(elapsed / 60)).padStart(2, "0"), ss = String(elapsed % 60).padStart(2, "0"); const over = elapsed > 90 * 60;
+  const mm = String(Math.floor(elapsed / 60)).padStart(2, "0"), ss = String(elapsed % 60).padStart(2, "0"); const limitMin = slug === "supp" ? Math.round(max * 1.25) : 90; const over = elapsed > limitMin * 60;
   const qpUrl = `pdf/p${paper}-${slug}-qp.pdf`, msUrl = `pdf/p${paper}-${slug}-ms.pdf`;
   if (phase === "setup") return html`<div class="lesson">
     <h3>Mock exam</h3><p class="lead">Sit a full paper against the clock, then mark yourself part by part against the real mark scheme. Your score, the grade it would have earned that year and every mark you drop feed the progress dashboard.</p>
-    <div class="dd-tools"><div class="seg">${[1, 2].map(p => html`<button key=${p} aria-pressed=${paper === p} onClick=${() => setPaper(p)}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}</div>
-      <select id="mock-slug" value=${slug} onChange=${e => setSlug(e.target.value)} aria-label="Session">${RAIL.map(s => html`<option key=${s.slug} value=${s.slug}>${s.label}</option>`)}</select></div>
+    <div class="dd-tools"><div class="seg">${[1, 2].map(p => html`<button key=${p} aria-pressed=${paper === p} onClick=${() => { setPaper(p); if (p !== 1 && slug === "supp") setSlug("cover"); }}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}</div>
+      <select id="mock-slug" value=${slug} onChange=${e => setSlug(e.target.value)} aria-label="Session">${railFor(paper).map(s => html`<option key=${s.slug} value=${s.slug}>${s.label}</option>`)}</select></div>
     <div class="panel"><ul><li>70 marks in 1 hour 30 minutes: about 1.3 minutes per mark.</li><li>Write your answers on paper; the mark scheme stays hidden until you finish.</li><li>Have the formula booklet open (Whole paper → Formulae).</li></ul>
       <button class="btn" onClick=${() => { setScores({}); setElapsed(0); setRunning(true); setPhase("sit"); }}>Start ${PAPERS[paper].name}, ${SLABEL[slug]}</button></div>
   </div>`;
   return html`<div class="lesson">
-    <div class="mock-bar"><b>${PAPERS[paper].name} · ${SLABEL[slug]}</b><span class=${"mock-time" + (over ? " over" : "")}>${mm}:${ss} / 90:00</span>
+    <div class="mock-bar"><b>${PAPERS[paper].name} · ${SLABEL[slug]}</b><span class=${"mock-time" + (over ? " over" : "")}>${mm}:${ss} / ${limitMin}:00</span>
       ${phase === "sit" ? html`<button class="ib" onClick=${() => setRunning(r => !r)}>${running ? "Pause" : "Resume"}</button><button class="btn pen" onClick=${() => { setRunning(false); setPhase("mark"); }}>Finish and mark</button>`
         : html`<span class="mock-score">${got} / ${max}${gradeFor(data.playbook, slug, paper, got) ? ` · grade ${gradeFor(data.playbook, slug, paper, got)}` : ` · ${Math.round(got / max * 100)}%`}</span><button class="btn" onClick=${() => { const att = store.get("attempts", []); att.push({ paper, slug, date: new Date().toISOString(), seconds: elapsed, scores, max }); store.set("attempts", att); onSaved?.(); setPhase("setup"); }}>Save result</button>`}
     </div>
@@ -3332,7 +3334,7 @@ function useSearchIndex(data) {
     for (const d of data.definitions?.items || []) out.push({ kind: "Definition", label: d.term, sub: d.topic || "", act: { page: "definitions" }, hay: (d.term + " definition define " + (d.topic || "")).toLowerCase() });
     for (const s of data.subskills?.items || []) out.push({ kind: "Skill", label: s.id + " " + s.name, sub: s.what || "", act: { page: "skills" }, hay: (s.id + " " + s.name + " skill").toLowerCase() });
     for (const o of data.spec?.outcomes || []) out.push({ kind: "Spec", label: o.code, sub: o.text || "", act: { spec: o.code }, hay: (o.code + " " + (o.text || "")).toLowerCase() });
-    for (const q of data.coverage?.parts || []) out.push({ kind: "Question", label: `P${q.paper} Claude Paper Q${q.q}`, sub: q.context || "", act: { q }, hay: (`p${q.paper} paper ${q.paper} claude paper coverage q${q.q} ${q.q} ` + (q.context || "")).toLowerCase() });
+    for (const q of data.coverage?.parts || []) out.push({ kind: "Question", label: `${q.slug === "supp" ? "Claude practicals" : "P" + q.paper + " Claude Paper"} Q${q.q}`, sub: q.context || "", act: { q }, hay: (`p${q.paper} paper ${q.paper} claude paper coverage q${q.q} ${q.q} ` + (q.context || "")).toLowerCase() });
     for (const q of data.all) { if (q.withdrawn) continue; const s = SESSIONS.find(x => x.slug === q.slug);
       out.push({ kind: "Question", label: `P${q.paper} ${SLABEL[q.slug]} Q${q.q}`, sub: q.context || "", act: { q }, hay: (`p${q.paper} paper ${q.paper} ${s?.y} ${s?.m} ${SLABEL[q.slug]} q${q.q} ${q.q} ` + (q.context || "")).toLowerCase() }); }
     return out;
@@ -3513,7 +3515,7 @@ function App() {
       const nmIndex = {};
       for (const it of nearmiss?.items || []) for (const r of it.refs || []) (nmIndex[`${r.paper}:${r.slug}:${r.q}`] ||= []).push(it);
       const byPaper = {}; for (const q of all) (byPaper[`${q.paper}:${q.slug}`] ||= []).push(q);
-      for (const q of coverage?.parts || []) (byPaper[`${q.paper}:cover`] ||= []).push(q);
+      for (const q of coverage?.parts || []) (byPaper[`${q.paper}:${q.slug}`] ||= []).push(q);
       Object.assign(regions, coverage?.regions || {});
       setData({ all, byPaper, ins, regions, spec, playbook, nearmiss, nmIndex, examiners, techniques, rootcause, rcIndex, definitions, knowledge, subskills, gaps, skillLessons, textbook, concepts, practice, coverage, ready: true });
     });
@@ -3523,7 +3525,7 @@ function App() {
   const goTech = (id) => TECH_PAGES[id] ? nav(TECH_PAGES[id]) : nav("techniques", id);
   const openSpec = (code) => { setSpecQ(o => ({ q: code, n: o.n + 1 })); nav("spec"); };
   const open = (paper, slug, q) => { setSel(s => ({ paper: +paper, slug, q: q || null, nonce: s.nonce + 1 })); nav("questions"); };
-  useEffect(() => { const h = e => { const { paper, slug, q } = e.detail; const qq = (slug === "cover" ? data.coverage?.parts : data.all)?.find(x => x.paper == paper && x.slug === slug && x.q === q); open(paper, slug, qq || null); }; addEventListener("h156-open", h); return () => removeEventListener("h156-open", h); }, [data]);
+  useEffect(() => { const h = e => { const { paper, slug, q } = e.detail; const qq = (slug === "cover" || slug === "supp" ? data.coverage?.parts : data.all)?.find(x => x.paper == paper && x.slug === slug && x.q === q); open(paper, slug, qq || null); }; addEventListener("h156-open", h); return () => removeEventListener("h156-open", h); }, [data]);
   const index = useSearchIndex(data);
   const run = a => a.spec ? openSpec(a.spec) : a.q ? open(a.q.paper, a.q.slug, a.q) : nav(a.page, a.item);
   const counts = { guide: (data.ins?.types || []).filter(t => GUIDE[t.type]).length, concepts: data.concepts?.concepts?.length, techniques: data.techniques?.lessons?.length, skills: data.subskills?.items?.length, definitions: data.definitions?.items?.length, knowledge: data.knowledge?.items?.length, gaps: data.gaps?.gaps?.length, practice: data.practice?.questions?.length, spec: data.spec?.outcomes?.length };
@@ -3531,11 +3533,11 @@ function App() {
   const loading = html`<div class="ins"><div class="ins-inner pg"><div class="skel" aria-busy="true" aria-label="Loading"><i></i><i></i><i></i></div></div></div>`;
   const rail = html`<div class="rail">
     <div class="seg" role="group" aria-label="Paper">
-      ${[1, 2].map(p => html`<button key=${p} aria-pressed=${sel.paper === p} onClick=${() => setSel(s => ({ ...s, paper: p, q: null }))}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}
+      ${[1, 2].map(p => html`<button key=${p} aria-pressed=${sel.paper === p} onClick=${() => setSel(s => ({ ...s, paper: p, slug: s.slug === "supp" && p !== 1 ? "cover" : s.slug, q: null }))}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}
     </div>
     <div class="sessions" role="group" aria-label="Exam session">
-      ${RAIL.map(s => { const h = s.slug === "cover" ? null : hardMarks[`${sel.paper}:${s.slug}`]; const lvl = h == null ? 0 : h >= 16 ? 3 : h >= 9 ? 2 : 1;
-        return html`<button key=${s.slug} class=${"chip" + (s.slug === "cover" ? " cov" : "")} aria-pressed=${sel.slug === s.slug} onClick=${() => setSel(o => ({ ...o, slug: s.slug, q: null }))} title=${s.label + (h != null ? ` · ${h} hard marks` : "")}><span class="y">${s.y}</span><span class="m">${s.m}</span>${lvl ? html`<span class="dif" aria-label=${`${h} hard marks`}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= lvl ? "on" : ""}></i>`)}</span>` : null}</button>`; })}
+      ${railFor(sel.paper).map(s => { const h = s.slug === "cover" || s.slug === "supp" ? null : hardMarks[`${sel.paper}:${s.slug}`]; const lvl = h == null ? 0 : h >= 16 ? 3 : h >= 9 ? 2 : 1;
+        return html`<button key=${s.slug} class=${"chip" + (s.slug === "cover" || s.slug === "supp" ? " cov" : "")} aria-pressed=${sel.slug === s.slug} onClick=${() => setSel(o => ({ ...o, slug: s.slug, q: null }))} title=${s.label + (h != null ? ` · ${h} hard marks` : "")}><span class="y">${s.y}</span><span class="m">${s.m}</span>${lvl ? html`<span class="dif" aria-label=${`${h} hard marks`}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= lvl ? "on" : ""}></i>`)}</span>` : null}</button>`; })}
     </div>
   </div>`;
   const tabNow = v === "hub" ? route.item : v === "home" ? "home" : hubOf(v);

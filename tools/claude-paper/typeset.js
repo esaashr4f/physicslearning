@@ -7,6 +7,7 @@ const fs = require('fs'), path = require('path');
 const META = {
   1: { code: 'Paper 1', title: 'Breadth in physics', date: 'Claude Paper', instr: 'Section A: answer all the questions. Section B: answer all the questions.' },
   2: { code: 'Paper 2', title: 'Depth in physics', date: 'Claude Paper', instr: 'Answer all the questions.' },
+  3: { code: 'Supplement', title: 'Practical methods', date: 'Claude Paper', instr: 'Section A: answer all the questions. Section B: answer all the questions.', time: '50 minutes' },
 };
 
 const CSS = `
@@ -128,7 +129,7 @@ async function main() {
     const blocks = [];
     const qs = data.questions;
     const isA = q => q.section === 'A';
-    if (qs.some(isA)) blocks.push({ html: `<div><p class="sec">SECTION A</p><p class="secsub">You should spend a maximum of 25 minutes on this section.<br>Write your answer to each question in the box provided.</p></div>`, keepNext: true });
+    if (qs.some(isA)) blocks.push({ html: `<div><p class="sec">SECTION A</p><p class="secsub">You should spend a maximum of ${data.paper === 3 ? 12 : 25} minutes on this section.<br>Write your answer to each question in the box provided.</p></div>`, keepNext: true });
     let seenB = false;
     for (const q of qs) {
       if (!isA(q) && !seenB && qs.some(isA)) { seenB = true; blocks.push({ html: `<div><p class="sec">SECTION B</p><p class="secsub">Answer <b>all</b> the questions.</p></div>`, keepNext: true, newPage: true }); }
@@ -207,13 +208,13 @@ async function main() {
       <div class="t1">AS Level Physics A</div>
       <div class="t2">${meta.code}: ${meta.title}</div>
       <div class="t3">Claude Paper</div>
-      <div class="t4">Time allowed: 1 hour 30 minutes</div>
+      <div class="t4">Time allowed: ${meta.time || '1 hour 30 minutes'}</div>
       <div class="need"><b>You must have:</b><br>• the Data, Formulae and Relationships Booklet<br><b>You can use:</b><br>• a scientific or graphical calculator<br>• a ruler (cm/mm)<br>• an HB pencil</div>
       <div class="cand">Please write clearly in black ink.
         <div class="row">Centre number <span class="bx">${'<i></i>'.repeat(5)}</span> &nbsp;&nbsp; Candidate number <span class="bx">${'<i></i>'.repeat(4)}</span></div>
         <div class="row">First name(s) <span class="ul"></span></div><div class="row">Last name <span class="ul"></span></div></div>
       <div class="info"><h4>INSTRUCTIONS</h4><ul><li>Use black ink. You can use an HB pencil, but only for graphs and diagrams.</li><li>Write your answer to each question in the space provided.</li><li>${meta.instr}</li><li>Where appropriate, your answer should be supported with working. Marks might be given for using a correct method, even if your answer is wrong.</li></ul>
-      <h4>INFORMATION</h4><ul><li>The total mark for this paper is <b>70</b>.</li><li>The marks for each question are shown in brackets <b>[ ]</b>.</li><li>Quality of extended response will be assessed in questions marked with an asterisk (*).</li><li>This document has <b>${N}</b> pages.</li></ul>
+      <h4>INFORMATION</h4><ul><li>The total mark for this paper is <b>${data.questions.reduce((t, q) => t + q.parts.reduce((u, p) => u + (+p.marks || 0), 0), 0)}</b>.</li><li>The marks for each question are shown in brackets <b>[ ]</b>.</li><li>Quality of extended response will be assessed in questions marked with an asterisk (*).</li><li>This document has <b>${N}</b> pages.</li></ul>
       <h4>ADVICE</h4><ul><li>Read each question carefully before you start your answer.</li></ul></div>
       <div class="note">Written for private revision. Not an OCR publication.</div></div>`;
     root.appendChild(cover);
