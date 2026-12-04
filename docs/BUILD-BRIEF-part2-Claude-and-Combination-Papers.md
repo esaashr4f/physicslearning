@@ -273,6 +273,26 @@ Typesets every paper JSON, copies the PDFs into the app (`pdf/p{n}-{slug}-qp.pdf
     - Paper 2: lift (motion, forces, power), bungee (springs, materials), mechanics six-marker, overhead cable (drift velocity, resistivity, power), double slit (superposition), sensor-design six-marker, electron gun (de Broglie).
 - **How to sit them:** before each question, write a 30-second plan (principle → equations → route). Check it against "Decode" in the app, then answer.
 
+### 8.4 Results (what was actually built)
+
+| Paper | Settings | Hard marks | Moves per part | Questions mixing mechanics with Module 4 | Six-markers |
+|---|---|---|---|---|---|
+| A, Paper 1 | sledge (vectors, motion, forces), slackline (forces, materials, uncertainty), skier (motion, energy), heated rear window (charge, resistivity, circuits), dental curing light with a light guide (TIR, photons), thermoelectric generator V–I analysis with worst-fit uncertainty | 37% | 2.3 | 0 | — |
+| A, Paper 2 | railway wagons coupling (momentum, F–t, Newton's third law), ocean sensor sphere on a cable (upthrust, three-force equilibrium, extension), **plan: bobbing test tube, T = 2π√(m/ρgA), plot T² against m**, electric shower network, sports-hall sound (stationary wave, two speakers), **photocell explanation six-marker**, amber LED sign (photons, series resistor, efficiency, electron diffraction) | 36% | 2.2 | 1 | 2 |
+| B, Paper 1 | stage spotlight on cables and a hinged bracket, parachute supply drop (v–t graph, drag, power), railway trucks and a buffer stop, greenhouse frost alarm (thermistor divider, Q = It), rooftop microwave link (polarisation, stationary wave, uncertainty), UV flame detector (photoelectric effect, efficiency) | 34% | 2.1 | 0 | — |
+| B, Paper 2 | funicular railway (motion, forces, power, efficiency), bungee-cord test (Young modulus with uncertainty, energy area, hysteresis), **plan: water draining through a hole, plot t against 1/d²**, 32 km aluminium overhead line (drift velocity, resistivity, kW h, with the 132 kV figure given as irrelevant data), double slit (fringe analysis, systematic intercept), **LDR garden-lamp divider design six-marker**, electron microscope gun (de Broglie, halving λ, photon vs electron energy) | 37% | 2.1 | 0 | 2 |
+
+Real papers average 18% hard marks and 1.25 moves per part. So these papers are about twice as demanding in route-finding while keeping the real combination style.
+
+**Other details:**
+- Every part has a decode, every structured question includes deliberately irrelevant data, and every setting was checked against the 825 real contexts.
+- In the app, a mock on a Combination Paper asks "Was your 30-second plan right? Right / Partly / Wrong" per question, shows the decode for that question, and stores plan ratings with the attempt. My progress shows a "Planning on Combination Papers" panel.
+
+**Writers coordinating:** the four papers were written in parallel, and the writers adjusted to each other as files appeared. For example, they swapped a draining-water plan, a drone setting and a duplicated 590 nm LED item. Some same-family overlaps remain by design (a ripple tank multiple-choice question in both Paper 1s, critical angle twice, Young modulus from an F–x graph twice). Lesson for Maths: give each writer the other writers' blueprints up front, as was done here, and run a final duplicate check across all files.
+
+**Bug caught in the app:** the template library (htm) needs self-closing void tags (`<br />`). An unclosed `<br>` crashed the mock's mark view.
+
+
 ---
 
 ## 9. Adapting this to AS Maths

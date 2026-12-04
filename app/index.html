@@ -1033,6 +1033,14 @@ pre.model {
 .chip.cov[aria-pressed="true"] { border-style: solid; background: var(--c-practise); border-color: var(--c-practise); }
 .transfers .tr-links { display: flex; flex-wrap: wrap; gap: 4px 12px; }
 .transfers .link { font: 500 12px/1.4 var(--f-mono); }
+
+.chip.combo { border-style: dotted; }
+.chip.combo[aria-pressed="true"] { border-style: solid; background: var(--c-ref); border-color: var(--c-ref); }
+.decode summary { color: var(--c-ref); }
+.dec { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 4px 12px; margin: 8px 0 0; font-size: 13px; }
+.dec dt { font-weight: 600; color: var(--ink-2); } .dec dd { margin: 0; } .dec ol { margin: 0; padding-left: 18px; }
+.plan-row { display: grid; gap: 6px; padding: 10px 12px; border-radius: 6px; background: var(--surface-2); box-shadow: 0 0 0 1px var(--line); font-size: 13px; }
+.plan-row > span:first-child { font-weight: 600; }
 </style>
 
 <div id="root"></div>
@@ -1064,7 +1072,9 @@ const SESSIONS = [
 const SLABEL = Object.fromEntries(SESSIONS.map(s => [s.slug, s.label]));
 const COVER = { slug: "cover", y: "Claude", m: "Paper", label: "Claude Paper" };
 const SUPP = { slug: "supp", y: "Claude", m: "Practicals", label: "Claude Paper: practical methods", only: 1 };
-const RAIL = [...SESSIONS, COVER, SUPP]; SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label;
+const COMBOS = [{ slug: "combo1", y: "Combo", m: "A", label: "Combination Paper A" }, { slug: "combo2", y: "Combo", m: "B", label: "Combination Paper B" }];
+const RAIL = [...SESSIONS, COVER, SUPP, ...COMBOS]; SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
+const REAL = new Set(SESSIONS.map(s => s.slug)); const isReal = slug => REAL.has(slug); const isCombo = slug => /^combo/.test(slug);
 const railFor = paper => RAIL.filter(s => !s.only || s.only === paper);
 const goQuestion = (paper, slug, q) => dispatchEvent(new CustomEvent("h156-open", { detail: { paper, slug, q } }));
 const ER_AVAIL = new Set(["jun2018", "jun2019", "nov2020", "jun2022", "jun2023", "jun2024", "jun2025"]);
@@ -1478,6 +1488,11 @@ function PartNote({ p, showAnswer, nm, er, rc }) {
       ${er.good_practice?.length ? html`<div class="blk"><span class="h">What strong answers did</span>${L(er.good_practice)}</div>` : null}
       ${rc ? html`<div class="blk pen"><span class="h">Why marks were lost · ${rc.causes.map(c => RC_LABEL[c] || c).join(", ")}</span><p style=${{ margin: 0 }}>${rc.what_went_wrong}</p><span class="h" style=${{ color: "var(--accent)", marginTop: "6px" }}>Fix</span><p style=${{ margin: 0 }}>${rc.fix}</p></div>` : null}
     </details>`}
+    ${showAnswer && p.decode ? html`<details class="kn decode" open><summary>Decode</summary><dl class="dec">
+      <dt>What it really is</dt><dd>${p.decode.really}</dd>
+      <dt>Cues in the question</dt><dd>${p.decode.cues}</dd>
+      <dt>Route</dt><dd><ol>${(p.decode.route || []).map((x, i) => html`<li key=${i}>${x}</li>`)}</ol></dd>
+      ${p.decode.family ? html`<dt>Family</dt><dd>${p.decode.family}</dd>` : null}</dl></details>` : null}
     ${showAnswer && p.working?.length ? html`<details class="kn"><summary>Worked solution</summary><ol class="steps" style=${{ marginTop: "8px" }}>${p.working.map((x, i) => html`<li key=${i}>${x}</li>`)}</ol></details>` : null}
     ${showAnswer && p.trap ? html`<div class="warn"><b>Trap built into this part</b><span>${p.trap}</span></div>` : null}
     ${p.transfers?.length ? html`<div class="blk transfers"><span class="h">Transfers to these real questions</span><div class="tr-links">${p.transfers.map((r, i) => html`<button key=${i} class="link" onClick=${() => goQuestion(r.paper, r.slug, r.q)}>P${r.paper} ${SLABEL[r.slug] || r.slug} Q${r.q}</button>`)}</div></div>` : null}
@@ -2487,13 +2502,13 @@ function ConceptsView({ data, open, goTech, item, setItem }) {
 /* ---------- Practise: mock, practice set, progress ---------- */
 function gradeFor(pb, slug, paper, score) {
   let b = pb?.boundaries?.[slug];
-  if (!b && slug === "cover" && pb?.boundaries) { const all = Object.values(pb.boundaries); b = [0, 1, 2].map(k => [0, 1, 2, 3, 4].map(i => Math.round(all.reduce((s, x) => s + x[k][i], 0) / all.length))); }
+  if (!b && !isReal(slug) && pb?.boundaries) { const all = Object.values(pb.boundaries); b = [0, 1, 2].map(k => [0, 1, 2, 3, 4].map(i => Math.round(all.reduce((s, x) => s + x[k][i], 0) / all.length))); }
   if (!b) return null; const arr = b[paper - 1]; const G = ["A", "B", "C", "D", "E"];
   for (let i = 0; i < 5; i++) if (score >= arr[i]) return G[i]; return "U";
 }
 function MockExam({ data, onSaved }) {
   const [paper, setPaper] = useState(1), [slug, setSlug] = useState("jun2024"), [phase, setPhase] = useState("setup");
-  const [elapsed, setElapsed] = useState(0), [running, setRunning] = useState(false), [scores, setScores] = useState({});
+  const [elapsed, setElapsed] = useState(0), [running, setRunning] = useState(false), [scores, setScores] = useState({}), [plans, setPlans] = useState({});
   const key = `p${paper}-${slug}`; const reg = data.regions[key]; const parts = data.byPaper[`${paper}:${slug}`] || [];
   const qs = useMemo(() => buildQuestions(reg, parts), [reg, parts]);
   useEffect(() => { if (!running) return; const id = setInterval(() => setElapsed(e => e + 1), 1000); return () => clearInterval(id); }, [running]);
@@ -2505,15 +2520,18 @@ function MockExam({ data, onSaved }) {
     <div class="dd-tools"><div class="seg">${[1, 2].map(p => html`<button key=${p} aria-pressed=${paper === p} onClick=${() => { setPaper(p); if (p !== 1 && slug === "supp") setSlug("cover"); }}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}</div>
       <select id="mock-slug" value=${slug} onChange=${e => setSlug(e.target.value)} aria-label="Session">${railFor(paper).map(s => html`<option key=${s.slug} value=${s.slug}>${s.label}</option>`)}</select></div>
     <div class="panel"><ul><li>70 marks in 1 hour 30 minutes: about 1.3 minutes per mark.</li><li>Write your answers on paper; the mark scheme stays hidden until you finish.</li><li>Have the formula booklet open (Whole paper → Formulae).</li></ul>
-      <button class="btn" onClick=${() => { setScores({}); setElapsed(0); setRunning(true); setPhase("sit"); }}>Start ${PAPERS[paper].name}, ${SLABEL[slug]}</button></div>
+      ${isCombo(slug) ? html`<p class="muted" style=${{ margin: "0 0 10px", fontSize: "13px" }}>Combination Paper: before each question, spend 30 seconds writing your plan (principle → equations → route). When marking, you'll rate the plan as well as the answer.</p>` : null}
+      <button class="btn" onClick=${() => { setScores({}); setPlans({}); setElapsed(0); setRunning(true); setPhase("sit"); }}>Start ${PAPERS[paper].name}, ${SLABEL[slug]}</button></div>
   </div>`;
   return html`<div class="lesson">
     <div class="mock-bar"><b>${PAPERS[paper].name} · ${SLABEL[slug]}</b><span class=${"mock-time" + (over ? " over" : "")}>${mm}:${ss} / ${limitMin}:00</span>
       ${phase === "sit" ? html`<button class="ib" onClick=${() => setRunning(r => !r)}>${running ? "Pause" : "Resume"}</button><button class="btn pen" onClick=${() => { setRunning(false); setPhase("mark"); }}>Finish and mark</button>`
-        : html`<span class="mock-score">${got} / ${max}${gradeFor(data.playbook, slug, paper, got) ? ` · grade ${gradeFor(data.playbook, slug, paper, got)}` : ` · ${Math.round(got / max * 100)}%`}</span><button class="btn" onClick=${() => { const att = store.get("attempts", []); att.push({ paper, slug, date: new Date().toISOString(), seconds: elapsed, scores, max }); store.set("attempts", att); onSaved?.(); setPhase("setup"); }}>Save result</button>`}
+        : html`<span class="mock-score">${got} / ${max}${gradeFor(data.playbook, slug, paper, got) ? ` · grade ${gradeFor(data.playbook, slug, paper, got)}` : ` · ${Math.round(got / max * 100)}%`}</span><button class="btn" onClick=${() => { const att = store.get("attempts", []); att.push({ paper, slug, date: new Date().toISOString(), seconds: elapsed, scores, max, ...(isCombo(slug) ? { plans } : {}) }); store.set("attempts", att); onSaved?.(); setPhase("setup"); }}>Save result</button>`}
     </div>
     ${qs.map(q => html`<div class="panel" key=${q.n} style=${{ display: "grid", gap: "12px" }}>
       <h4 style=${{ margin: 0 }}>Question ${q.n} <span class="pill mk">${q.marks} marks</span></h4>
+      ${phase === "mark" && isCombo(slug) ? html`<div class="plan-row"><span>Was your 30-second plan right?</span><span class="score-btns">${[["right", "Right"], ["partly", "Partly"], ["wrong", "Wrong"]].map(([k, l]) => html`<button key=${k} aria-pressed=${plans[q.n] === k} onClick=${() => setPlans(o => ({ ...o, [q.n]: k }))}>${l}</button>`)}</span>
+        <details><summary>Decode for this question</summary>${q.parts.filter(p => p.decode).map(p => html`<p key=${p.q} style=${{ margin: "6px 0 0", fontSize: "13px" }}><b class="mono">${p.q}</b> ${p.decode.really}<br /><span class="muted">${(p.decode.route || []).join(" → ")}</span></p>`)}</details></div>` : null}
       ${q.rows.map(r => html`<div class="qrowx" key=${r.label} style=${{ gridTemplateColumns: phase === "mark" ? "minmax(0,1.12fr) minmax(0,1fr)" : "minmax(0,1fr)" }}>
         <div class="side qp">${r.label !== String(q.n) ? html`<div class="ptag"><b>${r.label}</b></div>` : null}${r.qp.map((s, i) => html`<${Crop} key=${i} url=${qpUrl} seg=${s} box=${reg.qp} side="qp" />`)}</div>
         ${phase === "mark" && html`<div class="side ms">
@@ -2570,6 +2588,9 @@ function Progress({ data, goTech, open }) {
     <h3>My progress</h3><p class="lead">Built from your mock exams, practice-set marks and the ticks you've made across the tool. Everything is stored in this browser only.</p>
     <div class="ev"><div><b>${attempts.length}</b><span>mock papers marked</span></div><div><b>${Object.keys(pq).length}/${P.length}</b><span>practice questions marked</span></div>
       <div><b>${ticks.defs}/${data.definitions?.items.length || 0}</b><span>definitions known</span></div><div><b>${ticks.know}/${data.knowledge?.items.length || 0}</b><span>knowledge items secure · ${ticks.gaps}/${data.gaps?.gaps.length || 0} gaps covered</span></div></div>
+    ${(() => { const pl = attempts.flatMap(a => Object.values(a.plans || {})); if (!pl.length) return null; const c = k => pl.filter(x => x === k).length;
+      return html`<div class="panel"><h4>Planning on Combination Papers</h4><p class="sub" style=${{ margin: "0 0 8px" }}>How often your 30-second plan found the right route before you started writing.</p>
+        <div class="ev"><div><b>${Math.round(c("right") / pl.length * 100)}%</b><span>plans right (${c("right")} of ${pl.length})</span></div><div><b>${c("partly")}</b><span>partly right</span></div><div><b>${c("wrong")}</b><span>wrong route</span></div></div></div>`; })()}
     ${attempts.length ? html`<div class="panel" style=${{ overflowX: "auto" }}><h4>Mock results</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Paper</th><th>Date</th><th>Time</th><th>Score</th><th>Grade</th></tr></thead><tbody>
       ${attempts.slice().reverse().map((a, i) => { const s = Object.values(a.scores || {}).reduce((x, y) => x + y, 0); const g = gradeFor(data.playbook, a.slug, a.paper, s); return html`<tr key=${i}><td style=${{ textAlign: "left" }}>${PAPERS[a.paper].name} · ${SLABEL[a.slug]}</td><td>${new Date(a.date).toLocaleDateString()}</td><td>${Math.round(a.seconds / 60)} min</td><td>${s}/${a.max}</td><td>${g || Math.round(s / a.max * 100) + "%"}</td></tr>`; })}</tbody></table></div>` : null}
     ${!has ? html`<div class="panel"><h4>Nothing marked yet</h4><p class="sub" style=${{ margin: 0 }}>Sit a mock or mark some practice questions; this page will then show your weakest topics, moves and skills, with links to the lessons that fix them.</p></div>` : html`
@@ -3525,7 +3546,7 @@ function App() {
   const goTech = (id) => TECH_PAGES[id] ? nav(TECH_PAGES[id]) : nav("techniques", id);
   const openSpec = (code) => { setSpecQ(o => ({ q: code, n: o.n + 1 })); nav("spec"); };
   const open = (paper, slug, q) => { setSel(s => ({ paper: +paper, slug, q: q || null, nonce: s.nonce + 1 })); nav("questions"); };
-  useEffect(() => { const h = e => { const { paper, slug, q } = e.detail; const qq = (slug === "cover" || slug === "supp" ? data.coverage?.parts : data.all)?.find(x => x.paper == paper && x.slug === slug && x.q === q); open(paper, slug, qq || null); }; addEventListener("h156-open", h); return () => removeEventListener("h156-open", h); }, [data]);
+  useEffect(() => { const h = e => { const { paper, slug, q } = e.detail; const qq = (!isReal(slug) ? data.coverage?.parts : data.all)?.find(x => x.paper == paper && x.slug === slug && x.q === q); open(paper, slug, qq || null); }; addEventListener("h156-open", h); return () => removeEventListener("h156-open", h); }, [data]);
   const index = useSearchIndex(data);
   const run = a => a.spec ? openSpec(a.spec) : a.q ? open(a.q.paper, a.q.slug, a.q) : nav(a.page, a.item);
   const counts = { guide: (data.ins?.types || []).filter(t => GUIDE[t.type]).length, concepts: data.concepts?.concepts?.length, techniques: data.techniques?.lessons?.length, skills: data.subskills?.items?.length, definitions: data.definitions?.items?.length, knowledge: data.knowledge?.items?.length, gaps: data.gaps?.gaps?.length, practice: data.practice?.questions?.length, spec: data.spec?.outcomes?.length };
@@ -3536,8 +3557,8 @@ function App() {
       ${[1, 2].map(p => html`<button key=${p} aria-pressed=${sel.paper === p} onClick=${() => setSel(s => ({ ...s, paper: p, slug: s.slug === "supp" && p !== 1 ? "cover" : s.slug, q: null }))}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}
     </div>
     <div class="sessions" role="group" aria-label="Exam session">
-      ${railFor(sel.paper).map(s => { const h = s.slug === "cover" || s.slug === "supp" ? null : hardMarks[`${sel.paper}:${s.slug}`]; const lvl = h == null ? 0 : h >= 16 ? 3 : h >= 9 ? 2 : 1;
-        return html`<button key=${s.slug} class=${"chip" + (s.slug === "cover" || s.slug === "supp" ? " cov" : "")} aria-pressed=${sel.slug === s.slug} onClick=${() => setSel(o => ({ ...o, slug: s.slug, q: null }))} title=${s.label + (h != null ? ` · ${h} hard marks` : "")}><span class="y">${s.y}</span><span class="m">${s.m}</span>${lvl ? html`<span class="dif" aria-label=${`${h} hard marks`}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= lvl ? "on" : ""}></i>`)}</span>` : null}</button>`; })}
+      ${railFor(sel.paper).map(s => { const h = !isReal(s.slug) ? null : hardMarks[`${sel.paper}:${s.slug}`]; const lvl = h == null ? 0 : h >= 16 ? 3 : h >= 9 ? 2 : 1;
+        return html`<button key=${s.slug} class=${"chip" + (!isReal(s.slug) ? " cov" + (isCombo(s.slug) ? " combo" : "") : "")} aria-pressed=${sel.slug === s.slug} onClick=${() => setSel(o => ({ ...o, slug: s.slug, q: null }))} title=${s.label + (h != null ? ` · ${h} hard marks` : "")}><span class="y">${s.y}</span><span class="m">${s.m}</span>${lvl ? html`<span class="dif" aria-label=${`${h} hard marks`}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= lvl ? "on" : ""}></i>`)}</span>` : null}</button>`; })}
     </div>
   </div>`;
   const tabNow = v === "hub" ? route.item : v === "home" ? "home" : hubOf(v);

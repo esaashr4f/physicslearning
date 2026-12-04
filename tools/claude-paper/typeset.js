@@ -183,7 +183,7 @@ async function main() {
         prevLetter = letter || prevLetter; first = false;
       }
     }
-    blocks.push({ html: `<div><p class="end">END OF QUESTION PAPER</p></div>` });
+    blocks.push({ html: `<div><p class="end" style="margin-top:14px">END OF QUESTION PAPER</p></div>`, isEnd: true });
 
     // measure
     const meas = document.createElement('div'); meas.className = 'body'; meas.style.position = 'relative'; meas.style.left = '0'; meas.style.top = '0'; root.appendChild(meas);
@@ -197,7 +197,7 @@ async function main() {
       let need = h, j = i; while (blocks[j].keepNext && j + 1 < blocks.length) { need += hs[j + 1] + 16; j++; }
       if (need > limit - TOP) need = h + (bk.keepNext && i + 1 < blocks.length ? Math.min(hs[i + 1], 260) : 0);
       if (bk.newPage && pages[pages.length - 1].length) { pages.push([]); y = TOP; }
-      if (y + need > limit && pages[pages.length - 1].length) { pages.push([]); y = TOP; }
+      if (y + need > limit + (bk.isEnd ? 70 : 0) && pages[pages.length - 1].length) { pages.push([]); y = TOP; }
       pages[pages.length - 1].push({ i, y, h }); y += h + (blocks[i + 1] && blocks[i + 1].contOf ? 0 : 16);
     }
     // render pages
@@ -207,7 +207,7 @@ async function main() {
     cover.innerHTML = `<div class="cov">
       <div class="t1">AS Level Physics A</div>
       <div class="t2">${meta.code}: ${meta.title}</div>
-      <div class="t3">Claude Paper</div>
+      <div class="t3">${data.series || "Claude Paper"}</div>
       <div class="t4">Time allowed: ${meta.time || '1 hour 30 minutes'}</div>
       <div class="need"><b>You must have:</b><br>• the Data, Formulae and Relationships Booklet<br><b>You can use:</b><br>• a scientific or graphical calculator<br>• a ruler (cm/mm)<br>• an HB pencil</div>
       <div class="cand">Please write clearly in black ink.
@@ -220,7 +220,7 @@ async function main() {
     root.appendChild(cover);
     pages.forEach((pg, k) => {
       const pn = k + 2; const d = document.createElement('div'); d.className = 'page';
-      d.innerHTML = `<div class="pno">${pn}</div><div class="foot">Claude Paper</div>${k < pages.length - 1 ? '<div class="turn">Turn over</div>' : ''}`;
+      d.innerHTML = `<div class="pno">${pn}</div><div class="foot">${data.series || "Claude Paper"}</div>${k < pages.length - 1 ? '<div class="turn">Turn over</div>' : ''}`;
       for (const it of pg) {
         const n = el(blocks[it.i].html); n.style.display = 'flow-root'; n.style.position = 'absolute'; n.style.left = '67px'; n.style.top = it.y + 'px'; n.style.width = '660px'; d.appendChild(n);
         const lab = blocks[it.i].label || blocks[it.i].preOf;
@@ -235,7 +235,7 @@ async function main() {
   // ---------- mark scheme (landscape) ----------
   const ms = await page.evaluate(({ data, meta }) => {
     const root = document.getElementById('root'); root.innerHTML = '';
-    const head = `<div class="mh"><span>AS Physics A · ${meta.code}</span><span>Mark Scheme</span><span>Claude Paper</span></div>`;
+    const head = `<div class="mh"><span>AS Physics A · ${meta.code}</span><span>Mark Scheme</span><span>${data.series || "Claude Paper"}</span></div>`;
     const rowsA = [], blocks = [];
     const qs = data.questions;
     const A = qs.filter(q => q.section === 'A');

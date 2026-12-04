@@ -1,0 +1,2688 @@
+{
+ "paper": 2,
+ "series": "Combination Paper A",
+ "slug": "combo1",
+ "questions": [
+  {
+   "n": 1,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>Fig. 1.1 shows two railway wagons A and B in a freight yard. The wagons are moving towards each other along a straight, level track.</p><p>Wagon A has mass 2.4 × 10<sup>4</sup> kg and speed 1.50 m s<sup>−1</sup>. Wagon B has mass 1.6 × 10<sup>4</sup> kg and speed 0.60 m s<sup>−1</sup>.</p><p><b>Fig. 1.1</b></p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"180\" viewBox=\"0 0 580 180\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"138\" x2=\"560\" y2=\"138\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"144\" x2=\"560\" y2=\"144\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"40\" y=\"50\" width=\"190\" height=\"62\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"70\" cy=\"128\" r=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"200\" cy=\"128\" r=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"135\" y=\"76\" text-anchor=\"middle\" font-size=\"16\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">A</text><text x=\"135\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2.4 × 10<tspan baseline-shift=\"super\" font-size=\"10\">4</tspan> kg</text><rect x=\"340\" y=\"50\" width=\"170\" height=\"62\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"370\" cy=\"128\" r=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"480\" cy=\"128\" r=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"425\" y=\"76\" text-anchor=\"middle\" font-size=\"16\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">B</text><text x=\"425\" y=\"98\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1.6 × 10<tspan baseline-shift=\"super\" font-size=\"10\">4</tspan> kg</text><line x1=\"230\" y1=\"90\" x2=\"242\" y2=\"90\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"328\" y1=\"90\" x2=\"340\" y2=\"90\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"90\" y1=\"28\" x2=\"180\" y2=\"28\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"180,28 171.84,31.8 171.84,24.2\" fill=\"#000\" stroke-width=\"1\"/><text x=\"135\" y=\"20\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">1.50 m s<tspan baseline-shift=\"super\" font-size=\"10\">−1</tspan></text><line x1=\"470\" y1=\"28\" x2=\"380\" y2=\"28\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"380,28 388.16,24.2 388.16,31.8\" fill=\"#000\" stroke-width=\"1\"/><text x=\"425\" y=\"20\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0.60 m s<tspan baseline-shift=\"super\" font-size=\"10\">−1</tspan></text><text x=\"290\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">level track</text></svg>",
+   "parts": [
+    {
+     "q": "1(a)",
+     "text": "<p>When the wagons collide they couple together and then move as one object.</p><p>Calculate the velocity of the coupled wagons immediately after the collision. State the direction of this velocity.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": [
+       [
+        "velocity = ",
+        "m s<sup>−1</sup>"
+       ],
+       [
+        "direction ",
+        ""
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "(2.4 × 10<sup>4</sup> × 1.50) − (1.6 × 10<sup>4</sup> × 0.60) <b>or</b> 3.6 × 10<sup>4</sup> − 9.6 × 10<sup>3</sup> (= 2.64 × 10<sup>4</sup> kg m s<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": "Momentum of B must be subtracted (opposite direction)<br><b>Not</b> 3.6 × 10<sup>4</sup> + 9.6 × 10<sup>3</sup> (= 4.56 × 10<sup>4</sup>): this gives 1.14 m s<sup>−1</sup>, which scores 0 for this mark and the final mark"
+      },
+      {
+       "answer": "2.64 × 10<sup>4</sup> = 4.0 × 10<sup>4</sup> × <i>v</i>",
+       "mark": "C1",
+       "guidance": "Total mass 4.0 × 10<sup>4</sup> kg must be used<br>Allow ecf from an incorrect total momentum for this mark only"
+      },
+      {
+       "answer": "<i>v</i> = 0.66 m s<sup>−1</sup> <b>and</b> in the (original) direction of A / to the right",
+       "mark": "A1",
+       "guidance": "Allow 0.660<br>Direction mark is part of A1: <b>Not</b> just ‘forwards’ without reference to A"
+      }
+     ],
+     "working": [
+      "Take the direction of A as positive.",
+      "p before = 2.4 × 10⁴ × 1.50 + 1.6 × 10⁴ × (−0.60) = 36 000 − 9600 = 26 400 kg m s⁻¹",
+      "p after = (2.4 × 10⁴ + 1.6 × 10⁴) v = 4.0 × 10⁴ v",
+      "v = 26 400 / 40 000 = 0.66 m s⁻¹, positive so in A's original direction"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Two railway wagons moving towards each other couple; find common velocity and its direction.",
+     "answer": "0.66 m s⁻¹ in the original direction of A",
+     "marking_points": [
+      "C1: total momentum = 3.6 × 10⁴ − 9.6 × 10³ = 2.64 × 10⁴ kg m s⁻¹",
+      "C1: 2.64 × 10⁴ = 4.0 × 10⁴ v",
+      "A1: v = 0.66 m s⁻¹ in A's direction"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.5.2(a)",
+      "3.5.2(b)",
+      "3.5.1(b)",
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "chain",
+      "vectors"
+     ],
+     "sub": [
+      "P1",
+      "M25",
+      "E4"
+     ],
+     "needs": [
+      "P-momentum",
+      "E-p=mv",
+      "D-collisions"
+     ],
+     "assumed": "Momentum is a vector, so velocities in opposite directions take opposite signs; total momentum is conserved in the collision.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "24(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "2(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(b)"
+      }
+     ],
+     "trap": "Adding the two momenta instead of subtracting (B moves the other way) gives 1.14 m s⁻¹.",
+     "decode": {
+      "really": "Conservation of momentum in a 1-D inelastic collision with objects initially moving in opposite directions.",
+      "cues": "'moving towards each other', 'couple together', 'move as one object', velocities in opposite directions on Fig. 1.1",
+      "route": [
+       "Choose a positive direction (A's motion).",
+       "Write B's velocity as −0.60 m s⁻¹.",
+       "Total momentum before = total momentum after with combined mass.",
+       "Sign of the answer gives the direction."
+      ],
+      "family": "Collision / coupling with momentum conservation"
+     }
+    },
+    {
+     "q": "1(b)(i)",
+     "pre": "<p>Fig. 1.2 shows how the force <i>F</i> exerted on wagon B by wagon A varies with time <i>t</i> during the coupling.</p><p><b>Fig. 1.2</b></p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"275\" viewBox=\"0 0 580 275\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"80\" y1=\"230\" x2=\"550\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"550,230 541.84,233.8 541.84,226.2\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"80\" y1=\"230\" x2=\"80\" y2=\"20\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"80,20 83.8,28.16 76.2,28.16\" fill=\"#000\" stroke-width=\"1\"/><text x=\"70\" y=\"25\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan> / N</text><text x=\"550\" y=\"270\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">t</tspan> / s</text><polyline points=\"80,230 212.6,60 433.6,230\" fill=\"none\" stroke-width=\"1.8\"/><line x1=\"80\" y1=\"60\" x2=\"212.6\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"4 4\"/><text x=\"72\" y=\"65\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan><tspan baseline-shift=\"sub\" font-size=\"10\">0</tspan></text><line x1=\"212.6\" y1=\"60\" x2=\"212.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"4 4\"/><line x1=\"80\" y1=\"230\" x2=\"80\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"80\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"212.6\" y1=\"230\" x2=\"212.6\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"212.6\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.30</text><line x1=\"433.6\" y1=\"230\" x2=\"433.6\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"433.6\" y=\"251\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.80</text></svg>",
+     "text": "<p>Determine the maximum force <i>F</i><sub>0</sub>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 140,
+      "answers": [
+       [
+        "<i>F</i><sub>0</sub> = ",
+        "N"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "change in momentum of B = 1.6 × 10<sup>4</sup> × (0.66 − (−0.60)) = 2.0(16) × 10<sup>4</sup> (N s)",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(a)</b><br>Allow change in momentum of A = 2.4 × 10<sup>4</sup> × (1.50 − 0.66)<br><b>Not</b> 1.6 × 10<sup>4</sup> × (0.66 − 0.60) (= 960 N s)"
+      },
+      {
+       "answer": "impulse = area under graph = ½ × 0.80 × <i>F</i><sub>0</sub>",
+       "mark": "C1",
+       "guidance": "Allow the area split into two triangles: ½ × 0.30 × <i>F</i><sub>0</sub> + ½ × 0.50 × <i>F</i><sub>0</sub>"
+      },
+      {
+       "answer": "<i>F</i><sub>0</sub> = 5.0 × 10<sup>4</sup> N",
+       "mark": "A1",
+       "guidance": "Allow 5.04 × 10<sup>4</sup> N<br>Note: 0.66 − 0.60 used gives 2.4 × 10<sup>3</sup> N and scores 1 mark (area C1 only)<br><b>Not</b> 2.5 × 10<sup>4</sup> N (½ omitted: F<sub>0</sub> taken as average force) scores 1 mark"
+      }
+     ],
+     "working": [
+      "Δp of B = 1.6 × 10⁴ × [0.66 − (−0.60)] = 1.6 × 10⁴ × 1.26 = 20 160 N s",
+      "Area of triangle = ½ × 0.80 × F₀ = 0.40 F₀",
+      "F₀ = 20 160 / 0.40 = 50 400 N ≈ 5.0 × 10⁴ N"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Peak force from triangular F–t graph equal to change in momentum of a wagon that reverses direction.",
+     "answer": "5.0 × 10⁴ N",
+     "marking_points": [
+      "C1: Δp(B) = 1.6 × 10⁴ × 1.26 = 2.02 × 10⁴ N s",
+      "C1: area = ½ × 0.80 × F₀",
+      "A1: F₀ = 5.0 × 10⁴ N"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "3.5.1(d)",
+      "3.5.1(e)",
+      "3.5.1(c)",
+      "3.5.1(b)",
+      "3.1.1(b)"
+     ],
+     "moves": [
+      "chain",
+      "graph-read",
+      "vectors"
+     ],
+     "sub": [
+      "M21",
+      "M25",
+      "E4",
+      "D5"
+     ],
+     "needs": [
+      "D-impulse",
+      "E-F=dp/dt",
+      "E-p=mv",
+      "D-graph-meaning"
+     ],
+     "assumed": "Impulse = change of momentum = area under a force–time graph; B reverses direction so Δv = 0.66 + 0.60.",
+     "scaffolded": false,
+     "steps": 4,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "5(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "3(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "3(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(i)"
+      }
+     ],
+     "trap": "B reverses, so Δv = 1.26 m s⁻¹ not 0.06 m s⁻¹; the ½ in the triangle area.",
+     "decode": {
+      "really": "Impulse–momentum: area under the F–t graph equals the change in momentum of B.",
+      "cues": "graph of force against time with an unknown peak; masses and velocities known from (a)",
+      "route": [
+       "Find Δp of B using signed velocities (it reverses).",
+       "Area of triangle = ½ × base × height.",
+       "Equate area to Δp and solve for F₀."
+      ],
+      "family": "Force–time graph and impulse"
+     }
+    },
+    {
+     "q": "1(b)(ii)",
+     "text": "<p>Determine the maximum deceleration of wagon A during the coupling.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "deceleration = ",
+        "m s<sup>−2</sup>"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "5.0(4) × 10<sup>4</sup> / 2.4 × 10<sup>4</sup> = 2.1 m s<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "Possible ecf from <b>(b)(i)</b><br><b>Not</b> 3.15 m s<sup>−2</sup> (mass of B used)"
+      }
+     ],
+     "working": [
+      "By N3 the force on A has maximum 5.04 × 10⁴ N (opposite direction)",
+      "a = F/m = 50 400 / 24 000 = 2.1 m s⁻²"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Determine",
+     "context": "Maximum deceleration of the other wagon using Newton's third law pair force.",
+     "answer": "2.1 m s⁻²",
+     "marking_points": [
+      "B1: a = F₀ / m(A) = 5.04 × 10⁴ / 2.4 × 10⁴ = 2.1 m s⁻²"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.1(a)",
+      "3.2.1(a)"
+     ],
+     "moves": [
+      "recall-fact",
+      "rearrange"
+     ],
+     "sub": [
+      "P2",
+      "E1",
+      "P3"
+     ],
+     "needs": [
+      "P-newton3",
+      "E-F=ma"
+     ],
+     "assumed": "By Newton's third law A experiences a force equal in size to F on B at every instant.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "24(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "1(a)(ii)"
+      }
+     ],
+     "trap": "Dividing by the mass of B instead of A.",
+     "decode": {
+      "really": "Newton's third law gives the force on A; then F = ma.",
+      "cues": "'force exerted on wagon B by wagon A' in the graph, question asks about A",
+      "route": [
+       "Recognise N3: force on A equals F₀ in size.",
+       "Divide by A's mass."
+      ],
+      "family": "Newton's third law pair in a collision"
+     }
+    },
+    {
+     "q": "1(c)",
+     "text": "<p>Determine the percentage of the initial kinetic energy of the wagons that is transferred to other forms during the coupling.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 120,
+      "answers": [
+       [
+        "percentage = ",
+        "%"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "initial KE = ½ × 2.4 × 10<sup>4</sup> × 1.50<sup>2</sup> + ½ × 1.6 × 10<sup>4</sup> × 0.60<sup>2</sup> (= 2.99 × 10<sup>4</sup> J) <b>and</b> final KE = ½ × 4.0 × 10<sup>4</sup> × 0.66<sup>2</sup> (= 8.7 × 10<sup>3</sup> J)",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(a)</b><br>Both kinetic energies are positive: <b>Not</b> subtracting the KE of B"
+      },
+      {
+       "answer": "71 (%)",
+       "mark": "A1",
+       "guidance": "Allow 70.8 %<br><b>Not</b> 29 % (percentage remaining as KE)"
+      }
+     ],
+     "working": [
+      "KE before = ½ × 24 000 × 1.50² + ½ × 16 000 × 0.60² = 27 000 + 2880 = 29 880 J",
+      "KE after = ½ × 40 000 × 0.66² = 8712 J",
+      "lost = 21 168 J; 21 168 / 29 880 = 0.708 → 71 %"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Percentage of kinetic energy transferred in the coupling of two railway wagons.",
+     "answer": "71 %",
+     "marking_points": [
+      "C1: KE before 2.99 × 10⁴ J and after 8.71 × 10³ J",
+      "A1: 71 %"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.5.2(c)",
+      "3.3.2(a)",
+      "3.3.3(c)"
+     ],
+     "moves": [
+      "energy",
+      "chain"
+     ],
+     "sub": [
+      "E4",
+      "M12",
+      "P1"
+     ],
+     "needs": [
+      "E-Ek",
+      "D-collisions",
+      "E-efficiency"
+     ],
+     "assumed": "Kinetic energy is a scalar so the KE of each wagon adds; the coupling is an inelastic collision.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "24(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "5(b)(iii)"
+      }
+     ],
+     "trap": "Subtracting the KE of B because B moves the opposite way.",
+     "decode": {
+      "really": "Inelastic collision check: kinetic energy is not conserved even though momentum is.",
+      "cues": "'percentage of the initial kinetic energy … transferred to other forms'",
+      "route": [
+       "KE of each wagon before (both positive).",
+       "KE of coupled wagons after.",
+       "(before − after) / before × 100."
+      ],
+      "family": "Elastic or inelastic collision energy check"
+     }
+    },
+    {
+     "q": "1(d)",
+     "text": "<p>After the coupling, the total resistive force acting on the coupled wagons is constant and equal to 950 N. The track remains level.</p><p>Calculate the distance travelled by the coupled wagons before they stop.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 120,
+      "answers": [
+       [
+        "distance = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>a</i> = 950 / 4.0 × 10<sup>4</sup> (= 0.024 m s<sup>−2</sup>) <b>or</b> 950 × <i>s</i> = ½ × 4.0 × 10<sup>4</sup> × 0.66<sup>2</sup>",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(a)</b> or <b>(c)</b><br>Allow 0.02375"
+      },
+      {
+       "answer": "<i>s</i> = 9.2 m",
+       "mark": "A1",
+       "guidance": "Allow 9.1 m (from <i>a</i> = 0.024 m s<sup>−2</sup>)<br><b>Not</b> 4.6 m (½ omitted)"
+      }
+     ],
+     "working": [
+      "Method 1: a = 950 / 40 000 = 0.02375 m s⁻²; s = v²/2a = 0.4356 / 0.0475 = 9.17 m",
+      "Method 2: 950 s = 8712 J → s = 9.17 m ≈ 9.2 m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Stopping distance of coupled wagons under a constant resistive force on a level track.",
+     "answer": "9.2 m",
+     "marking_points": [
+      "C1: a = 950 / 4.0 × 10⁴ or work done = KE",
+      "A1: s = 9.2 m"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.2(a)(i)",
+      "3.2.1(a)",
+      "3.3.1(a)",
+      "3.2.1(f)"
+     ],
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "sub": [
+      "E3",
+      "E4",
+      "M8"
+     ],
+     "needs": [
+      "E-suvat",
+      "E-F=ma",
+      "E-work",
+      "E-Ek"
+     ],
+     "assumed": "Constant force gives constant deceleration; either suvat with v = 0 or work done by resistive force = KE lost.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "1(b)(ii)2"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "1(b)(ii)3"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "22(b)"
+      }
+     ],
+     "trap": "Using the mass of one wagon instead of the combined 4.0 × 10⁴ kg.",
+     "decode": {
+      "really": "Constant-force deceleration to rest: suvat or work–energy, whichever is quicker.",
+      "cues": "'constant' resistive force, 'level', 'before they stop' (v = 0); KE after already found in (c)",
+      "route": [
+       "Either a = F/m then v² = u² + 2as with v = 0,",
+       "or Fs = ½mv² using the KE from (c).",
+       "Use the combined mass."
+      ],
+      "family": "Braking / stopping distance with constant force"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>An ocean-monitoring sensor is sealed inside a hollow sphere. The sphere has an external diameter of 0.80 m and a total mass of 120 kg.</p><p>The sphere is held below the surface of the sea by a steel cable fixed to an anchor on the seabed.</p><p>The density of seawater is 1030 kg m<sup>−3</sup>.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "2(a)",
+     "text": "<p>In calm water the cable is vertical and the centre of the sphere is 18.0 m below the surface.</p><p>Calculate the pressure due to the seawater at the centre of the sphere.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "pressure = ",
+        "Pa"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "18.0 × 1030 × 9.81 = 1.8 × 10<sup>5</sup> (Pa)",
+       "mark": "B1",
+       "guidance": "Allow 1.82 × 10<sup>5</sup> Pa<br><b>Not</b> 2.8 × 10<sup>5</sup> Pa (atmospheric pressure added; the question asks for the pressure due to the water)"
+      }
+     ],
+     "working": [
+      "p = hρg = 18.0 × 1030 × 9.81 = 181 877 Pa ≈ 1.8 × 10⁵ Pa"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Pressure due to seawater at 18.0 m depth.",
+     "answer": "1.8 × 10⁵ Pa",
+     "marking_points": [
+      "B1: p = hρg = 18.0 × 1030 × 9.81 = 1.82 × 10⁵ Pa"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.4(b)",
+      "3.2.4(c)"
+     ],
+     "moves": [
+      "recall-fact",
+      "units"
+     ],
+     "sub": [
+      "E1",
+      "E2"
+     ],
+     "needs": [
+      "E-pressure"
+     ],
+     "assumed": "p = hρg for the pressure due to a column of liquid of depth h.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "23(a)"
+      }
+     ],
+     "trap": "Adding atmospheric pressure when only the water's contribution is asked for.",
+     "decode": {
+      "really": "Direct use of p = hρg.",
+      "cues": "'pressure due to the seawater', depth given, density in the stem",
+      "route": [
+       "Pick density from the stem.",
+       "p = hρg."
+      ],
+      "family": "Liquid pressure and upthrust"
+     }
+    },
+    {
+     "q": "2(b)",
+     "text": "<p>Show that the resultant of the upthrust and the weight of the sphere is an upward force of about 1.5 kN.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 150,
+      "answers": []
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>V</i> = <span class=\"frac\"><span>4</span><span>3</span></span>π × 0.40<sup>3</sup> (= 0.268 m<sup>3</sup>)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> radius 0.80 m (<i>V</i> = 2.14 m<sup>3</sup>)"
+      },
+      {
+       "answer": "upthrust = 0.268 × 1030 × 9.81 (= 2.71 × 10<sup>3</sup> N)",
+       "mark": "C1",
+       "guidance": "Allow upthrust = weight of seawater displaced"
+      },
+      {
+       "answer": "2.71 × 10<sup>3</sup> − 120 × 9.81 = 1.53 × 10<sup>3</sup> (N)",
+       "mark": "A1",
+       "guidance": "Answer must be given to at least 3 s.f. (1530 N or 1532 N)<br>Weight 1177 N must be seen or implied"
+      }
+     ],
+     "working": [
+      "V = 4/3 π (0.40)³ = 0.2681 m³",
+      "U = 0.2681 × 1030 × 9.81 = 2709 N",
+      "W = 120 × 9.81 = 1177 N",
+      "U − W = 1532 N ≈ 1.5 kN (upwards)"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Net upward force on a submerged hollow sphere from upthrust minus weight.",
+     "answer": "1.53 × 10³ N",
+     "marking_points": [
+      "C1: V = 4/3 π (0.40)³ = 0.268 m³",
+      "C1: U = Vρg = 2.71 × 10³ N",
+      "A1: U − mg = 1.53 × 10³ N"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.2.4(c)",
+      "3.2.4(a)",
+      "3.2.1(c)",
+      "3.2.1(d)"
+     ],
+     "moves": [
+      "chain",
+      "show-that"
+     ],
+     "sub": [
+      "M17",
+      "M18",
+      "E4"
+     ],
+     "needs": [
+      "E-upthrust",
+      "E-density",
+      "E-W=mg",
+      "M-geometry"
+     ],
+     "assumed": "Upthrust equals the weight of fluid displaced (Archimedes); the sphere is fully submerged so V is the whole sphere.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "3(a)(iii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "3(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "1(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "3(c)(i)"
+      }
+     ],
+     "trap": "Using the diameter 0.80 m as the radius.",
+     "decode": {
+      "really": "Archimedes: upthrust = ρ_fluid V g for a fully submerged body; subtract its weight.",
+      "cues": "'diameter 0.80 m', 'density of seawater', 'resultant of the upthrust and the weight'",
+      "route": [
+       "Radius = 0.40 m, V = 4/3 πr³.",
+       "Upthrust = Vρg.",
+       "Subtract mg; quote ≥ 3 s.f."
+      ],
+      "family": "Liquid pressure and upthrust"
+     }
+    },
+    {
+     "q": "2(c)(i)",
+     "pre": "<p>A sea current now exerts a constant horizontal drag force of 640 N on the sphere. The sphere moves to a new equilibrium position with the cable at an angle <i>θ</i> to the vertical, as shown in Fig. 2.1.</p><p>Assume that the forces on the cable itself are negligible.</p><p><b>Fig. 2.1</b></p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"365\" viewBox=\"0 0 580 365\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"20\" y1=\"40\" x2=\"560\" y2=\"40\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"26\" y=\"32\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">sea surface</text><line x1=\"20\" y1=\"330\" x2=\"560\" y2=\"330\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"337\" x2=\"27\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"337\" x2=\"35\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"36\" y1=\"337\" x2=\"43\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"44\" y1=\"337\" x2=\"51\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"52\" y1=\"337\" x2=\"59\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"60\" y1=\"337\" x2=\"67\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"68\" y1=\"337\" x2=\"75\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"76\" y1=\"337\" x2=\"83\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"84\" y1=\"337\" x2=\"91\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"92\" y1=\"337\" x2=\"99\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"337\" x2=\"107\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"108\" y1=\"337\" x2=\"115\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"116\" y1=\"337\" x2=\"123\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"124\" y1=\"337\" x2=\"131\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"132\" y1=\"337\" x2=\"139\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"140\" y1=\"337\" x2=\"147\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"148\" y1=\"337\" x2=\"155\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"156\" y1=\"337\" x2=\"163\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"164\" y1=\"337\" x2=\"171\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"172\" y1=\"337\" x2=\"179\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"180\" y1=\"337\" x2=\"187\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"337\" x2=\"195\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"196\" y1=\"337\" x2=\"203\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"204\" y1=\"337\" x2=\"211\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"212\" y1=\"337\" x2=\"219\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"220\" y1=\"337\" x2=\"227\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"228\" y1=\"337\" x2=\"235\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"236\" y1=\"337\" x2=\"243\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"244\" y1=\"337\" x2=\"251\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"252\" y1=\"337\" x2=\"259\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"260\" y1=\"337\" x2=\"267\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"268\" y1=\"337\" x2=\"275\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"276\" y1=\"337\" x2=\"283\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"284\" y1=\"337\" x2=\"291\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"292\" y1=\"337\" x2=\"299\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"300\" y1=\"337\" x2=\"307\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"308\" y1=\"337\" x2=\"315\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"316\" y1=\"337\" x2=\"323\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"324\" y1=\"337\" x2=\"331\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"332\" y1=\"337\" x2=\"339\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"340\" y1=\"337\" x2=\"347\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"348\" y1=\"337\" x2=\"355\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"356\" y1=\"337\" x2=\"363\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"337\" x2=\"371\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"372\" y1=\"337\" x2=\"379\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"380\" y1=\"337\" x2=\"387\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"337\" x2=\"395\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"396\" y1=\"337\" x2=\"403\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"404\" y1=\"337\" x2=\"411\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"412\" y1=\"337\" x2=\"419\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"420\" y1=\"337\" x2=\"427\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"428\" y1=\"337\" x2=\"435\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"436\" y1=\"337\" x2=\"443\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"444\" y1=\"337\" x2=\"451\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"452\" y1=\"337\" x2=\"459\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"460\" y1=\"337\" x2=\"467\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"468\" y1=\"337\" x2=\"475\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"476\" y1=\"337\" x2=\"483\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"484\" y1=\"337\" x2=\"491\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"492\" y1=\"337\" x2=\"499\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"500\" y1=\"337\" x2=\"507\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"508\" y1=\"337\" x2=\"515\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"516\" y1=\"337\" x2=\"523\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"524\" y1=\"337\" x2=\"531\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"532\" y1=\"337\" x2=\"539\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"540\" y1=\"337\" x2=\"547\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"548\" y1=\"337\" x2=\"555\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"556\" y1=\"337\" x2=\"563\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"26\" y=\"356\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">seabed</text><rect x=\"188\" y=\"316\" width=\"44\" height=\"14\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"210\" y=\"356\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">anchor</text><line x1=\"210\" y1=\"316\" x2=\"297.91\" y2=\"108.89\" stroke=\"#000\" stroke-width=\"1.6\"/><circle cx=\"297.91\" cy=\"108.89\" r=\"30\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"337.91\" y=\"84.89\" text-anchor=\"start\" font-size=\"14\" fill=\"#000\" stroke=\"none\">sphere</text><line x1=\"210\" y1=\"316\" x2=\"210\" y2=\"166\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"4 4\"/><path d=\"M233.44,260.77 A60,60 0 0 0 210,256\" fill=\"none\" stroke-width=\"1\"/><text x=\"224\" y=\"248\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">θ</tspan></text><line x1=\"260\" y1=\"198\" x2=\"300\" y2=\"186\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"304\" y=\"188\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">steel cable</text><text x=\"550\" y=\"64\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">not to scale</text><line x1=\"380\" y1=\"250\" x2=\"490\" y2=\"250\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"490,250 481.84,253.8 481.84,246.2\" fill=\"#000\" stroke-width=\"1\"/><text x=\"435\" y=\"240\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">current</text></svg>",
+     "text": "<p>Determine the tension <i>T</i> in the cable and the angle <i>θ</i>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 170,
+      "answers": [
+       [
+        "<i>T</i> = ",
+        "N"
+       ],
+       [
+        "<i>θ</i> = ",
+        "°"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>T</i><sup>2</sup> = 1530<sup>2</sup> + 640<sup>2</sup>",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(b)</b> (1500 N gives <i>T</i> = 1630 N, <i>θ</i> = 23°)<br>Allow a correct scale drawing of a closed triangle of forces"
+      },
+      {
+       "answer": "<i>T</i> = 1.66 × 10<sup>3</sup> N",
+       "mark": "A1",
+       "guidance": "Allow 1.7 × 10<sup>3</sup> N<br>Scale drawing: allow 1610 N to 1710 N"
+      },
+      {
+       "answer": "<i>θ</i> = tan<sup>−1</sup>(640/1530) = 23°",
+       "mark": "B1",
+       "guidance": "Allow 22.7°<br>Allow sin<sup>−1</sup>(640/<i>T</i>) or cos<sup>−1</sup>(1530/<i>T</i>) with ecf <i>T</i><br><b>Not</b> 67° (angle to horizontal)"
+      }
+     ],
+     "working": [
+      "Combine upthrust and weight into 1532 N up; drag 640 N horizontal; T along the cable.",
+      "Equilibrium: T = √(1532² + 640²) = 1660 N",
+      "tan θ = 640/1532 → θ = 22.7° ≈ 23° to the vertical"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Tension and angle of a sea-anchor cable balancing net buoyancy and horizontal current drag.",
+     "answer": "T = 1.66 × 10³ N; θ = 23°",
+     "marking_points": [
+      "C1: T² = 1530² + 640²",
+      "A1: T = 1.66 × 10³ N",
+      "B1: θ = tan⁻¹(640/1530) = 23°"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.2.3(f)",
+      "3.2.3(e)",
+      "2.3.1(c)",
+      "3.2.2(a)"
+     ],
+     "moves": [
+      "vectors",
+      "chain"
+     ],
+     "sub": [
+      "P4",
+      "P5",
+      "M16",
+      "M15"
+     ],
+     "needs": [
+      "P-vectors",
+      "D-forces",
+      "M-trig"
+     ],
+     "assumed": "Three forces in equilibrium form a closed triangle: net upward (upthrust − weight), horizontal drag and the cable tension.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "6(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "1(c)(i)"
+      }
+     ],
+     "trap": "Giving θ from the horizontal, or adding 1530 N and 640 N as scalars.",
+     "decode": {
+      "really": "Three-force equilibrium: the cable tension balances the vector sum of net buoyancy and drag.",
+      "cues": "'horizontal drag force', 'new equilibrium position', angle θ to the vertical, 1.5 kN from (b)",
+      "route": [
+       "Treat upthrust − weight as one vertical force.",
+       "Draw/solve a right-angled triangle of forces.",
+       "Pythagoras for T; tan for θ measured from the vertical."
+      ],
+      "family": "Triangle of forces / three-force equilibrium"
+     }
+    },
+    {
+     "q": "2(c)(ii)",
+     "text": "<p>In its new position the sphere is at a greater depth than in calm water.</p><p>Explain why the upthrust on the sphere is the same as in calm water, even though the pressure on the sphere is greater.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Upthrust is due to the <b>difference</b> in pressure between the bottom and the top of the sphere <b>or</b> upthrust = weight of seawater displaced",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "Pressure at top and bottom increase by the same amount (so the difference is unchanged) <b>or</b> the volume of the sphere and the density of seawater do not change",
+       "mark": "B1",
+       "guidance": "Allow ‘water is incompressible’ for density unchanged<br><b>Not</b> just ‘the sphere is still fully submerged’ without reference to volume / pressure difference"
+      }
+     ],
+     "working": [
+      "Upthrust = pressure difference × area / = ρ V g for displaced water",
+      "Moving deeper adds Δh ρ g to both top and bottom pressures, so the difference (and ρVg) is unchanged"
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "Why upthrust on a submerged sphere does not change when it is pulled deeper.",
+     "answer": "Upthrust depends on pressure difference/displaced volume, which are unchanged",
+     "marking_points": [
+      "B1: upthrust from pressure difference (or weight of fluid displaced)",
+      "B1: difference unchanged / V and ρ unchanged"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "3.2.4(c)",
+      "3.2.4(b)"
+     ],
+     "moves": [
+      "explain-chain",
+      "recall-fact"
+     ],
+     "sub": [
+      "P2",
+      "D3"
+     ],
+     "needs": [
+      "E-upthrust",
+      "E-pressure"
+     ],
+     "assumed": "Pressure increases with depth equally at all points of the sphere, so the top-to-bottom difference is constant.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "4(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "2(b)(ii)"
+      }
+     ],
+     "trap": "Thinking larger pressure must mean larger upthrust.",
+     "decode": {
+      "really": "Origin of upthrust: pressure difference across the object, not the absolute pressure.",
+      "cues": "'even though the pressure on the sphere is greater'",
+      "route": [
+       "Link upthrust to pressure difference or displaced weight.",
+       "Show that difference/volume/density is unchanged."
+      ],
+      "family": "Liquid pressure and upthrust"
+     }
+    },
+    {
+     "q": "2(d)",
+     "text": "<p>The cable has a diameter of 5.0 mm and an unstretched length of 25.0 m. The Young modulus of the steel is 2.1 × 10<sup>11</sup> Pa.</p><p>Calculate the extension of the cable when the sphere is in the position shown in Fig. 2.1.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 150,
+      "answers": [
+       [
+        "extension = ",
+        "mm"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>A</i> = π × (2.5 × 10<sup>−3</sup>)<sup>2</sup> (= 1.96 × 10<sup>−5</sup> m<sup>2</sup>)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> diameter used as radius (gives extension 2.5 mm)"
+      },
+      {
+       "answer": "stress = 1660 / 1.96 × 10<sup>−5</sup> (= 8.45 × 10<sup>7</sup> Pa)",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(c)(i)</b><br>Allow strain = stress / <i>E</i> = 4.0 × 10<sup>−4</sup> for this mark"
+      },
+      {
+       "answer": "extension = 8.45 × 10<sup>7</sup> × 25.0 / 2.1 × 10<sup>11</sup> = 10 (mm)",
+       "mark": "A1",
+       "guidance": "Allow 1.0 × 10<sup>−2</sup> m written on the answer line with the unit changed<br>Note: 1530 N used gives 9.3 mm and scores 2 marks"
+      }
+     ],
+     "working": [
+      "A = π r² = π (2.5 × 10⁻³)² = 1.963 × 10⁻⁵ m²",
+      "σ = 1660 / 1.963 × 10⁻⁵ = 8.45 × 10⁷ Pa",
+      "x = σ L / E = 8.45 × 10⁷ × 25.0 / 2.1 × 10¹¹ = 0.0101 m ≈ 10 mm"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Extension of steel cable from tension, diameter, length and Young modulus.",
+     "answer": "10 mm (1.0 × 10⁻² m)",
+     "marking_points": [
+      "C1: A = π(2.5 × 10⁻³)²",
+      "C1: stress = T/A = 8.45 × 10⁷ Pa",
+      "A1: x = σL/E = 10 mm"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.4.2(c)",
+      "3.4.2(d)(i)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M17",
+      "E4"
+     ],
+     "needs": [
+      "E-stress-strain",
+      "E-young",
+      "M-units"
+     ],
+     "assumed": "Young modulus = stress / strain; the cable carries the full tension T from (c)(i).",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "4(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "22(b)"
+      }
+     ],
+     "trap": "Diameter used as radius, or forgetting mm → m; using 1530 N instead of T.",
+     "decode": {
+      "really": "Young modulus calculation for a loaded wire, using the tension found earlier.",
+      "cues": "'diameter', 'unstretched length', 'Young modulus', 'position shown in Fig. 2.1' (so use T not 1.5 kN)",
+      "route": [
+       "r = 2.5 × 10⁻³ m, A = πr².",
+       "stress = T/A.",
+       "x = stress × L / E, convert to mm."
+      ],
+      "family": "Stress, strain and Young modulus of a cable"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "B",
+   "lor": true,
+   "stem": "<p>A test tube containing some small masses floats upright in a liquid, as shown in Fig. 3.1. When the test tube is pushed down a short distance and released, it oscillates up and down.</p><p><b>Fig. 3.1</b></p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"375\" viewBox=\"0 0 560 375\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"165\" y=\"110\" width=\"150\" height=\"250\" fill=\"#d9d9d9\" stroke-width=\"0\"/><line x1=\"165\" y1=\"30\" x2=\"165\" y2=\"360\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"315\" y1=\"30\" x2=\"315\" y2=\"360\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"145\" y1=\"360\" x2=\"335\" y2=\"360\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"165\" y1=\"110\" x2=\"315\" y2=\"110\" stroke=\"#000\" stroke-width=\"1.3\"/><path d=\"M223.0,50 L223.0,280 A17.0,17.0 0 0 0 257.0,280 L257.0,50\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"230\" cy=\"284\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"284\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"250\" cy=\"284\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"230\" cy=\"275\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"275\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"250\" cy=\"275\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"230\" cy=\"266\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"266\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><circle cx=\"250\" cy=\"266\" r=\"4.2\" fill=\"#000\" stroke-width=\"1.3\"/><line x1=\"355\" y1=\"150\" x2=\"355\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"355,105 358.38,112.25 351.62,112.25\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"355\" y1=\"150\" x2=\"355\" y2=\"195\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"355,195 351.62,187.75 358.38,187.75\" fill=\"#000\" stroke-width=\"1\"/><text x=\"367\" y=\"155\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">oscillates</text><line x1=\"257\" y1=\"200\" x2=\"335\" y2=\"232\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"339\" y=\"236\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">test tube</text><line x1=\"248\" y1=\"274\" x2=\"335\" y2=\"300\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"339\" y=\"304\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">small masses</text><line x1=\"311\" y1=\"330\" x2=\"335\" y2=\"340\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"339\" y=\"344\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">liquid</text><line x1=\"161\" y1=\"70\" x2=\"135\" y2=\"54\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"131\" y=\"52\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">tall container</text><line x1=\"223\" y1=\"36\" x2=\"257\" y2=\"36\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"257,36 250.66,38.96 250.66,33.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"223,36 229.34,33.04 229.34,38.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"240\" y=\"27\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-style=\"italic\"><tspan font-style=\"italic\">d</tspan></text></svg>",
+   "parts": [
+    {
+     "q": "3",
+     "text": "<p>It is suggested that the period <i>T</i> of the oscillations is given by</p><p class=\"eq\"><i>T</i> = 2π√<span class=\"ov\" style=\"display:inline-block;padding-top:4px;margin-top:2px\"><span class=\"frac\"><span><i>m</i></span><span><i>ρgA</i></span></span></span></p><p>where <i>m</i> is the total mass of the test tube and its contents, <i>ρ</i> is the density of the liquid and <i>A</i> is the cross-sectional area of the test tube.</p><p>Describe how a student can safely carry out an experiment to test this relationship and use the results to determine the density of the liquid.</p><p>In your answer:</p><ul><li>describe how the measurements are made</li><li>explain how the data are analysed using a suitable graph.</li></ul>",
+     "space": {
+      "kind": "lor",
+      "n": 22
+     },
+     "marks": 6,
+     "ms": [
+      {
+       "answer": "Refer to the level descriptors and the indicative scientific points.",
+       "mark": "6",
+       "guidance": "Use level of response annotations<br>The science content determines the level; the communication statement determines the mark within a level"
+      }
+     ],
+     "ms_levels": {
+      "L3": "<b>Level 3 (5–6 marks)</b><br>Clear description of a safe method to measure <i>m</i>, <i>d</i> and <i>T</i> (including timing several oscillations), <b>and</b> clear analysis: a suitable graph that tests the relationship <b>and</b> correct determination of <i>ρ</i> from the gradient.<br><i>There is a well-developed line of reasoning which is clear and logically structured. The information presented is relevant and substantiated.</i>",
+      "L2": "<b>Level 2 (3–4 marks)</b><br>Some description of the method <b>and</b> some analysis (e.g. a suitable graph without a correct expression for <i>ρ</i>)<br><b>or</b><br>Clear description of the method but limited analysis<br><b>or</b><br>Limited description of the method but clear analysis to test the relationship and determine <i>ρ</i>.<br><i>There is a line of reasoning presented with some structure. The information presented is in the most part relevant and supported by some evidence.</i>",
+      "L1": "<b>Level 1 (1–2 marks)</b><br>Limited description of the method<br><b>or</b><br>Limited analysis.<br><i>There is an attempt at a logical structure with a line of reasoning. The information is in the most part relevant.</i>",
+      "L0": "<b>0 marks</b><br>No response or no response worthy of credit."
+     },
+     "ms_indicative": {
+      "Measurements and control": [
+       "Measure the mass <i>m</i> of the tube <b>and</b> its contents on a top-pan balance; change <i>m</i> by adding small masses (e.g. sand or ball bearings)",
+       "Measure the external diameter <i>d</i> of the tube with vernier calipers / micrometer at several places and average; <i>A</i> = π<i>d</i><sup>2</sup>/4",
+       "Time at least 10 oscillations with a stopwatch and divide by the number of oscillations; repeat and find the mean",
+       "Use a fiducial mark (e.g. a line on the container level with the top of the tube) to judge complete oscillations",
+       "<b>or</b> video the tube with a scale and use frame-by-frame analysis / a motion sensor above the tube",
+       "Small displacements so the tube moves vertically without touching the sides; wide container",
+       "Same liquid and same tube throughout (control <i>ρ</i> and <i>A</i>); tube must float upright and not sink",
+       "At least 5–6 different values of <i>m</i> over a wide range"
+      ],
+      "Safety": [
+       "Glass test tube may break: handle carefully / use a plastic tube; mop up spills of liquid",
+       "Do not use lead shot (toxic) or wash hands after handling it"
+      ],
+      "Analysis": [
+       "Squaring: <i>T</i><sup>2</sup> = <span class=\"frac\"><span>4π<sup>2</sup></span><span><i>ρgA</i></span></span> × <i>m</i>",
+       "Plot a graph of <i>T</i><sup>2</sup> (y-axis) against <i>m</i> (x-axis)",
+       "Relationship is valid if the graph is a straight line through the origin",
+       "gradient = 4π<sup>2</sup>/<i>ρgA</i>, so <i>ρ</i> = 4π<sup>2</sup>/(<i>gA</i> × gradient)",
+       "<b>or</b> plot <i>T</i> against √<i>m</i>: straight line through origin, gradient = 2π/√(<i>ρgA</i>)",
+       "Draw a worst acceptable line to estimate the uncertainty in <i>ρ</i>"
+      ]
+     },
+     "working": [
+      "T = 2π√(m/ρgA) → T² = (4π²/ρgA) m",
+      "y = T², x = m: gradient = 4π²/(ρgA), intercept 0",
+      "ρ = 4π²/(gA × gradient), with A = πd²/4"
+     ],
+     "type": "level-of-response",
+     "command_word": "Describe",
+     "context": "Plan to test T = 2π√(m/ρgA) for a bobbing test tube; plot T² against m, gradient 4π²/ρgA gives ρ.",
+     "answer": "Vary m (add masses, balance), measure d (calipers) for A, time 10 oscillations; plot T² against m: straight line through origin, ρ = 4π²/(gA × gradient)",
+     "marking_points": [
+      "L3 (5–6): safe method measuring m, d (A) and T from many oscillations, plus T² v m graph through origin with ρ from gradient",
+      "L2 (3–4): some method and some analysis",
+      "L1 (1–2): limited method or limited analysis"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "1.1.1(a)",
+      "1.1.1(b)",
+      "1.1.1(c)",
+      "1.1.2(a)",
+      "1.1.3(a)",
+      "1.1.3(d)",
+      "1.1.3(d)(i)",
+      "1.1.3(d)(ii)",
+      "1.1.4(c)",
+      "1.1.4(e)",
+      "2.1.2(f)",
+      "3.2.4(a)",
+      "3.2.4(c)"
+     ],
+     "moves": [
+      "plan",
+      "linearise",
+      "given-formula",
+      "graph-draw"
+     ],
+     "sub": [
+      "K1",
+      "K2",
+      "K3",
+      "K4",
+      "K5",
+      "K9",
+      "K10",
+      "K19",
+      "E5",
+      "M19"
+     ],
+     "needs": [
+      "K-method",
+      "K-safety",
+      "K-linearise",
+      "K-instruments",
+      "M-straight-line",
+      "E-density"
+     ],
+     "assumed": "Squaring gives T² = (4π²/ρgA) m, so T² against m is a straight line through the origin; the tube's own mass is part of m.",
+     "scaffolded": false,
+     "steps": 6,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "2"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "2"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "3"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "3(b)"
+      }
+     ],
+     "trap": "Plotting T against m (a curve), timing a single oscillation, or forgetting the tube's own mass in m.",
+     "decode": {
+      "really": "Practical plan on an unfamiliar given equation: decide what to vary, linearise, find a constant from the gradient.",
+      "cues": "'It is suggested that', square root in the equation, 'test this relationship', 'determine the density'",
+      "route": [
+       "Independent variable m (add masses); control the liquid and the tube (A).",
+       "Measure m on a balance, d with calipers, T from 10 or more oscillations.",
+       "Square: T² = (4π²/ρgA) m.",
+       "Plot T² against m: straight line through origin; ρ = 4π²/(gA × gradient).",
+       "Safety: glass, spills, lead."
+      ],
+      "family": "Planning with a given equation (choose what to plot)"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>An electric shower heats water as it flows through the shower unit. The shower has two heating elements X and Y connected to the 230 V mains supply. Each element is switched on and off by its own switch, S<sub>1</sub> or S<sub>2</sub>.</p><p>Fig. 4.1 shows the circuit. The ammeter has negligible resistance.</p><p><b>Fig. 4.1</b></p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"290\" viewBox=\"0 0 440 290\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"110\" cy=\"50\" r=\"3.5\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"110\" cy=\"250\" r=\"3.5\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"98\" y=\"146\" text-anchor=\"end\" font-size=\"14\" fill=\"#000\" stroke=\"none\">230 V</text><text x=\"98\" y=\"164\" text-anchor=\"end\" font-size=\"14\" fill=\"#000\" stroke=\"none\">supply</text><polyline points=\"113.5,50 150,50\" stroke-width=\"1.3\"/><line x1=\"150\" y1=\"50\" x2=\"157\" y2=\"50\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"183\" y1=\"50\" x2=\"190\" y2=\"50\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"170\" cy=\"50\" r=\"13\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"170\" y=\"55.5\" text-anchor=\"middle\" font-size=\"15\" fill=\"#000\" stroke=\"none\">A</text><polyline points=\"190,50 380,50\" stroke-width=\"1.3\"/><polyline points=\"113.5,250 380,250\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"50\" x2=\"240\" y2=\"90\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"90\" x2=\"240\" y2=\"98\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"122\" x2=\"240\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"98\" r=\"2.5\" fill=\"#000\" stroke-width=\"0\"/><circle cx=\"240\" cy=\"122\" r=\"2.5\" fill=\"#000\" stroke-width=\"0\"/><line x1=\"240\" y1=\"98\" x2=\"252\" y2=\"122\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"130\" x2=\"240\" y2=\"160\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"160\" x2=\"240\" y2=\"162\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"198\" x2=\"240\" y2=\"200\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"247,162 247,198 233,198 233,162\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"200\" x2=\"240\" y2=\"250\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"240\" cy=\"50\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><circle cx=\"240\" cy=\"250\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><text x=\"258\" y=\"114\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">1</tspan></text><text x=\"260\" y=\"186\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">X</text><line x1=\"380\" y1=\"50\" x2=\"380\" y2=\"90\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"90\" x2=\"380\" y2=\"98\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"122\" x2=\"380\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"380\" cy=\"98\" r=\"2.5\" fill=\"#000\" stroke-width=\"0\"/><circle cx=\"380\" cy=\"122\" r=\"2.5\" fill=\"#000\" stroke-width=\"0\"/><line x1=\"380\" y1=\"98\" x2=\"392\" y2=\"122\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"130\" x2=\"380\" y2=\"160\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"160\" x2=\"380\" y2=\"162\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"198\" x2=\"380\" y2=\"200\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"387,162 387,198 373,198 373,162\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"380\" y1=\"200\" x2=\"380\" y2=\"250\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"398\" y=\"114\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">2</tspan></text><text x=\"400\" y=\"186\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">Y</text></svg>",
+   "parts": [
+    {
+     "q": "4(a)",
+     "text": "<p>Element X is made from nichrome wire of diameter 1.20 mm. The resistivity of nichrome is 1.10 × 10<sup>−6</sup> Ω m. The resistance of X is 9.2 Ω.</p><p>Calculate the length of the wire in element X.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 140,
+      "answers": [
+       [
+        "length = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>A</i> = π × (0.60 × 10<sup>−3</sup>)<sup>2</sup> (= 1.13 × 10<sup>−6</sup> m<sup>2</sup>)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> radius 1.20 mm (gives 37.8 m)"
+      },
+      {
+       "answer": "<i>L</i> = <span class=\"frac\"><span>9.2 × 1.13 × 10<sup>−6</sup></span><span>1.10 × 10<sup>−6</sup></span></span>",
+       "mark": "C1",
+       "guidance": "Allow <i>R</i> = <i>ρL</i>/<i>A</i> rearranged with substitution seen"
+      },
+      {
+       "answer": "<i>L</i> = 9.5 m",
+       "mark": "A1",
+       "guidance": "Allow 9.46 m<br>POT error in <i>A</i> (mm<sup>2</sup> not converted) scores max 2"
+      }
+     ],
+     "working": [
+      "A = π (0.60 × 10⁻³)² = 1.131 × 10⁻⁶ m²",
+      "L = RA/ρ = 9.2 × 1.131 × 10⁻⁶ / 1.10 × 10⁻⁶ = 9.46 m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Length of nichrome wire in a shower element from resistance, resistivity and diameter.",
+     "answer": "9.5 m",
+     "marking_points": [
+      "C1: A = π(0.60 × 10⁻³)² = 1.13 × 10⁻⁶ m²",
+      "C1: L = RA/ρ",
+      "A1: L = 9.5 m"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.4(a)(i)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "rearrange",
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M17",
+      "M7"
+     ],
+     "needs": [
+      "E-resistivity",
+      "M-units",
+      "M-geometry"
+     ],
+     "assumed": "R = ρL/A with A = πd²/4 for a wire of circular cross-section.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "7(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(b)(ii)"
+      }
+     ],
+     "trap": "Using the diameter as the radius; mm not converted to m.",
+     "decode": {
+      "really": "Resistivity equation rearranged for length.",
+      "cues": "'diameter', 'resistivity', 'resistance', asks for length",
+      "route": [
+       "Halve the diameter, convert mm → m.",
+       "A = πr².",
+       "L = RA/ρ."
+      ],
+      "family": "Resistivity of a heating wire"
+     }
+    },
+    {
+     "q": "4(b)",
+     "text": "<p>With both switches closed, the total power of the shower is 9.43 kW.</p><p>Determine the resistance of element Y.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 150,
+      "answers": [
+       [
+        "resistance = ",
+        "Ω"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>I</i> = 9430 / 230 = 41.0 (A) <b>and</b> <i>I</i><sub>X</sub> = 230 / 9.2 = 25.0 (A)<br><b>or</b> <i>P</i><sub>X</sub> = 230<sup>2</sup> / 9.2 = 5750 (W)<br><b>or</b> <i>R</i><sub>total</sub> = 230<sup>2</sup> / 9430 = 5.61 (Ω)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>I</i><sub>Y</sub> = 41.0 − 25.0 = 16.0 (A) <b>or</b> <i>P</i><sub>Y</sub> = 9430 − 5750 = 3680 (W) <b>or</b> 1/<i>R</i><sub>Y</sub> = 1/5.61 − 1/9.2",
+       "mark": "C1",
+       "guidance": "Kirchhoff’s first law / powers add / parallel resistance formula"
+      },
+      {
+       "answer": "<i>R</i><sub>Y</sub> = 14 Ω",
+       "mark": "A1",
+       "guidance": "Allow 14.4 Ω<br><b>Not</b> 5.6 Ω (total resistance)"
+      }
+     ],
+     "working": [
+      "Route 1: I = P/V = 9430/230 = 41.0 A; I(X) = 230/9.2 = 25.0 A; I(Y) = 16.0 A; R(Y) = 230/16.0 = 14.4 Ω",
+      "Route 2: P(X) = 230²/9.2 = 5750 W; P(Y) = 3680 W; R(Y) = 230²/3680 = 14.4 Ω"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Resistance of the second parallel element from total power and the first element's resistance.",
+     "answer": "14 Ω (14.4 Ω)",
+     "marking_points": [
+      "C1: I = 41.0 A and I(X) = 25.0 A (or P(X) = 5750 W)",
+      "C1: I(Y) = 16.0 A (or P(Y) = 3680 W)",
+      "A1: R(Y) = 14 Ω"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "4.3.1(b)",
+      "4.3.1(d)",
+      "4.2.5(a)",
+      "4.2.3(a)"
+     ],
+     "moves": [
+      "chain",
+      "rearrange"
+     ],
+     "sub": [
+      "E3",
+      "E4",
+      "P3"
+     ],
+     "needs": [
+      "P-charge",
+      "E-series-parallel",
+      "E-elec-power",
+      "E-R=V/I"
+     ],
+     "assumed": "In parallel each element has the full 230 V across it; currents (or powers) add.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "7(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "12"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "7(a)(i)"
+      }
+     ],
+     "trap": "Treating the elements as in series, or giving the total resistance as the answer.",
+     "decode": {
+      "really": "Parallel circuit: same p.d., currents (or powers) add — Kirchhoff's first law.",
+      "cues": "'both switches closed', 'total power', resistance of X already known, both elements across 230 V",
+      "route": [
+       "Find the total current (or the power of X).",
+       "Subtract X's share to get Y's current (or power).",
+       "R = V/I (or V²/P)."
+      ],
+      "family": "Parallel heating elements and power"
+     }
+    },
+    {
+     "q": "4(c)",
+     "text": "<p>A family uses the shower at its full power of 9.43 kW for a total of 7.5 minutes each day. The cost of electrical energy is 27.4p per kW h.</p><p>Calculate the cost, in £, of using the shower for one year of 365 days.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "cost = £ ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "energy = 9.43 × <span class=\"frac\"><span>7.5</span><span>60</span></span> × 365 (= 430 kW h)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 7.5 used as hours or 0.075 h"
+      },
+      {
+       "answer": "cost = 430 × 0.274 = (£) 118",
+       "mark": "A1",
+       "guidance": "Allow £117.9 or 11 800p written as £118<br><b>Not</b> £11 800"
+      }
+     ],
+     "working": [
+      "E = 9.43 kW × (7.5/60) h × 365 = 430.2 kW h",
+      "cost = 430.2 × 27.4p = 11 790p = £118"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Yearly cost of daily 7.5-minute showers at 9.43 kW and 27.4p per kW h.",
+     "answer": "£118",
+     "marking_points": [
+      "C1: E = 9.43 × 0.125 × 365 = 430 kW h",
+      "A1: cost = £118"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.2.5(c)",
+      "4.2.5(b)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M3",
+      "M4"
+     ],
+     "needs": [
+      "E-kWh"
+     ],
+     "assumed": "Energy in kW h = power in kW × time in hours.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "7(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7(b)"
+      }
+     ],
+     "trap": "Minutes not converted to hours; pence not converted to pounds.",
+     "decode": {
+      "really": "Energy cost using kW h.",
+      "cues": "'27.4p per kW h', minutes per day, 'in £'",
+      "route": [
+       "Convert minutes to hours.",
+       "kW × h × days.",
+       "× price, convert p → £."
+      ],
+      "family": "Cost of electrical energy"
+     }
+    },
+    {
+     "q": "4(d)",
+     "text": "<p>When both elements are on, water flows through the shower at 4.4 kg per minute. The energy needed to warm 1.0 kg of this water from the temperature of the mains supply to the temperature at the shower head is 1.17 × 10<sup>5</sup> J.</p><p>Calculate the efficiency of the shower.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "efficiency = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "useful output power = <span class=\"frac\"><span>4.4</span><span>60</span></span> × 1.17 × 10<sup>5</sup> (= 8.58 × 10<sup>3</sup> W)",
+       "mark": "C1",
+       "guidance": "Allow useful energy per minute = 4.4 × 1.17 × 10<sup>5</sup> = 5.15 × 10<sup>5</sup> J compared with input 9430 × 60 = 5.66 × 10<sup>5</sup> J"
+      },
+      {
+       "answer": "efficiency = 8580 / 9430 = 0.91",
+       "mark": "A1",
+       "guidance": "Allow 91 % or 0.910<br><b>Not</b> efficiency greater than 1 (per minute compared with per second): scores 0"
+      }
+     ],
+     "working": [
+      "mass flow = 4.4/60 = 0.0733 kg s⁻¹",
+      "useful power = 0.0733 × 1.17 × 10⁵ = 8580 W",
+      "efficiency = 8580 / 9430 = 0.910"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Efficiency of an electric shower from water flow rate and energy needed per kilogram.",
+     "answer": "0.91 (91 %)",
+     "marking_points": [
+      "C1: useful power = (4.4/60) × 1.17 × 10⁵ = 8580 W",
+      "A1: efficiency = 0.91"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.3.3(c)",
+      "4.2.5(a)",
+      "4.2.5(b)"
+     ],
+     "moves": [
+      "energy",
+      "units"
+     ],
+     "sub": [
+      "M3",
+      "M12",
+      "E4"
+     ],
+     "needs": [
+      "E-efficiency",
+      "E-power"
+     ],
+     "assumed": "Efficiency = useful output power / total input power, both per second.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "23(a)(ii)"
+      }
+     ],
+     "trap": "Comparing energy per minute with power per second (efficiency above 1).",
+     "decode": {
+      "really": "Efficiency = useful power out / electrical power in, with a rate conversion.",
+      "cues": "'kg per minute', 'energy needed to warm 1.0 kg', 'efficiency'",
+      "route": [
+       "Turn kg per minute into kg per second.",
+       "Useful power = mass per second × energy per kg.",
+       "Divide by 9.43 kW."
+      ],
+      "family": "Efficiency of an electrical device"
+     }
+    },
+    {
+     "q": "4(e)",
+     "text": "<p>A manufacturer makes a more powerful shower. Element X is replaced by an element made from nichrome wire that has twice the length and twice the diameter of the wire in X.</p><p>Determine the power of the new element when it is connected to the 230 V supply.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "power = ",
+        "W"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>R</i> ∝ <i>L</i>/<i>d</i><sup>2</sup> so new resistance = 9.2 × 2 / 4 = 4.6 (Ω)",
+       "mark": "C1",
+       "guidance": "Allow ‘resistance halves’"
+      },
+      {
+       "answer": "<i>P</i> = 230<sup>2</sup> / 4.6 = 1.15 × 10<sup>4</sup> W",
+       "mark": "A1",
+       "guidance": "Allow 2 × 5750 W = 11 500 W<br><b>Not</b> 2.9 × 10<sup>3</sup> W (ratio inverted) <b>Not</b> 5750 W (‘doubling both cancels’) <b>Not</b> 2.3 × 10<sup>4</sup> W (change in length ignored)"
+      }
+     ],
+     "working": [
+      "R ∝ L/A ∝ L/d²: factor 2/4 = 0.5 → R = 4.6 Ω",
+      "P = V²/R ∝ 1/R → P doubles: 2 × 5750 = 11 500 W"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Power of a replacement heating element with doubled length and doubled diameter.",
+     "answer": "1.15 × 10⁴ W",
+     "marking_points": [
+      "C1: R ∝ L/d² → new R = 4.6 Ω",
+      "A1: P = V²/R = 1.15 × 10⁴ W"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "4.2.4(a)(i)",
+      "4.2.5(a)"
+     ],
+     "moves": [
+      "ratio",
+      "rearrange"
+     ],
+     "sub": [
+      "M11",
+      "M10",
+      "E3"
+     ],
+     "needs": [
+      "E-resistivity",
+      "E-elec-power",
+      "M-ratio"
+     ],
+     "assumed": "Cross-sectional area depends on d², so doubling d makes A four times larger.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "5"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "24(a)"
+      }
+     ],
+     "trap": "Treating area as proportional to diameter, or thinking doubling L and d cancel.",
+     "decode": {
+      "really": "Ratio reasoning with R = ρL/A and P = V²/R at fixed V.",
+      "cues": "'twice the length and twice the diameter', same material, same supply",
+      "route": [
+       "Write R ∝ L/d².",
+       "Find the factor for R (×½).",
+       "At fixed V, P ∝ 1/R so P doubles."
+      ],
+      "family": "Scaling a resistance wire (ratio)"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A student investigates sound waves in a large sports hall using loudspeakers connected to a signal generator.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "5(a)(i)",
+     "pre": "<p>A loudspeaker S<sub>1</sub> faces a flat wall of the hall and emits sound of frequency 425 Hz. A microphone connected to an oscilloscope is moved along the line between S<sub>1</sub> and the wall, as shown in Fig. 5.1.</p><p>The signal from the microphone rises and falls as the microphone moves because a stationary wave is formed.</p><p><b>Fig. 5.1</b></p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"500\" y1=\"20\" x2=\"500\" y2=\"170\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"507\" y1=\"27\" x2=\"500\" y2=\"20\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"35\" x2=\"500\" y2=\"28\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"43\" x2=\"500\" y2=\"36\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"51\" x2=\"500\" y2=\"44\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"59\" x2=\"500\" y2=\"52\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"67\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"75\" x2=\"500\" y2=\"68\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"83\" x2=\"500\" y2=\"76\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"91\" x2=\"500\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"99\" x2=\"500\" y2=\"92\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"107\" x2=\"500\" y2=\"100\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"115\" x2=\"500\" y2=\"108\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"123\" x2=\"500\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"131\" x2=\"500\" y2=\"124\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"139\" x2=\"500\" y2=\"132\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"147\" x2=\"500\" y2=\"140\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"155\" x2=\"500\" y2=\"148\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"163\" x2=\"500\" y2=\"156\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"507\" y1=\"171\" x2=\"500\" y2=\"164\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"508\" y=\"190\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">wall</text><rect x=\"40\" y=\"81\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"62,87 76,77 76,113 62,103\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"52\" y=\"137\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">loudspeaker</text><line x1=\"76\" y1=\"95\" x2=\"496\" y2=\"95\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"6 4\"/><rect x=\"300\" y=\"87\" width=\"18\" height=\"16\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><line x1=\"309\" y1=\"103\" x2=\"309\" y2=\"155\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"309\" y=\"171\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">microphone</text><line x1=\"275\" y1=\"69\" x2=\"250\" y2=\"69\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"250,69 256.34,66.04 256.34,71.96\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"343\" y1=\"69\" x2=\"368\" y2=\"69\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"368,69 361.66,71.96 361.66,66.04\" fill=\"#000\" stroke-width=\"1\"/></svg>",
+     "text": "<p>Explain how the stationary wave is formed.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Sound (from the loudspeaker) is reflected at the wall; the incident and reflected waves travel in <b>opposite</b> directions (with the same frequency / speed)",
+       "mark": "B1",
+       "guidance": "Allow ‘two waves of the same frequency travelling in opposite directions’"
+      },
+      {
+       "answer": "The waves superpose / interfere: at nodes (minimum signal) they are always in antiphase (destructive) and at antinodes in phase (constructive)",
+       "mark": "B1",
+       "guidance": "Allow ‘nodes where the waves cancel’<br><b>Not</b> ‘waves collide’"
+      }
+     ],
+     "working": [
+      "Incident wave from S₁ + wave reflected at the wall → same f, same speed, opposite directions",
+      "Superposition gives fixed nodes (always destructive) and antinodes (always constructive)"
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "How a stationary sound wave forms between a loudspeaker and a reflecting wall in a sports hall.",
+     "answer": "Reflected and incident waves (same f, opposite directions) superpose; nodes/antinodes",
+     "marking_points": [
+      "B1: reflection gives two waves travelling in opposite directions",
+      "B1: superposition: destructive at nodes, constructive at antinodes"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.4(a)",
+      "4.4.3(a)(i)",
+      "4.4.4(d)"
+     ],
+     "moves": [
+      "explain-chain",
+      "recall-fact"
+     ],
+     "sub": [
+      "P6",
+      "D3",
+      "F4"
+     ],
+     "needs": [
+      "P-superposition",
+      "D-stationary",
+      "E-nodes"
+     ],
+     "assumed": "A stationary wave needs two waves of the same frequency travelling in opposite directions.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "26(b)(i)"
+      }
+     ],
+     "trap": "Saying the waves 'collide' or 'cancel' without mentioning reflection and opposite directions.",
+     "decode": {
+      "really": "Stationary wave formation: reflection + superposition of two opposite-travelling waves.",
+      "cues": "'faces a flat wall', 'signal rises and falls', 'stationary wave'",
+      "route": [
+       "Name the second wave (reflected).",
+       "Opposite directions, same frequency.",
+       "Superposition → nodes and antinodes."
+      ],
+      "family": "Stationary waves with a reflector"
+     }
+    },
+    {
+     "q": "5(a)(ii)",
+     "text": "<p>The distance between the 1st and the 6th positions of minimum signal is 2.00 m.</p><p>Determine the speed of sound in the hall.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "speed = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "separation of adjacent nodes = 2.00 / 5 = 0.400 (m) so <i>λ</i> = 0.800 (m)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 2.00 / 6 <br><b>Not</b> <i>λ</i> = 0.400 m (node separation taken as <i>λ</i>)"
+      },
+      {
+       "answer": "<i>v</i> = 425 × 0.800 = 340 m s<sup>−1</sup>",
+       "mark": "A1",
+       "guidance": "Note: 2.00/6 gives 283 m s<sup>−1</sup> and scores 0; <i>λ</i> = 0.40 m gives 170 m s<sup>−1</sup> and scores 0"
+      }
+     ],
+     "working": [
+      "5 node-to-node gaps in 2.00 m → λ/2 = 0.400 m",
+      "λ = 0.800 m",
+      "v = fλ = 425 × 0.800 = 340 m s⁻¹"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Speed of sound from distance between 1st and 6th nodes in a stationary sound wave at 425 Hz.",
+     "answer": "340 m s⁻¹",
+     "marking_points": [
+      "C1: node spacing = 2.00/5 = 0.400 m → λ = 0.800 m",
+      "A1: v = fλ = 340 m s⁻¹"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.4.4(f)",
+      "4.4.4(e)(ii)",
+      "4.4.1(d)"
+     ],
+     "moves": [
+      "chain",
+      "recall-fact"
+     ],
+     "sub": [
+      "F4",
+      "E4",
+      "K18"
+     ],
+     "needs": [
+      "E-nodes",
+      "E-v=fλ"
+     ],
+     "assumed": "Adjacent nodes are λ/2 apart; from the 1st to the 6th node there are 5 gaps.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "24(b)(ii)1"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "7(a)"
+      }
+     ],
+     "trap": "Six nodes counted as six spacings; node spacing taken as one wavelength.",
+     "decode": {
+      "really": "Node spacing = λ/2, then v = fλ.",
+      "cues": "'1st and the 6th positions of minimum signal', frequency given",
+      "route": [
+       "Count gaps (6 − 1 = 5).",
+       "λ = 2 × gap.",
+       "v = fλ."
+      ],
+      "family": "Speed of sound from a stationary wave"
+     }
+    },
+    {
+     "q": "5(b)(i)",
+     "pre": "<p>A second, identical loudspeaker S<sub>2</sub> is connected to the same signal generator. S<sub>1</sub> and S<sub>2</sub> are placed 3.20 m apart at one end of the hall. They emit sound of frequency 425 Hz in phase.</p><p>The student walks slowly along the line XY, which is parallel to the line joining S<sub>1</sub> and S<sub>2</sub> and 16.0 m from it, as shown in Fig. 5.2. The student hears regions of loud sound and regions of quiet sound.</p><p><b>Fig. 5.2</b></p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"365\" viewBox=\"0 0 560 365\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"330\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"53\" y1=\"27\" x2=\"60\" y2=\"20\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"35\" x2=\"60\" y2=\"28\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"43\" x2=\"60\" y2=\"36\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"51\" x2=\"60\" y2=\"44\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"59\" x2=\"60\" y2=\"52\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"67\" x2=\"60\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"75\" x2=\"60\" y2=\"68\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"83\" x2=\"60\" y2=\"76\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"91\" x2=\"60\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"99\" x2=\"60\" y2=\"92\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"107\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"115\" x2=\"60\" y2=\"108\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"123\" x2=\"60\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"131\" x2=\"60\" y2=\"124\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"139\" x2=\"60\" y2=\"132\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"147\" x2=\"60\" y2=\"140\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"155\" x2=\"60\" y2=\"148\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"163\" x2=\"60\" y2=\"156\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"171\" x2=\"60\" y2=\"164\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"179\" x2=\"60\" y2=\"172\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"187\" x2=\"60\" y2=\"180\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"195\" x2=\"60\" y2=\"188\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"203\" x2=\"60\" y2=\"196\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"211\" x2=\"60\" y2=\"204\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"219\" x2=\"60\" y2=\"212\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"227\" x2=\"60\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"235\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"243\" x2=\"60\" y2=\"236\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"251\" x2=\"60\" y2=\"244\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"259\" x2=\"60\" y2=\"252\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"267\" x2=\"60\" y2=\"260\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"275\" x2=\"60\" y2=\"268\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"283\" x2=\"60\" y2=\"276\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"291\" x2=\"60\" y2=\"284\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"299\" x2=\"60\" y2=\"292\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"307\" x2=\"60\" y2=\"300\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"315\" x2=\"60\" y2=\"308\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"323\" x2=\"60\" y2=\"316\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"331\" x2=\"60\" y2=\"324\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"64\" y=\"116\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,122 100,112 100,148 86,138\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"110\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">1</tspan></text><rect x=\"64\" y=\"206\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,212 100,202 100,238 86,228\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"250\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">2</tspan></text><line x1=\"100\" y1=\"175\" x2=\"140\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"250\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"500\" y1=\"10\" x2=\"500\" y2=\"340\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"508\" y=\"22\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">X</text><text x=\"508\" y=\"338\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">Y</text><circle cx=\"500\" cy=\"60\" r=\"4\" fill=\"#000\" stroke-width=\"0\"/><text x=\"510\" y=\"65\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">P</text><line x1=\"100\" y1=\"130\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"220\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"130\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,130 172.96,136.34 167.04,136.34\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"220\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,220 167.04,213.66 172.96,213.66\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"100\" y1=\"130\" x2=\"176\" y2=\"130\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><line x1=\"100\" y1=\"220\" x2=\"176\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><text x=\"180\" y=\"180\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">3.20 m</text><line x1=\"100\" y1=\"300\" x2=\"500\" y2=\"300\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"500,300 493.66,302.96 493.66,297.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"100,300 106.34,297.04 106.34,302.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"300\" y=\"319\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">16.0 m</text><line x1=\"100\" y1=\"240\" x2=\"100\" y2=\"306\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"54\" y=\"350\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">end wall of hall</text><text x=\"490\" y=\"350\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">not to scale</text></svg>",
+     "text": "<p>At point P on XY, the distance S<sub>1</sub>P is 16.07 m and the distance S<sub>2</sub>P is 16.67 m.</p><p>Determine the phase difference between the sound waves arriving at P from S<sub>1</sub> and S<sub>2</sub>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 140,
+      "answers": [
+       [
+        "phase difference = ",
+        "°"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>λ</i> = 340 / 425 = 0.800 (m)",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(a)(ii)</b>"
+      },
+      {
+       "answer": "path difference = 16.67 − 16.07 = 0.60 (m) = 0.75<i>λ</i>",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "phase difference = 270°",
+       "mark": "A1",
+       "guidance": "Allow 90° <b>or</b> 3π/2 rad <b>or</b> π/2 rad (with unit)<br><b>Not</b> 0.75° or 0.60°"
+      }
+     ],
+     "working": [
+      "λ = 340/425 = 0.800 m",
+      "Δx = 16.67 − 16.07 = 0.600 m",
+      "Δx/λ = 0.75 → φ = 0.75 × 360° = 270° (equivalent to 90°)"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Phase difference at a point from two in-phase loudspeakers given path lengths in a sports hall.",
+     "answer": "270° (equivalent to 90°)",
+     "marking_points": [
+      "C1: λ = v/f = 0.800 m",
+      "C1: path difference 0.60 m = 0.75 λ",
+      "A1: phase difference = 270° (or 90°)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "4.4.3(c)",
+      "4.4.3(e)",
+      "4.4.1(b)(i)",
+      "4.4.1(d)"
+     ],
+     "moves": [
+      "chain",
+      "ratio"
+     ],
+     "sub": [
+      "P6",
+      "E4",
+      "M10"
+     ],
+     "needs": [
+      "E-pathdiff",
+      "E-phase",
+      "E-v=fλ"
+     ],
+     "assumed": "Sources in phase: phase difference = (path difference / λ) × 360°.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "25(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "25(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "5(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "1(b)(iii)"
+      }
+     ],
+     "trap": "Quoting the path difference (0.60 m) as the phase difference, or not converting to degrees.",
+     "decode": {
+      "really": "Path difference converted to phase difference for coherent in-phase sources.",
+      "cues": "two distances to P, sources 'in phase', frequency and speed known",
+      "route": [
+       "λ = v/f.",
+       "Path difference = S₂P − S₁P.",
+       "Fraction of λ × 360°."
+      ],
+      "family": "Two-source interference (sound)"
+     }
+    },
+    {
+     "q": "5(b)(ii)",
+     "text": "<p>The student measures the distance between the two quiet regions on either side of the central loud region. This distance is 4.0 m.</p><p>The frequency of the signal generator is now changed. The distance between these two quiet regions becomes 2.5 m.</p><p>Calculate the new frequency.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "frequency = ",
+        "Hz"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>x</i> ∝ <i>λ</i> ∝ 1/<i>f</i> <b>or</b> <i>λ</i> = <i>ax</i>/<i>D</i> = 3.20 × 2.5 / 16.0 (= 0.50 m)",
+       "mark": "C1",
+       "guidance": "Allow <i>f</i> = 425 × 4.0 / 2.5"
+      },
+      {
+       "answer": "<i>f</i> = 680 Hz",
+       "mark": "A1",
+       "guidance": "<b>Not</b> 266 Hz (ratio inverted)"
+      }
+     ],
+     "working": [
+      "x ∝ λ = v/f with a, D, v fixed → f ∝ 1/x",
+      "f = 425 × 4.0/2.5 = 680 Hz",
+      "(check: λ = ax/D = 3.20 × 2.5/16.0 = 0.50 m; f = 340/0.50 = 680 Hz)"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "New frequency from change in separation of quiet regions for two loudspeakers.",
+     "answer": "680 Hz",
+     "marking_points": [
+      "C1: x ∝ 1/f (or λ = ax/D = 0.50 m)",
+      "A1: f = 680 Hz"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.3(g)(i)",
+      "4.4.3(e)"
+     ],
+     "moves": [
+      "ratio",
+      "recall-fact"
+     ],
+     "sub": [
+      "M10",
+      "M11",
+      "E3"
+     ],
+     "needs": [
+      "E-young",
+      "E-v=fλ",
+      "M-ratio"
+     ],
+     "assumed": "λ = ax/D with a and D fixed, so x ∝ λ ∝ 1/f at constant wave speed.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "2(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "4"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "25(c)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "5(b)"
+      }
+     ],
+     "trap": "Inverting the ratio (smaller spacing means higher, not lower, frequency).",
+     "decode": {
+      "really": "Ratio with λ = ax/D: spacing proportional to wavelength, inversely to frequency.",
+      "cues": "same loudspeakers and same line XY (a and D fixed); spacing changes when frequency changes",
+      "route": [
+       "Identify what stays constant (a, D, v).",
+       "x ∝ 1/f.",
+       "Scale 425 Hz by 4.0/2.5."
+      ],
+      "family": "Two-source interference (sound)"
+     }
+    },
+    {
+     "q": "5(b)(iii)",
+     "text": "<p>The student notices that the quiet regions are not completely silent.</p><p>Suggest <b>two</b> reasons why.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "The waves from S<sub>1</sub> and S<sub>2</sub> do not have the same amplitude at the point (because they travel different distances / spread out) so they cannot cancel completely",
+       "mark": "B1",
+       "guidance": "Allow ‘intensity decreases with distance from each loudspeaker’"
+      },
+      {
+       "answer": "Sound reflected from the walls / floor / ceiling of the hall also reaches the point (and superposes)",
+       "mark": "B1",
+       "guidance": "Allow background noise in the hall<br><b>Not</b> ‘the sources are not coherent’ (they are)"
+      }
+     ],
+     "working": [
+      "Minimum resultant amplitude = |A₁ − A₂|, which is zero only when A₁ = A₂",
+      "Path lengths differ, so A₁ ≠ A₂; reflections from walls add further waves"
+     ],
+     "type": "compare-suggest",
+     "command_word": "Suggest",
+     "context": "Why interference minima from two loudspeakers in a sports hall are not silent.",
+     "answer": "Unequal amplitudes at the point; reflections from walls/floor",
+     "marking_points": [
+      "B1: unequal amplitudes so no complete cancellation",
+      "B1: reflections from hall surfaces / background noise"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.4.3(d)",
+      "4.4.3(a)(i)",
+      "4.4.1(g)"
+     ],
+     "moves": [
+      "explain-chain",
+      "evaluate"
+     ],
+     "sub": [
+      "P6",
+      "F2",
+      "K17"
+     ],
+     "needs": [
+      "P-superposition",
+      "E-intensity"
+     ],
+     "assumed": "Complete cancellation needs equal amplitudes and exact antiphase; real rooms reflect sound.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "25(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "27(b)"
+      }
+     ],
+     "trap": "Claiming the loudspeakers are not coherent though they share one signal generator.",
+     "decode": {
+      "really": "Superposition with unequal amplitudes plus extra reflected waves.",
+      "cues": "'not completely silent', 'sports hall' (hard reflecting surfaces), different distances from each loudspeaker",
+      "route": [
+       "Destructive interference gives |A₁ − A₂|.",
+       "Explain why A₁ ≠ A₂.",
+       "Add a second real-world effect (reflections)."
+      ],
+      "family": "Two-source interference (sound)"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "B",
+   "lor": true,
+   "stem": "<p>Fig. 6.1 shows a vacuum photocell connected in a circuit. Light passes through the glass and falls on a curved metal cathode. The anode is kept at a positive potential relative to the cathode. A sensitive microammeter measures the current in the circuit.</p><p><b>Fig. 6.1</b></p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"330\" viewBox=\"0 0 470 330\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"200\" cy=\"120\" r=\"90\" fill=\"#fff\" stroke-width=\"1.3\"/><path d=\"M190,60 A70,70 0 0 0 190,180\" fill=\"none\" stroke-width=\"3\"/><line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"160\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"188\" y1=\"178\" x2=\"188\" y2=\"270\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"160\" x2=\"230\" y2=\"214\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"214\" x2=\"230\" y2=\"270\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"130\" y=\"45\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">cathode</text><line x1=\"132\" y1=\"42\" x2=\"162\" y2=\"70\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"240\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">anode</text><line x1=\"242\" y1=\"22\" x2=\"232\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"102\" y=\"204\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">vacuum</text><line x1=\"104\" y1=\"200\" x2=\"160\" y2=\"160\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"350\" y1=\"80\" x2=\"150\" y2=\"102\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"150,102 156.84,97.85 157.58,104.57\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"350\" y1=\"110\" x2=\"150\" y2=\"120\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"150,120 157.07,116.26 157.41,123.01\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"350\" y1=\"140\" x2=\"150\" y2=\"138\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"150,138 157.28,134.69 157.22,141.45\" fill=\"#000\" stroke-width=\"1\"/><text x=\"350\" y=\"160\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">light</text><polyline points=\"188,270 188,310 240,310\" stroke-width=\"1.3\"/><line x1=\"240\" y1=\"310\" x2=\"247\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"273\" y1=\"310\" x2=\"280\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"260\" cy=\"310\" r=\"13\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"260\" y=\"315.5\" text-anchor=\"middle\" font-size=\"15\" fill=\"#000\" stroke=\"none\">μA</text><polyline points=\"280,310 350,310\" stroke-width=\"1.3\"/><line x1=\"340\" y1=\"310\" x2=\"356\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"364\" y1=\"310\" x2=\"380\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"364\" y1=\"296\" x2=\"364\" y2=\"324\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"356\" y1=\"303\" x2=\"356\" y2=\"317\" stroke=\"#000\" stroke-width=\"3.2\"/><line x1=\"360\" y1=\"310\" x2=\"376\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"384\" y1=\"310\" x2=\"400\" y2=\"310\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"384\" y1=\"296\" x2=\"384\" y2=\"324\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"376\" y1=\"303\" x2=\"376\" y2=\"317\" stroke=\"#000\" stroke-width=\"3.2\"/><polyline points=\"390,310 440,310 440,270 230,270\" stroke-width=\"1.3\"/></svg>",
+   "parts": [
+    {
+     "q": "6",
+     "text": "<p>A student shines light of different wavelengths and powers onto the cathode. The results are shown below.</p><table><thead><tr><th>colour of light</th><th>wavelength / nm</th><th>power of light on cathode / mW</th><th>current / μA</th></tr></thead><tbody><tr><td>red</td><td>680</td><td>0.50</td><td>0</td></tr><tr><td>red</td><td>680</td><td>2.00</td><td>0</td></tr><tr><td>green</td><td>530</td><td>0.50</td><td>0.20</td></tr><tr><td>green</td><td>530</td><td>2.00</td><td>0.80</td></tr><tr><td>violet</td><td>405</td><td>2.00</td><td>0.61</td></tr></tbody></table><p>For green and violet light, the current starts as soon as the light is switched on, even at very low power.</p><p>Explain these observations using the photon model of light. Use the data to deduce what you can about the work function of the metal of the cathode.</p>",
+     "space": {
+      "kind": "lor",
+      "n": 22
+     },
+     "marks": 6,
+     "ms": [
+      {
+       "answer": "Refer to the level descriptors and the indicative scientific points.",
+       "mark": "6",
+       "guidance": "Use level of response annotations<br>The science content determines the level; the communication statement determines the mark within a level"
+      }
+     ],
+     "ms_levels": {
+      "L3": "<b>Level 3 (5–6 marks)</b><br>Clear explanation of the observations for red, green <b>and</b> violet light and of the immediate emission, using photon energy, one-to-one photon–electron interaction and the work function, <b>and</b> a correct deduction of the range of the work function from calculated photon energies.<br><i>There is a well-developed line of reasoning which is clear and logically structured. The information presented is relevant and substantiated.</i>",
+      "L2": "<b>Level 2 (3–4 marks)</b><br>Some explanation of the observations using the photon model <b>and</b> some attempt to deduce the work function (e.g. one photon energy calculated and compared)<br><b>or</b><br>Clear explanation of most observations with no deduction of the work function.<br><i>There is a line of reasoning presented with some structure. The information presented is in the most part relevant and supported by some evidence.</i>",
+      "L1": "<b>Level 1 (1–2 marks)</b><br>Limited explanation of the observations<br><b>or</b><br>Limited attempt to deduce the work function.<br><i>There is an attempt at a logical structure with a line of reasoning. The information is in the most part relevant.</i>",
+      "L0": "<b>0 marks</b><br>No response or no response worthy of credit."
+     },
+     "ms_indicative": {
+      "Photon model": [
+       "Light consists of photons, each with energy <i>E</i> = <i>hf</i> = <i>hc</i>/<i>λ</i>",
+       "One photon interacts with (and is absorbed by) one electron, giving it all its energy",
+       "An electron is emitted only if the photon energy is at least the work function <i>φ</i> (minimum energy needed to free an electron from the surface); KE<sub>max</sub> = <i>hf</i> − <i>φ</i>",
+       "Emission is immediate because the energy is delivered in one photon, not built up over time",
+       "Vacuum so that emitted electrons are not stopped by gas molecules; positive anode collects all emitted electrons, so current ∝ number of electrons emitted per second"
+      ],
+      "Observations explained": [
+       "Red: photon energy below <i>φ</i>, so no electrons emitted however great the power (more photons, but each has too little energy)",
+       "Green: photon energy above <i>φ</i>; 4 × power gives 4 × photons per second, so 4 × electrons per second and 4 × current (0.20 μA → 0.80 μA)",
+       "Violet: each photon has more energy, so for the same power there are fewer photons per second (number ∝ <i>λ</i>: 405/530 = 0.76)",
+       "So fewer electrons per second and a smaller current: 0.76 × 0.80 ≈ 0.61 μA (electrons have greater maximum KE but current depends on rate)"
+      ],
+      "Work function": [
+       "Red photon energy = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / 680 × 10<sup>−9</sup> = 2.9 × 10<sup>−19</sup> J = 1.8 eV",
+       "Green photon energy = 3.75 × 10<sup>−19</sup> J = 2.3 eV (2.35 eV)",
+       "Therefore 1.8 eV &lt; <i>φ</i> ≤ 2.3 eV (2.9 × 10<sup>−19</sup> J &lt; <i>φ</i> ≤ 3.8 × 10<sup>−19</sup> J)"
+      ]
+     },
+     "working": [
+      "E = hc/λ: 680 nm → 2.93 × 10⁻¹⁹ J = 1.83 eV; 530 nm → 3.75 × 10⁻¹⁹ J = 2.35 eV; 405 nm → 4.91 × 10⁻¹⁹ J = 3.07 eV",
+      "Red gives no current at either power so φ > 1.83 eV; green gives current so φ ≤ 2.35 eV",
+      "Green: 4 × power → 4 × photons s⁻¹ → 4 × current (0.20 → 0.80 μA)",
+      "Violet at 2.00 mW: photons s⁻¹ = P/E, ratio 405/530 = 0.76 of green → 0.76 × 0.80 = 0.61 μA"
+     ],
+     "type": "level-of-response",
+     "command_word": "Explain",
+     "context": "Explain photocell currents for red, green and violet light of given power and deduce limits on the cathode work function.",
+     "answer": "Red photons 1.83 eV < φ: no emission at any power; green 2.35 eV > φ, current ∝ photon rate ∝ power; violet: fewer photons per second at same power (×0.76) so 0.61 μA; 1.83 eV < φ ≤ 2.35 eV",
+     "marking_points": [
+      "L3 (5–6): all observations explained with photon energy, one-to-one interaction, work function, photon rate; φ between 1.83 and 2.35 eV",
+      "L2 (3–4): some explanation and some attempt at φ",
+      "L1 (1–2): limited explanation"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.5.2(b)",
+      "4.5.2(c)",
+      "4.5.2(d)",
+      "4.5.2(e)",
+      "4.5.2(f)",
+      "4.5.1(a)",
+      "4.5.1(c)",
+      "4.5.1(d)",
+      "4.1.1(a)"
+     ],
+     "moves": [
+      "explain-chain",
+      "chain",
+      "evaluate"
+     ],
+     "sub": [
+      "P7",
+      "E4",
+      "F2",
+      "M4"
+     ],
+     "needs": [
+      "E-photon",
+      "E-photoelectric",
+      "D-workfunction",
+      "F-photoelectric-obs",
+      "E-photon-rate",
+      "E-eV-joule"
+     ],
+     "assumed": "Each photon gives all its energy to one electron; emission only if hf ≥ φ; current ∝ number of photons per second above threshold.",
+     "scaffolded": false,
+     "steps": 6,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "7(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "25(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "26(a)(i)"
+      }
+     ],
+     "trap": "Thinking brighter red light should eventually release electrons, or that violet (higher-energy photons) must give more current.",
+     "decode": {
+      "really": "Photoelectric effect explained by photons: threshold set by photon energy, current by photon rate.",
+      "cues": "'vacuum photocell', table with wavelengths and powers, 'photon model', 'work function'",
+      "route": [
+       "Calculate photon energy for each wavelength (in eV).",
+       "Red below threshold at any power → φ above red photon energy.",
+       "Green above threshold → φ below green photon energy.",
+       "Current ∝ photons per second = P/E; explain green ×4 and violet smaller.",
+       "Explain instant emission: one photon to one electron, no build-up."
+      ],
+      "family": "Photoelectric effect observations"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A roadside warning sign is made from a large number of amber light-emitting diodes (LEDs). The light emitted by each LED has wavelength 590 nm.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "7(a)",
+     "text": "<p>Show that the energy of a photon of this light is about 2.1 eV.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>E</i> = <span class=\"frac\"><span>6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup></span><span>590 × 10<sup>−9</sup></span></span> (= 3.37 × 10<sup>−19</sup> J)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>E</i> = 3.37 × 10<sup>−19</sup> / 1.60 × 10<sup>−19</sup> = 2.11 (eV)",
+       "mark": "A1",
+       "guidance": "Answer must be given to at least 3 s.f. (2.107 eV)"
+      }
+     ],
+     "working": [
+      "E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 590 × 10⁻⁹ = 3.371 × 10⁻¹⁹ J",
+      "E = 3.371 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 2.107 eV"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Photon energy in eV for 590 nm amber LED light.",
+     "answer": "2.11 eV",
+     "marking_points": [
+      "C1: E = hc/λ = 3.37 × 10⁻¹⁹ J",
+      "A1: ÷ 1.60 × 10⁻¹⁹ → 2.11 eV"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.1(c)",
+      "4.5.1(d)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "chain",
+      "units",
+      "show-that"
+     ],
+     "sub": [
+      "M1",
+      "M4",
+      "E4"
+     ],
+     "needs": [
+      "E-photon",
+      "E-eV-joule",
+      "D-electronvolt"
+     ],
+     "assumed": "1 eV = 1.60 × 10⁻¹⁹ J; nm must be converted to m.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "27(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "26(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "10"
+      }
+     ],
+     "trap": "Multiplying by e instead of dividing; nm not converted.",
+     "decode": {
+      "really": "E = hc/λ, then joules to electronvolts.",
+      "cues": "wavelength in nm, answer wanted in eV",
+      "route": [
+       "Convert nm to m.",
+       "E = hc/λ.",
+       "Divide by e."
+      ],
+      "family": "Photon energy and the electronvolt"
+     }
+    },
+    {
+     "q": "7(b)(i)",
+     "pre": "<p>Each LED is connected in series with a resistor of resistance <i>R</i> to a 5.0 V d.c. supply, as shown in Fig. 7.1. The supply has negligible internal resistance.</p><p><b>Fig. 7.1</b></p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"215\" viewBox=\"0 0 400 215\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"180\" y1=\"40\" x2=\"188\" y2=\"40\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"212\" y1=\"40\" x2=\"220\" y2=\"40\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"188\" y1=\"26\" x2=\"188\" y2=\"54\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"196\" y1=\"33\" x2=\"196\" y2=\"47\" stroke=\"#000\" stroke-width=\"3.2\"/><line x1=\"204\" y1=\"26\" x2=\"204\" y2=\"54\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"212\" y1=\"33\" x2=\"212\" y2=\"47\" stroke=\"#000\" stroke-width=\"3.2\"/><line x1=\"196\" y1=\"40\" x2=\"204\" y2=\"40\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text x=\"200\" y=\"18\" text-anchor=\"middle\" font-size=\"14\" fill=\"#000\" stroke=\"none\">5.0 V</text><polyline points=\"180,40 60,40 60,180 130,180\" stroke-width=\"1.3\"/><line x1=\"130\" y1=\"180\" x2=\"132\" y2=\"180\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"168\" y1=\"180\" x2=\"170\" y2=\"180\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"132,173 168,173 168,187 132,187\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"150\" y=\"166\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">R</tspan></text><polyline points=\"170,180 230,180\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"180\" x2=\"241\" y2=\"180\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"259\" y1=\"180\" x2=\"270\" y2=\"180\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"241,170 241,190 259,180\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"259\" y1=\"170\" x2=\"259\" y2=\"190\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"250\" y1=\"166\" x2=\"260\" y2=\"154\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"260,154 258.47,159.8 254.57,156.55\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"259\" y1=\"166\" x2=\"269\" y2=\"154\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"269,154 267.47,159.8 263.57,156.55\" fill=\"#000\" stroke-width=\"1\"/><polyline points=\"270,180 340,180 340,40 220,40\" stroke-width=\"1.3\"/></svg>",
+     "text": "<p>The current in the LED is 20 mA and the potential difference across the LED is 2.10 V.</p><p>Calculate <i>R</i>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "<i>R</i> = ",
+        "Ω"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "p.d. across <i>R</i> = 5.0 − 2.10 = 2.9 (V)",
+       "mark": "C1",
+       "guidance": "Kirchhoff’s second law"
+      },
+      {
+       "answer": "<i>R</i> = 2.9 / 0.020 = 145 Ω",
+       "mark": "A1",
+       "guidance": "Allow 150 Ω<br><b>Not</b> 250 Ω (5.0/0.020) <b>Not</b> 105 Ω (2.10/0.020)"
+      }
+     ],
+     "working": [
+      "V(R) = 5.0 − 2.10 = 2.90 V",
+      "R = 2.90 / 0.020 = 145 Ω"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Series resistor for an amber LED carrying 20 mA from a 5.0 V supply.",
+     "answer": "145 Ω",
+     "marking_points": [
+      "C1: V(R) = 5.0 − 2.10 = 2.9 V",
+      "A1: R = 145 Ω"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.3.1(a)",
+      "4.3.1(b)",
+      "4.2.3(a)",
+      "4.2.1(b)"
+     ],
+     "moves": [
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "E4",
+      "M1",
+      "F6"
+     ],
+     "needs": [
+      "P-kirchhoff2",
+      "E-R=V/I"
+     ],
+     "assumed": "In series the supply p.d. is shared: V(supply) = V(LED) + V(R); the same current flows in both.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "27(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "25(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "11"
+      }
+     ],
+     "trap": "Using the whole 5.0 V (or the LED p.d.) across R.",
+     "decode": {
+      "really": "Kirchhoff's second law in a series LED circuit, then R = V/I.",
+      "cues": "'in series with a resistor', LED p.d. and current given",
+      "route": [
+       "Subtract LED p.d. from supply e.m.f.",
+       "Divide by the current (mA → A)."
+      ],
+      "family": "LED with a series resistor"
+     }
+    },
+    {
+     "q": "7(b)(ii)",
+     "text": "<p>The LED emits light of total power 9.0 mW.</p><p>Determine the percentage of the electrons passing through the LED that produce a photon which leaves the LED.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 150,
+      "answers": [
+       [
+        "percentage = ",
+        "%"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "photons per second = 9.0 × 10<sup>−3</sup> / 3.37 × 10<sup>−19</sup> (= 2.67 × 10<sup>16</sup> s<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": "Possible ecf from <b>(a)</b><br><b>Not</b> 9.0 × 10<sup>−3</sup> / 2.1 (eV not converted)"
+      },
+      {
+       "answer": "electrons per second = 0.020 / 1.60 × 10<sup>−19</sup> (= 1.25 × 10<sup>17</sup> s<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "percentage = 21 (%)",
+       "mark": "A1",
+       "guidance": "Allow 21.4 %<br><b>Not</b> 470 % (ratio inverted)"
+      }
+     ],
+     "working": [
+      "n(photons) = 9.0 × 10⁻³ / 3.371 × 10⁻¹⁹ = 2.67 × 10¹⁶ s⁻¹",
+      "n(electrons) = 0.020 / 1.60 × 10⁻¹⁹ = 1.25 × 10¹⁷ s⁻¹",
+      "ratio = 0.214 → 21 %"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Fraction of electrons in an LED producing an emitted photon from light power and current.",
+     "answer": "21 %",
+     "marking_points": [
+      "C1: photon rate = 9.0 × 10⁻³ / 3.37 × 10⁻¹⁹ = 2.67 × 10¹⁶ s⁻¹",
+      "C1: electron rate = I/e = 1.25 × 10¹⁷ s⁻¹",
+      "A1: 21 %"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "4.5.1(c)",
+      "4.5.1(b)",
+      "4.1.1(a)",
+      "4.2.5(a)"
+     ],
+     "moves": [
+      "chain",
+      "ratio"
+     ],
+     "sub": [
+      "E4",
+      "M5",
+      "M12",
+      "P7"
+     ],
+     "needs": [
+      "E-photon-rate",
+      "E-Q=It",
+      "E-photon"
+     ],
+     "assumed": "Photon rate = light power / photon energy; electron rate = current / e.",
+     "scaffolded": false,
+     "steps": 4,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "27(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "26(d)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "7(a)"
+      }
+     ],
+     "trap": "Using the photon energy in eV with power in W; inverting the ratio.",
+     "decode": {
+      "really": "Compare two rates: photons per second (P/E) and electrons per second (I/e).",
+      "cues": "'light of total power', 'percentage of the electrons … that produce a photon', current from (b)(i)",
+      "route": [
+       "Photons per second = P / E (E in J from (a)).",
+       "Electrons per second = I / e.",
+       "Divide and × 100."
+      ],
+      "family": "Photon rate versus electron rate in an LED"
+     }
+    },
+    {
+     "q": "7(b)(iii)",
+     "text": "<p>At night the sign is dimmed by reducing the current in each LED.</p><p>State and explain the effect on the energy of each photon and on the number of photons emitted per second.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Energy of each photon is unchanged because the wavelength / frequency (colour) of the light is unchanged (<i>E</i> = <i>hc</i>/<i>λ</i>)",
+       "mark": "B1",
+       "guidance": "Allow ‘photon energy depends on the LED material / band gap, not on the current’"
+      },
+      {
+       "answer": "Fewer photons are emitted per second because fewer electrons (charge carriers) pass through the LED per second",
+       "mark": "B1",
+       "guidance": "<b>Not</b> ‘photons have less energy so the light is dimmer’"
+      }
+     ],
+     "working": [
+      "Colour unchanged → λ unchanged → E = hc/λ unchanged",
+      "Smaller I → fewer electrons per second → fewer photons per second → lower intensity"
+     ],
+     "type": "explain",
+     "command_word": "State and explain",
+     "context": "Effect of reducing LED current on photon energy and photon emission rate.",
+     "answer": "Photon energy unchanged; fewer photons per second",
+     "marking_points": [
+      "B1: same λ so same photon energy",
+      "B1: fewer electrons per second so fewer photons per second"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.5.1(b)",
+      "4.5.1(c)",
+      "4.1.1(a)"
+     ],
+     "moves": [
+      "explain-chain",
+      "recall-fact"
+     ],
+     "sub": [
+      "P7",
+      "P2"
+     ],
+     "needs": [
+      "E-photon",
+      "D-photon",
+      "E-photon-rate"
+     ],
+     "assumed": "Brightness (intensity) depends on photon rate; photon energy depends only on frequency.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "26(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "27(c)"
+      }
+     ],
+     "trap": "Saying dimmer light means lower-energy photons (intensity versus photon energy).",
+     "decode": {
+      "really": "Intensity versus photon energy.",
+      "cues": "'dimmed', 'reducing the current', asks about energy of each photon and number per second",
+      "route": [
+       "Photon energy depends on λ only.",
+       "Rate of photons follows rate of electrons (current)."
+      ],
+      "family": "Photon energy and intensity"
+     }
+    },
+    {
+     "q": "7(c)",
+     "pre": "<p>During manufacture, the arrangement of atoms at the surface of the semiconductor crystal used in the LEDs is checked by directing a beam of electrons at the surface and observing the diffraction pattern.</p><p>The electrons have kinetic energy 45 eV. The spacing between neighbouring rows of atoms at the surface is about 0.3 nm.</p>",
+     "text": "<p>Determine whether these electrons are suitable for producing a clear diffraction pattern from the rows of atoms.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 170,
+      "answers": []
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "KE = 45 × 1.60 × 10<sup>−19</sup> (= 7.2 × 10<sup>−18</sup> J)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 45 used as joules"
+      },
+      {
+       "answer": "<i>λ</i> = <span class=\"frac\"><span>6.63 × 10<sup>−34</sup></span><span>√(2 × 9.11 × 10<sup>−31</sup> × 7.2 × 10<sup>−18</sup>)</span></span> <b>or</b> <i>p</i> = 3.6 × 10<sup>−24</sup> kg m s<sup>−1</sup>",
+       "mark": "C1",
+       "guidance": "Allow <i>v</i> = 4.0 × 10<sup>6</sup> m s<sup>−1</sup> then <i>λ</i> = <i>h</i>/<i>mv</i>"
+      },
+      {
+       "answer": "<i>λ</i> = 1.8 × 10<sup>−10</sup> m <b>and</b> (similar to / same order as 0.3 nm, so) suitable",
+       "mark": "A1",
+       "guidance": "Conclusion must follow from a calculated <i>λ</i><br>Allow ecf for a conclusion consistent with an incorrect <i>λ</i> only if the comparison is valid"
+      }
+     ],
+     "working": [
+      "KE = 45 × 1.60 × 10⁻¹⁹ = 7.2 × 10⁻¹⁸ J",
+      "p = √(2 × 9.11 × 10⁻³¹ × 7.2 × 10⁻¹⁸) = 3.62 × 10⁻²⁴ kg m s⁻¹",
+      "λ = h/p = 1.83 × 10⁻¹⁰ m = 0.18 nm",
+      "Same order as the 0.3 nm spacing → significant diffraction; suitable"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Whether 45 eV electrons have a de Broglie wavelength suited to diffraction by atom rows 0.3 nm apart.",
+     "answer": "λ = 1.8 × 10⁻¹⁰ m ≈ atomic spacing, so suitable",
+     "marking_points": [
+      "C1: KE = 7.2 × 10⁻¹⁸ J",
+      "C1: λ = h/√(2mKE)",
+      "A1: λ = 1.8 × 10⁻¹⁰ m, comparable with 0.3 nm → suitable"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "4.5.3(c)",
+      "4.5.3(a)",
+      "4.5.1(d)",
+      "3.5.1(b)",
+      "4.4.1(f)(i)"
+     ],
+     "moves": [
+      "chain",
+      "units",
+      "evaluate"
+     ],
+     "sub": [
+      "E4",
+      "M4",
+      "M8",
+      "P7"
+     ],
+     "needs": [
+      "E-debroglie",
+      "E-eV-joule",
+      "P-duality",
+      "F-electron-diffraction"
+     ],
+     "assumed": "Significant diffraction needs a wavelength comparable with the gap/spacing; p = √(2mKE).",
+     "scaffolded": false,
+     "steps": 4,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "26(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "26(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "6(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "3"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "8"
+      }
+     ],
+     "trap": "Kinetic energy left in eV; comparing without calculating λ.",
+     "decode": {
+      "really": "de Broglie wavelength from KE in eV, then a diffraction condition (λ ≈ spacing).",
+      "cues": "'kinetic energy 45 eV', 'spacing … about 0.3 nm', 'clear diffraction pattern', 'Determine whether'",
+      "route": [
+       "eV → J.",
+       "p = √(2mKE).",
+       "λ = h/p.",
+       "Compare λ with the spacing and conclude."
+      ],
+      "family": "Electron diffraction and de Broglie wavelength"
+     }
+    }
+   ]
+  }
+ ]
+}
