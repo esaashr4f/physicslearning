@@ -1,0 +1,2585 @@
+{
+ "section": "Quantum",
+ "premises": [
+  {
+   "id": "QU-1",
+   "name": "Light hitting matter means photons",
+   "statement": "In this world, when light is given out or absorbed, or knocks electrons out of a metal, light comes in packets called photons. Answer with photons, not waves.",
+   "kind": "topic-model",
+   "scope": "Photoelectric effect, LEDs, photon counting, electroscope, energy of radiation",
+   "switched_on_by": [
+    "photon, photoelectric, work function, threshold frequency",
+    "electrons released, emitted, ejected from a surface",
+    "LED, number of photons per second",
+    "using quantum ideas, Einstein’s equation"
+   ],
+   "overridden_by": [
+    "stem asks about refraction, fringes, polarisation or diffraction of light"
+   ],
+   "concludes": [
+    "Light releases electrons → photon model → one photon, one electron → compare photon energy hf with work function.",
+    "Answer without the word photon → capped at one mark or none."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "no photons: only 1 of 3 marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(a)(i)",
+     "how": "inferred",
+     "note": "did not mention photons"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(a)",
+     "how": "explicit",
+     "note": "photon / one-to-one needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "explain using photons"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "evidence of particulate nature of EM"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "photoelectric shows wave nature: wrong option"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "LED intensity and photon energy"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 1,
+   "picture": "You might picture light as only a wave because of 4.4; in this world, once light meets matter, it must be explained as photons.",
+   "clash": true
+  },
+  {
+   "id": "QU-2",
+   "name": "Wave model fails photoelectric effect",
+   "statement": "In this world the wave model cannot explain the photoelectric effect. It wrongly says bright light of any frequency would release electrons, and that brighter light gives faster electrons.",
+   "kind": "topic-model",
+   "scope": "Why photons are needed; electroscope evidence; KEmax–f graphs",
+   "switched_on_by": [
+    "why the wave model cannot explain",
+    "evidence for the particle nature of light"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Wave model → energy builds up with intensity → no threshold, KE grows with intensity → both contradicted → photon model needed.",
+    "Arguing the other way (what photons can explain) scores the same."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(i)",
+     "how": "explicit",
+     "note": "no threshold, KE not from intensity"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "wave theory says leaf would fall with light"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "inferred",
+     "note": "photoelectric effect not wave evidence"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1,
+   "picture": "You might picture bright enough light always knocking electrons out; in this world light below the threshold frequency releases none, however bright.",
+   "clash": true
+  },
+  {
+   "id": "QU-3",
+   "name": "One light, two descriptions",
+   "statement": "In this world the same light is a wave when it travels and a stream of photons when it is given out or absorbed. Photons still slow down in glass.",
+   "kind": "topic-model",
+   "scope": "Questions mixing spectrum, refraction and photon energy",
+   "switched_on_by": [
+    "photon speed in glass",
+    "photon energy of a spectrum region",
+    "intensity calculated from photons"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Travel, bending, fringes → wave; energy delivered to an electron → photon.",
+    "Spectrum region from photon energy → λ = hc/E → compare with fixed bands."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "11",
+     "how": "explicit",
+     "note": "photon speed changes at air–glass boundary"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "16",
+     "how": "explicit",
+     "note": "2.5 eV photon is visible light"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "radio and X-rays differ in photon energy"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "intensity built from photon energy × rate"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(iii)",
+     "how": "explicit",
+     "note": "star’s photons per second"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "X-ray photon energy shared among visible photons"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "QU-4",
+   "name": "Intensity means photon rate here",
+   "statement": "In this world, in a photon question, intensity means how many photons arrive each second. More intensity means more photons, not more energy per photon.",
+   "kind": "topic-model",
+   "scope": "Photoelectric intensity questions, LED brightness, photocurrent",
+   "switched_on_by": [
+    "intensity doubled, brighter, closer lamp",
+    "rate of emission"
+   ],
+   "overridden_by": [
+    "frequency or wavelength of the light is changed"
+   ],
+   "concludes": [
+    "Intensity up → more photons per second → more electrons per second → each photon’s energy unchanged → KEmax unchanged."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "photon energy unchanged when intensity doubles"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(i)",
+     "how": "explicit",
+     "note": "intensity ∝ rate of incident photons"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "closer lamp: more photons per second"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(ii)",
+     "how": "explicit",
+     "note": "intensity changes number of photons"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(ii)",
+     "how": "explicit",
+     "note": "fewer photons per second"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "7",
+     "how": "explicit",
+     "note": "rate of emission increases"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0,
+   "picture": "You might picture brighter light giving electrons more energy; in this world brighter light only means more photons each second, so more electrons each second.",
+   "clash": true
+  },
+  {
+   "id": "QU-5",
+   "name": "Accelerated electrons are particles",
+   "statement": "In this world an electron accelerated by a p.d., or flowing in a circuit, is a particle. It has charge e and mass 9.11 × 10⁻³¹ kg, and gains energy eV = ½mv².",
+   "kind": "topic-model",
+   "scope": "Electron guns, accelerating p.d., speed and momentum of electrons",
+   "switched_on_by": [
+    "accelerated through a p.d.",
+    "electron gun, energy gained in eV",
+    "speed of the electrons"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "p.d. V → energy eV joules → ½mv² = eV → v = √(2eV/m).",
+    "Electrons through 1200 V → v ≈ 2 × 10⁷ m s⁻¹."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "15",
+     "how": "explicit",
+     "note": "halved p.d. gives u/√2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "eV = ½mv² for 300 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "210 eV to speed"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "½mv² = eV"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "14",
+     "how": "explicit",
+     "note": "energy per electron gives p.d."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "18",
+     "how": "explicit",
+     "note": "N electrons gain NVe"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "work done on electron through 3.0 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "14",
+     "how": "explicit",
+     "note": "energy to accelerated electrons"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "explicit",
+     "note": "energies in eV add"
+    }
+   ],
+   "explicit": 9,
+   "inferred": 0
+  },
+  {
+   "id": "QU-6",
+   "name": "Electrons through crystals are waves",
+   "statement": "In this world electrons passing through graphite, a thin carbon film or a crystal behave as waves. They diffract, and their wavelength is λ = h/p.",
+   "kind": "topic-model",
+   "scope": "Electron diffraction, de Broglie wavelength questions",
+   "switched_on_by": [
+    "graphite, thin carbon film, crystal, atoms",
+    "rings on a screen",
+    "de Broglie wavelength"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Electrons hit graphite → behave as waves → λ = h/p ≈ atom spacing → diffract → rings."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "4",
+     "how": "explicit",
+     "note": "waves of wavelength similar to atom spacing"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "diffraction of electrons is the evidence"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "19",
+     "how": "explicit",
+     "note": "electrons show wave-like behaviour"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(i)",
+     "how": "explicit",
+     "note": "rings show wave nature"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "electrons diffracted by graphite"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "electrons show wave properties"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "diffraction between spacing of atoms"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "explicit",
+     "note": "rings explained by de Broglie wavelength"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "3",
+     "how": "explicit",
+     "note": "λ ≈ d"
+    }
+   ],
+   "explicit": 9,
+   "inferred": 0,
+   "picture": "You might picture electrons only as tiny balls; in this world, passing through graphite, they behave as waves and spread out into rings.",
+   "clash": true
+  },
+  {
+   "id": "QU-7",
+   "name": "Particle first, then wave",
+   "statement": "In this world one electron question can use both models. Use the particle model to find its speed or momentum from the p.d. Then use the wave model, λ = h/p, at the graphite.",
+   "kind": "topic-model",
+   "scope": "Multi-step electron diffraction calculations",
+   "switched_on_by": [
+    "accelerated through V and then diffracted",
+    "speed then de Broglie wavelength"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "eV → ½mv² → v → p = mv → λ = h/p → compare with atom spacing."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "speed first"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(b)",
+     "how": "explicit",
+     "note": "then λ = h/mv"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "eV then h/mv"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "λ from speed found in (i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "p from 1800 V"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "QU-8",
+   "name": "Say electrons behave as waves",
+   "statement": "In this world electrons \"behave as waves\" or \"show wave-like behaviour\". Saying electrons \"are waves\", \"become waves\", are EM waves or turn into photons is rejected.",
+   "kind": "vocabulary",
+   "scope": "Explaining electron diffraction; MCQ statements",
+   "switched_on_by": [
+    "what electron diffraction shows"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Rings seen → electrons show wave-like behaviour → not \"electrons become waves\"."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "Do not allow electrons become/are waves"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "19",
+     "how": "explicit",
+     "note": "not EM waves, not photons"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "4",
+     "how": "explicit",
+     "note": "behave like waves, not photons"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture electrons turning into waves in the graphite; in this world they stay electrons that behave like waves, and \"become waves\" loses the mark.",
+   "clash": true
+  },
+  {
+   "id": "QU-9",
+   "name": "Which experiment proves what",
+   "statement": "In this world electron diffraction is the evidence that particles behave as waves. The photoelectric effect is the evidence that light behaves as particles. The double slit is the evidence that light is a wave.",
+   "kind": "topic-model",
+   "scope": "Evidence questions, MCQ statements on duality",
+   "switched_on_by": [
+    "evidence that electrons behave as waves",
+    "evidence for the photon model"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Evidence for electron waves → electron diffraction (not refraction, not photoelectric).",
+    "Evidence for photons → photoelectric effect."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "refraction or photoelectric given wrongly"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "photoelectric not wave evidence"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "19",
+     "how": "explicit",
+     "note": "diffraction shows wave behaviour"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "photoelectric evidence for particles"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "12",
+     "how": "inferred",
+     "note": "double slit shows light wave properties"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 1
+  },
+  {
+   "id": "QU-10",
+   "name": "A photon is an energy packet",
+   "statement": "In this world a photon is one packet (quantum) of EM energy. It has no charge. Its energy depends only on its frequency or wavelength.",
+   "kind": "vocabulary",
+   "scope": "Photon definitions, photon MCQs",
+   "switched_on_by": [
+    "photon",
+    "quantum of energy"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon → packet of energy hf → uncharged → number of photons set by intensity, energy set by frequency."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "11",
+     "how": "explicit",
+     "note": "photons neutral; energy depends on wavelength"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "photon as packet of energy"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "3",
+     "how": "explicit",
+     "note": "photons are not emitted from the metal"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "energy proportional to frequency"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "QU-11",
+   "name": "Photon energy E = hf",
+   "statement": "In this world a photon’s energy is E = hf = hc/λ. Higher frequency, or shorter wavelength, means more energy per photon. Convert nm and THz to SI first.",
+   "kind": "law",
+   "scope": "Photon energy calculations, comparing colours and regions",
+   "switched_on_by": [
+    "energy of a photon",
+    "wavelength in nm, frequency in THz"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "λ → E = hc/λ → (490 nm → 4.1 × 10⁻¹⁹ J).",
+    "One big photon split into many small ones → number = energy ratio = wavelength ratio."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(ii)",
+     "how": "explicit",
+     "note": "E = hc/λ for 5.0 × 10⁻⁷ m"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(b)(i)",
+     "how": "explicit",
+     "note": "nano prefix often wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(c)",
+     "how": "explicit",
+     "note": "E = hc/λ for 480 nm"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(c)(i)",
+     "how": "explicit",
+     "note": "hc/λ = 3.79 × 10⁻¹⁹ J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "hc/λ for green laser"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "ratio of energies 2.0 × 10⁴"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "3",
+     "how": "explicit",
+     "note": "energy proportional to frequency"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(d)",
+     "how": "explicit",
+     "note": "blue photon energy hf"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "QU-12",
+   "name": "Photons per second = P/E",
+   "statement": "In this world photons per second = total power ÷ energy of one photon. Use power in watts, not intensity. Do not divide by 1.60 × 10⁻¹⁹.",
+   "kind": "law",
+   "scope": "Lasers, LEDs, stars, photoelectric power",
+   "switched_on_by": [
+    "photons emitted per second",
+    "power of laser or LED in mW"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Find photon energy hc/λ → power in W ÷ photon energy → photons per second.",
+    "Reverse: photons per second × hf → power → ÷ area → intensity."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(c)",
+     "how": "explicit",
+     "note": "N = P/E with mW converted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(iii)",
+     "how": "explicit",
+     "note": "intensity divided instead of power"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(b)(ii)",
+     "how": "explicit",
+     "note": "divided by 1.60 × 10⁻¹⁹ wrongly"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(c)(i)",
+     "how": "explicit",
+     "note": "0.050/3.79 × 10⁻¹⁹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "divided mW by wavelength wrongly"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(d)",
+     "how": "explicit",
+     "note": "compare photon rates of two LEDs"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "photon energy × rate = power"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0,
+   "picture": "You might picture a more powerful blue LED also sending more photons; in this world each blue photon carries more energy, so the same power means fewer photons.",
+   "clash": true
+  },
+  {
+   "id": "QU-13",
+   "name": "Electronvolt conversion",
+   "statement": "In this world 1 eV = 1.60 × 10⁻¹⁹ J. An electron accelerated through V volts gains V eV. Convert eV to joules before mixing with h, m or c.",
+   "kind": "convention",
+   "scope": "Every photoelectric and electron-energy calculation",
+   "switched_on_by": [
+    "eV, keV, work function in eV",
+    "accelerated through V volts"
+   ],
+   "overridden_by": [
+    "all quantities already in eV: work in eV throughout"
+   ],
+   "concludes": [
+    "Work function 4.1 eV → × 1.60 × 10⁻¹⁹ → 6.56 × 10⁻¹⁹ J → subtract from hf.",
+    "210 eV used as 210 J → wrong physics → later marks lost."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(b)(i)",
+     "how": "explicit",
+     "note": "1.9 eV = 3.04 × 10⁻¹⁹ J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "210 J is wrong physics"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "14",
+     "how": "explicit",
+     "note": "electron gains 1.5 keV"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iii)",
+     "how": "explicit",
+     "note": "convert eV to J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(i)",
+     "how": "explicit",
+     "note": "φ = 4.1 × 1.6 × 10⁻¹⁹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(iii)",
+     "how": "explicit",
+     "note": "φ in eV from J"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(i)",
+     "how": "explicit",
+     "note": "φ to J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(c)(ii)",
+     "how": "explicit",
+     "note": "compare in same units"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "forgot eV to J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "6",
+     "how": "explicit",
+     "note": "φ = 3.7 eV with f given"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "3.2 eV to J"
+    }
+   ],
+   "explicit": 11,
+   "inferred": 0,
+   "picture": "You might picture eV as a voltage; in this world it is a small energy, 1.60 × 10⁻¹⁹ J, and must be turned into joules before mixing with h.",
+   "clash": true
+  },
+  {
+   "id": "QU-14",
+   "name": "LED: one electron, one photon",
+   "statement": "In this world, at the p.d. where an LED just lights, the energy eV of one electron becomes one photon: eV = hc/λ = hf. No semiconductor theory is needed.",
+   "kind": "law",
+   "scope": "LED threshold p.d. and Planck constant",
+   "switched_on_by": [
+    "LED just lights, striking voltage, threshold p.d."
+   ],
+   "overridden_by": [
+    "question gives a different model such as V = (h/e)f − K/e"
+   ],
+   "concludes": [
+    "Threshold V and λ → h = eVλ/c.",
+    "Shorter-wavelength LED (green, blue) → bigger photon energy → higher threshold p.d."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "10",
+     "how": "explicit",
+     "note": "h = 2.1eλ/c"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "12",
+     "how": "explicit",
+     "note": "green: V₀ up, λ down"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "eV = hc/λ"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "explicit",
+     "note": "gradient = hc/e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "explicit",
+     "note": "eV = hf"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "explicit",
+     "note": "V = (h/e)f − K/e given"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "QU-15",
+   "name": "LED lights only above threshold",
+   "statement": "In this world an LED conducts and lights only when connected the right way round and the p.d. is above its threshold. Below that its resistance is huge.",
+   "kind": "law",
+   "scope": "LED circuits, LED resistance, lighting an LED",
+   "switched_on_by": [
+    "LED with a cell",
+    "LED does not light"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Cell p.d. below threshold or reversed → no current → no light → add cells forward-biased so p.d. exceeds threshold."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "resistance infinite then falls"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(b)",
+     "how": "explicit",
+     "note": "at least or equal rejected: must exceed"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "LED right polarity in circuit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "LED switches on above about 3.0 V"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "QU-16",
+   "name": "Finding the LED striking p.d.",
+   "statement": "In this world the striking p.d. is found by slowly raising the p.d. until the LED just glows. A tube or dark room blocks other light. Repeat going up and down.",
+   "kind": "convention",
+   "scope": "Describing LED experiments for Planck constant",
+   "switched_on_by": [
+    "describe how to measure V accurately",
+    "bright laboratory"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Variable supply, voltmeter across LED → raise p.d. → note when it just lights → shield with tube → repeat, average → plot."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "tube or lights off to see onset"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "tube removes ambient light"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "repeat and average Vmin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "explicit",
+     "note": "reduce resistance until just lights"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "QU-17",
+   "name": "Graph gradients give h",
+   "statement": "In this world h comes from a graph gradient. V against f gives h/e. V against 1/λ gives hc/e. KEmax against f gives h. Work function against threshold frequency gives h.",
+   "kind": "law",
+   "scope": "Planck constant from LED and photoelectric graphs",
+   "switched_on_by": [
+    "plot, gradient, determine the Planck constant"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Use a large gradient triangle (at least half the line) → include powers of ten → convert gradient to h.",
+    "KEmax–f graph → f-axis intercept = threshold frequency → y-intercept = −φ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "explicit",
+     "note": "triangle under half the line lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "explicit",
+     "note": "h = gradient × e/c"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "V vs 1/λ through origin"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)1",
+     "how": "explicit",
+     "note": "gradient of KEmax–f is h"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)2",
+     "how": "explicit",
+     "note": "threshold from f-axis intercept"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iii)",
+     "how": "explicit",
+     "note": "φ vs f₀ gradient, eV to J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "intercept gives φ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(ii)",
+     "how": "explicit",
+     "note": "threshold read from graph"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "explicit",
+     "note": "K from intercept, worst line for uncertainty"
+    }
+   ],
+   "explicit": 9,
+   "inferred": 0
+  },
+  {
+   "id": "QU-18",
+   "name": "Your measured h wins",
+   "statement": "In this world, in a graph question, use the h you measured from the gradient, even if it differs from the data booklet value 6.63 × 10⁻³⁴ J s.",
+   "kind": "convention",
+   "scope": "Analysis questions using experimental gradients",
+   "switched_on_by": [
+    "use your gradient to determine",
+    "experimental value"
+   ],
+   "overridden_by": [
+    "question says use the data booklet value"
+   ],
+   "concludes": [
+    "Gradient → h (e.g. 3.5 × 10⁻³⁴ J s) → use that value in later steps."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "known h used instead of gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "explicit",
+     "note": "3.5 × 10⁻³⁴ J s scores"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "explicit",
+     "note": "h ≈ 3.8 × 10⁻³⁴ from gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(i)",
+     "how": "explicit",
+     "note": "allow 1.3 × 10⁻¹⁸ with own h"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0,
+   "picture": "You might picture the answer having to match the textbook h; in this world the gradient value counts, even when it is half the textbook value.",
+   "clash": true
+  },
+  {
+   "id": "QU-19",
+   "name": "Photoelectric effect vocabulary",
+   "statement": "In this world the photoelectric effect means electrons are released from a metal surface when EM radiation shines on it. The released electrons are called photoelectrons. Photons are absorbed, not emitted.",
+   "kind": "vocabulary",
+   "scope": "Defining and describing photoemission",
+   "switched_on_by": [
+    "photoelectric effect, photoelectrons",
+    "UV on a zinc plate"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Radiation on metal → photons absorbed by surface electrons → electrons leave → photoelectrons."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "17",
+     "how": "explicit",
+     "note": "UV removes electrons"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(a)(i)",
+     "how": "explicit",
+     "note": "electrons absorb photon energy"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "3",
+     "how": "explicit",
+     "note": "photons not emitted from metal"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(i)",
+     "how": "explicit",
+     "note": "allow photoelectrons"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "QU-20",
+   "name": "One photon frees one electron",
+   "statement": "In this world one photon gives all its energy to one electron. It cannot share energy with several electrons. One electron cannot collect energy from several photons.",
+   "kind": "law",
+   "scope": "All photoelectric explanations",
+   "switched_on_by": [
+    "photoelectric, explain using photons",
+    "quantum ideas"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon energy below φ → no single electron can escape → no emission, however many photons arrive.",
+    "Rate of photons → equal rate of electrons released."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "one photon interacts with one electron"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(i)",
+     "how": "explicit",
+     "note": "one-to-one interaction"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(a)",
+     "how": "explicit",
+     "note": "one-to-one photon–electron"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(b)",
+     "how": "explicit",
+     "note": "electrons absorb photons one-to-one"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "one to one interaction"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "photons mentioned"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0,
+   "picture": "You might picture an electron soaking up energy from light until it has enough; in this world it gets one photon’s energy at once, or nothing.",
+   "clash": true
+  },
+  {
+   "id": "QU-21",
+   "name": "Work function definition",
+   "statement": "In this world the work function φ is the minimum energy needed to remove an electron from the surface of a metal. It is an energy, not a frequency.",
+   "kind": "vocabulary",
+   "scope": "Defining φ; comparing photon energy with φ",
+   "switched_on_by": [
+    "work function, φ"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon energy ≥ φ → electron can escape → leftover energy is KE."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(a)(ii)",
+     "how": "explicit",
+     "note": "minimum energy to remove electron from surface"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "work function as minimum energy"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(a)",
+     "how": "explicit",
+     "note": "φ and threshold not synonyms"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture work function and threshold frequency as the same thing; in this world one is an energy and the other a frequency, linked by φ = hf₀.",
+   "clash": true
+  },
+  {
+   "id": "QU-22",
+   "name": "Threshold frequency definition",
+   "statement": "In this world the threshold frequency is the minimum frequency of EM radiation that releases electrons from the surface. At it, KEmax is zero, so φ = hf₀.",
+   "kind": "vocabulary",
+   "scope": "Defining f₀; finding φ from f₀",
+   "switched_on_by": [
+    "threshold frequency, f₀",
+    "minimum frequency"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "f₀ → φ = hf₀ → convert to eV by ÷ 1.60 × 10⁻¹⁹.",
+    "Definition must say minimum and frequency, and radiation or photons, not just wave."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "reject wave alone"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(i)",
+     "how": "explicit",
+     "note": "minimum omitted lost mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(a)(ii)",
+     "how": "explicit",
+     "note": "minimum energy instead of frequency wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(i)",
+     "how": "explicit",
+     "note": "KEmax = 0 at f₀"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(iii)",
+     "how": "explicit",
+     "note": "φ = hf₀"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)3",
+     "how": "explicit",
+     "note": "φ = h × 8.75 × 10¹⁴"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(a)",
+     "how": "explicit",
+     "note": "f₀ symbol alone rejected"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0
+  },
+  {
+   "id": "QU-23",
+   "name": "Emission needs hf ≥ φ",
+   "statement": "In this world electrons are released only if one photon’s energy is at least the work function. If hf < φ, nothing comes out, however bright the light or however long you wait.",
+   "kind": "law",
+   "scope": "Will emission happen; electroscope with visible light",
+   "switched_on_by": [
+    "will electrons be emitted",
+    "below the threshold frequency"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon energy (same units) vs φ → smaller → no emission → leaf does not move.",
+    "Comparison must be stated with values, not just \"no electrons\"."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(a)(i)",
+     "how": "explicit",
+     "note": "3.2 eV < 3.3 eV"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(c)(ii)",
+     "how": "explicit",
+     "note": "photon energy below φ: no emission"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "photon energy < work function"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "emission only if photon energy ≥ φ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "light: no effect at any intensity"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "emission when photon energy ≥ φ"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0,
+   "picture": "You might picture a very bright lamp eventually freeing electrons; in this world, if each photon has less energy than φ, none are ever released.",
+   "clash": true
+  },
+  {
+   "id": "QU-24",
+   "name": "Einstein photoelectric equation",
+   "statement": "In this world hf = φ + KEmax. This is energy conservation. hf is the energy of one photon, φ pays for escape, and what is left is the fastest electron’s kinetic energy.",
+   "kind": "law",
+   "scope": "Photoelectric calculations and explanations",
+   "switched_on_by": [
+    "Einstein’s equation, KEmax, maximum speed"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "hf − φ → KEmax → v = √(2KEmax/m).",
+    "KEmax and f₀ given → hf = hf₀ + KEmax → f → λ = c/f; leaving out either term scores zero."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(a)(i)",
+     "how": "explicit",
+     "note": "hf is the energy of a photon"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "equation needed, terms defined"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(b)(ii)",
+     "how": "explicit",
+     "note": "omitting φ or KE scores zero"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "KEmax = hf − φ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(i)",
+     "how": "explicit",
+     "note": "KEmax then v"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(i)",
+     "how": "explicit",
+     "note": "hc/λ − φ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "16",
+     "how": "explicit",
+     "note": "KEmax then v = √(2KE/m)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "6",
+     "how": "explicit",
+     "note": "KEmax = hf − φ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "12",
+     "how": "inferred",
+     "note": "use Einstein’s equation"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 1
+  },
+  {
+   "id": "QU-25",
+   "name": "Photon energy is not electron KE",
+   "statement": "In this world the photon’s energy is not the electron’s kinetic energy. Subtract the work function first. Only then find the electron’s speed, momentum or de Broglie wavelength.",
+   "kind": "hidden",
+   "scope": "Questions joining photoelectric effect to de Broglie",
+   "switched_on_by": [
+    "minimum de Broglie wavelength of photoelectrons"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon 5.3 eV, φ 4.1 eV → KEmax 1.2 eV → J → p = √(2mKE) → λ = h/p."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(a)(iii)",
+     "how": "explicit",
+     "note": "5.3 eV used as KE was wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(b)(ii)",
+     "how": "inferred",
+     "note": "tried electron momentum for photon wavelength"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1,
+   "picture": "You might picture the electron leaving with all the photon’s energy; in this world the work function is paid first and only the rest is kinetic energy.",
+   "clash": true
+  },
+  {
+   "id": "QU-26",
+   "name": "KEmax is only the fastest",
+   "statement": "In this world KEmax is the kinetic energy of the fastest photoelectrons. Other photoelectrons leave with any energy from zero up to KEmax.",
+   "kind": "law",
+   "scope": "Range of photoelectron energies; defining KEmax",
+   "switched_on_by": [
+    "maximum kinetic energy",
+    "energy an electron cannot have"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon 5.0 eV, φ 3.0 eV → KE from 0 to 2.0 eV → 3.0 eV impossible."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17",
+     "how": "explicit",
+     "note": "3.0 eV impossible"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "maximum KE of emitted electrons"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0,
+   "picture": "You might picture every photoelectron leaving with the same energy; in this world they range from zero up to KEmax.",
+   "clash": true
+  },
+  {
+   "id": "QU-27",
+   "name": "KEmax ignores intensity",
+   "statement": "In this world changing the intensity does not change KEmax. Only the frequency changes it. Say \"no change\", not \"does not increase\".",
+   "kind": "law",
+   "scope": "Effect of intensity on KEmax or maximum speed",
+   "switched_on_by": [
+    "intensity increased, decreased, doubled",
+    "maximum speed"
+   ],
+   "overridden_by": [
+    "frequency or wavelength also changes"
+   ],
+   "concludes": [
+    "Intensity changes → photon energy same → KEmax and max speed same."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(ii)",
+     "how": "explicit",
+     "note": "Not does not increase"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(ii)",
+     "how": "explicit",
+     "note": "no change in KEmax"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(c)(i)",
+     "how": "explicit",
+     "note": "no change"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "3",
+     "how": "explicit",
+     "note": "increasing intensity raising KEmax is wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "KE not set by photon rate"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0,
+   "picture": "You might picture brighter light making faster electrons; in this world the fastest electron’s speed stays the same when the light gets brighter.",
+   "clash": true
+  },
+  {
+   "id": "QU-28",
+   "name": "Emission rate ∝ intensity",
+   "statement": "In this world, above the threshold frequency, the number of electrons released per second is directly proportional to the intensity. Double the intensity and the rate doubles.",
+   "kind": "law",
+   "scope": "Rate of emission, photocurrent, electroscope speed of fall",
+   "switched_on_by": [
+    "rate of emission",
+    "intensity doubled"
+   ],
+   "overridden_by": [
+    "frequency below threshold: rate stays zero"
+   ],
+   "concludes": [
+    "Intensity × 2 → photons per second × 2 → electrons per second × 2 → \"doubles\", not just \"increases\"."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(c)(ii)",
+     "how": "explicit",
+     "note": "must say doubles"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "7",
+     "how": "explicit",
+     "note": "emission rate increases"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "12",
+     "how": "explicit",
+     "note": "intensity controls emission rate"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "rate not set by frequency"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "greater intensity, quicker fall"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "QU-29",
+   "name": "Photocurrent is electron flow rate",
+   "statement": "In this world the current from a photocell is the charge of the released electrons per second, I = Q/t. So the current is proportional to the photon arrival rate.",
+   "kind": "law",
+   "scope": "Photocells with ammeters",
+   "switched_on_by": [
+    "ammeter reading, current from the plate"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Intensity → photons per second → electrons per second (one-to-one) → current = Ne/t → current ∝ intensity.",
+    "The battery p.d. is not used to find the radiation power."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(i)",
+     "how": "explicit",
+     "note": "current = charge flow per unit time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "P = VI with battery was wrong"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0,
+   "picture": "You might picture the battery’s p.d. setting the power that hits the plate; in this world the radiation power is photon energy × photons per second.",
+   "clash": true
+  },
+  {
+   "id": "QU-30",
+   "name": "Emission happens instantly",
+   "statement": "In this world electrons are released the moment the radiation arrives, with no build-up time, as long as the frequency is above the threshold.",
+   "kind": "law",
+   "scope": "Electroscope observations, wave vs photon evidence",
+   "switched_on_by": [
+    "UV causes immediate discharge"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Instant release → no time to collect energy → one photon gives it all → evidence for photons."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "uv causes instantaneous discharge"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "QU-31",
+   "name": "Gold-leaf electroscope discharge",
+   "statement": "In this world UV on a negatively charged zinc plate frees electrons from the plate. The electroscope loses negative charge and the leaf falls. Visible light does nothing.",
+   "kind": "law",
+   "scope": "Electroscope demonstrations of the photoelectric effect",
+   "switched_on_by": [
+    "gold-leaf electroscope, zinc plate, UV lamp"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "UV photons above threshold → electrons leave plate → less negative charge → leaf falls.",
+    "Light below threshold → no emission → leaf stays (only slow natural discharge)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(b)",
+     "how": "explicit",
+     "note": "not emitted from leaf; not becomes positive"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "below threshold leaf unchanged"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "UV discharge; light no effect"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "17",
+     "how": "explicit",
+     "note": "UV removes electrons"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0,
+   "picture": "You might picture the leaf falling because it gains positive charge; in this world the plate just loses electrons, so it becomes less negative.",
+   "clash": true
+  },
+  {
+   "id": "QU-32",
+   "name": "KEmax against wavelength",
+   "statement": "In this world KEmax = hc/λ − φ. Longer wavelength means less KE. KEmax reaches zero at the threshold wavelength λ₀ = hc/φ, the longest wavelength that releases electrons.",
+   "kind": "law",
+   "scope": "KEmax–λ graphs, maximum wavelength for emission",
+   "switched_on_by": [
+    "maximum wavelength",
+    "KEmax against wavelength"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "φ → λ₀ = hc/φ (6.4 eV → about 190 nm) → longer λ → no emission.",
+    "KEmax = hf − φ alone is not enough unless linked to λ by c = fλ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "28(a)",
+     "how": "explicit",
+     "note": "hc/λ − φ needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "190 nm maximum wavelength"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0,
+   "picture": "You might picture a threshold being a minimum for every quantity; in this world threshold frequency is a minimum but threshold wavelength is a maximum.",
+   "clash": true
+  },
+  {
+   "id": "QU-33",
+   "name": "Electrons leave from the surface",
+   "statement": "In this world photoelectrons come from the surface of a clean metal plate. The work function is the energy to escape that surface.",
+   "kind": "default",
+   "scope": "Photoelectric set-ups and definitions",
+   "switched_on_by": [
+    "clean metal plate, surface electrons"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Photon hits plate surface → surface electron escapes → leaves from plate, not from leaf or wire."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "8",
+     "how": "explicit",
+     "note": "clean metal plate"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(a)(ii)",
+     "how": "explicit",
+     "note": "remove electron from the surface"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "remove surface electrons"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "25(b)",
+     "how": "explicit",
+     "note": "emitted from plate, not leaf"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "QU-34",
+   "name": "de Broglie wavelength λ = h/p",
+   "statement": "In this world any moving particle has a de Broglie wavelength λ = h/p = h/mv. For electrons never use E = hc/λ, and never take the speed as 3 × 10⁸ m s⁻¹.",
+   "kind": "law",
+   "scope": "Electrons, protons, cars: wavelength from momentum",
+   "switched_on_by": [
+    "de Broglie wavelength",
+    "wavelength of an electron or proton"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Speed → p = mv → λ = h/p (electron at 5.5 × 10⁵ m s⁻¹ → 1.3 × 10⁻⁹ m).",
+    "Using hc/λ for an electron → wrong physics."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "E = hc/λ and v = c errors"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(b)",
+     "how": "explicit",
+     "note": "λ = h/mv"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(c)",
+     "how": "explicit",
+     "note": "E = hc/λ used wrongly"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "7",
+     "how": "explicit",
+     "note": "electron at 5% of c"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "7",
+     "how": "explicit",
+     "note": "proton λ from KE"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "momentum from 1800 V"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "explicit",
+     "note": "photon equation used for electrons"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "λ = h/p for car and electron"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0,
+   "picture": "You might picture all wavelengths coming from E = hc/λ; in this world that is only for photons, and electrons need λ = h/p.",
+   "clash": true
+  },
+  {
+   "id": "QU-35",
+   "name": "Momentum from kinetic energy",
+   "statement": "In this world p = √(2m × KE). So for electrons through a p.d. V, p ∝ √V and λ ∝ 1/√V. Doubling KE divides λ by √2.",
+   "kind": "law",
+   "scope": "Scaling questions on speed, momentum and wavelength",
+   "switched_on_by": [
+    "p.d. doubled or halved",
+    "kinetic energy doubled"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "V × 2 → KE × 2 → p × √2 → λ ÷ √2.",
+    "V halved → v ÷ √2."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "14",
+     "how": "explicit",
+     "note": "λ₀/√2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "15",
+     "how": "explicit",
+     "note": "u/√2"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "14",
+     "how": "explicit",
+     "note": "110 pm"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "7",
+     "how": "explicit",
+     "note": "λ = h/√(2mKE)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "explicit",
+     "note": "v scales with √KE"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "p = √(2meV)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "explicit",
+     "note": "λ ∝ 1/√V"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0,
+   "picture": "You might picture doubling the p.d. halving the wavelength; in this world λ goes as 1/√V, so it only falls by √2.",
+   "clash": true
+  },
+  {
+   "id": "QU-36",
+   "name": "Electrons start from rest",
+   "statement": "In this world an electron accelerated through a p.d. starts from rest. So all its kinetic energy is eV, unless the question gives it a starting energy.",
+   "kind": "default",
+   "scope": "Electron gun and diffraction tube calculations",
+   "switched_on_by": [
+    "accelerated through a p.d."
+   ],
+   "overridden_by": [
+    "stem gives an initial kinetic energy or speed"
+   ],
+   "concludes": [
+    "Start at rest → KE = eV → v and p from KE.",
+    "Given starting 100 eV + 250 eV gained → 350 eV total."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "accelerated from rest"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "KE = eV"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "explicit",
+     "note": "starting energy added"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "QU-37",
+   "name": "Electron mass stays fixed",
+   "statement": "In this world the electron’s mass is always 9.11 × 10⁻³¹ kg and KE = ½mv² and p = mv hold, even for electrons at a few percent of c.",
+   "kind": "default",
+   "scope": "Electron speed and momentum calculations",
+   "switched_on_by": [
+    "fast electrons, high p.d., 0.05c"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "KE → ½mv² with 9.11 × 10⁻³¹ kg → v; p = mv → λ = h/p."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "7",
+     "how": "explicit",
+     "note": "λ = h/mv at 0.05c"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "1200 V, ½mv²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "data sheet mass and charge"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "1800 V"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "QU-38",
+   "name": "Diffraction needs λ ≈ atom spacing",
+   "statement": "In this world electrons diffract strongly only when their de Broglie wavelength is about the same as the gap between atoms, about 10⁻¹⁰ m.",
+   "kind": "law",
+   "scope": "Why graphite diffracts electrons",
+   "switched_on_by": [
+    "spacing between atoms",
+    "significant diffraction"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Electrons at a few kV → λ ≈ 10⁻¹¹–10⁻¹⁰ m ≈ atom spacing → strong diffraction → rings."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "3",
+     "how": "explicit",
+     "note": "λ ≈ d"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "4",
+     "how": "explicit",
+     "note": "wavelength similar to atom spacing"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(i)",
+     "how": "explicit",
+     "note": "λ comparable to atomic spacing"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "λ comparable to gap"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "comparable to spacing"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "λ ≈ spacing of atoms"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "QU-39",
+   "name": "Why the pattern is rings",
+   "statement": "In this world graphite is made of many tiny crystals pointing every way, so diffraction happens in all directions and gives rings. Bright rings are maxima. Electrons make light where they hit the screen.",
+   "kind": "hidden",
+   "scope": "Explaining the ring pattern",
+   "switched_on_by": [
+    "rings on the screen",
+    "polycrystalline graphite"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Random crystal directions → diffraction in all directions → circles, not lines → bright rings = constructive."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "rings because crystals randomly oriented"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "polycrystalline; KE to light at screen"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "layers diffract in all directions"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture diffraction always giving straight bright lines; in this world graphite’s many crystals point every way, so the pattern is rings.",
+   "clash": true
+  },
+  {
+   "id": "QU-40",
+   "name": "Higher p.d. gives smaller rings",
+   "statement": "In this world a higher accelerating p.d. gives electrons more momentum and a shorter wavelength. They diffract less, so the rings get closer together and brighter.",
+   "kind": "law",
+   "scope": "Changing the accelerating p.d. in a diffraction tube",
+   "switched_on_by": [
+    "p.d. increased",
+    "how the pattern changes"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "V up → KE, v, p up → λ = h/p down → less diffraction → rings closer together (not just smaller) → brighter."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(c)",
+     "how": "explicit",
+     "note": "ring radius decreases"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "explicit",
+     "note": "rings closer, brighter; λ ∝ 1/√V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "speed changes ring size"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "higher p.d. decreases ring spacing"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0,
+   "picture": "You might picture faster electrons spreading out more; in this world faster electrons have shorter wavelengths, so they spread less and the rings shrink.",
+   "clash": true
+  },
+  {
+   "id": "QU-41",
+   "name": "Big objects show no diffraction",
+   "statement": "In this world everyday objects like cars have de Broglie wavelengths far too small to see, around 10⁻³⁸ m. Estimate a car’s mass as 500–3000 kg.",
+   "kind": "law",
+   "scope": "Comparing electrons with everyday objects",
+   "switched_on_by": [
+    "car, ball, person moving",
+    "compare de Broglie wavelengths"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Car 1000 kg at 30 m s⁻¹ → p = 3 × 10⁴ → λ ≈ 10⁻³⁸ m → far smaller than any gap → no diffraction.",
+    "Convert km/h to m s⁻¹ first (110 km/h ≈ 30.6 m s⁻¹)."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "car λ about 10⁻³⁸ m"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0,
+   "picture": "You might picture wave behaviour belonging to electrons only; in this world a car has a wavelength too, just far too tiny ever to diffract.",
+   "clash": true
+  },
+  {
+   "id": "QU-42",
+   "name": "Electron diffraction apparatus",
+   "statement": "In this world electron diffraction uses an evacuated tube. Electrons are accelerated by a high p.d. and fired at a thin graphite target. Rings show on a screen. Insulated connections keep it safe.",
+   "kind": "convention",
+   "scope": "Describing the electron diffraction experiment",
+   "switched_on_by": [
+    "describe a safe experiment",
+    "electron diffraction tube"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Heated cathode → high p.d. → vacuum → graphite → rings on fluorescent screen → vary p.d. → ring size changes."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "Young’s slits with light described wrongly"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "electrons diffracted by graphite"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "QU-43",
+   "name": "Ideas checked by peer review",
+   "statement": "In this world a new idea like de Broglie’s is accepted after peer review and after other scientists repeat the experiments and get the same results.",
+   "kind": "convention",
+   "scope": "How science works questions on quantum ideas",
+   "switched_on_by": [
+    "validate, accepted by the scientific community"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "New idea → publish → peer review → independent replication → accepted."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(iii)",
+     "how": "explicit",
+     "note": "peer review or replication"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "QU-44",
+   "name": "Data booklet quantum values",
+   "statement": "In this world the booklet values are fixed: h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, e = 1.60 × 10⁻¹⁹ C, electron mass 9.11 × 10⁻³¹ kg.",
+   "kind": "convention",
+   "scope": "All quantum calculations",
+   "switched_on_by": [
+    "any quantum calculation"
+   ],
+   "overridden_by": [
+    "the question asks you to use your measured value"
+   ],
+   "concludes": [
+    "Need a constant → booklet value → keep full values until the final answer."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "explicit",
+     "note": "h from gradient using e and c"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "7",
+     "how": "explicit",
+     "note": "proton mass"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "1.60 × 10⁻¹⁹ and 9.11 × 10⁻³¹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "data sheet values"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "QU-4",
+    "QU-2"
+   ],
+   "case": "In 4.4, intensity grows with amplitude squared, suggesting brighter light gives more energy to each electron.",
+   "resolution": "In photon questions intensity is photon rate only; claiming intensity raises KEmax is a known misconception and loses the mark.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-5",
+    "QU-6"
+   ],
+   "case": "The same electrons are particles with ½mv² = eV and also waves that diffract.",
+   "resolution": "Particle model for the acceleration step, wave model at the graphite; each step earns its own mark.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-11",
+    "QU-34"
+   ],
+   "case": "Both give a wavelength. Candidates used E = hc/λ to find an electron’s wavelength.",
+   "resolution": "E = hc/λ is only for photons. For electrons use λ = h/p; using hc/λ is wrong physics.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-24",
+    "QU-34"
+   ],
+   "case": "Photoelectron wavelength needs both: candidates used photon energy as KE, or electron momentum for photon wavelength.",
+   "resolution": "Use Einstein’s equation to get KEmax first, then p and λ = h/p; for the incident radiation use λ = c/f.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "8(b)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-18",
+    "QU-44"
+   ],
+   "case": "The data booklet gives h = 6.63 × 10⁻³⁴ J s but student graphs give 3.5 or 6.2 × 10⁻³⁴ J s.",
+   "resolution": "Analysis parts reward the gradient value; later parts allow ECF using the student’s own h.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(b)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-3",
+    "QU-1"
+   ],
+   "case": "Photons are packets of energy, yet a photon’s speed changes when light enters glass.",
+   "resolution": "Statement accepted as true: photons travel at the speed light has in that material.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "11"
+    }
+   ]
+  },
+  {
+   "between": [
+    "QU-14",
+    "QU-17"
+   ],
+   "case": "eV = hf predicts a line through the origin, but the 2025 data had an intercept.",
+   "resolution": "The stem gave V = (h/e)f − K/e; gradient still gave h, and the intercept gave K.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "The words in the stem choose the model: \"photon\", \"emitted electrons\", \"work function\" or \"LED\" switch on photons; \"graphite\", \"rings\", \"de Broglie\" switch on electron waves.",
+  "In one question both models apply in order: the electron is a particle while accelerated by the p.d., then a wave at the graphite. The scheme credits each step separately.",
+  "A measured gradient beats the data booklet h in analysis questions; using 6.63 × 10⁻³⁴ there loses the mark, and later parts give ECF from your value.",
+  "Explicit starting energy overrides the \"from rest\" default: 100 eV plus 250 eV gained gives 350 eV.",
+  "A given model equation, such as V = (h/e)f − K/e, overrides the simple LED rule eV = hf for that question.",
+  "Explaining with photons beats a correct equation alone: hf = φ + KEmax without photons or one-to-one interaction scores at most one mark."
+ ]
+}

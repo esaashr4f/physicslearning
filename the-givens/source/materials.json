@@ -1,0 +1,1645 @@
+{
+ "section": "Materials",
+ "premises": [
+  {
+   "id": "MA-1",
+   "name": "Obeys Hooke's law",
+   "statement": "In this world, 'obeys Hooke's law' means extension is proportional to force. So the force–extension graph is a straight line through the origin.",
+   "kind": "vocabulary",
+   "scope": "springs, wires, cables, force–extension graphs",
+   "switched_on_by": [
+    "'obeys Hooke's law'",
+    "'within the limit of proportionality'"
+   ],
+   "overridden_by": [
+    "graph curves beyond the limit of proportionality",
+    "rubber or polymer loading curves"
+   ],
+   "concludes": [
+    "Hooke's law → F = kx → E = ½Fx = ½kx² valid",
+    "test the law → line must be straight AND through the origin; 'straight' alone fails"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(e)",
+     "how": "explicit",
+     "note": "straight line through the origin; elastic limit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(iii)",
+     "how": "explicit",
+     "note": "'Both cables obey Hooke's law'"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "9",
+     "how": "explicit",
+     "note": "'The spring obeys Hooke's law'"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "7",
+     "how": "explicit",
+     "note": "'All of the springs obey Hooke's law'"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "'The wire obeys Hooke's law'"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(iv)",
+     "how": "explicit",
+     "note": "wire obeys Hooke's law; E = ½Fx"
+    }
+   ],
+   "picture": "You might picture any straight line as Hooke's law; in this world the line must also pass through the origin.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "MA-2",
+   "name": "Identical springs",
+   "statement": "In this world, 'identical springs' have the same force constant and the same natural length. So they share load and stretch equally.",
+   "kind": "vocabulary",
+   "scope": "series and parallel spring combinations, symmetric supports",
+   "switched_on_by": [
+    "'two identical springs'",
+    "'a third identical spring added'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identical springs symmetric about a load → equal tensions → resolve: 2T cosθ = W"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(f)",
+     "how": "explicit",
+     "note": "third identical spring added in series"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "two identical springs of 36 N m⁻¹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "two identical springs: equal tensions 3.4 N"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "identical springs side by side"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-3",
+   "name": "Extension is change in length",
+   "statement": "In this world, extension is the change in length: new length minus original length. Compression is original length minus new length. The length itself is not the extension.",
+   "kind": "vocabulary",
+   "scope": "spring tables, compressions, k calculations, energy stored",
+   "switched_on_by": [
+    "'unstretched length', 'loaded length'",
+    "'compressed from 45 cm to 25 cm'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "two lengths given → subtract → convert to m → F = kx or E = ½kx²",
+    "added load → extra force / extra extension → k"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "extension column from lengths; consistent d.p."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "0.096 − 0.078 = 0.018 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(c)(i)",
+     "how": "inferred",
+     "note": "ER: used wrong lengths for extension"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "4",
+     "how": "explicit",
+     "note": "compressed 5.0 to 4.0 cm: x = 1.0 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "'Not length in place of compression'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "0.45 − 0.25 m; ER: did not convert cm"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "9",
+     "how": "explicit",
+     "note": "extra 0.20 kg extends by extra 1.5 cm"
+    }
+   ],
+   "picture": "You might picture the spring's length as its stretch; in this world only the change in length counts.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 1
+  },
+  {
+   "id": "MA-4",
+   "name": "Compression uses the same laws",
+   "statement": "In this world, squashing follows the same rules as stretching. F = kx, E = ½kx², stress and Young modulus all work, with compression in place of extension.",
+   "kind": "vocabulary",
+   "scope": "compressed springs, pillars, stool legs, sagging beams",
+   "switched_on_by": [
+    "'compressed', 'compression', 'compressive stress'",
+    "pillar, leg, pogo spring"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "compression x → F = kx → E = ½kx² (energy increases when compressed)",
+    "pillar → strain = stress/E → shortening = strain × length"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "'Allow extension for compression'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "pillar compression via strain = stress/E"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "4",
+     "how": "explicit",
+     "note": "k from compression"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "15",
+     "how": "explicit",
+     "note": "compressing raises stored energy by 610 J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "maximum compressive stress for stool legs"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "MA-5",
+   "name": "Tension and compression in bending",
+   "statement": "In this world, a beam sagging between two supports is squashed along its top surface. It is stretched along its bottom surface. Both are biggest in the middle.",
+   "kind": "vocabulary",
+   "scope": "sagging slabs and beams, tensile versus compressive deformation",
+   "switched_on_by": [
+    "'sags due to its own weight'",
+    "'maximum compression'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "sagging → upper surface shortens (compression) → lower surface lengthens (tension) → largest at mid-span"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "3",
+     "how": "explicit",
+     "note": "maximum compression at top centre; ER: C under tension"
+    }
+   ],
+   "picture": "You might picture a sagging slab as squashed underneath; in this world its top is compressed and its bottom is stretched.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "MA-6",
+   "name": "Brittle, ductile, polymeric",
+   "statement": "In this world, brittle materials like glass stay straight on the graph until they snap. Ductile metals stretch a lot after their elastic region. Rubber curves and forms a loop.",
+   "kind": "topic-model",
+   "scope": "stress–strain graphs, material identification, level-of-response comparisons",
+   "switched_on_by": [
+    "'brittle', 'ductile', 'polymeric'",
+    "glass, copper, steel, rubber",
+    "stress–strain graph shapes"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "straight line ending abruptly → brittle; long plastic tail → ductile; non-linear loop → polymeric",
+    "sketch glass → straight line from origin; sketch rubber → loading and unloading curves forming a loop through origin"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "16",
+     "how": "explicit",
+     "note": "brittle: straight line ending abruptly"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "glass straight line; rubber loop from origin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "J ductile with plastic region; K brittle"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "19",
+     "how": "inferred",
+     "note": "line returning on itself shows elastic"
+    }
+   ],
+   "picture": "You might picture a brittle material bending before it snaps; in this world it stays linear right up to fracture with no plastic region.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "MA-7",
+   "name": "Elastic and plastic deformation",
+   "statement": "In this world, elastic deformation goes away when the load is removed; the object returns to its original length. Plastic deformation is permanent.",
+   "kind": "vocabulary",
+   "scope": "definitions, stress–strain graph comparisons, unloading",
+   "switched_on_by": [
+    "'elastic', 'plastic'",
+    "'returns to its original length'",
+    "'permanent deformation'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "unloading line returns to origin → elastic; unloading leaves residual strain → plastic",
+    "define elastic → must say 'returns to original length/shape when load removed'"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "ER: no 'returns to original length when unloaded'"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "19",
+     "how": "explicit",
+     "note": "graph returns along loading line: elastic"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(e)",
+     "how": "explicit",
+     "note": "proportionality within the elastic limit"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "MA-8",
+   "name": "Force constant k = F/x",
+   "statement": "In this world, force constant k = F ÷ x, in N m⁻¹. It is the gradient of a force–extension graph. If extension is on the y-axis, k = 1 ÷ gradient.",
+   "kind": "law",
+   "scope": "springs, wires, k from graphs or loads, spring balances",
+   "switched_on_by": [
+    "'force constant'",
+    "force–extension graph",
+    "'spring constant'"
+   ],
+   "overridden_by": [
+    "non-linear section of the graph"
+   ],
+   "concludes": [
+    "load in kg → W = mg → k = W/x (x in m)",
+    "F vs x graph → k = gradient; x vs F graph → k = 1/gradient; x vs M graph → gradient = g/k",
+    "mass hung on spring in equilibrium → kx = mg"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "4",
+     "how": "explicit",
+     "note": "k = F/x with x = 0.010 m"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "9",
+     "how": "explicit",
+     "note": "k = 0.20 × 9.81/0.015"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(d)",
+     "how": "explicit",
+     "note": "x = 3.4/24"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "k = 0.226/0.018 = 13 N m⁻¹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "gradient 10.0/2.5 × 10⁻³ = 4000 N/m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "explicit",
+     "note": "k = 1/gradient; k = gradient refused"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "gradient = g/k; kg s⁻² allowed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "k = 1020/0.012"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "plot force vs compression; gradient = k"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "weight = k × x"
+    }
+   ],
+   "picture": "You might picture k as the gradient whatever the axes; in this world it is the gradient only when force is on the y-axis.",
+   "clash": true,
+   "explicit": 10,
+   "inferred": 0
+  },
+  {
+   "id": "MA-9",
+   "name": "Springs in series and parallel",
+   "statement": "In this world, identical springs in series all carry the same tension and their extensions add. So n springs have constant k/n. Two side by side share the load: 2k.",
+   "kind": "law",
+   "scope": "spring combinations, chains of springs, two-spring supports",
+   "switched_on_by": [
+    "'connected in series', 'added to the bottom'",
+    "'connected side by side'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "n identical in series → extension n times → k_total = k/n → k₃/k₂ = 2/3",
+    "two in series hold W → total extension = W/(k/2) → energy ½(k/2)x² = 2 × ½k(x/2)²",
+    "two side by side → each takes W/2 → k_total = 2k"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(f)",
+     "how": "explicit",
+     "note": "k₃/k₂ = 2/3; 2:3 scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "series combined k = 18 N m⁻¹; parallel ER error"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iv)",
+     "how": "explicit",
+     "note": "½ × 18 × 0.0327² or 2 × ½ × 36 × 0.01635²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "inferred",
+     "note": "two-spring combination stiffness from graph"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "side-by-side combination k"
+    }
+   ],
+   "picture": "You might picture adding a spring as making the system stiffer; in this world springs in series make it softer (k/n).",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 2
+  },
+  {
+   "id": "MA-10",
+   "name": "Work done is area under F-x",
+   "statement": "In this world, the work done stretching something is the area under its force–extension graph. This works for any shape. For a curve, count squares.",
+   "kind": "law",
+   "scope": "force–extension graphs, rubber bands, wires beyond the limit",
+   "switched_on_by": [
+    "'area under the loading curve'",
+    "'work done in stretching'",
+    "'energy transferred'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "curved graph → count squares × energy per square → work done; ½Fx refused",
+    "most work before breaking → largest area under graph, not steepest or strongest"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "3",
+     "how": "explicit",
+     "note": "greatest work = largest area"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(ii)",
+     "how": "explicit",
+     "note": "area by counting squares; ER: ½Fx at 3.5 N"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "area under loading curve = work/energy"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(ii)",
+     "how": "explicit",
+     "note": "'Do not accept 0.5Fx' — graph not linear"
+    }
+   ],
+   "picture": "You might picture ½Fx working for every graph; in this world ½Fx is only the triangle under a straight line, and curves need the area.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-11",
+   "name": "Elastic potential energy",
+   "statement": "In this world, a spring obeying Hooke's law stores energy E = ½Fx = ½kx², with x in metres. Squashing a spring stores energy too.",
+   "kind": "law",
+   "scope": "spring energy, wires, pogo sticks, spring launchers",
+   "switched_on_by": [
+    "'elastic potential energy'",
+    "'energy stored'"
+   ],
+   "overridden_by": [
+    "beyond the limit of proportionality: use the area"
+   ],
+   "concludes": [
+    "k and x → E = ½kx² (square x); F and x → E = ½Fx",
+    "spring launch vertically → elastic energy → KE + GPE (see Energy section); ignoring GPE is wrong"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(d)",
+     "how": "explicit",
+     "note": "E = ½kx² or F²/2k"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "½ × 1.7 × 10⁴ × 0.20²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "15",
+     "how": "explicit",
+     "note": "610 J; 1200 J forgets ½; ER: compression decreases EPE"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(ii)",
+     "how": "explicit",
+     "note": "½ × 85 000 × (0.012)²; ER: not squared"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iv)",
+     "how": "explicit",
+     "note": "½ × 18 × 0.0327²"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(iv)",
+     "how": "explicit",
+     "note": "½ × 49 × 0.0043; 0.1 refused"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "7",
+     "how": "explicit",
+     "note": "most energy = largest ½ × F × x"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(d)",
+     "how": "explicit",
+     "note": "elastic energy also becomes GPE"
+    }
+   ],
+   "picture": "You might picture squashing a spring as removing its stored energy; in this world compression stores energy, ½kx², exactly as stretching does.",
+   "clash": true,
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "MA-12",
+   "name": "Stress is force over area",
+   "statement": "In this world, stress = force ÷ cross-sectional area, in pascals. Area = πd²/4, using the diameter in metres.",
+   "kind": "law",
+   "scope": "wires, cables, stool legs, breaking stress",
+   "switched_on_by": [
+    "'stress'",
+    "'cross-sectional area'",
+    "'diameter 0.62 mm'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "diameter in mm → r = d/2 → m → A = πr² → σ = F/A",
+    "load on n identical legs → each leg takes F/n → area per leg = (F/n)/σ_max"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "12",
+     "how": "explicit",
+     "note": "A = π(0.31 mm)²; diameter as radius wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "σ = 49/1.4 × 10⁻⁷"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "weight/3 ÷ 2.3 × 10⁶; ER: four legs"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "stress = 7.5/8.2 × 10⁻⁷"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "explicit",
+     "note": "A = πr² with r = d/2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "breaking stress = max force / area"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "MA-13",
+   "name": "Strain has no unit",
+   "statement": "In this world, strain = extension ÷ original length. It is a ratio, so it has no unit. That is why Young modulus has the same unit as stress, Pa.",
+   "kind": "law",
+   "scope": "strain calculations, unit questions, stress–strain tables",
+   "switched_on_by": [
+    "'strain'",
+    "'which quantities share S.I. base units'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "strain = x/L → x = strain × L",
+    "E = σ/ε with ε unitless → E in Pa (N m⁻²)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "8",
+     "how": "explicit",
+     "note": "stress and Young modulus share units"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "strain 0.0019; ignore units"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(iii)",
+     "how": "explicit",
+     "note": "x = 0.0019 × 2.2"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "extension = strain × length"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-14",
+   "name": "Young modulus = stress/strain",
+   "statement": "In this world, Young modulus = stress ÷ strain = FL ÷ (Ax). It equals the gradient of the straight part of a stress–strain graph.",
+   "kind": "law",
+   "scope": "wire and cable extension, Young modulus calculations and graphs",
+   "switched_on_by": [
+    "'Young modulus'",
+    "stress–strain graph",
+    "'GPa'"
+   ],
+   "overridden_by": [
+    "non-linear (plastic) region of the graph"
+   ],
+   "concludes": [
+    "F, A, E, L → stress = F/A → strain = σ/E → x = strain × L",
+    "stress–strain graph → gradient of straight section with large triangle, axis multipliers included → E",
+    "define → stress/strain; 'force/extension' refused"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "strain = stress/E, × 2.3 m"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "stress → strain → extension 2.8 × 10⁻⁵ m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "x = TL/(EA); ER: GPa and mm² slips"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "E = gradient; axis multipliers"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "E = kL/A = 1.2 × 10¹¹ Pa"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "ε = 3.5 × 10⁸ / 180 × 10⁹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "ER: Young modulus as force/extension; steeper → larger E"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(i)",
+     "how": "inferred",
+     "note": "ER: read values from non-linear section"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 1
+  },
+  {
+   "id": "MA-15",
+   "name": "Young modulus is a material property",
+   "statement": "In this world, Young modulus depends only on the material. For the same load, extension goes up with length and down with area. Double the diameter and the extension quarters.",
+   "kind": "law",
+   "scope": "ratio questions on wires of different size or material",
+   "switched_on_by": [
+    "'same material'",
+    "'wire Q has 1.5L and 3E'",
+    "'diameter doubled'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "x = FL/(AE) → change L, A, E by factors → multiply factors → new extension",
+    "same F, x quartered → stored energy ½Fx quartered",
+    "F and E both × 1.29 → ratio of extensions 1.0"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "13",
+     "how": "explicit",
+     "note": "1.5L, 3E → 2.0 mm"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "double diameter: area × 4, energy ÷ 4"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "17",
+     "how": "explicit",
+     "note": "extension ∝ 1/A; area ratio 16"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(iii)",
+     "how": "explicit",
+     "note": "ratio 1.0; ER: gave 1.29 or 0.78"
+    }
+   ],
+   "picture": "You might picture a thicker wire as having a bigger Young modulus; in this world E belongs to the material, and thickness changes only the extension.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-16",
+   "name": "Stiffness k equals EA/L",
+   "statement": "In this world, a wire acts like a spring with k = EA/L. So the gradient of its force–extension graph is EA/L, and E = kL/A.",
+   "kind": "law",
+   "scope": "linking spring and Young modulus methods for wires",
+   "switched_on_by": [
+    "'show that E = kL/A'",
+    "force–extension gradient of a wire in N mm⁻¹"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "F = (EA/L)x → gradient = EA/L → A = gradient × L/E (gradient converted to N m⁻¹)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(i)",
+     "how": "explicit",
+     "note": "E = (F/A)/(x/L) with F = kx gives kL/A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(i)",
+     "how": "explicit",
+     "note": "gradient = AE/L; 1600 N m⁻¹ from 1.6 N mm⁻¹"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "MA-17",
+   "name": "Ultimate tensile strength",
+   "statement": "In this world, ultimate tensile strength is the biggest stress a material can take. It is the highest point on its stress–strain curve.",
+   "kind": "law",
+   "scope": "stress–strain graph reading, material comparisons",
+   "switched_on_by": [
+    "'ultimate tensile strength', 'UTS'",
+    "'breaking stress'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "stress–strain curves → highest peak → greatest UTS"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "explicit",
+     "note": "greatest UTS = highest curve maximum"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "UTS = maximum stress; ER: did not understand UTS"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "breaking stress from maximum force / area"
+    }
+   ],
+   "picture": "You might picture strength as stress at the breaking point; in this world UTS is the maximum stress on the curve.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "MA-18",
+   "name": "Hysteresis energy becomes heat",
+   "statement": "In this world, rubber gives back less energy on unloading than it took on loading. The difference, the area of the loop, becomes heat in the rubber and its surroundings.",
+   "kind": "law",
+   "scope": "rubber bands, loading and unloading curves",
+   "switched_on_by": [
+    "'loading and unloading'",
+    "'why the energy transferred during unloading is different'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "loading area − unloading area → energy dissipated → rubber warms (heat to rubber and surroundings)"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(iii)",
+     "how": "explicit",
+     "note": "energy dissipated as heat; vague 'lost' fails"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "rubber loading/unloading loop"
+    }
+   ],
+   "picture": "You might picture rubber giving back all the energy it took; in this world the unloading curve returns less, and the difference heats the rubber.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "MA-19",
+   "name": "Convert to SI before substituting",
+   "statement": "In this world, convert mm, cm, mm², GPa and MPa into m, m² and Pa before you substitute. A missed conversion costs only that one mark.",
+   "kind": "convention",
+   "scope": "every materials calculation",
+   "switched_on_by": [
+    "lengths in mm or cm",
+    "area in mm²",
+    "moduli in GPa, stresses in MPa"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "mm → × 10⁻³ m; mm² → × 10⁻⁶ m²; GPa → × 10⁹ Pa; MPa → × 10⁶ Pa → substitute"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "4 N m⁻¹ (mm not converted) scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "12 × 10⁻³ m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "ER: did not convert cm to m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "11 mm² = 11 × 10⁻⁶ m²; ER: 10⁻³ used"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(i)",
+     "how": "explicit",
+     "note": "5.9 × 10ⁿ scores two"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "ER: 2.3 MPa not converted"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(ii)",
+     "how": "inferred",
+     "note": "GPa to Pa"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "correct digits wrong power of ten: 1 mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iv)",
+     "how": "explicit",
+     "note": "ECF for POT, e.g. x in mm"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "62 cm to 0.62 m"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 4
+  },
+  {
+   "id": "MA-20",
+   "name": "Symbol E has two meanings",
+   "statement": "In this world, E means two things. In stress ÷ strain it is the Young modulus. In ½kx² it is energy. The equation tells you which.",
+   "kind": "convention",
+   "scope": "Young modulus derivations and energy questions",
+   "switched_on_by": [
+    "'show that E = kL/A'",
+    "'Young modulus E'",
+    "'energy E'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identify the E → Young modulus questions use stress/strain, never ½kx²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "ER: confused Young modulus with energy"
+    }
+   ],
+   "picture": "You might picture E always meaning energy; in this world it is also the Young modulus, and mixing them scores nothing.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "MA-21",
+   "name": "Force–extension graph and table conventions",
+   "statement": "In this world, a graph needs labelled axes with units, a simple scale using over half the grid, careful points and a ruled best-fit line. Table values share decimal places.",
+   "kind": "convention",
+   "scope": "plotting force–extension and stress–strain data",
+   "switched_on_by": [
+    "'plot', 'draw a line of best fit'",
+    "'complete the table'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "label axis and unit → scale in 1, 2, 5 steps → plot accurately → ruled straight line → large gradient triangle"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "0 for 0.0 allowed; 1 for 1.0 refused"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "label, scale ≥ half grid, ruled line"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "point within ±½ small square, best-fit line"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "large triangle; ×10⁷ and ×10⁻³ multipliers"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-22",
+   "name": "Unit of k matches value",
+   "statement": "In this world, the unit of k must match its power of ten: N m⁻¹, N cm⁻¹ or kg s⁻². Strain needs no unit.",
+   "kind": "convention",
+   "scope": "unit marks on force constant and strain",
+   "switched_on_by": [
+    "'give the unit'",
+    "graph in cm or mm"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "gradient from cm axes → N cm⁻¹ or convert → N m⁻¹ with ×100"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "explicit",
+     "note": "unit must match power of ten"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "kg s⁻² allowed; POT must match unit"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "strain: ignore units"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "MA-23",
+   "name": "Significant figures in materials",
+   "statement": "In this world, materials answers need at least 2 significant figures. Write 0.10 J, not 0.1 J.",
+   "kind": "convention",
+   "scope": "energy, mass and Young modulus answers",
+   "switched_on_by": [
+    "'to 2 significant figures'"
+   ],
+   "overridden_by": [
+    "a scheme allowing 1 s.f. (ratio 1.0 may be 1)"
+   ],
+   "concludes": [
+    "compute → give 0.10 J not 0.1 J; 0.060 kg not 0.06 kg"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(b)(iv)",
+     "how": "explicit",
+     "note": "0.1 (1 s.f.) not accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "0.06 scores one mark; must be 2 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(iii)",
+     "how": "explicit",
+     "note": "1 s.f. or 1:1 allowed for ratio"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "1 s.f. allowed for estimate"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "MA-24",
+   "name": "Young modulus practical model",
+   "statement": "In this world, Young modulus comes from a long wire. Measure its diameter with a micrometer in several places and average. Then load it and find the stress–strain gradient.",
+   "kind": "topic-model",
+   "scope": "Young modulus and breaking-stress experiments, practical plans",
+   "switched_on_by": [
+    "'determine the Young modulus'",
+    "'cross-sectional area of a copper wire'",
+    "'breaking stress'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "micrometer at several places → mean d → A = πd²/4 → loads → extensions → stress–strain gradient = E",
+    "breaking stress plan → add loads until break → safety goggles, screen, clamp → max force/area"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "explicit",
+     "note": "micrometer, several places, A = πd²/4; ruler refused"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "load in increments, goggles, micrometer, F/A"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "E from stress–strain gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "ER: repeats without varying position along wire"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "MA-25",
+   "name": "Force–extension practical model",
+   "statement": "In this world, a force constant is found by adding a range of known loads. Measure the extension each time, not the length. The gradient of force against extension is k.",
+   "kind": "topic-model",
+   "scope": "spring and rubber force–extension experiments",
+   "switched_on_by": [
+    "'describe how to determine the force constant'",
+    "'verify Hooke's law'"
+   ],
+   "overridden_by": [
+    "question supplies the data already"
+   ],
+   "concludes": [
+    "masses × g → forces → measure change in length each time → plot F vs x → gradient = k"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "range of loads, plot, gradient; ER: no mg, infeasible loads"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "e plotted against F"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(e)",
+     "how": "explicit",
+     "note": "straight line through origin tests law"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "MA-26",
+   "name": "Hold the fixed quantity constant",
+   "statement": "In this world, compare energies using whatever stays the same. Same force: E = ½Fx, so E goes with x. Same spring: E = ½kx², so E goes with x².",
+   "kind": "hidden",
+   "scope": "energy ratio MCQs, comparing springs and wires",
+   "switched_on_by": [
+    "'same mass hung on a second spring'",
+    "'same tension in thin and thick strings'",
+    "'same load, diameter doubled'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "same load, extension x/3 → E = ½F(x/3) → E/3, not E/9",
+    "same tension, area 16× smaller → extension 16× → energy 16×"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "8",
+     "how": "explicit",
+     "note": "same force: E ∝ x gives E/3; E/9 wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "17",
+     "how": "explicit",
+     "note": "thin vs thick string energy ratio 16"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "same load, diameter doubled: energy ÷ 4"
+    }
+   ],
+   "picture": "You might picture energy always scaling with x² from ½kx²; in this world, with the force fixed and k changed, it scales with x.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "MA-27",
+   "name": "Zero error shifts Young modulus",
+   "statement": "In this world, if a micrometer's zero error makes the diameter too big, the area is too big. So stress and the gradient come out too small. The true Young modulus is bigger.",
+   "kind": "hidden",
+   "scope": "systematic error questions in materials practicals",
+   "switched_on_by": [
+    "'zero error'",
+    "'diameter too large'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "d too large → A too large → σ = F/A too small → gradient too small → true E larger"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(c)",
+     "how": "explicit",
+     "note": "true E larger than value found"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "MA-28",
+   "name": "Percentage uncertainties combine by adding",
+   "statement": "In this world, percentage uncertainties add when quantities multiply or divide. A squared quantity doubles its percentage. So area from diameter has twice the diameter's percentage.",
+   "kind": "hidden",
+   "scope": "Young modulus and k uncertainty questions",
+   "switched_on_by": [
+    "'percentage uncertainty in E'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "E = kL/A → %E = %k + %L + %A → %A = 2 × %d"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "0.05 + 2 + 1.25 = 3.3%; multiplying refused"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "MA-29",
+   "name": "Spring force balances the load",
+   "statement": "In this world, a load hanging still on a spring is balanced by the spring force kx. So a spring works as a force meter.",
+   "kind": "hidden",
+   "scope": "spring balances, balls in liquids on springs, levers with springs",
+   "switched_on_by": [
+    "load hanging at rest on a spring",
+    "spring attached to a lever"
+   ],
+   "overridden_by": [
+    "load accelerating"
+   ],
+   "concludes": [
+    "at rest → kx = W (or W − upthrust in liquid) → solve for W, k or upthrust",
+    "lever → moments give tension T → k = T/x"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(c)(i)",
+     "how": "explicit",
+     "note": "apparent weight = 0.010 × 13 N"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "weight = 18 × 0.0327"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "moments give T = 1020 N, then k"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "9",
+     "how": "inferred",
+     "note": "extra weight balanced by extra kx"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "MA-30",
+   "name": "Load shared equally among supports",
+   "statement": "In this world, a load on n identical legs or cables splits equally between them. Each leg's stress uses its own area.",
+   "kind": "hidden",
+   "scope": "stools, tables, multiple cables, estimates of required area",
+   "switched_on_by": [
+    "'three-legged stool'",
+    "'supported by two cables'"
+   ],
+   "overridden_by": [
+    "asymmetric support positions (use moments)"
+   ],
+   "concludes": [
+    "n legs → force per leg = W/n → area = (W/n)/σ_max"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "weight/3; ER: four legs, total area, divided stress"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(iii)",
+     "how": "inferred",
+     "note": "each cable's own tension and modulus"
+    }
+   ],
+   "picture": "You might picture one stress for the whole stool; in this world each leg carries its own share and needs its own area.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 1
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "MA-11",
+    "MA-10"
+   ],
+   "case": "½Fx is the booklet energy formula, but candidates applied it to curved force–extension graphs.",
+   "resolution": "½Fx only for linear (Hooke) graphs; for curves the area is counted and 0.5Fx is explicitly refused.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "MA-11",
+    "MA-26"
+   ],
+   "case": "A second spring under the same load extends x/3; E = ½kx² suggests E/9.",
+   "resolution": "Force is the fixed quantity, so E = ½Fx gives E/3; k is not the same.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "8"
+    }
+   ]
+  },
+  {
+   "between": [
+    "MA-8",
+    "MA-21"
+   ],
+   "case": "k as 'gradient of the graph' clashes with graphs plotting extension against force.",
+   "resolution": "Axis order decides: x against F gives k = 1/gradient; k = gradient was refused.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "MA-9",
+    "MA-2"
+   ],
+   "case": "Two identical springs holding a load could be treated as sharing it (2k) or in series (k/2).",
+   "resolution": "Arrangement decides: end-to-end series gives k/2; treating them as parallel lost the mark.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iv)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "MA-20",
+    "MA-14"
+   ],
+   "case": "In 'show that E = kL/A', E was read as energy and ½kx² used.",
+   "resolution": "In a Young modulus context E is stress/strain; energy routes score nothing.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "MA-11",
+    "MA-4"
+   ],
+   "case": "Compressing a spring could seem to reduce its stored energy.",
+   "resolution": "Compression stores ½kx² just as extension; the energy increases.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "15"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Graph shape beats the booklet formula: when the force–extension line curves, the area rule overrides ½Fx (P2 nov2021 2(a)(ii), P2 jun2023 4(b)(ii)).",
+  "The quantity held constant in the stem decides which energy formula governs a ratio: same force → ½Fx; same spring → ½kx² (jun2016 8).",
+  "Stem vocabulary 'obeys Hooke's law' licenses F = kx and ½Fx for the whole calculation; without it, values are read only from the linear section.",
+  "Unit conversion errors are POT errors: they cost only the mark where they occur and ECF carries later marks; a wrong equation (XP) gets no ECF.",
+  "Axis choice on a plotted graph overrides the default 'k = gradient' reading; the scheme follows the axes as drawn."
+ ]
+}

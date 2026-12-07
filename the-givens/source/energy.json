@@ -1,0 +1,1797 @@
+{
+ "section": "Energy and power",
+ "premises": [
+  {
+   "id": "EP-1",
+   "name": "Work is force times displacement component",
+   "statement": "In this world, work done is W = Fx cos θ. θ is the angle between the force and the way the object moves. Only the part of the force along the motion does work.",
+   "kind": "law",
+   "scope": "all work and power calculations with angled pulls or slopes",
+   "switched_on_by": [
+    "pull at an angle",
+    "rope at θ to the horizontal",
+    "work done by a force"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "force at angle θ → component along motion F cos θ → W = Fx cos θ → if asked, P = W/t"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "8",
+     "how": "explicit",
+     "note": "cos θ = W/(Fx); sin gives distractor 27°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "6",
+     "how": "inferred",
+     "note": "Fv cos15°; sin15° distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "C1 for cos50° (or sin40°)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "mg × 2.4 sin 8.6°; sin/cos misuse one mark"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "2",
+     "how": "inferred",
+     "note": "only vertical displacement counts for work against weight"
+    }
+   ],
+   "picture": "You might picture the whole force as doing work; in this world only the part of the force along the displacement counts, so a sideways component does nothing.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "EP-2",
+   "name": "Perpendicular force does no work",
+   "statement": "In this world, a force at right angles to the motion does no work. The normal contact force on a block sliding along a ramp is the usual example.",
+   "kind": "law",
+   "scope": "work done by named forces on moving objects",
+   "switched_on_by": [
+    "normal contact force",
+    "force perpendicular to motion"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "force ⟂ displacement → cos 90° = 0 → W = 0, even though the force is large"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "17",
+     "how": "inferred",
+     "note": "normal contact force does no work on block moving up ramp"
+    }
+   ],
+   "picture": "You might picture every force on a moving object as doing work; in this world a force at right angles to the motion does none.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EP-3",
+   "name": "Gravity work uses vertical height",
+   "statement": "In this world, work against gravity uses only the height gained. Up a slope, height = distance along the slope × sin(slope angle). The path length does not count.",
+   "kind": "hidden",
+   "scope": "lifting, slopes, ramps, paths with horizontal and vertical parts",
+   "switched_on_by": [
+    "work against gravity",
+    "pushed up a slope",
+    "lifted between points"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "distance along slope d at angle θ → h = d sin θ → W = mgh",
+    "curved or stepped path → only net vertical change counts"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "2",
+     "how": "inferred",
+     "note": "only vertical displacement counts; path length is distractor"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "49 × 9.81 × 2.4 sin 8.6°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "13",
+     "how": "inferred",
+     "note": "slope length for friction, height already in 100 J GPE"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "11",
+     "how": "inferred",
+     "note": "useful power uses lift height 0.90 m"
+    }
+   ],
+   "picture": "You might picture pushing a trolley 2.4 m up a gentle slope as lifting it 2.4 m; in this world only the vertical rise counts.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-4",
+   "name": "Joule equals newton metre",
+   "statement": "In this world, 1 J = 1 N m = 1 kg m² s⁻². Work and moment have the same units, but work is energy transferred.",
+   "kind": "convention",
+   "scope": "unit questions, base-unit derivations, definitions",
+   "switched_on_by": [
+    "base units of energy",
+    "same base units as"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "W = Fx → J = N × m → N = kg m s⁻² → J = kg m² s⁻²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17",
+     "how": "inferred",
+     "note": "work done and moment share N m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "20",
+     "how": "inferred",
+     "note": "base units of energy via J = N m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "J = N m used to build the volt"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EP-5",
+   "name": "Energy transferred equals work done",
+   "statement": "In this world, energy transferred equals work done. So the work done by the brakes equals the kinetic energy the car loses.",
+   "kind": "law",
+   "scope": "braking, resistive forces, changes in kinetic energy",
+   "switched_on_by": [
+    "work done by the brakes",
+    "work done against the body"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "braking force F over braking distance d → W = Fd → equals initial ½mv²",
+    "4.0 J of work against body with 16 J KE → 12 J KE remains"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(iv)",
+     "how": "inferred",
+     "note": "W = 8000 × 24.3 or ½ × 1200 × 18²"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "5",
+     "how": "inferred",
+     "note": "4.0 J work removes KE: 12 J left"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "5",
+     "how": "inferred",
+     "note": "braking power from KE lost ÷ time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)3",
+     "how": "inferred",
+     "note": "braking force = KE ÷ braking distance allowed"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-6",
+   "name": "Total energy is always conserved",
+   "statement": "In this world, total energy is never lost. It moves between stores. If energy seems to go missing, you must say where it went, usually to the thermal store of the surroundings.",
+   "kind": "law",
+   "scope": "energy chains, collisions, hysteresis, friction, bounces",
+   "switched_on_by": [
+    "energy changes",
+    "where does the energy go",
+    "conserved in all collisions"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "input energy → list every output store → useful + wasted = input",
+    "inelastic collision → total energy conserved, kinetic energy is not"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "momentum and total energy conserved in inelastic collision"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "10",
+     "how": "inferred",
+     "note": "inelastic: total momentum conserved, not KE"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(c)",
+     "how": "inferred",
+     "note": "\"energy\" alone not accepted; must say kinetic energy"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "total energy always conserved; KE only if elastic"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(iii)",
+     "how": "inferred",
+     "note": "vague \"energy lost\" refused; must say heat to rubber"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(i)",
+     "how": "inferred",
+     "note": "lost GPE becomes thermal energy via friction"
+    }
+   ],
+   "picture": "You might picture energy disappearing in a crash or a squashed ball; in this world it never does: 'energy is not conserved' scores nothing, only kinetic energy can fall.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EP-7",
+   "name": "Name the energy stores precisely",
+   "statement": "In this world, you describe energy changes as moving between named stores: kinetic, gravitational potential, elastic potential and thermal. Say which stage you mean, and don't name a store that is empty then.",
+   "kind": "vocabulary",
+   "scope": "describe-the-energy-changes questions, springs, rebounds",
+   "switched_on_by": [
+    "describe the energy changes",
+    "from B to C",
+    "as it rises"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identify stage → which stores grow and which shrink → e.g. rising and slowing: KE → GPE"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "KE → GPE; Not elastic PE at natural length"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "elastic energy also becomes GPE"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(iii)",
+     "how": "inferred",
+     "note": "energy to heat the rubber/surroundings"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(i)",
+     "how": "inferred",
+     "note": "GPE → KE + heat"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-8",
+   "name": "Natural-length spring stores nothing",
+   "statement": "In this world, a spring at its natural length stores no elastic energy. It only stores energy while stretched or squashed.",
+   "kind": "hidden",
+   "scope": "springs, pogo sticks, catapults, energy stages",
+   "switched_on_by": [
+    "natural length",
+    "spring no longer compressed"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "spring reaches natural length → elastic store empty → later energy changes are KE ↔ GPE only"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "Not elastic PE: spring at natural length"
+    }
+   ],
+   "picture": "You might picture the spring still feeding energy as the clown rises; in this world, once at natural length it holds none.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EP-9",
+   "name": "Kinetic energy is ½mv²",
+   "statement": "In this world, kinetic energy is Ek = ½mv². Mass goes in kg and speed in m s⁻¹. You may be asked to derive it from W = Fx and v² = u² + 2as.",
+   "kind": "law",
+   "scope": "any kinetic energy calculation, electrons, balls, vehicles, trolleys",
+   "switched_on_by": [
+    "kinetic energy",
+    "speed of",
+    "moving at"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "mass in g → kg → Ek = ½mv²",
+    "known Ek → v = √(2Ek/m)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "900 g → 0.900 kg; ½ × 0.900 × 2.0²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "½ × 0.16 × 30.7²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)1",
+     "how": "inferred",
+     "note": "½ × 1.9×10⁵ × 17²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(a)(ii)",
+     "how": "inferred",
+     "note": "57 g as kg; show-that substitution"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "16",
+     "how": "inferred",
+     "note": "v = √(2KE/m) for photoelectron"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "9(b)(i)",
+     "how": "inferred",
+     "note": "forgot root scores 3 of 4"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EP-10",
+   "name": "Speed scales with root energy",
+   "statement": "In this world, Ek depends on v². So a fraction of the kinetic energy changes speed by the square root of that fraction. A change in Ek uses the difference of the squares.",
+   "kind": "hidden",
+   "scope": "rebounds, percentages of KE, braking, accelerated particles",
+   "switched_on_by": [
+    "80% of its kinetic energy",
+    "work done against",
+    "KE doubled"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "80% of KE kept → v_new = √0.8 × v_old",
+    "ΔEk = ½m(v₁² − v₂²), not ½m(v₁ − v₂)²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "5",
+     "how": "inferred",
+     "note": "0.75 without root is the distractor"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(i)",
+     "how": "inferred",
+     "note": "80% of KE, not of velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "5",
+     "how": "inferred",
+     "note": "(Δv)² distractor; ER: no ΔKE first"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "350/100 eV → speed × √3.5"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "14",
+     "how": "inferred",
+     "note": "KE doubled → λ ÷ √2"
+    }
+   ],
+   "picture": "You might picture losing 20% of energy as losing 20% of speed; in this world speed falls only by the square root factor.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EP-11",
+   "name": "GPE is m g h",
+   "statement": "In this world, near the Earth gravity is the same everywhere. The change in gravitational potential energy is mgh, with g = 9.81 m s⁻² from the data booklet.",
+   "kind": "law",
+   "scope": "lifts, drops, slopes, rebounds, motors lifting loads",
+   "switched_on_by": [
+    "dropped from a height",
+    "raised through",
+    "gravitational potential energy"
+   ],
+   "overridden_by": [
+    "question gives a different g or field"
+   ],
+   "concludes": [
+    "mass, height in m → ΔEp = m × 9.81 × h"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(b)(ii)",
+     "how": "inferred",
+     "note": "0.16 × 9.81 × 2.0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "0.16 × 9.81 × 2.5"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(c)",
+     "how": "inferred",
+     "note": "0.210 × 9.81 × 2.40 alternative route"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "useful output mgh"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "mg × vertical height"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EP-12",
+   "name": "No air resistance means swap",
+   "statement": "In this world, if the question says air resistance or friction is negligible, all the GPE lost becomes KE. So mgh = ½mv², and the mass cancels.",
+   "kind": "default",
+   "scope": "falls, projectiles, rebound heights, ramps",
+   "switched_on_by": [
+    "air resistance has negligible effect",
+    "assume air resistance is negligible",
+    "smooth ramp"
+   ],
+   "overridden_by": [
+    "ball that is affected by air resistance",
+    "frictional force acts",
+    "graph shows Ek below Ep lost"
+   ],
+   "concludes": [
+    "drop h with no drag → ½mv² = mgh → v = √(2gh) (mass cancels)",
+    "horizontal launch → final KE = initial KE + mgh"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(b)(iii)",
+     "how": "explicit",
+     "note": "Q3 stem: air resistance negligible; KE top = 75 − 3.1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(a)(ii)",
+     "how": "explicit",
+     "note": "stated negligible; v² = 2 × 3.9/0.16"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(b)(ii)",
+     "how": "explicit",
+     "note": "stated negligible; 11.5 + 3.9 J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(c)",
+     "how": "explicit",
+     "note": "stated negligible; energy route 57 J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "no air resistance; mgh = ½mv² accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(iii)",
+     "how": "inferred",
+     "note": "KE lost = PE gained for rebound height"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(c)",
+     "how": "explicit",
+     "note": "override: ball affected by air resistance"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "override: ball affected by air resistance"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 1
+  },
+  {
+   "id": "EP-13",
+   "name": "Projectile keeps horizontal kinetic energy",
+   "statement": "In this world, at the top of a projectile's path the vertical speed is zero but the horizontal speed is not. So the kinetic energy at the top is not zero.",
+   "kind": "hidden",
+   "scope": "projectile energy at maximum height",
+   "switched_on_by": [
+    "at maximum height",
+    "launched at an angle"
+   ],
+   "overridden_by": [
+    "thrown vertically upwards"
+   ],
+   "concludes": [
+    "launch KE K at angle θ → only v cos θ remains at top → KE_top = K cos²θ"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "18",
+     "how": "inferred",
+     "note": "0.75K = K cos²30°; zero is a pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(b)(iii)",
+     "how": "inferred",
+     "note": "KE at top 72 J, not zero"
+    }
+   ],
+   "picture": "You might picture a ball momentarily stopping at the top; in this world only its vertical motion stops, so it still has kinetic energy.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EP-14",
+   "name": "Energy uses resultant speed",
+   "statement": "In this world, kinetic energy comes from the total (resultant) speed, √(vx² + vy²). Or you add energies. You never use just one component of the velocity.",
+   "kind": "hidden",
+   "scope": "projectiles landing, combined horizontal and vertical motion",
+   "switched_on_by": [
+    "kinetic energy as it hits the ground",
+    "launched horizontally"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "components vx, vy → v² = vx² + vy² → Ek = ½mv²",
+    "or Ek_final = Ek_initial + mgh"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(b)(ii)",
+     "how": "inferred",
+     "note": "ER: used only horizontal KE"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(c)",
+     "how": "inferred",
+     "note": "ER: KE from 7.25 m/s only"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "pitfall: using only a velocity component"
+    }
+   ],
+   "picture": "You might picture the landing energy coming from the vertical speed you just calculated; in this world both components count.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EP-15",
+   "name": "Resistive work from energy gap",
+   "statement": "In this world, work against friction = GPE lost − KE gained. The average friction force is that energy divided by the distance moved along the path.",
+   "kind": "law",
+   "scope": "ramps, slopes, graphs of Ek and Ep against distance",
+   "switched_on_by": [
+    "average resistive force",
+    "average frictional force",
+    "Ep and Ek graphs"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Ep lost − Ek gained = work against friction → F = W ÷ path length (in m)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "13",
+     "how": "inferred",
+     "note": "40 J over 5.0 m slope = 8.0 N; ÷3.0 m distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(ii)",
+     "how": "inferred",
+     "note": "0.50 − 0.36 = 0.14 J; ÷0.90 m"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(i)",
+     "how": "inferred",
+     "note": "Ek vs d not linear because of friction"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EP-16",
+   "name": "Resistance heats the surroundings",
+   "statement": "In this world, friction, drag, braking and stretching rubber move energy into the thermal store of the object and surroundings. So the object keeps less kinetic and potential energy.",
+   "kind": "law",
+   "scope": "bounces, braking, rubber hysteresis, ramps with friction",
+   "switched_on_by": [
+    "energy lost",
+    "rebound lower",
+    "hysteresis loop"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "resistive force acts → mechanical energy decreases → equal amount goes to thermal store"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(i)",
+     "how": "inferred",
+     "note": "GPE → KE and heat"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(iii)",
+     "how": "inferred",
+     "note": "heat to rubber/surroundings"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(e)",
+     "how": "inferred",
+     "note": "rebound lower due to energy loss"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(iii)",
+     "how": "inferred",
+     "note": "Ignore ball heating as the KE argument"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-17",
+   "name": "Brakes act over braking distance",
+   "statement": "In this world, the brakes only do work during the braking distance. During the thinking distance the car moves at constant speed and no braking work is done.",
+   "kind": "hidden",
+   "scope": "stopping distances, work by brakes, braking force from KE",
+   "switched_on_by": [
+    "work done by the brakes",
+    "stopping distance",
+    "thinking distance"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "split stopping distance → braking part only → W = F × braking distance = initial KE"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(iv)",
+     "how": "inferred",
+     "note": "8000 × 37 (stopping distance) gets one mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)3",
+     "how": "inferred",
+     "note": "KE ÷ braking distance"
+    }
+   ],
+   "picture": "You might picture the whole stopping distance as braking; in this world the reaction-time distance has no braking force.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EP-18",
+   "name": "Spring energy feeds several stores",
+   "statement": "In this world, a spring pushing an object upwards gives it both kinetic and gravitational potential energy. So setting the spring energy equal to ½mv² alone is wrong.",
+   "kind": "hidden",
+   "scope": "springs launching objects upward, pogo sticks, catapults",
+   "switched_on_by": [
+    "spring energy equals kinetic energy",
+    "launched upwards by spring"
+   ],
+   "overridden_by": [
+    "spring launches horizontally on a level surface"
+   ],
+   "concludes": [
+    "object rises while spring extends → elastic energy = ΔKE + ΔGPE → not ½mv² alone"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "GPE gained omitted; Ignore energy losses"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "B→C is KE → GPE"
+    }
+   ],
+   "picture": "You might picture blaming air resistance for the missing energy; in this world the missing share went into gravitational potential energy.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EP-19",
+   "name": "Power is rate of work",
+   "statement": "In this world, power is the rate of doing work or transferring energy: P = W/t. Power is in watts, and 1 W = 1 J s⁻¹.",
+   "kind": "law",
+   "scope": "power from energy and time, braking power, motors, definitions",
+   "switched_on_by": [
+    "power",
+    "average power",
+    "per unit time"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "energy transferred ÷ time in s → P",
+    "average braking power = KE lost ÷ braking time"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "1",
+     "how": "inferred",
+     "note": "watt = joule per second"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19",
+     "how": "inferred",
+     "note": "power = energy transferred per unit time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "5",
+     "how": "inferred",
+     "note": "braking power = ΔKE/t"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "P = W/t after W = Fx cos θ"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "15",
+     "how": "inferred",
+     "note": "60 W lamp gives 120 J in 2.0 s"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EP-20",
+   "name": "P equals F v",
+   "statement": "In this world, the power of a force pushing something at speed v is P = Fv. You get it from P = W/t = Fx/t, and x/t = v.",
+   "kind": "law",
+   "scope": "vehicles, trolleys, lifting at steady speed, drag power",
+   "switched_on_by": [
+    "P = Fv",
+    "constant speed",
+    "show from first principles"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "W = Fx and v = x/t → P = Fx/t = Fv",
+    "drag ∝ v² → P = Fv ∝ v³"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(i)",
+     "how": "explicit",
+     "note": "derive P = Fv; base units route refused by ER"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "13",
+     "how": "inferred",
+     "note": "drag ∝ v² → P ∝ v³"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "6",
+     "how": "inferred",
+     "note": "P = 250 cos15° × 2.1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(iii)",
+     "how": "inferred",
+     "note": "P = 95 × 0.75"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "8",
+     "how": "inferred",
+     "note": "useful power = mgv"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "EP-21",
+   "name": "Constant speed means forces balance",
+   "statement": "In this world, 'constant speed' or 'steady speed' means the resultant force is zero. So the driving force equals all the opposing forces added up, including friction and gravity along a slope.",
+   "kind": "vocabulary",
+   "scope": "power at steady speed, lifting, slopes, towing",
+   "switched_on_by": [
+    "constant speed",
+    "steady speed",
+    "reaches a constant speed"
+   ],
+   "overridden_by": [
+    "accelerates",
+    "speeds up"
+   ],
+   "concludes": [
+    "steady speed → driving force = sum of opposing forces → P = (sum) × v"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(iii)",
+     "how": "explicit",
+     "note": "constant 0.75 m/s: 170/2.4 + 24 N; friction forgotten"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "8",
+     "how": "explicit",
+     "note": "steady speed: useful power = mgv"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "6",
+     "how": "explicit",
+     "note": "constant speed 2.1 m/s"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "17",
+     "how": "explicit",
+     "note": "block at constant speed up ramp"
+    }
+   ],
+   "picture": "You might picture the push up a slope just beating gravity; in this world it must also match friction, and both add.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "EP-22",
+   "name": "Efficiency is useful over total",
+   "statement": "In this world, efficiency = useful output energy ÷ total input energy × 100%. It is never over 100%. The input needed is useful output ÷ efficiency.",
+   "kind": "law",
+   "scope": "motors, heaters, ovens, any device with stated efficiency",
+   "switched_on_by": [
+    "efficiency",
+    "efficient",
+    "useful output",
+    "input power"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "useful power = efficiency × input",
+    "input = useful ÷ efficiency (dividing by 0.2 makes it bigger)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "11",
+     "how": "inferred",
+     "note": "×0.2 instead of ÷ gives 0.40 W distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "8",
+     "how": "inferred",
+     "note": "useful = 0.20 × 9.6 W"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "700 ÷ 1150; no ECF for wrong input"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "efficiency = mgh/(IVt)"
+    }
+   ],
+   "picture": "You might picture an efficiency as a multiplier on what you want; in this world input = useful ÷ efficiency, so the input is always the larger number.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-23",
+   "name": "Percentage efficiency as percentage",
+   "statement": "In this world, if the question asks for percentage efficiency, give a percentage. Writing 0.61 instead of 61% loses the last mark.",
+   "kind": "convention",
+   "scope": "percentage efficiency answers",
+   "switched_on_by": [
+    "percentage efficiency"
+   ],
+   "overridden_by": [
+    "efficiency asked as a ratio"
+   ],
+   "concludes": [
+    "ratio 0.61 → ×100 → 61%"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "0.61 scores two marks only"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "EP-24",
+   "name": "Motor efficiency electrical to gravitational",
+   "statement": "In this world, for a motor lifting a load, the input energy is VIt from an ammeter and voltmeter. The useful output is the gain in GPE, mgh.",
+   "kind": "topic-model",
+   "scope": "motor and appliance efficiency experiments and calculations",
+   "switched_on_by": [
+    "motor lifts a load",
+    "efficiency of a small motor",
+    "microwave oven"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "measure V, I, t → input VIt; measure m, h → output mgh → efficiency = mgh/(VIt) or gradient of graph"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "explicit",
+     "note": "motor efficiency 6-marker; ammeter series, voltmeter across motor"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "input = 230 × 5 = 1150 W"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "11",
+     "how": "inferred",
+     "note": "electrical input power to 20% motor"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  },
+  {
+   "id": "EP-25",
+   "name": "Kilowatt-hour is energy unit",
+   "statement": "In this world, the kilowatt-hour is a unit of energy. Energy in kW h = power in kW × time in hours. Cost = number of kW h × price per kW h.",
+   "kind": "convention",
+   "scope": "electricity bills, running costs, savings",
+   "switched_on_by": [
+    "cost of 1 kW h",
+    "per kWh",
+    "cost of running"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "W → kW, minutes → hours → kW × h → × price"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "7",
+     "how": "explicit",
+     "note": "15.4 p per kWh; 960 kWh saved"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "7.6 p per kW h; 514.5 kWh"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(a)(ii)",
+     "how": "explicit",
+     "note": "18p per kW h; ER W and minutes not converted"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "16p per kWh; Not time in s; ER converted to s"
+    }
+   ],
+   "picture": "You might picture every energy sum needing joules and seconds; in this world a kW h cost uses kilowatts and hours, and seconds lose the mark.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "EP-26",
+   "name": "Savings use the power difference",
+   "statement": "In this world, energy saved by swapping devices = power difference × number of devices × hours used. Using less power means less electricity generated and less CO₂.",
+   "kind": "hidden",
+   "scope": "LED versus filament comparisons, energy-saving questions",
+   "switched_on_by": [
+    "replace with LED",
+    "saving",
+    "environmental advantage"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "(P_old − P_new) × N × hours → kW h saved → × price",
+    "less power → less electricity generated → fewer emissions"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "7",
+     "how": "inferred",
+     "note": "ER: only 12 W or only 60 W used"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(a)(i)",
+     "how": "inferred",
+     "note": "less electricity generated so less CO₂; cost not credited"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EP-27",
+   "name": "Electrical energy is V I t",
+   "statement": "In this world, the energy an electrical device transfers is W = VIt = Pt. A power rating tells you the energy transferred every second at the rated p.d.",
+   "kind": "law",
+   "scope": "heaters, lamps, ovens, accelerators, resistors over time",
+   "switched_on_by": [
+    "energy dissipated in",
+    "in two minutes",
+    "rated at"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "P = VI → W = Pt with t in s",
+    "energy needed ÷ power = time needed → compare with claim"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "15",
+     "how": "inferred",
+     "note": "60 W lamp: 120 J in 2.0 s"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "14",
+     "how": "inferred",
+     "note": "E = VIt with 2.0 h in s"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(c)(ii)",
+     "how": "inferred",
+     "note": "0.14 W × 300 s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(iv)",
+     "how": "inferred",
+     "note": "W = QV = 11 × 5.4"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "100 000 J ÷ 700 W = 140 s, then conclude"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(b)(i)",
+     "how": "inferred",
+     "note": "energy in r over 300 s"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EP-28",
+   "name": "Convert to SI before substituting",
+   "statement": "In this world, put numbers into equations in SI units: kg, m, s, J, W. A prefix or time slip, like g, cm, minutes or kJ, loses only that one mark.",
+   "kind": "convention",
+   "scope": "every energy and power calculation",
+   "switched_on_by": [
+    "g",
+    "cm",
+    "minutes",
+    "kJ",
+    "hours"
+   ],
+   "overridden_by": [
+    "kW h cost questions use kW and hours"
+   ],
+   "concludes": [
+    "read units → convert prefixes and time → substitute → ECF carries later marks"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "100 or 3 min instead of 100 000 or 180 s scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "900 g as kg"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(a)(ii)",
+     "how": "inferred",
+     "note": "57 g as kg"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(ii)",
+     "how": "inferred",
+     "note": "90 cm as 0.90 m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(c)",
+     "how": "inferred",
+     "note": "mW and nm conversions"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "14",
+     "how": "inferred",
+     "note": "hours to seconds"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EP-29",
+   "name": "A couple does rotational work",
+   "statement": "In this world, a couple that turns an object does work. The work is torque × angle turned, so one full turn gives F × d × 2π.",
+   "kind": "law",
+   "scope": "couples, rotating objects, work by turning forces",
+   "switched_on_by": [
+    "couple",
+    "one revolution"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "torque = F × separation → work in one turn = torque × 2π"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "5",
+     "how": "inferred",
+     "note": "6.2×10⁻² J; zero work and torque alone are distractors"
+    }
+   ],
+   "picture": "You might picture a couple as doing no work because its forces cancel; in this world it does work as it turns.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EP-30",
+   "name": "Elastic means kinetic energy kept",
+   "statement": "In this world, a perfectly elastic collision keeps the total kinetic energy the same. If kinetic energy drops, the collision is inelastic. You check by calculating KE before and after.",
+   "kind": "vocabulary",
+   "scope": "collisions, bounces, gliders",
+   "switched_on_by": [
+    "elastic",
+    "perfectly elastic",
+    "inelastic",
+    "stick together"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "momentum conservation → speeds after → KE before vs after → equal: elastic; less: inelastic"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(iii)",
+     "how": "inferred",
+     "note": "KE conserved; heating ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(c)",
+     "how": "inferred",
+     "note": "compare KE; \"energy\" alone refused"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "Expt 1 elastic, Expt 2 inelastic"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "momentum and KE conserved in perfectly elastic"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(i)",
+     "how": "inferred",
+     "note": "perfectly elastic: total KE conserved"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "10",
+     "how": "inferred",
+     "note": "inelastic: KE not conserved"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EP-31",
+   "name": "Work stretching is graph area",
+   "statement": "In this world, the work done stretching something is the area under its force–extension graph. ½Fx or ½kx² only works for the straight-line part.",
+   "kind": "law",
+   "scope": "springs, wires, rubber bands, energy stored",
+   "switched_on_by": [
+    "area under the graph",
+    "work done stretching",
+    "energy stored"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "straight line → ½Fx",
+    "curve → count squares × energy per square"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "3",
+     "how": "inferred",
+     "note": "greatest work before breaking = largest area"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(i)",
+     "how": "inferred",
+     "note": "area under loading curve = work done"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "½Fx on curve not accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(ii)",
+     "how": "inferred",
+     "note": "estimate area by counting squares"
+    }
+   ],
+   "picture": "You might picture ½Fx as the energy rule for anything stretched; in this world it fails once the graph curves.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EP-32",
+   "name": "Rate equals power over quantum",
+   "statement": "In this world, the number of identical packets of energy delivered per second = power ÷ energy of one packet. So photons per second = P ÷ hf.",
+   "kind": "law",
+   "scope": "photon rates, LEDs, lasers, comparisons of emission rates",
+   "switched_on_by": [
+    "photons per second",
+    "number emitted per second"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "E per photon = hc/λ → N/t = P/E → compare and conclude"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(c)",
+     "how": "inferred",
+     "note": "1.2 mW ÷ 4.1×10⁻¹⁹ J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(d)",
+     "how": "inferred",
+     "note": "ER: did not apply P = E/t"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "inferred",
+     "note": "ER: used battery 3 V and P = VI instead"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EP-33",
+   "name": "From rest means zero kinetic energy",
+   "statement": "In this world, 'released from rest' or 'dropped from rest' means the starting speed is zero. So the starting kinetic energy is zero.",
+   "kind": "vocabulary",
+   "scope": "drops, ramps, accelerated particles",
+   "switched_on_by": [
+    "released from rest",
+    "dropped from rest",
+    "accelerated from rest"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "from rest → Ek initial = 0 → Ek final = energy transferred"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "13",
+     "how": "explicit",
+     "note": "released from rest at P"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(a)(ii)",
+     "how": "explicit",
+     "note": "dropped from rest from 2.5 m"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(ii)",
+     "how": "explicit",
+     "note": "toy car released from rest"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "electrons accelerated from rest"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "EP-34",
+   "name": "Average force from energy over distance",
+   "statement": "In this world, an 'average' force is total energy transferred ÷ total distance. An 'average' power is total energy transferred ÷ total time. You don't need to know how it varied.",
+   "kind": "vocabulary",
+   "scope": "average resistive force, average braking force, average power",
+   "switched_on_by": [
+    "average force",
+    "average power",
+    "average resistive force"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "total energy change ÷ distance → average force",
+    "total energy change ÷ time → average power"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "5",
+     "how": "explicit",
+     "note": "average power dissipated by brakes"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "13",
+     "how": "explicit",
+     "note": "average resistive force down ramp"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(ii)",
+     "how": "explicit",
+     "note": "average resistive force from graphs"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)3",
+     "how": "explicit",
+     "note": "average braking force"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "EP-35",
+   "name": "Measure speed with light gate",
+   "statement": "In this world, you measure kinetic energy by finding speed with a light gate (card length ÷ time blocked) and mass with a balance. Then Ek = ½mv².",
+   "kind": "hidden",
+   "scope": "planning experiments on kinetic energy",
+   "switched_on_by": [
+    "determine the kinetic energy",
+    "plan an experiment"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "light gate + timer → t → v = card length/t → balance → m → ½mv²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "light gate, card length ÷ time, balance"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EP-36",
+   "name": "Show-that needs extra figures",
+   "statement": "In this world, in a 'show that' calculation the printed answer earns nothing. You must show the working and give your answer to more significant figures than printed.",
+   "kind": "convention",
+   "scope": "show-that energy and power calculations",
+   "switched_on_by": [
+    "show that",
+    "is about"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "substitute visibly → compute → quote e.g. 0.6296 J for 'show 0.63 J'"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(a)(ii)",
+     "how": "explicit",
+     "note": "A0; ER unrounded 0.6296"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(b)(i)",
+     "how": "inferred",
+     "note": "derive P = Fv with stated equations"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "EP-12",
+    "EP-15"
+   ],
+   "case": "Specimen ramp: no statement about friction, yet Ek gained was below Ep lost on the given graphs.",
+   "resolution": "Data given override the no-resistance default; the gap is work against friction, and dividing it by distance gives the force.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EP-6",
+    "EP-18"
+   ],
+   "case": "Clown: candidates blamed missing spring energy on thermal losses to surroundings.",
+   "resolution": "Scheme ignores energy-loss references and credits only the GPE store; losses are neither required nor credited when unmentioned.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(d)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EP-36",
+    "EP-28"
+   ],
+   "case": "Rebound height and landing speed: schemes say 'Allow 1 s.f.' while the reports list 1 s.f. answers as common errors.",
+   "resolution": "The scheme lets 1 s.f. score in these parts; the report treats it as poor practice. Give 2 s.f. to be safe.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(a)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EP-28",
+    "EP-25"
+   ],
+   "case": "Microwave: 100 kJ and 3 minutes must be converted, but kW h costs must not be converted to joules or seconds.",
+   "resolution": "Unit system follows the quantity asked: J and s for energy and power; kW and h for kW h and cost.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(b)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Explicit 'negligible air resistance' wording appears in almost every energy-exchange stem; when a later part says the ball 'is affected by air resistance', that explicit override switches the conservation premise off.",
+  "Numerical data beat defaults: when given graphs show Ek below Ep lost, friction is assumed present even though no stem mentions it (specimen 22(c)).",
+  "In definitions, the quantity wording beats the unit wording: 'joule per second' defines the watt, while 'energy per unit time' defines power; mixing them loses the mark.",
+  "In collisions the topic model of elastic/inelastic beats general conservation language: 'energy is not conserved' is refused and only 'kinetic energy' scores, even though total energy is always conserved.",
+  "A question asking for a percentage overrides the scheme's general ECF leniency: a correct decimal ratio scores 2 of 3, and a wrong input power gets no ECF."
+ ]
+}

@@ -1,0 +1,3898 @@
+{
+ "section": "Waves",
+ "premises": [
+  {
+   "id": "WA-1",
+   "name": "Light in 4.4 is a wave",
+   "statement": "In this world, if the question is about refraction, fringes, diffraction, polarisation or wavelength, light is a wave. Answer with waves. Photons are not needed.",
+   "kind": "topic-model",
+   "scope": "All of 4.4: optics, superposition, polarisation, EM spectrum questions",
+   "switched_on_by": [
+    "refractive index, critical angle, ray, normal",
+    "fringes, slits, coherent, path difference",
+    "polarised, polarising filter, plane of oscillation",
+    "wavelength, frequency, wave speed"
+   ],
+   "overridden_by": [
+    "stem asks about emission, absorption, electrons released or photon energy"
+   ],
+   "concludes": [
+    "Wave words in stem → wave model → answer with v = fλ, n = c/v, path difference, phase, amplitude; no photon energy needed.",
+    "Double-slit property question → wave behaviour (diffraction + interference) → not refraction, not photons."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "12",
+     "how": "explicit",
+     "note": "double slit shows wave properties, not refraction"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "11",
+     "how": "explicit",
+     "note": "fringes from diffraction plus interference"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(i)",
+     "how": "inferred",
+     "note": "bright/dark fringes explained with path difference only"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "3",
+     "how": "explicit",
+     "note": "polariser shows light is a transverse wave"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "light in water: speed, frequency, wavelength as a wave"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(i)",
+     "how": "inferred",
+     "note": "bright and dark lines by path difference"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(c)(i)",
+     "how": "inferred",
+     "note": "wavelength of laser light in glass"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 4
+  },
+  {
+   "id": "WA-2",
+   "name": "Young double slit proves wave nature",
+   "statement": "In this world the double-slit experiment proves light is a wave. Each slit spreads the light out (diffraction). The two waves then overlap and make bright and dark fringes (interference).",
+   "kind": "topic-model",
+   "scope": "Double-slit explanations, evidence-for-wave-nature questions",
+   "switched_on_by": [
+    "double slit, Young, fringes with laser light",
+    "which property is demonstrated"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Double slit → each slit diffracts → diffracted waves overlap → superpose → bright (constructive) and dark (destructive) fringes → evidence of wave nature.",
+    "Block one slit → no two-source interference → single-slit diffraction pattern only."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "12",
+     "how": "explicit",
+     "note": "refraction is the property not shown"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "11",
+     "how": "explicit",
+     "note": "interference named alongside diffraction"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(iii)",
+     "how": "explicit",
+     "note": "one slit blocked: fringes vanish, diffraction only"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(i)",
+     "how": "inferred",
+     "note": "fringes from constructive/destructive interference"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "WA-3",
+   "name": "Sound versus EM waves",
+   "statement": "In this world sound is a longitudinal wave and needs a material to travel through. Every EM wave is transverse, needs nothing to travel through, and moves at c in a vacuum.",
+   "kind": "topic-model",
+   "scope": "Wave-type classification, polarisation, comparisons of sound and EM waves",
+   "switched_on_by": [
+    "sound, loudspeaker, microphone, air column",
+    "light, microwaves, radio, X-rays, EM radiation"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Sound → longitudinal → cannot be polarised; still reflects, refracts, diffracts, interferes and forms stationary waves.",
+    "EM wave → transverse → can be polarised → all share speed c in vacuum."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19",
+     "how": "explicit",
+     "note": "sound and EM of same λ both form stationary waves"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(i)",
+     "how": "explicit",
+     "note": "sound cannot be polarised: longitudinal"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "1",
+     "how": "explicit",
+     "note": "EM wave is not longitudinal"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "sound as molecule oscillations parallel to energy transfer"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "properties of EM waves"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "EM waves share one speed"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "WA-4",
+   "name": "Water waves are transverse",
+   "statement": "In this world water waves in a ripple tank or harbour are transverse. The surface moves up and down while the wave travels along, so they are plane polarised.",
+   "kind": "topic-model",
+   "scope": "Ripple tank, dippers, harbour waves",
+   "switched_on_by": [
+    "ripple tank, dipper, water surface waves"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Water wave → oscillation vertical, travel horizontal → transverse → oscillations in one plane → plane polarised."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "ripple waves are transverse"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "water waves plane polarised (vertical plane)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(i)",
+     "how": "explicit",
+     "note": "ripples drawn as displacement-distance wave"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture water waves as pushes along the surface; in this world they are transverse, oscillating up and down, and so plane polarised.",
+   "clash": true
+  },
+  {
+   "id": "WA-5",
+   "name": "All waves share one rulebook",
+   "statement": "In this world every kind of wave follows the same rules. Sound, water, microwaves, radio and light all use the same equations for reflection, refraction, diffraction, interference and stationary waves.",
+   "kind": "topic-model",
+   "scope": "Applying wave equations across sound, microwaves, radio, water and light",
+   "switched_on_by": [
+    "sound interference, microwave stationary waves, radio car fringes"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Any wave type → same v = fλ, λ = ax/D, path-difference rules, node spacing λ/2 → choose values from the context."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "27(c)",
+     "how": "explicit",
+     "note": "λ = ax/D used for radio waves"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "two-source interference with sound"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "stationary waves with microwaves"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(b)1",
+     "how": "explicit",
+     "note": "microwave two-slit maxima"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "interference of water waves"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "diffraction of sound"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19",
+     "how": "explicit",
+     "note": "sound and EM both form stationary waves"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0
+  },
+  {
+   "id": "WA-6",
+   "name": "Intensity in 4.4 is wave intensity",
+   "statement": "In this world, in a waves question, intensity means wave power per square metre. It goes up with amplitude squared. Photons are not used to explain it.",
+   "kind": "topic-model",
+   "scope": "Intensity in ripples, sound, interference and polarisation questions",
+   "switched_on_by": [
+    "intensity of ripples, sound, received signal",
+    "brightness through a polarising filter"
+   ],
+   "overridden_by": [
+    "photoelectric or photon context: intensity means photon arrival rate"
+   ],
+   "concludes": [
+    "4.4 intensity → I = P/A and I ∝ A² → change amplitude to change intensity."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "ripple intensity via amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "interference intensity via amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "20",
+     "how": "explicit",
+     "note": "doubling amplitude quadruples intensity"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "20",
+     "how": "explicit",
+     "note": "intensity from power and area"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-7",
+   "name": "Progressive wave transfers energy",
+   "statement": "In this world a progressive wave carries energy from one place to another. It does not carry the material along. Every point on it has the same amplitude.",
+   "kind": "vocabulary",
+   "scope": "Definitions; progressive vs stationary comparisons",
+   "switched_on_by": [
+    "progressive wave",
+    "travelling wave"
+   ],
+   "overridden_by": [
+    "stationary wave or standing wave"
+   ],
+   "concludes": [
+    "Progressive → energy transfer + equal amplitude everywhere → contrast with stationary (no net energy transfer, amplitude varies)."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "progressive transfers energy, same amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "6",
+     "how": "explicit",
+     "note": "amplitude same everywhere only for progressive"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-8",
+   "name": "Transverse means perpendicular oscillation",
+   "statement": "In this world a transverse wave oscillates at right angles to the direction the energy travels. Say \"oscillate\" or \"vibrate\", not \"move\".",
+   "kind": "vocabulary",
+   "scope": "Definitions of transverse waves, polarisation reasoning",
+   "switched_on_by": [
+    "transverse",
+    "distinguish transverse and longitudinal"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Transverse → oscillation at 90° to energy transfer → can be polarised."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "Not move for oscillate"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "perpendicular to direction of travel"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "perpendicular to energy transfer"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "WA-9",
+   "name": "Longitudinal means parallel oscillation",
+   "statement": "In this world a longitudinal wave oscillates along the direction the energy travels. The particles bunch up (compressions, high pressure) and spread out (rarefactions, low pressure).",
+   "kind": "vocabulary",
+   "scope": "Sound waves, definitions, air in pipes",
+   "switched_on_by": [
+    "longitudinal",
+    "compressions and rarefactions",
+    "sound in air"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Sound → molecules oscillate back and forth along travel direction → closer together (compression) and further apart (rarefaction).",
+    "Air in a tube → molecules oscillate along the tube axis."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(a)(i)",
+     "how": "explicit",
+     "note": "parallel to energy transfer"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "NOT varying amplitude; oscillate parallel, pressure regions"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "longitudinal parallel to direction of travel"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(c)",
+     "how": "inferred",
+     "note": "air oscillates along tube axis"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1,
+   "picture": "You might picture sound as air flowing from speaker to ear; in this world the molecules only oscillate back and forth parallel to energy transfer.",
+   "clash": true
+  },
+  {
+   "id": "WA-10",
+   "name": "Amplitude is maximum displacement",
+   "statement": "In this world displacement is how far a point is from its rest position right now. Amplitude is the biggest displacement, measured from the middle line to a peak, not peak to trough.",
+   "kind": "vocabulary",
+   "scope": "Wave graphs, oscilloscope traces, intensity statements",
+   "switched_on_by": [
+    "amplitude",
+    "displacement",
+    "read from graph or trace"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Graph → measure centre line to crest → amplitude; peak-to-trough ÷ 2.",
+    "Intensity statements → use amplitude, not displacement."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(a)(i)",
+     "how": "inferred",
+     "note": "peak-to-trough 0.9 m was wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "reject displacement for amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "reject displacement for amplitude"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(b)(i)",
+     "how": "inferred",
+     "note": "amplitude read from centre to peak"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2,
+   "picture": "You might picture amplitude as the full height of the wave; in this world it is centre line to peak, half the peak-to-trough height.",
+   "clash": true
+  },
+  {
+   "id": "WA-11",
+   "name": "Wavelength is in-phase spacing",
+   "statement": "In this world wavelength is the distance between two neighbouring points that move in step, such as one crest to the next.",
+   "kind": "vocabulary",
+   "scope": "Reading wavelength from graphs and diagrams",
+   "switched_on_by": [
+    "wavelength",
+    "displacement against distance graph"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Displacement–distance graph → crest to next crest → λ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(i)",
+     "how": "explicit",
+     "note": "λ from ripple graph"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "λ of wave P from graph"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-12",
+   "name": "Phase difference is an angle",
+   "statement": "In this world phase difference is an angle between two points or two waves, in degrees or radians. Work out the fraction of a cycle, then multiply by 360° or 2π.",
+   "kind": "vocabulary",
+   "scope": "Phase difference definitions and calculations",
+   "switched_on_by": [
+    "phase difference",
+    "in radians",
+    "in degrees"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Separation/λ (or time/T) → fraction of a cycle → × 2π rad or × 360° → remove whole cycles if wanted."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "must compare two points or waves"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(a)(iii)",
+     "how": "explicit",
+     "note": "(0.5/4) × 2π = π/4"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "15",
+     "how": "explicit",
+     "note": "phase from a displacement–time graph"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(c)(ii)",
+     "how": "explicit",
+     "note": "2.25λ → π/2 rad"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "6",
+     "how": "explicit",
+     "note": "270° phase difference from distances"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "phase at a minimum is π"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "WA-13",
+   "name": "Half a wavelength means antiphase",
+   "statement": "In this world points half a wavelength apart are in antiphase. They are 180° (π) out of step and always move in opposite directions.",
+   "kind": "law",
+   "scope": "Phase questions, sketching antiphase waves, minima",
+   "switched_on_by": [
+    "antiphase",
+    "half a wavelength apart",
+    "180° out of phase"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "λ/2 apart → phase difference π → displacements opposite → sketch the wave inverted."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(i)",
+     "how": "explicit",
+     "note": "opposite directions, 180°"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "12",
+     "how": "explicit",
+     "note": "antiphase point half a cycle away"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "sketch antiphase sinusoid"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "phase difference π at a minimum"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-14",
+   "name": "Direction of particle motion",
+   "statement": "In this world, to find which way a point on a transverse wave moves, slide the whole wave a little forward. See if the point goes up or down.",
+   "kind": "convention",
+   "scope": "Direction of particle motion on a travelling wave diagram",
+   "switched_on_by": [
+    "direction of motion of point P",
+    "wave travelling to the right"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Shift whole waveform slightly in travel direction → read new displacement at P → up or down."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "19",
+     "how": "explicit",
+     "note": "point P moves downwards"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "WA-15",
+   "name": "Frequency and wave equation",
+   "statement": "In this world f = 1/T and v = fλ work for every wave. Change ms, kHz, THz, nm and cm into SI units before you put numbers in.",
+   "kind": "law",
+   "scope": "Every wave calculation",
+   "switched_on_by": [
+    "frequency, period, wavelength, wave speed"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Period from graph → f = 1/T → λ = v/f.",
+    "Prefix slip (kHz, ms, cm) → power-of-ten error → answer mark lost, later marks ECF."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "v = fλ; cm slip limited marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(b)(iii)",
+     "how": "explicit",
+     "note": "λ = v/f"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "f = v/λ"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "f = c/λ for blue light"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(c)(ii)",
+     "how": "explicit",
+     "note": "kHz slip scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "26(b)",
+     "how": "explicit",
+     "note": "ms unconverted scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "f = c/λ for X-rays"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "17",
+     "how": "explicit",
+     "note": "λ = v/f from period"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "THz and nm prefixes"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)2",
+     "how": "explicit",
+     "note": "v = fλ on a wire"
+    }
+   ],
+   "explicit": 10,
+   "inferred": 0
+  },
+  {
+   "id": "WA-16",
+   "name": "Oscilloscope horizontal axis is time",
+   "statement": "In this world the oscilloscope’s across axis is time. Period = squares per cycle × time-base. Amplitude = squares up × y-gain. Never read a wavelength from a trace.",
+   "kind": "law",
+   "scope": "Oscilloscope traces, frequency measurement methods, sketching traces",
+   "switched_on_by": [
+    "oscilloscope, time-base, y-gain, trace, ms div⁻¹"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Count horizontal divisions per cycle → × time-base → T → f = 1/T.",
+    "Count vertical divisions centre to peak → × y-gain → amplitude.",
+    "Mentioning wavelength of the trace → first mark lost."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "any mention of wavelength loses mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(b)(i)",
+     "how": "explicit",
+     "note": "amplitude from y-sensitivity"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "T = 3 div × 0.5 ms"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(c)(i)",
+     "how": "explicit",
+     "note": "period using time-base, f = 1/T"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "5",
+     "how": "explicit",
+     "note": "choose time-base for 250 Hz"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(a)(ii)",
+     "how": "explicit",
+     "note": "sketch trace from f, amplitude, settings"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "period from 1 ms cm⁻¹ trace"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "microphone + oscilloscope f = 1/T"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "period on oscilloscope gives fundamental f"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 2,
+   "picture": "You might picture a trace as a snapshot of the wave in space; in this world the horizontal axis is time, so it gives period, never wavelength.",
+   "clash": true
+  },
+  {
+   "id": "WA-17",
+   "name": "Intensity is power per area",
+   "statement": "In this world intensity is power per square metre: I = P/A, measured in W m⁻². Change areas into m² first.",
+   "kind": "law",
+   "scope": "Intensity calculations, beams, lasers, stars",
+   "switched_on_by": [
+    "intensity",
+    "W m⁻²",
+    "uniform beam"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Power and area → I = P/A; energy delivered = I × A × t."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "20",
+     "how": "explicit",
+     "note": "cross-sectional area and power"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "16",
+     "how": "explicit",
+     "note": "energy = IAt with mm² converted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "17",
+     "how": "explicit",
+     "note": "base units kg s⁻³"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(i)",
+     "how": "explicit",
+     "note": "I = P/4πr²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "I = P/A for plate"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "WA-18",
+   "name": "Power spreads over wavefront area",
+   "statement": "In this world a point source spreads its power over a sphere of area 4πr². Ripples on a surface spread out in circles, so the inverse-square law does not apply to them.",
+   "kind": "hidden",
+   "scope": "Star surface intensity, spreading ripples and sound",
+   "switched_on_by": [
+    "star, lamp, point source",
+    "circular ripples from a dipper"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "3D source → area 4πr² → I = P/4πr²; πr² is wrong physics.",
+    "Surface ripples → energy spreads along a growing circle → amplitude falls → intensity falls; inverse-square claim loses the mark."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(i)",
+     "how": "explicit",
+     "note": "πr² is wrong physics, no marks"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "inverse-square stated: no mark; 1/x allowed"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0,
+   "picture": "You might picture every spreading wave obeying the inverse-square law; in this world ripples on a surface spread in circles and the inverse-square claim loses the mark.",
+   "clash": true
+  },
+  {
+   "id": "WA-19",
+   "name": "Intensity proportional to amplitude squared",
+   "statement": "In this world intensity is proportional to amplitude squared. Double the amplitude and the intensity is four times bigger. Quarter the intensity and the amplitude halves.",
+   "kind": "law",
+   "scope": "Intensity ratios, traces, interference loudness, heating at antinodes",
+   "switched_on_by": [
+    "intensity and amplitude together",
+    "louder, brighter, quarter the intensity"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Amplitude ratio → square it → intensity ratio (2.4 → 5.8 I₀; 3 → 9).",
+    "Intensity to quarter → amplitude halves → trace height halves."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "I ∝ amplitude²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "resultant amplitude → intensity 44%"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "quarter intensity halves amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "(24/10)² = 5.8 I₀; 25 I₀ rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(a)(iv)",
+     "how": "explicit",
+     "note": "intensity ratio 9"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "20",
+     "how": "explicit",
+     "note": "amplitude doubled → ×4"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "intensity allowed for amplitude at antinodes"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0,
+   "picture": "You might picture intensity doubling when amplitude doubles; in this world intensity goes with amplitude squared, so it quadruples.",
+   "clash": true
+  },
+  {
+   "id": "WA-20",
+   "name": "Shared properties of EM waves",
+   "statement": "In this world every EM wave is transverse and made of changing electric and magnetic fields. All travel at 3.00 × 10⁸ m s⁻¹ in a vacuum and can reflect, refract, diffract, polarise and interfere.",
+   "kind": "law",
+   "scope": "EM spectrum property questions, arrival-time questions",
+   "switched_on_by": [
+    "electromagnetic wave",
+    "X-rays and UV from same event"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Same event → all EM waves travel at the same speed c → arrive together.",
+    "Microwave λ from f → λ = c/f."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "1",
+     "how": "explicit",
+     "note": "EM waves not longitudinal"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "two properties: c in vacuum, polarise, E and B fields"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "same speed; bare c ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "19",
+     "how": "explicit",
+     "note": "microwaves can be polarised"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(a)(i)",
+     "how": "explicit",
+     "note": "microwave λ = c/f"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "WA-21",
+   "name": "EM regions differ only by wavelength",
+   "statement": "In this world the parts of the EM spectrum differ only in wavelength, frequency and photon energy. In order: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.",
+   "kind": "law",
+   "scope": "Comparing radiations; uses are not credited",
+   "switched_on_by": [
+    "difference between radio waves and X-rays",
+    "region of the spectrum"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Two radiations → state different λ (or f, photon energy) in the right direction → uses ignored."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "wrong-direction physics rejected, uses ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "16",
+     "how": "explicit",
+     "note": "2.5 eV photon placed in visible"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-22",
+   "name": "EM wavelength orders of magnitude",
+   "statement": "In this world the wavelengths are fixed: visible 400–700 nm, ultraviolet about 10⁻⁸ to 4 × 10⁻⁷ m, infrared 700 nm to 1 mm, microwaves a few cm, X-rays about 10⁻¹⁰ m.",
+   "kind": "convention",
+   "scope": "Spectrum region identification, typical wavelength MCQs",
+   "switched_on_by": [
+    "typical wavelength",
+    "which region",
+    "plausible value"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Given λ → compare with fixed bands → name region; cm-scale gap → microwaves diffract."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "5",
+     "how": "explicit",
+     "note": "50 µm is infrared"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "1",
+     "how": "explicit",
+     "note": "UV 2 × 10⁻⁷ m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "4",
+     "how": "explicit",
+     "note": "UV 10⁻⁸ m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "1",
+     "how": "explicit",
+     "note": "microwave 3 cm"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(b)(i)",
+     "how": "explicit",
+     "note": "microwave 2 cm, X-ray 200 pm"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "16",
+     "how": "explicit",
+     "note": "visible range for 2.5 eV"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "19",
+     "how": "explicit",
+     "note": "few cm → microwaves"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "3 cm gap → microwaves"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "WA-23",
+   "name": "Only transverse waves polarise",
+   "statement": "In this world only transverse waves can be polarised. So a polarising effect proves a wave is transverse. Sound can never be polarised.",
+   "kind": "law",
+   "scope": "Polarisation evidence, sound vs light, MCQs",
+   "switched_on_by": [
+    "polarised, polariser, polarising filter"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Intensity changes as polariser rotates → wave is polarisable → transverse.",
+    "Sound → longitudinal → cannot be polarised."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "3",
+     "how": "explicit",
+     "note": "rotating polariser shows transverse"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(i)",
+     "how": "explicit",
+     "note": "sound longitudinal so not polarised"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "19",
+     "how": "explicit",
+     "note": "polarisable wave of cm wavelength"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "allow transverse can be polarised"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-24",
+   "name": "Plane polarised wave vocabulary",
+   "statement": "In this world a plane polarised wave oscillates in one plane only, at right angles to the energy flow. It is the oscillations that are in one plane, not the wave’s path.",
+   "kind": "vocabulary",
+   "scope": "Definitions of plane polarised; polarised sources",
+   "switched_on_by": [
+    "plane polarised",
+    "polarised light or microwaves"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Define → oscillations ⟂ energy transfer (mark 1) → oscillations in one plane only (mark 2)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "two marks; wave in single plane wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "oscillations in one plane only"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "microwaves from T plane polarised"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture a polarised wave travelling in a flat plane; in this world it is the oscillations that are confined to one plane.",
+   "clash": true
+  },
+  {
+   "id": "WA-25",
+   "name": "Polarisers transmit aligned oscillations",
+   "statement": "In this world polarised waves through a turning filter go bright, dark at 90°, bright again at 180°, in a smooth cos² curve. Unpolarised light through one turning filter stays the same.",
+   "kind": "law",
+   "scope": "Rotating filters and grilles, intensity–angle sketches",
+   "switched_on_by": [
+    "filter rotated, grille rotated through 360°",
+    "polarised screen, unpolarised light"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Already polarised + filter rotates → bright, dark at 90°, bright at 180° → smooth cos² peaks 180° apart.",
+    "Unpolarised + single filter rotates → intensity unchanged.",
+    "Transmitter turned 45° → only a component detected → same shape, lower peaks."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "13",
+     "how": "explicit",
+     "note": "unpolarised: does not change"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "4",
+     "how": "explicit",
+     "note": "dark at 90°, normal at 180°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "12",
+     "how": "explicit",
+     "note": "intensity changes, not frequency or speed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "cos² peaks 180° apart; sin² allowed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "45°: component only, lower intensity"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "grille blocks then passes; Malus allowed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "3",
+     "how": "explicit",
+     "note": "laptop screen intensity varies with rotation"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0,
+   "picture": "You might picture one filter always dimming light as it turns; in this world unpolarised light through one rotating filter stays constant.",
+   "clash": true
+  },
+  {
+   "id": "WA-26",
+   "name": "Some sources emit polarised waves",
+   "statement": "In this world microwave transmitters and laptop or phone screens give out waves that are already polarised. A grille or filter only lets them through or blocks them.",
+   "kind": "hidden",
+   "scope": "Microwave grille experiments, screens viewed through filters",
+   "switched_on_by": [
+    "microwave transmitter and receiver",
+    "laptop screen, LCD screen"
+   ],
+   "overridden_by": [
+    "stem says the source is unpolarised"
+   ],
+   "concludes": [
+    "Microwave signal varies with grille angle → transmitter output already polarised → grille blocks oscillations parallel to its rods."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(b)",
+     "how": "explicit",
+     "note": "microwaves from T already polarised"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "3",
+     "how": "inferred",
+     "note": "laptop screen light polarised"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "4",
+     "how": "explicit",
+     "note": "polarised screen"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "receiver also selects one plane"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2,
+   "picture": "You might picture the metal grille polarising the microwaves; in this world the transmitter already sends polarised waves and the grille only blocks or passes them.",
+   "clash": true
+  },
+  {
+   "id": "WA-27",
+   "name": "Reflection angle equals incidence angle",
+   "statement": "In this world the angle of reflection always equals the angle of incidence. This includes the weak reflection inside a block and total internal reflection.",
+   "kind": "law",
+   "scope": "Ray diagrams, semicircular blocks, prisms",
+   "switched_on_by": [
+    "reflected ray, angle p, mirror-image path"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Incident angle i at surface → reflected at i on other side of normal → TIR path is a mirror image."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(i)1",
+     "how": "explicit",
+     "note": "p = 30°"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "p equals i throughout"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(v)",
+     "how": "explicit",
+     "note": "mirror-image path at Q"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(c)",
+     "how": "inferred",
+     "note": "TIR turns ray through 90° at 45° faces"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "WA-28",
+   "name": "Angles are measured from normal",
+   "statement": "In this world every angle in optics is measured from the normal, the line at 90° to the surface. If an angle is given to the surface, take it away from 90°.",
+   "kind": "convention",
+   "scope": "All refraction work: calculations, diagrams, practical descriptions",
+   "switched_on_by": [
+    "angle to the boundary or surface",
+    "ray diagram, mark the angles"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Angle given to surface → 90° − angle → use in Snell or sin C.",
+    "Drawing → normal at 90° at the point → label i and r from it."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "20",
+     "how": "explicit",
+     "note": "80° to boundary → 10° to normal"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "3",
+     "how": "explicit",
+     "note": "angles given to the boundary"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(i)",
+     "how": "explicit",
+     "note": "normal drawn; angles from normal"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "angles measured from block surface rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "critical angle marked to normal inside block"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(ii)",
+     "how": "explicit",
+     "note": "normal drawn, protractor"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0,
+   "picture": "You might picture measuring the angle a ray makes with the glass surface; in this world every optics angle is taken from the normal.",
+   "clash": true
+  },
+  {
+   "id": "WA-29",
+   "name": "Refractive index defined by speeds",
+   "statement": "In this world refractive index n = c/v: speed of light in a vacuum divided by speed of light in the material. n is never below 1, so no light is faster than c.",
+   "kind": "law",
+   "scope": "Definitions, speed of light in materials, data tables",
+   "switched_on_by": [
+    "refractive index",
+    "speed of light in glass, oil, water"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "n given → v = c/n (glass 1.52 → 1.97 × 10⁸ m s⁻¹).",
+    "Calculated v > c → error in rearrangement → check."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "NOT speed of light in air for c"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(a)(i)",
+     "how": "explicit",
+     "note": "n and v from table; 1.97 not 2.0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "v = c/n to 3 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "v in glass 1.97 × 10⁸"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "speed above c went unquestioned"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(ii)1",
+     "how": "explicit",
+     "note": "higher n means slower light"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 1
+  },
+  {
+   "id": "WA-30",
+   "name": "Air counts as vacuum for light",
+   "statement": "In this world, in calculations, air has refractive index 1. Light in air travels at 3.00 × 10⁸ m s⁻¹.",
+   "kind": "default",
+   "scope": "Refraction and wavelength calculations involving air",
+   "switched_on_by": [
+    "light in air",
+    "ray leaves glass into air"
+   ],
+   "overridden_by": [
+    "a definition of n: must say vacuum, not air",
+    "stem gives a refractive index for air"
+   ],
+   "concludes": [
+    "Air side of boundary → n = 1 → sin θ_air = n sin θ_glass; λ_air from c/f."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(b)(i)",
+     "how": "explicit",
+     "note": "sin θ = sin37/1.52"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "f = 3.00 × 10⁸/588 nm in air"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "f from speed of blue light in air"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "20",
+     "how": "explicit",
+     "note": "speed in air stated as 3.0 × 10⁸"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(i)2",
+     "how": "explicit",
+     "note": "sin q = 1.53 sin30"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "sin C = 1/1.52 for glass–air"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "WA-31",
+   "name": "Frequency fixed when changing medium",
+   "statement": "In this world a wave keeps its frequency entering a new material. The source sets it. Its speed changes, so its wavelength changes too: λ in material = λ in air ÷ n.",
+   "kind": "law",
+   "scope": "Light into glass or water; water waves into shallow water",
+   "switched_on_by": [
+    "light enters glass, water, oil",
+    "deep to shallow water"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "New medium → f unchanged → v = c/n → λ = v/f = λ_air/n.",
+    "Shallow water → slower → shorter wavelength, same frequency."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(b)",
+     "how": "explicit",
+     "note": "speed lower, frequency same, λ shorter"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "17",
+     "how": "explicit",
+     "note": "speed decreases, frequency constant"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "510 THz unchanged in glass"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(ii)1",
+     "how": "explicit",
+     "note": "frequency same in A and B"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(a)(ii)",
+     "how": "explicit",
+     "note": "λ_glass = 5.2 × 10⁻⁷/1.52"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(c)(i)",
+     "how": "explicit",
+     "note": "λ = 5.32 × 10⁻⁷/1.48"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(ii)",
+     "how": "explicit",
+     "note": "λ in glass to 3 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "13",
+     "how": "explicit",
+     "note": "wavelength changes at boundary"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0,
+   "picture": "You might picture light changing colour, so frequency, as it enters glass; in this world frequency stays fixed and only speed and wavelength change.",
+   "clash": true
+  },
+  {
+   "id": "WA-32",
+   "name": "Snell law at every boundary",
+   "statement": "In this world n₁ sin θ₁ = n₂ sin θ₂ at every boundary. Light going into a higher index bends towards the normal. Light going into a lower index bends away.",
+   "kind": "law",
+   "scope": "Refraction calculations, ray sketches, prisms",
+   "switched_on_by": [
+    "angle of refraction",
+    "ray enters or leaves glass"
+   ],
+   "overridden_by": [
+    "angle of incidence above critical angle: TIR, no refracted ray"
+   ],
+   "concludes": [
+    "Known n and angle → n₁ sin θ₁ = n₂ sin θ₂ → angle.",
+    "Bends away on leaving → second medium faster → lower n."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(b)(i)",
+     "how": "explicit",
+     "note": "23° in glass"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(ii)2",
+     "how": "explicit",
+     "note": "sin60 = 1.3 sinθ"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(i)2",
+     "how": "explicit",
+     "note": "glass to air; 19° scores zero"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(iii)",
+     "how": "explicit",
+     "note": "sin r = sin49.9/1.52"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(c)(ii)",
+     "how": "explicit",
+     "note": "sin i = 1.48 sin30"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "2",
+     "how": "explicit",
+     "note": "towards normal in, away out"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "13",
+     "how": "explicit",
+     "note": "bending away means faster medium"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "n = sin i/sin r; n = c/v rejected"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "WA-33",
+   "name": "n sin θ constant across layers",
+   "statement": "In this world n sin θ stays the same through a stack of flat layers. So the final angle depends only on the first and last materials.",
+   "kind": "law",
+   "scope": "Ray through glass into ethanol, layered media sketches",
+   "switched_on_by": [
+    "ray passes through glass into a liquid",
+    "sketch without calculation"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Air (n=1) → glass → ethanol (n>1) → n sin θ constant → ethanol angle below 37°, not parallel to incident ray."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(b)(ii)",
+     "how": "explicit",
+     "note": "ethanol ray not parallel to incident ray"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "WA-34",
+   "name": "Radial rays cross curved faces undeviated",
+   "statement": "In this world a ray aimed at the centre of a semicircular block hits the curved side along the normal. It goes straight in without bending.",
+   "kind": "hidden",
+   "scope": "Semicircular block and dish experiments, critical angle methods",
+   "switched_on_by": [
+    "semicircular block, semicircular dish",
+    "ray aimed at the centre of the flat face"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Ray through curved side toward centre → no deviation → all bending happens at flat face → measure i and C there."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "straight to centre for both colours"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(ii)",
+     "how": "explicit",
+     "note": "ray through curved side to middle of flat edge"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(c)",
+     "how": "inferred",
+     "note": "ray inside block reaches flat edge"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "18",
+     "how": "inferred",
+     "note": "angle at P compared directly with C"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2
+  },
+  {
+   "id": "WA-35",
+   "name": "Critical angle definition",
+   "statement": "In this world the critical angle is the angle of incidence that makes the refracted ray leave at 90°. For glass to air sin C = 1/n. Between two materials sin C = n₂/n₁.",
+   "kind": "law",
+   "scope": "Critical angle definitions and calculations",
+   "switched_on_by": [
+    "critical angle",
+    "glass–air, glass–oil boundary"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "n → sin C = 1/n (1.52 → 41°; 1.5 → 42°).",
+    "Glass into oil → sin C = n_oil/n_glass → larger C.",
+    "Largest n → smallest C."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(i)",
+     "how": "explicit",
+     "note": "refraction angle 90°; minimum angle for TIR ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(iii)",
+     "how": "explicit",
+     "note": "n from C = 42°"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "45° used instead of 90° was an error"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(d)(i)",
+     "how": "explicit",
+     "note": "sin C = 1.46/1.52"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "12",
+     "how": "explicit",
+     "note": "largest n smallest C"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "q = 90° at C ≈ 41°"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0,
+   "picture": "You might picture the critical angle as the angle where total internal reflection happens; in this world it is defined by a refracted angle of exactly 90°.",
+   "clash": true
+  },
+  {
+   "id": "WA-36",
+   "name": "Conditions for total internal reflection",
+   "statement": "In this world total internal reflection needs two things. The light must be heading into a lower refractive index. The angle of incidence must be bigger than the critical angle.",
+   "kind": "law",
+   "scope": "TIR decisions, prisms, blocks in oil, semicircular blocks",
+   "switched_on_by": [
+    "show TIR occurs",
+    "will TIR be observed",
+    "block placed in oil"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Find incidence at the surface (geometry) → find C → incidence > C → TIR.",
+    "Going into higher n → TIR impossible at any angle.",
+    "Surrounding medium raises C above incidence → ray refracts out."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(ii)3",
+     "how": "explicit",
+     "note": "only from B to A (to lower n)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "5",
+     "how": "explicit",
+     "note": "45° > 42° → TIR"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(iv)",
+     "how": "explicit",
+     "note": "60° > 41°; 49.9 > 41 rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "18",
+     "how": "inferred",
+     "note": "C not calculated → wrong option"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(c)",
+     "how": "explicit",
+     "note": "TIR at both 45° faces"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(d)(ii)",
+     "how": "explicit",
+     "note": "no ECF; refracts into oil"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "above C, no refracted ray"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 1,
+   "picture": "You might picture any steep enough ray being totally reflected; in this world it also needs to be heading into a lower refractive index.",
+   "clash": true
+  },
+  {
+   "id": "WA-37",
+   "name": "No refracted ray beyond critical",
+   "statement": "In this world, above the critical angle there is no refracted ray at all. Writing \"angle of refraction is 0°\" is wrong: that means a ray along the normal.",
+   "kind": "hidden",
+   "scope": "Describing ray behaviour as incidence passes C",
+   "switched_on_by": [
+    "incidence increases past the critical angle"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "i < C → refracted ray plus weak reflection → i = C → refracted ray along surface → i > C → reflection only."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "Not q = 0 for no refracted ray"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "13",
+     "how": "explicit",
+     "note": "θ is not the critical angle"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-38",
+   "name": "Refractive index depends on colour",
+   "statement": "In this world each colour has its own refractive index in glass. Red has a lower index than blue, so red light bends less.",
+   "kind": "hidden",
+   "scope": "Comparing red and blue rays; controls in index-matching experiments",
+   "switched_on_by": [
+    "red light replaces blue",
+    "control variable in refractive index experiment"
+   ],
+   "overridden_by": [
+    "stem states the same index for all colours"
+   ],
+   "concludes": [
+    "Red instead of blue → smaller n → refracted angle out of glass between 30° and 49.9°.",
+    "Index-matching method → keep wavelength of light fixed."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "red bends less than blue"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(ii)",
+     "how": "inferred",
+     "note": "wavelength of light controlled"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "WA-39",
+   "name": "Refraction practical technique",
+   "statement": "In this world refraction is measured with a ray box, a narrow beam and a dim room. Draw round the block, mark rays with crosses far apart, draw the normal, use a protractor.",
+   "kind": "convention",
+   "scope": "Practical descriptions for n, critical angle and ray tracing",
+   "switched_on_by": [
+    "describe how to determine refractive index or critical angle",
+    "ray box"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Method → outline block → trace rays → draw normal → protractor → n = sin i/sin r or plot sin i vs sin r (gradient n).",
+    "Critical angle → rotate until refracted ray grazes surface → n = 1/sin C."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "plot sin i vs sin r; n = c/v rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(ii)",
+     "how": "explicit",
+     "note": "dim room, crosses, protractor, outline"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(ii)",
+     "how": "explicit",
+     "note": "calculation methods ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "ray of light rejected for ray box"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(i)",
+     "how": "explicit",
+     "note": "liquid film changes effective n"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "WA-40",
+   "name": "Diffraction significant when gap ≈ λ",
+   "statement": "In this world diffraction is a wave spreading out through a gap or round an edge. It is big only when the gap is about the same size as the wavelength.",
+   "kind": "law",
+   "scope": "Diffraction explanations, choosing radiation for a gap",
+   "switched_on_by": [
+    "diffraction",
+    "narrow slit, doorway, gap of a few cm"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Gap ≈ λ → large spreading → detector off-axis receives signal.",
+    "Stem already says diffraction → must describe spreading and give size condition."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "spreading; λ similar to slit width"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "diffraction word in stem not credited"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "explicit",
+     "note": "microwaves diffract through 3 cm gap"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(iii)",
+     "how": "explicit",
+     "note": "single slit gives diffraction only"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-41",
+   "name": "Superposition adds displacements",
+   "statement": "In this world, where waves meet, the total displacement is the sum of each wave’s displacement at that moment, with signs. You add displacements, not amplitudes.",
+   "kind": "law",
+   "scope": "Superposition statements, graphical addition, resultant amplitude",
+   "switched_on_by": [
+    "principle of superposition",
+    "resultant displacement at time t"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Read both displacements at the same instant → add with sign → resultant.",
+    "Antiphase amplitudes 3.0 and 1.0 µm → resultant amplitude 2.0 µm."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "27(a)",
+     "how": "explicit",
+     "note": "reject amplitude for displacement"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "Not amplitude instead of displacement"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "26(d)",
+     "how": "explicit",
+     "note": "resultant displacement at P"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "resultant amplitude 2.0 µm"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "inferred",
+     "note": "direct and reflected displacements add"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 1,
+   "picture": "You might picture overlapping waves adding their amplitudes; in this world the instantaneous displacements are added, with sign.",
+   "clash": true
+  },
+  {
+   "id": "WA-42",
+   "name": "Coherent means constant phase difference",
+   "statement": "In this world coherent means the phase difference between two waves stays constant. Its size does not matter. \"Same\" or \"zero\" phase difference, or \"same frequency\" alone, score nothing.",
+   "kind": "vocabulary",
+   "scope": "Coherence definitions, interference conditions, MCQs",
+   "switched_on_by": [
+    "coherent",
+    "coherent sources"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Coherent → phase difference fixed in time → stable interference pattern."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "18",
+     "how": "explicit",
+     "note": "constant phase difference"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "wrong value of phase difference ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "constant phase difference"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(a)(ii)",
+     "how": "explicit",
+     "note": "Not same or zero phase difference"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "same frequency ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "in phase ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(i)",
+     "how": "explicit",
+     "note": "Not same phase difference"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "interference needs coherent waves"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0,
+   "picture": "You might picture coherent waves as waves exactly in step; in this world any phase difference counts if it stays constant.",
+   "clash": true
+  },
+  {
+   "id": "WA-43",
+   "name": "Interference needs coherent superposition",
+   "statement": "In this world interference means the superposition of coherent waves. Words like \"combine\", \"meet\" or \"interact\" do not count instead of superposition.",
+   "kind": "vocabulary",
+   "scope": "Defining interference, explaining fringes and maxima",
+   "switched_on_by": [
+    "interference",
+    "meaning of interference"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Two coherent waves overlap → superpose → steady maxima and minima."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "reject combine, meet, interact"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "11",
+     "how": "explicit",
+     "note": "interference with diffraction gives fringes"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-44",
+   "name": "Coherent sources share one origin",
+   "statement": "In this world two coherent sources come from one origin. Examples: two speakers on one signal generator, two dippers on one bar, two slits lit by one laser, or a wave and its reflection.",
+   "kind": "hidden",
+   "scope": "Two-source experiments with sound, water, light, microwaves",
+   "switched_on_by": [
+    "two loudspeakers, two dippers, double slit",
+    "direct and reflected microwaves"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Same generator → same frequency, constant phase difference → coherent → stable pattern.",
+    "Direct and reflected waves from one transmitter → coherent."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "two speakers from one signal generator"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "explicit",
+     "note": "coherent because same source"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "two in-phase dippers"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(c)(i)",
+     "how": "inferred",
+     "note": "dippers in phase"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "WA-45",
+   "name": "Sources in phase by default",
+   "statement": "In this world two sources are in phase unless the question says otherwise. So only the path difference decides what happens at a point.",
+   "kind": "default",
+   "scope": "Two-source interference with dippers, speakers, slits",
+   "switched_on_by": [
+    "two sources",
+    "in-phase sources",
+    "double slit"
+   ],
+   "overridden_by": [
+    "stem states sources in antiphase or with a phase offset"
+   ],
+   "concludes": [
+    "In-phase sources → phase difference at point = 2π × path difference/λ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "in-phase dippers"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "11",
+     "how": "explicit",
+     "note": "in-phase sources 10.0 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "6",
+     "how": "explicit",
+     "note": "in-phase sources, 270° from distances"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(c)(ii)",
+     "how": "inferred",
+     "note": "phase from path difference only"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "WA-46",
+   "name": "Path versus phase difference",
+   "statement": "In this world path difference is a distance, often counted in wavelengths. Phase difference is an angle. Mixing them up loses the mark.",
+   "kind": "vocabulary",
+   "scope": "Interference explanations and calculations",
+   "switched_on_by": [
+    "path difference",
+    "phase difference",
+    "distances from two sources"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Distances → subtract → path difference (cm) → ÷ λ → × 2π → phase difference (rad)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(iii)",
+     "how": "explicit",
+     "note": "reject calling 17 cm a phase difference"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "reject π/2; reject 1.5 cycles"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(i)",
+     "how": "explicit",
+     "note": "not phase difference"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "inferred",
+     "note": "phase/path confusion common"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1,
+   "picture": "You might picture path difference and phase difference as the same idea; in this world one is a distance and the other an angle, and swapping them loses marks.",
+   "clash": true
+  },
+  {
+   "id": "WA-47",
+   "name": "Constructive and destructive conditions",
+   "statement": "In this world, for in-phase sources, a path difference of a whole number of wavelengths gives constructive interference (a maximum). A path difference of an odd number of half wavelengths gives destructive interference (a minimum).",
+   "kind": "law",
+   "scope": "Two-source interference with any wave",
+   "switched_on_by": [
+    "constructive, destructive, maximum, minimum",
+    "bright and dark fringes"
+   ],
+   "overridden_by": [
+    "sources stated to be in antiphase: conditions swap"
+   ],
+   "concludes": [
+    "Path difference ÷ λ → whole number → constructive/max; half-integer → destructive/min.",
+    "Link constructive to maxima/bright and destructive to minima/dark, or lose a mark."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "11",
+     "how": "explicit",
+     "note": "20 cm = 2λ constructive"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "2",
+     "how": "explicit",
+     "note": "constructive at λ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "1.5λ destructive"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(iii)",
+     "how": "explicit",
+     "note": "17 cm = λ/2 destructive"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(c)(i)",
+     "how": "explicit",
+     "note": "2.5λ destructive"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "27(b)",
+     "how": "explicit",
+     "note": "must link to maxima and minima"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(i)",
+     "how": "explicit",
+     "note": "bright nλ, dark (n+½)λ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(i)",
+     "how": "explicit",
+     "note": "odd number of half wavelengths"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "6",
+     "how": "explicit",
+     "note": "270° ↔ ¾λ"
+    }
+   ],
+   "explicit": 9,
+   "inferred": 0
+  },
+  {
+   "id": "WA-48",
+   "name": "Counting maxima and minima",
+   "statement": "In this world the central maximum has path difference 0. The first maximum is λ. The first minimum is λ/2 and the second minimum is 3λ/2.",
+   "kind": "law",
+   "scope": "Locating numbered maxima and minima, finding λ",
+   "switched_on_by": [
+    "first maximum, first minimum, second minimum"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "First minimum path difference → × 2 → λ.",
+    "nth minimum → (n − ½)λ."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(b)1",
+     "how": "explicit",
+     "note": "first maximum λ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(b)2",
+     "how": "explicit",
+     "note": "second minimum 1.5λ"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(b)(i)",
+     "how": "explicit",
+     "note": "path difference at J"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "1(b)(iii)",
+     "how": "explicit",
+     "note": "λ = 2 × 0.08 m"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-49",
+   "name": "Use this point, not formulas",
+   "statement": "In this world, if the question gives distances, you must work out the path difference at that point and compare it with λ. Just quoting the general rule scores nothing.",
+   "kind": "convention",
+   "scope": "Interference type at a named point",
+   "switched_on_by": [
+    "state and explain the type of interference at P"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Distances → path difference → as multiple of λ (M) → constructive or destructive (A)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(iii)",
+     "how": "explicit",
+     "note": "reject (n + ½) alone"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "M1 path difference = 1.5λ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "5(c)(i)",
+     "how": "explicit",
+     "note": "C1 path difference, M1 = 2.5λ"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "WA-50",
+   "name": "Unequal amplitudes leave non-zero minima",
+   "statement": "In this world destructive interference cancels completely only if the two amplitudes are equal. If one wave is weaker, the minimum is not zero and the point still oscillates.",
+   "kind": "law",
+   "scope": "Interference minima, nodes that are not zero",
+   "switched_on_by": [
+    "waves of different amplitude",
+    "minima not zero"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Antiphase, amplitudes A₁ ≠ A₂ → resultant |A₁ − A₂| ≠ 0 → minimum not silent."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(b)",
+     "how": "explicit",
+     "note": "non-zero resultant amplitude"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(ii)",
+     "how": "explicit",
+     "note": "reduced resultant 2.0 µm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(ii)",
+     "how": "explicit",
+     "note": "incomplete destructive interference"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "explicit",
+     "note": "minima not zero, reflected path longer"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0,
+   "picture": "You might picture destructive interference always giving silence or darkness; in this world it cancels fully only if the two amplitudes are equal.",
+   "clash": true
+  },
+  {
+   "id": "WA-51",
+   "name": "Waves weaken with distance and reflection",
+   "statement": "In this world a wave gets weaker the further it travels and when it reflects. So a reflected or longer-path wave arrives with a smaller amplitude.",
+   "kind": "hidden",
+   "scope": "Stationary waves near reflectors, direct vs reflected interference",
+   "switched_on_by": [
+    "reflector, metal plate, reflected path longer"
+   ],
+   "overridden_by": [
+    "stem says the reflector is perfect"
+   ],
+   "concludes": [
+    "Further from reflector → reflected wave weaker than incident → nodes less complete → nodes nearer zero close to reflector."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(ii)",
+     "how": "explicit",
+     "note": "amplitude falls with distance and at plate"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "explicit",
+     "note": "reflected path longer so minima not zero"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-52",
+   "name": "Double-slit equation λ = ax/D",
+   "statement": "In this world λ = ax/D works for every wave when a is much smaller than D. a is the slit or source spacing, x the fringe spacing, D the distance to the screen.",
+   "kind": "law",
+   "scope": "Double slit with light; two-source sound, microwaves, radio",
+   "switched_on_by": [
+    "fringe spacing, slit separation, screen distance"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Larger λ or smaller a → wider fringes.",
+    "Moving detector at speed u, time t between maxima → x = ut → λ = ax/D.",
+    "λ, D fixed and a increased → x decreases."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "4",
+     "how": "explicit",
+     "note": "large λ, small a widest fringes"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "explicit",
+     "note": "λ from a, D and fringes"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(ii)1",
+     "how": "explicit",
+     "note": "λ = 5.25 × 10⁻⁷ m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(iii)",
+     "how": "explicit",
+     "note": "a = λD/x to 3 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "x ∝ 1/a"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(c)(ii)",
+     "how": "explicit",
+     "note": "spacing ∝ λ"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "27(c)",
+     "how": "explicit",
+     "note": "x = speed × time; λ = 180 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "D ≫ a; x ∝ 1/f for sound"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "WA-53",
+   "name": "Fringe spacing from many fringes",
+   "statement": "In this world fringe spacing is the gap between neighbouring bright fringes. Measure across many fringes and divide by the number of gaps, not the number of fringes.",
+   "kind": "convention",
+   "scope": "Reading fringe patterns, practical fringe measurement",
+   "switched_on_by": [
+    "width across several fringes",
+    "n fringe spacings measure"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Width across N bright fringes → ÷ (N − 1) spacings → x; calipers or travelling microscope."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "explicit",
+     "note": "9 mm ÷ 6 spacings"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(ii)1",
+     "how": "explicit",
+     "note": "42.2 mm across 10 spacings; 42.2 mm scores 0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(ii)",
+     "how": "explicit",
+     "note": "calipers across n fringes, divide by n"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture the measured pattern width as the fringe spacing, or dividing by the number of fringes; in this world divide by the number of gaps.",
+   "clash": true
+  },
+  {
+   "id": "WA-54",
+   "name": "Sound interference practical",
+   "statement": "In this world a sound interference experiment uses two speakers on one signal generator. A microphone and oscilloscope are moved across, in an open space, with ear protection.",
+   "kind": "convention",
+   "scope": "Planning two-source sound experiments",
+   "switched_on_by": [
+    "describe an experiment with sound fringes",
+    "safe experiment"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Speakers on one generator → move microphone → locate maxima → measure x, a, D → vary f → plot x vs 1/f → v from gradient."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "lasers instead of sound lost marks"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(ii)",
+     "how": "explicit",
+     "note": "speaker, gap, microphone"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-55",
+   "name": "Stationary waves from reflection",
+   "statement": "In this world a stationary wave forms when a wave meets its own reflection. The two waves have the same frequency and travel opposite ways. Where they are in phase: antinodes. In antiphase: nodes.",
+   "kind": "law",
+   "scope": "Strings, tubes, microwaves, ovens, harbours",
+   "switched_on_by": [
+    "stationary wave, standing wave",
+    "reflector, fixed end, metal wall"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Wave reflected at end/wall → incident and reflected superpose → nodes (antiphase) and antinodes (in phase)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(b)(i)",
+     "how": "explicit",
+     "note": "reflection at ends plus superposition"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(i)",
+     "how": "explicit",
+     "note": "in phase antinodes, antiphase nodes"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(i)",
+     "how": "explicit",
+     "note": "reflect off metal walls; coherence ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "sheet reflects; superposition"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "reflected wave superposes with incident"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "incident and reflected waves interfere"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "WA-56",
+   "name": "Stationary waves store, not transfer",
+   "statement": "In this world a stationary wave carries no overall energy along. It has fixed nodes with zero amplitude and antinodes with maximum amplitude. Its amplitude changes from place to place.",
+   "kind": "law",
+   "scope": "Progressive vs stationary comparisons; identifying stationary waves",
+   "switched_on_by": [
+    "how can you tell the waves are stationary",
+    "differences between stationary and progressive"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Fixed nodes and antinodes seen → stationary wave.",
+    "Antinodes → maximum amplitude → greatest energy transfer → hot spots in an oven."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "comparison needed for 2 marks"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "6",
+     "how": "explicit",
+     "note": "amplitude not same everywhere"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "nodes/antinodes seen; waves don't move ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "heating greatest at antinodes"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0,
+   "picture": "You might picture a standing wave as a wave that simply is not moving; in this world the marks need fixed nodes and antinodes and no net energy transfer.",
+   "clash": true
+  },
+  {
+   "id": "WA-57",
+   "name": "Phase within stationary waves",
+   "statement": "In this world all points between two neighbouring nodes move in phase. Points in the next loop move in antiphase, π out of step.",
+   "kind": "law",
+   "scope": "Phase questions on stationary waves",
+   "switched_on_by": [
+    "adjacent loops",
+    "points in the same loop"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Same loop → phase difference 0; neighbouring loop → π."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "6",
+     "how": "explicit",
+     "note": "adjacent loops π"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0,
+   "picture": "You might picture phase changing smoothly along a standing wave; in this world it is the same all through a loop and jumps by π at a node.",
+   "clash": true
+  },
+  {
+   "id": "WA-58",
+   "name": "Node spacing is half wavelength",
+   "statement": "In this world neighbouring nodes are λ/2 apart, and so are neighbouring antinodes. A node is λ/4 from the next antinode. One loop is half a wavelength.",
+   "kind": "law",
+   "scope": "Wavelength from stationary waves on strings, tubes, microwaves",
+   "switched_on_by": [
+    "node separation",
+    "loop",
+    "maximum to adjacent minimum"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Node spacing d → λ = 2d → v = fλ.",
+    "Max to adjacent min distance → × 4 → λ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "14",
+     "how": "explicit",
+     "note": "node spacing taken as λ was the trap"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iii)",
+     "how": "explicit",
+     "note": "λ = 2 × 0.84 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "max-to-min λ/4, λ = 288 mm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "half-wavelength 40 cm → λ 0.80 m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "λ = 2 × XY"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)1",
+     "how": "explicit",
+     "note": "fundamental λ = 2L"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(ii)",
+     "how": "explicit",
+     "note": "λ = 2L → gradient v/2"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "resonances λ/2 apart"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0,
+   "picture": "You might picture the distance between nodes as one wavelength; in this world it is half a wavelength.",
+   "clash": true
+  },
+  {
+   "id": "WA-59",
+   "name": "String ends are nodes",
+   "statement": "In this world a string fixed at both ends has a node at each end. The fundamental has L = λ/2. With n loops, L = nλ/2 and the frequency is n times the fundamental.",
+   "kind": "law",
+   "scope": "Stretched strings and wires, cords, vibration generators",
+   "switched_on_by": [
+    "string, wire, cord fixed at both ends"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Count loops n → λ = 2L/n → f = v/λ; fundamental = f/n."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(b)(ii)",
+     "how": "explicit",
+     "note": "one loop λ = 2L"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)1",
+     "how": "explicit",
+     "note": "fundamental 1.24 m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "L = λ/2, λ, 3λ/2; allow λ = 2L/n"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "13",
+     "how": "explicit",
+     "note": "fundamental = 72/3 Hz"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-60",
+   "name": "Wave speed fixed for string",
+   "statement": "In this world the wave speed on a string is set by its tension and the string itself. It is the same for every harmonic, so higher frequency means shorter wavelength.",
+   "kind": "law",
+   "scope": "Comparing harmonics on the same string",
+   "switched_on_by": [
+    "same string, constant tension, several patterns"
+   ],
+   "overridden_by": [
+    "stem changes tension or string"
+   ],
+   "concludes": [
+    "Same tension → same v → higher f → shorter λ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "speed same (constant tension)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "13",
+     "how": "inferred",
+     "note": "same speed so f ∝ number of loops"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "WA-61",
+   "name": "Closed tube: node and antinode",
+   "statement": "In this world a tube closed at one end has a node at the closed end and an antinode at the open end. The fundamental has L = λ/4. Only odd harmonics form.",
+   "kind": "law",
+   "scope": "Resonance tubes closed at one end",
+   "switched_on_by": [
+    "closed at one end",
+    "water in the tube",
+    "resonance tube"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Closed tube → L = λ/4 → f₁ = v/4L → next harmonic 3f₁ (250 → 750 Hz)."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "19",
+     "how": "explicit",
+     "note": "¾λ in 60 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "20",
+     "how": "explicit",
+     "note": "node closed end, antinode open"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "18",
+     "how": "explicit",
+     "note": "L = λ/4 → 500 Hz"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "N at closed end, A at open"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "next harmonic 750 Hz; 500 Hz wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "λ/4 = L; odd multiples"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "fundamental is lowest resonance"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 1,
+   "picture": "You might picture every multiple of the fundamental forming in any tube; in this world a closed tube forms only odd harmonics, so 2f₁ never appears.",
+   "clash": true
+  },
+  {
+   "id": "WA-62",
+   "name": "Open tube: antinodes both ends",
+   "statement": "In this world a tube open at both ends has an antinode at each end. The fundamental has L = λ/2. All harmonics form.",
+   "kind": "law",
+   "scope": "Pipes open at both ends",
+   "switched_on_by": [
+    "open at both ends",
+    "open pipe"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Open pipe → count half-wavelengths in the length → λ → f = v/λ."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "5",
+     "how": "explicit",
+     "note": "tube length taken as λ was the trap"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "λ/2 = L; all harmonics"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "both ends antinodes, L = nλ/2"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0,
+   "picture": "You might picture the air at an open pipe end as still; in this world an open end is an antinode, where the air oscillates most.",
+   "clash": true
+  },
+  {
+   "id": "WA-63",
+   "name": "Antinode sits at open end",
+   "statement": "In this world the antinode sits exactly at the open end of a tube. So the tube length is exactly λ/4 or λ/2 for the fundamental.",
+   "kind": "default",
+   "scope": "Air-column calculations from a single length",
+   "switched_on_by": [
+    "tube length given",
+    "open end"
+   ],
+   "overridden_by": [
+    "two successive resonance lengths are given and differenced"
+   ],
+   "concludes": [
+    "Single length L → closed: λ = 4L; open: λ = 2L."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "18",
+     "how": "inferred",
+     "note": "0.17 m = λ/4 exactly"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "5",
+     "how": "inferred",
+     "note": "1.4 m pipe counted in half-wavelengths"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "antinode drawn at open end"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "WA-64",
+   "name": "Successive resonances λ/2 apart",
+   "statement": "In this world neighbouring resonance lengths of an air column differ by exactly half a wavelength.",
+   "kind": "law",
+   "scope": "Resonance tube speed-of-sound methods",
+   "switched_on_by": [
+    "two resonance lengths",
+    "tube moved between resonances"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Δlength between resonances → λ/2 → λ → v = fλ."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "0.506 − 0.170 = λ/2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "resonance lengths give v = fλ"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "WA-65",
+   "name": "Air molecules at nodes are still",
+   "statement": "In this world air at a node of a sound stationary wave does not move. Air at an antinode oscillates along the tube with the biggest amplitude.",
+   "kind": "law",
+   "scope": "Describing particle motion in pipes",
+   "switched_on_by": [
+    "air molecules at P and Q",
+    "motion of air at node or antinode"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Point at end of open pipe → antinode → oscillates along axis, max amplitude; λ/4 in → node → no motion."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "P node no motion, Q antinode max"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "WA-66",
+   "name": "Microwave stationary waves need reflector",
+   "statement": "In this world microwaves bouncing off a metal sheet or oven wall form stationary waves. The detector’s maxima are antinodes and its minima are nodes. Neighbouring maxima are λ/2 apart.",
+   "kind": "law",
+   "scope": "Microwave transmitter-reflector experiments, microwave ovens",
+   "switched_on_by": [
+    "metal sheet, metal plate, metal walls, microwave oven"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Move receiver → max-min-max → measure spacing → λ → f = c/λ.",
+    "Oven → antinodes hot, nodes cold → uneven heating."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(a)",
+     "how": "explicit",
+     "note": "f ≈ 1.04 × 10⁹ Hz"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(i)",
+     "how": "explicit",
+     "note": "reflect from metal walls"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "heating greatest at antinodes"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "WA-67",
+   "name": "Fundamental is lowest resonance",
+   "statement": "In this world the fundamental, or first harmonic, is the lowest frequency that makes a stationary wave. Find it by raising the frequency from low until the sound is first loudest.",
+   "kind": "vocabulary",
+   "scope": "Finding fundamental frequency, harmonic numbering",
+   "switched_on_by": [
+    "fundamental",
+    "first harmonic",
+    "resonance"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Increase f from low → first maximum loudness → f₁; read from signal generator or oscilloscope.",
+    "Harmonics → integer multiples of f₁."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "13",
+     "how": "explicit",
+     "note": "fundamental from pattern at 72 Hz"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "explicit",
+     "note": "increase f until maximum loudness"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "signal generator or oscilloscope method"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "next harmonic in closed tube"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-68",
+   "name": "Speed of sound value",
+   "statement": "In this world sound travels at about 330–340 m s⁻¹ in air. If the question gives a value, use that value.",
+   "kind": "convention",
+   "scope": "Sound wavelength and frequency calculations, checking results",
+   "switched_on_by": [
+    "speed of sound in air",
+    "sound wave calculations"
+   ],
+   "overridden_by": [
+    "stem gives a different value"
+   ],
+   "concludes": [
+    "Stem gives v (330 or 340) → use it → λ = v/f.",
+    "Experimental answer near 340 m s⁻¹ → sensible."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "1(b)(iii)",
+     "how": "explicit",
+     "note": "330 m s⁻¹ given"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "18",
+     "how": "explicit",
+     "note": "340 m s⁻¹ given"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "14",
+     "how": "explicit",
+     "note": "v = 340 m s⁻¹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(iii)",
+     "how": "inferred",
+     "note": "340 m s⁻¹ from gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iii)",
+     "how": "inferred",
+     "note": "336 m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "336 m s⁻¹"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 3
+  },
+  {
+   "id": "WA-69",
+   "name": "Longer lengths mean smaller uncertainty",
+   "statement": "In this world a longer measured length gives a smaller percentage uncertainty with the same ruler. So longer wavelengths, and measuring across many spacings, give better results.",
+   "kind": "convention",
+   "scope": "Evaluating resonance and fringe experiments",
+   "switched_on_by": [
+    "would a higher frequency be more accurate",
+    "improve accuracy"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Higher f → shorter λ → shorter lengths → same resolution → larger percentage uncertainty → less accurate."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "5000 Hz less accurate"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(ii)2",
+     "how": "inferred",
+     "note": "percentage uncertainties combine for λ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(ii)",
+     "how": "explicit",
+     "note": "5% uncertainty carried to v"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "WA-70",
+   "name": "Drawings ruled, curves sinusoidal",
+   "statement": "In this world rays are drawn with a ruler. Waves are drawn as smooth sine curves. Intensity–angle graphs are smooth curves. Triangles or dot-to-dot lines lose marks.",
+   "kind": "convention",
+   "scope": "Ray diagrams, wave sketches, polarisation graphs",
+   "switched_on_by": [
+    "draw, sketch, complete the ray path"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Sketch wave → sinusoid with correct amplitude and period over two or more cycles.",
+    "Ray path → ruled lines, judged by eye."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "triangular profile rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(a)(ii)",
+     "how": "explicit",
+     "note": "amplitude and period on grid"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "straight lines joining peaks lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(b)(ii)",
+     "how": "inferred",
+     "note": "ruler not used"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(c)",
+     "how": "explicit",
+     "note": "judged by eye"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 2
+  },
+  {
+   "id": "WA-71",
+   "name": "Significant figures in optics answers",
+   "statement": "In this world, if the question asks for a number of significant figures, give exactly that. For n = 1.52, the speed 1.97 × 10⁸ m s⁻¹ scores; 2.0 × 10⁸ does not.",
+   "kind": "convention",
+   "scope": "Calculations with stated s.f., table completion",
+   "switched_on_by": [
+    "to 3 significant figures",
+    "complete the table"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Calculate → keep full precision → round only final answer to requested s.f."
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(a)(i)",
+     "how": "explicit",
+     "note": "not 1.9 or 2.0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(iii)",
+     "how": "explicit",
+     "note": "2.5 × 10⁻⁴ scores one mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "speeds to 3 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(ii)",
+     "how": "explicit",
+     "note": "3 s.f. requested"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "WA-72",
+   "name": "Data booklet wave equations",
+   "statement": "In this world the data booklet gives v = fλ, f = 1/T, I = P/A, λ = ax/D, n = c/v, Snell’s law and sin C = 1/n. Remember intensity ∝ amplitude² yourself.",
+   "kind": "convention",
+   "scope": "All wave calculations",
+   "switched_on_by": [
+    "any wave calculation"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Equation needed → booklet; I ∝ A², node spacing λ/2, tube ends → recall."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(iii)",
+     "how": "explicit",
+     "note": "sin C = 1/n"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "20",
+     "how": "inferred",
+     "note": "I ∝ A² not on booklet; forgotten often"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)1",
+     "how": "inferred",
+     "note": "λ = 2L must be recalled"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "WA-30",
+    "WA-29"
+   ],
+   "case": "Calculations treat air as having n = 1 and light speed c, yet a definition of refractive index using the speed of light in air is rejected.",
+   "resolution": "Use n = 1 for air in calculations; in definitions c must be the speed of light in a vacuum.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "20"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "8(b)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-18",
+    "WA-19"
+   ],
+   "case": "Ripple intensity falls with distance; candidates applied the inverse-square law along with I ∝ A².",
+   "resolution": "Amplitude falls as energy spreads; I ∝ A² credited; inverse-square for surface ripples cancels the mark, 1/x allowed.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(a)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-50",
+    "WA-47"
+   ],
+   "case": "Destructive interference at (n + ½)λ is expected to give zero, but minima or nodes are observed to be non-zero.",
+   "resolution": "Destructive interference still occurs; the minimum is non-zero because amplitudes differ (weaker reflected or longer-path wave).",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "25(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-25",
+    "WA-26"
+   ],
+   "case": "Rotating one filter in front of a source: sometimes the intensity changes, sometimes it does not.",
+   "resolution": "Depends on the source: screens and transmitters emit polarised waves (intensity varies); unpolarised light through one filter stays constant.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "13"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "4"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "3"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-42",
+    "WA-55"
+   ],
+   "case": "Coherence is needed for interference, yet in the microwave-oven stationary wave answer references to coherence earn nothing.",
+   "resolution": "For stationary waves the scheme credits only reflection plus superposition; coherence is ignored, not penalised.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(c)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-43",
+    "WA-55"
+   ],
+   "case": "\"Interference\" is rejected as undefined wording (\"combine\") in definitions, but accepted for superposition when explaining stationary waves.",
+   "resolution": "Stationary wave formation allows interfere/superpose interchangeably; defining interference itself requires \"superposition of coherent waves\".",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "25(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "6(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "WA-58",
+    "WA-66"
+   ],
+   "case": "Microwave detector between transmitter and plate: adjacent maximum and minimum spacing is λ/4, while node spacing is λ/2.",
+   "resolution": "Both hold: max-to-max (antinode-antinode) λ/2, max-to-min λ/4; scheme used 4 × 72 mm.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "7(a)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Explicit stem values beat recalled defaults: the speed of sound given as 330 or 340 m s⁻¹ is the value used; n of glass is taken from the stem.",
+  "A stated surface angle overrides the reading of a diagram: candidates must convert angles to the normal before Snell’s law (80° to boundary → 10°).",
+  "The 4.4 wave model governs light whenever the stem asks about refraction, fringes or polarisation; photon language earns nothing there and is not needed.",
+  "Where the question gives distances, the specific calculation beats the general rule: (n + ½)λ alone is rejected, the point’s path difference must be shown.",
+  "Some parts block error carried forward: wavelength in glass from a wrong speed, a ray from a wrong critical angle, a harmonic from a wrong diagram.",
+  "Even when a diagram looks like TIR, the mark needs the comparison of the incidence angle at that surface with a calculated critical angle.",
+  "Definitions beat calculation conventions: n = 1 for air in sums, but a definition of n must name the vacuum speed."
+ ]
+}

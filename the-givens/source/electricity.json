@@ -1,0 +1,3428 @@
+{
+ "section": "Electricity and circuits",
+ "premises": [
+  {
+   "id": "EL-1",
+   "name": "Supply has no internal resistance",
+   "statement": "In this world, a supply has no internal resistance unless the question gives one. So the p.d. across its terminals always equals its e.m.f., whatever current flows.",
+   "kind": "default",
+   "scope": "any circuit with a battery, cell or power supply",
+   "switched_on_by": [
+    "negligible internal resistance",
+    "battery of e.m.f. 6.0 V",
+    "silent about the supply"
+   ],
+   "overridden_by": [
+    "the cell has internal resistance r",
+    "current is less than e.m.f. ÷ R",
+    "chemical cell, find r"
+   ],
+   "concludes": [
+    "no r → terminal p.d. = e.m.f. → a voltmeter across the supply never changes",
+    "component changes → current changes, supply p.d. stays fixed"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(a)(ii)",
+     "how": "explicit",
+     "note": "negligible r; B1 voltmeter unchanged, no internal resistance"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "6",
+     "how": "explicit",
+     "note": "16 V supply, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "negligible r; I = 3.0/168"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "10",
+     "how": "explicit",
+     "note": "4.0 V supply, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "6.0 V supply, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "explicit",
+     "note": "14.4 V, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(ii)",
+     "how": "explicit",
+     "note": "6.0 V battery, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "battery of negligible r"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(b)(i)",
+     "how": "explicit",
+     "note": "6.0 V, negligible r"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(c)(i)",
+     "how": "explicit",
+     "note": "6.0 V, negligible r"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(i)",
+     "how": "explicit",
+     "note": "4.8 V, negligible r"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "9",
+     "how": "inferred",
+     "note": "9 V battery, no statement; full 9 V shared. 10+ more stems"
+    }
+   ],
+   "picture": "You might picture a battery voltage dropping as it works harder; in this world, with no internal resistance given, its terminal p.d. never moves.",
+   "clash": true,
+   "explicit": 11,
+   "inferred": 1
+  },
+  {
+   "id": "EL-2",
+   "name": "Meters are ideal",
+   "statement": "In this world, an ammeter has zero resistance and a voltmeter has infinite resistance. So no current goes through the voltmeter, and adding meters changes nothing in the circuit.",
+   "kind": "default",
+   "scope": "every circuit with an ammeter or voltmeter",
+   "switched_on_by": [
+    "ammeter has negligible resistance",
+    "voltmeter has infinite (very large) resistance",
+    "meters shown, nothing said"
+   ],
+   "overridden_by": [
+    "evaluate a limitation of the experiment",
+    "resistance of the ammeter is given"
+   ],
+   "concludes": [
+    "voltmeter across a resistor → no current through it → series current unchanged → divider equation works",
+    "ammeter in series → no p.d. across it"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(a)(ii)",
+     "how": "explicit",
+     "note": "ammeter negligible R, voltmeter very large R"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "10",
+     "how": "explicit",
+     "note": "voltmeter has infinite resistance"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(b)(i)",
+     "how": "inferred",
+     "note": "voltmeter across LDR; plain divider used"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "voltmeter across 1.2 kΩ; Vout = 1.2/3.8 × 4.8"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "9",
+     "how": "inferred",
+     "note": "LDR divider with both meters, no meter effects"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(c)(ii)",
+     "how": "inferred",
+     "note": "open-switch voltmeter reading taken as e.m.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(a)(i)",
+     "how": "inferred",
+     "note": "zero current so no lost volts"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18",
+     "how": "inferred",
+     "note": "ammeter in series adds no resistance"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(c)(i)",
+     "how": "inferred",
+     "note": "divider with voltmeter, no meter loading"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "override: finite ammeter resistance allowed as limitation"
+    }
+   ],
+   "picture": "You might picture a meter as one more component that takes some current; in this world meters are invisible to the circuit.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 8
+  },
+  {
+   "id": "EL-3",
+   "name": "Connecting wires have no resistance",
+   "statement": "In this world, connecting wires have zero resistance. So there is no p.d. across them, and a plain wire joined across a component shorts it out.",
+   "kind": "default",
+   "scope": "circuit calculations, diagrams with connecting leads",
+   "switched_on_by": [
+    "connecting wires",
+    "wire BC",
+    "silent about leads"
+   ],
+   "overridden_by": [
+    "wires given a length, area and resistivity",
+    "long cable or lead resistance asked about",
+    "evaluating a systematic error"
+   ],
+   "concludes": [
+    "wire = zero R → no p.d. across it → points it joins are at the same potential",
+    "remove a shorting wire → hidden resistor now in series → total R rises"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "Ignore wires have resistance"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(b)(ii)",
+     "how": "inferred",
+     "note": "removing wire BC puts wire and resistor in series"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "explicit",
+     "note": "override: two identical metal wires with resistance 0.80 Ω"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "override: lead resistance as systematic error"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "override: contact resistance of clips raises R"
+    }
+   ],
+   "picture": "You might picture every wire as having a little resistance; in this world it has none, unless the wire itself is the thing being studied.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "EL-4",
+   "name": "Current is flow of charge",
+   "statement": "In this world, current is the rate of flow of charge: I = ΔQ/Δt. Charge in coulombs is current in amps times time in seconds.",
+   "kind": "law",
+   "scope": "charge, number of electrons, current from charge",
+   "switched_on_by": [
+    "charge passing",
+    "in two minutes",
+    "electrons per second"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Q = It (t in s) → number of electrons N = Q/e",
+    "electrons per second = I/e"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(b)(i)",
+     "how": "inferred",
+     "note": "I = 650/5"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(iii)",
+     "how": "inferred",
+     "note": "Q = 0.090 × 120; ER minutes not converted"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(c)(iii)",
+     "how": "inferred",
+     "note": "Q = 0.025 × 300"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(a)(ii)",
+     "how": "inferred",
+     "note": "hours to s; power used as current scores 0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(b)(ii)",
+     "how": "inferred",
+     "note": "Q = 0.018 × 300 → N"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "16",
+     "how": "inferred",
+     "note": "Q = 0.10 C → N ≈ 6×10¹⁷"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "10",
+     "how": "inferred",
+     "note": "N × e ÷ t"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "0.045/1.6×10⁻¹⁹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(i)",
+     "how": "inferred",
+     "note": "current = rate of charge flow"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "EL-5",
+   "name": "Charge comes in lumps of e",
+   "statement": "In this world, every charge is a whole number of e = 1.60 × 10⁻¹⁹ C. An electron has charge −e and a proton +e.",
+   "kind": "law",
+   "scope": "possible charges, number of electrons, charged drops",
+   "switched_on_by": [
+    "possible charge",
+    "elementary charge",
+    "number of electrons"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "charge ÷ e must give a whole number → otherwise impossible"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "15",
+     "how": "inferred",
+     "note": "8.0×10⁻¹⁹ C is exactly 5e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20",
+     "how": "inferred",
+     "note": "4.0×10⁻¹⁸ C ÷ e = 25"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(b)(ii)",
+     "how": "inferred",
+     "note": "e from data sheet"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "18",
+     "how": "inferred",
+     "note": "energy = N × V × 1.60×10⁻¹⁹"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EL-6",
+   "name": "Positive means electrons lost",
+   "statement": "In this world, objects become charged by gaining or losing electrons only. So a drop that becomes positive has lost electrons.",
+   "kind": "hidden",
+   "scope": "charged drops, objects gaining charge",
+   "switched_on_by": [
+    "gains positive charge",
+    "becomes positively charged"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "+Q → electrons removed → number lost = Q/e"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20",
+     "how": "inferred",
+     "note": "positive drop lost 25 electrons; pitfall gained"
+    }
+   ],
+   "picture": "You might picture positive charge being added to the drop; in this world electrons were taken away.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-7",
+   "name": "Carriers depend on the material",
+   "statement": "In this world, current in a metal is carried by free electrons. In an electrolyte it is carried by ions, which can be positive or negative.",
+   "kind": "topic-model",
+   "scope": "what carries current in metals, electrolytes, coloured ions",
+   "switched_on_by": [
+    "electrolyte",
+    "metal wire",
+    "charge carriers"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "metal → electrons only → drift towards + terminal",
+    "electrolyte → ions move both ways → + ions to −, − ions to +"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "electrons and ions, both needed"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20",
+     "how": "inferred",
+     "note": "ions in electrolyte"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "carriers drawn to opposite terminal"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-8",
+   "name": "Conventional current flows plus to minus",
+   "statement": "In this world, conventional current flows from the positive terminal to the negative terminal. Electrons drift the other way, towards the positive terminal.",
+   "kind": "convention",
+   "scope": "current arrows, electron flow direction, ion direction",
+   "switched_on_by": [
+    "conventional current",
+    "direction of the current",
+    "electrons drift"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "negative carriers move one way → conventional current arrow points the opposite way"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "arrow opposite to negative carriers; ER upward arrow"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "14",
+     "how": "inferred",
+     "note": "electrons drift towards positive terminal"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20",
+     "how": "inferred",
+     "note": "current + to − electrode"
+    }
+   ],
+   "picture": "You might picture the current arrow following the electrons; in this world it points the opposite way to them.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-9",
+   "name": "Kirchhoff's first law conserves charge",
+   "statement": "In this world, the total current into a junction equals the total current out. This is Kirchhoff's first law, and it follows from conservation of charge.",
+   "kind": "law",
+   "scope": "junctions, series current, why current is same everywhere",
+   "switched_on_by": [
+    "junction",
+    "Kirchhoff's first law",
+    "why is the current the same"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "currents in = currents out → unknown branch current",
+    "series loop → same current everywhere, because charge is conserved"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "1",
+     "how": "inferred",
+     "note": "conserves charge, not energy"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "law is stated with current, not charge"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "12",
+     "how": "inferred",
+     "note": "signs from arrows"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "19",
+     "how": "inferred",
+     "note": "unknown current 2.5 A"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "11",
+     "how": "inferred",
+     "note": "which junction conserves charge"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(c)(i)",
+     "how": "inferred",
+     "note": "must name law or charge conservation"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "9",
+     "how": "inferred",
+     "note": "series wires carry same current"
+    }
+   ],
+   "picture": "You might say 'current is the same everywhere' as the reason; in this world that alone does not score, you must name the law or charge conservation.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "EL-10",
+   "name": "Kirchhoff's second law conserves energy",
+   "statement": "In this world, around any closed loop the sum of the e.m.f.s equals the sum of the p.d.s. This is Kirchhoff's second law, from conservation of energy.",
+   "kind": "law",
+   "scope": "loops, terminal p.d. derivation, p.d. across wires",
+   "switched_on_by": [
+    "Kirchhoff's second law",
+    "around the loop",
+    "opposing cells"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "loop with cell and resistors → ε = sum of IR → e.g. ε = V + Ir",
+    "supply p.d. − lamp p.d.s = p.d. across wires"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "use second law to get V = E − Ir"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "second law in e.m.f. and p.d."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "inferred",
+     "note": "14.4 − 2 × 6.0 = 2.4 V across wires"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(ii)",
+     "how": "inferred",
+     "note": "p.d.s add to 6.0 V"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 3
+  },
+  {
+   "id": "EL-11",
+   "name": "Current equals A n e v",
+   "statement": "In this world, current in a conductor is I = Anev. A is cross-sectional area, n is carriers per cubic metre, e is the carrier charge and v is mean drift velocity.",
+   "kind": "law",
+   "scope": "drift velocity calculations and comparisons",
+   "switched_on_by": [
+    "mean drift velocity",
+    "number density",
+    "I = Anev"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "area in m² (from diameter) → v = I/(Ane)",
+    "given total carriers → n = number ÷ volume first"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(a)(ii)",
+     "how": "inferred",
+     "note": "n = number/volume first"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "I = 3.0/100 then v"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(ii)",
+     "how": "inferred",
+     "note": "same POT not penalised twice"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "1",
+     "how": "inferred",
+     "note": "rearrange for v"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(a)(iii)",
+     "how": "inferred",
+     "note": "ER used N not n"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(b)(iii)",
+     "how": "inferred",
+     "note": "v = 2.7×10⁻⁵ m/s"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "diameter halved to radius"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "EL-12",
+   "name": "Number density means free carriers",
+   "statement": "In this world, number density n is the number of free charge carriers per unit volume. 'Number of electrons' or 'per unit area' does not score.",
+   "kind": "vocabulary",
+   "scope": "defining n, comparing materials",
+   "switched_on_by": [
+    "number density",
+    "define n"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "define n → free carriers ÷ volume, unit m⁻³"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(c)",
+     "how": "inferred",
+     "note": "not just \"electrons\"; ER per unit area wrong"
+    }
+   ],
+   "picture": "You might picture n as all the electrons in the metal; in this world it counts only the free ones that can move, per cubic metre.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-13",
+   "name": "Number density belongs to material",
+   "statement": "In this world, n depends only on the material. Changing a wire's length or thickness changes its resistance, but not its number density.",
+   "kind": "hidden",
+   "scope": "same-material wires of different sizes",
+   "switched_on_by": [
+    "same material",
+    "made of the same metal",
+    "copper wires of different area"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "same material → same n → compare v using I and A only"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "double length: 2R, same n"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "9",
+     "how": "inferred",
+     "note": "same copper → same n and same I"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "inferred",
+     "note": "same material and diameter"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-14",
+   "name": "Drift speed follows current and area",
+   "statement": "In this world, for identical wires drift velocity is proportional to current. For the same current, drift velocity is inversely proportional to area, so a thinner wire has faster drift.",
+   "kind": "law",
+   "scope": "drift velocity ratios in networks and rods",
+   "switched_on_by": [
+    "compare drift velocity",
+    "identical resistors",
+    "half the area"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identical parallel branches → current splits I/2, I/3 → v ratio 1.5",
+    "same I, half A → v doubles"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "v ∝ I; ER did not quantify 1.5"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(b)(iii)",
+     "how": "inferred",
+     "note": "I/2 and I/3 → ratio 1.5"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "half area → v doubles"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "inferred",
+     "note": "v ∝ I for same wire, 0.40v"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EL-15",
+   "name": "Materials ranked by number density",
+   "statement": "In this world, conductors have huge n (about 10²⁸ m⁻³), semiconductors far less and insulators almost none. More free carriers mean better conduction and lower resistivity.",
+   "kind": "topic-model",
+   "scope": "classifying conductors, semiconductors, insulators",
+   "switched_on_by": [
+    "conductor",
+    "semiconductor",
+    "insulator",
+    "silicon",
+    "nichrome"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "larger n → more carriers to move → larger current, smaller resistivity"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "9",
+     "how": "inferred",
+     "note": "10²⁸ vs 10⁵ m⁻³"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(c)",
+     "how": "inferred",
+     "note": "copper > carbon > ceramic"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(c)",
+     "how": "inferred",
+     "note": "silicon: smaller n, larger ρ"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-16",
+   "name": "e.m.f. and p.d. differ by direction",
+   "statement": "In this world, e.m.f. and p.d. are both energy transferred per unit charge, in volts. With e.m.f., charges gain electrical energy. With p.d., charges lose electrical energy to other forms.",
+   "kind": "vocabulary",
+   "scope": "define, compare e.m.f. and p.d.",
+   "switched_on_by": [
+    "e.m.f.",
+    "potential difference",
+    "similarity and difference"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "similarity → both energy per unit charge",
+    "difference → e.m.f.: other forms to electrical; p.d.: electrical to other forms (both halves needed)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(a)(i)",
+     "how": "inferred",
+     "note": "difference must be energy direction"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "both halves of difference needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "same unit, volt"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "17",
+     "how": "inferred",
+     "note": "ER: \"energy per volt\" wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "e.m.f. is energy per unit charge"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "2",
+     "how": "inferred",
+     "note": "LDR is not a source of e.m.f."
+    }
+   ],
+   "picture": "You might picture e.m.f. as 'the battery's voltage' and p.d. as 'the resistor's voltage'; in this world they differ by which way the energy goes.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EL-17",
+   "name": "Energy gained is e times V",
+   "statement": "In this world, a charge Q moved through p.d. V transfers energy W = VQ. An electron accelerated from rest through V gains eV of kinetic energy, so eV = ½mv².",
+   "kind": "law",
+   "scope": "electron guns, accelerators, de Broglie set-ups, energy per electron",
+   "switched_on_by": [
+    "accelerated through a p.d.",
+    "electron-gun",
+    "eV"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "W = eV (1 eV = 1.60×10⁻¹⁹ J) → ½mv² = eV → v = √(2eV/m) → v ∝ √V",
+    "p = √(2meV) → λ = h/p ∝ 1/√V"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "3 × 1.6×10⁻¹⁹ J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "18",
+     "how": "inferred",
+     "note": "E = N × V × e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "14",
+     "how": "inferred",
+     "note": "30 keV ÷ 20 → 1500 V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "explicit",
+     "note": "from rest through 300 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "15",
+     "how": "inferred",
+     "note": "halve V → u/√2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "210 eV used as J is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "add 250 eV to 100 eV"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "½mv² = V without e is XP"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "ER omitted 1800 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "14",
+     "how": "inferred",
+     "note": "double V → λ/√2"
+    }
+   ],
+   "picture": "You might picture an electron's speed doubling when the voltage doubles; in this world energy doubles, so speed rises only by √2.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 9
+  },
+  {
+   "id": "EL-18",
+   "name": "Electrons switch model by topic",
+   "statement": "In this world, electrons in circuits are charged particles that drift and carry energy. Electrons fired through graphite are waves with λ = h/p. The question's set-up tells you which.",
+   "kind": "topic-model",
+   "scope": "circuits versus electron diffraction and photoelectric circuits",
+   "switched_on_by": [
+    "current, drift, circuit",
+    "diffraction rings, graphite",
+    "photocell with a battery"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "circuit words → particle with charge e",
+    "diffraction words → λ = h/p, not hc/λ"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "8",
+     "how": "inferred",
+     "note": "ER used E = hc/λ for electrons"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(c)(ii)",
+     "how": "inferred",
+     "note": "ER used battery 3 V and P = VI for photon power"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "1",
+     "how": "inferred",
+     "note": "drift of electrons in metal"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-19",
+   "name": "Resistance is V over I",
+   "statement": "In this world, resistance at any point is R = V/I using that point's values. It is never the gradient, or 1/gradient, of an I–V graph.",
+   "kind": "law",
+   "scope": "resistance from graphs, tables, meter readings",
+   "switched_on_by": [
+    "resistance at",
+    "from the graph",
+    "I–V characteristic"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "read V and I at the point → R = V/I → compare points to see R rise or fall"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(a)",
+     "how": "inferred",
+     "note": "reject R = 1/gradient; reject constant on straight part"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "20",
+     "how": "inferred",
+     "note": "gradient is the trap"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "16",
+     "how": "inferred",
+     "note": "equal R where lines cross"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(c)(i)",
+     "how": "inferred",
+     "note": "5.68/0.025; gradient pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(ii)",
+     "how": "inferred",
+     "note": "6.2/0.34"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "calculate R at 5 V and 10 V"
+    }
+   ],
+   "picture": "You might picture a straight stretch of an I–V curve as 'constant resistance'; in this world only a straight line through the origin means constant R.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EL-20",
+   "name": "Ohm's law needs constant temperature",
+   "statement": "In this world, Ohm's law says current is proportional to p.d. as long as temperature stays the same. An ohmic component gives a straight I–V line through the origin.",
+   "kind": "law",
+   "scope": "Ohm's law statements, ohmic vs non-ohmic",
+   "switched_on_by": [
+    "Ohm's law",
+    "does it obey Ohm's law",
+    "ohmic"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "state V ∝ I + constant temperature → heated element: temperature not constant → not ohmic"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(a)(iii)",
+     "how": "inferred",
+     "note": "V = IR alone is not Ohm's law"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "16",
+     "how": "inferred",
+     "note": "line through origin is ohmic"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "Y: fixed resistor; \"metallic conductor\" refused"
+    }
+   ],
+   "picture": "You might picture V = IR as Ohm's law; in this world V = IR defines resistance, and Ohm's law needs V ∝ I at constant temperature.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-21",
+   "name": "Filament resistance rises with current",
+   "statement": "In this world, a filament lamp's resistance rises as current rises, because the filament gets hotter. So each lamp must be read off its I–V graph at its own p.d.",
+   "kind": "topic-model",
+   "scope": "filament lamps in series, parallel, mixed circuits",
+   "switched_on_by": [
+    "filament lamp",
+    "identical filament lamps",
+    "I–V graph of the lamp"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "more current → hotter filament → more resistance → doubling V does not double I",
+    "lamp in a network → find its p.d. → read its current from graph"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "R rises with temperature; several points needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "constant 12 Ω gives ratio 4, wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "15 Ω parallel pair is wrong physics"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "18",
+     "how": "inferred",
+     "note": "R and voltmeter reading both rise"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "curve is a filament lamp"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(c)(i)",
+     "how": "inferred",
+     "note": "read 180 mA from graph"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "X filament lamp (ptc allowed)"
+    }
+   ],
+   "picture": "You might picture a lamp as a fixed resistor; in this world its resistance changes with every current, so you always read the graph.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "EL-22",
+   "name": "Hot metal has more resistance",
+   "statement": "In this world, a metal's resistance rises with temperature. So a heater wire carrying a small test current is cooler and measures lower than its working resistance.",
+   "kind": "law",
+   "scope": "heaters, metal wires, measured vs rated resistance",
+   "switched_on_by": [
+    "metal wire",
+    "heating element",
+    "lower current from battery"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "smaller current → less heating → cooler wire → lower R"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(iv)",
+     "how": "inferred",
+     "note": "battery current lower so wire cooler"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(a)(iii)",
+     "how": "inferred",
+     "note": "element heats so R changes"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "heating of wire raises R"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-23",
+   "name": "Diodes conduct one way above threshold",
+   "statement": "In this world, a diode or LED conducts only when forward-biased. It needs a p.d. greater than its threshold. Below that, current is almost zero, so its resistance is huge.",
+   "kind": "topic-model",
+   "scope": "diodes, LEDs, LED switch-on in sensors",
+   "switched_on_by": [
+    "LED",
+    "diode",
+    "threshold",
+    "switch on"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "reverse-biased or below threshold → no current → no light",
+    "p.d. must exceed (not equal) threshold → add cells in series"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(a)",
+     "how": "inferred",
+     "note": "negligible current → R very large"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(b)",
+     "how": "inferred",
+     "note": "reject \"at least\"/\"equal to\" 2.6 V"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "20",
+     "how": "inferred",
+     "note": "R falls above 0.70 V"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "LED right polarity in circuit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "3.2 V > 3.0 V switch-on"
+    }
+   ],
+   "picture": "You might picture an LED lighting once it reaches its threshold; in this world the p.d. has to go above it.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EL-24",
+   "name": "Thermistor means NTC",
+   "statement": "In this world, 'thermistor' means an NTC thermistor. Its resistance falls, not in a straight line, as its temperature rises.",
+   "kind": "topic-model",
+   "scope": "thermistors in circuits, sensors, graphs",
+   "switched_on_by": [
+    "thermistor",
+    "NTC",
+    "temperature rises"
+   ],
+   "overridden_by": [
+    "a ptc thermistor is named"
+   ],
+   "concludes": [
+    "hotter → more free carriers → lower R → current up"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "14",
+     "how": "inferred",
+     "note": "R falls non-linearly with θ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(c)(ii)",
+     "how": "explicit",
+     "note": "NTC named; pitfall confusing NTC"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(a)(ii)",
+     "how": "explicit",
+     "note": "NTC heated by flame"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "R falls with V or I in both directions"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "ptc accepted though spec only has NTC"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "thermistor R decreases as T rises"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 3
+  },
+  {
+   "id": "EL-25",
+   "name": "Current heats the thermistor itself",
+   "statement": "In this world, current in a thermistor heats the thermistor itself. Its resistance then falls, so its share of the p.d. falls after switch-on.",
+   "kind": "hidden",
+   "scope": "thermistor p.d. changing with time after switch-on",
+   "switched_on_by": [
+    "after the switch is closed",
+    "p.d. falls with time"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "current flows → thermistor warms → R falls → smaller share of p.d."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(i)",
+     "how": "inferred",
+     "note": "Ignore \"temperature of circuit increases\""
+    }
+   ],
+   "picture": "You might picture the whole circuit warming up; in this world it must be the thermistor that warms.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-26",
+   "name": "LDR resistance falls in light",
+   "statement": "In this world, an LDR's resistance falls as light intensity rises. Light frees more charge carriers, so the number density goes up.",
+   "kind": "topic-model",
+   "scope": "LDR circuits, light sensors",
+   "switched_on_by": [
+    "LDR",
+    "light-dependent resistor",
+    "in sunlight",
+    "light reduced"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "more light → more carriers → lower R → more current"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "13",
+     "how": "inferred",
+     "note": "number density of carriers increases"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(c)",
+     "how": "explicit",
+     "note": "LDR in sunlight: R falls"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "9",
+     "how": "explicit",
+     "note": "light reduced → both readings fall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "6",
+     "how": "inferred",
+     "note": "LDR with ammeter monitors light"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "bright: low R; dark: high R"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "light up → LDR R down"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 4
+  },
+  {
+   "id": "EL-27",
+   "name": "LDRs and resistors make no e.m.f.",
+   "statement": "In this world, LDRs, thermistors and resistors only take electrical energy and turn it into other forms. Only cells, batteries, generators and solar cells are sources of e.m.f.",
+   "kind": "vocabulary",
+   "scope": "identifying sources of e.m.f.",
+   "switched_on_by": [
+    "source of e.m.f.",
+    "which is not"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "component takes energy from charges → p.d., not e.m.f."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "2",
+     "how": "inferred",
+     "note": "LDR is not a source of e.m.f."
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-28",
+   "name": "Resistivity is a material property",
+   "statement": "In this world, R = ρL/A. Resistivity ρ belongs to the material, in Ω m. Changing length or area changes R but leaves ρ the same.",
+   "kind": "law",
+   "scope": "resistivity, wire length, area, diameter",
+   "switched_on_by": [
+    "resistivity",
+    "R = ρL/A",
+    "longer wire"
+   ],
+   "overridden_by": [
+    "temperature of the material changes"
+   ],
+   "concludes": [
+    "R ∝ L/A → ρ = RA/L",
+    "longer → R up, ρ same"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "10",
+     "how": "inferred",
+     "note": "R up, ρ constant"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "5",
+     "how": "inferred",
+     "note": "R ∝ L/d² → 3/4"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "12",
+     "how": "inferred",
+     "note": "πr² with radius not diameter"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(a)(ii)",
+     "how": "inferred",
+     "note": "L = RA/ρ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(b)",
+     "how": "inferred",
+     "note": "diameter from A; ER gave radius"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(ii)",
+     "how": "inferred",
+     "note": "ρ = RA/L"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(e)",
+     "how": "explicit",
+     "note": "unit Ω m mark"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(i)",
+     "how": "inferred",
+     "note": "R from meters then ρ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "inferred",
+     "note": "ρ = 1.7×10⁻⁸ Ω m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "R = ρL/A = 100 Ω"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(ii)",
+     "how": "inferred",
+     "note": "ρ must be the subject"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "double L → 2R"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 11
+  },
+  {
+   "id": "EL-29",
+   "name": "Area from diameter in square metres",
+   "statement": "In this world, a wire's cross-sectional area is πd²/4, using diameter in metres. 1 mm² is 10⁻⁶ m², not 10⁻³ m².",
+   "kind": "convention",
+   "scope": "resistivity and drift velocity with wires",
+   "switched_on_by": [
+    "diameter",
+    "mm²",
+    "radius"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "d in mm → m → halve for r → A = πr²",
+    "mm² × 10⁻⁶ → m²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "ER 10⁻³ used for mm²"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "0.24 mm used as radius: 2 marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(ii)",
+     "how": "inferred",
+     "note": "diameter as radius: 2 marks"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "inferred",
+     "note": "mm² to m² missed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(b)",
+     "how": "inferred",
+     "note": "radius given not diameter"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "12",
+     "how": "inferred",
+     "note": "diameter used in πr²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "5",
+     "how": "inferred",
+     "note": "diameter not area distractor"
+    }
+   ],
+   "picture": "You might picture squaring the diameter or using 10⁻³ for mm²; in this world you halve the diameter and use 10⁻⁶.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "EL-30",
+   "name": "Stretched wire keeps its volume",
+   "statement": "In this world, a wire stretched to k times its length keeps the same volume. So its area falls by k too, and its resistance goes up by k².",
+   "kind": "hidden",
+   "scope": "stretched wires, longer and thinner",
+   "switched_on_by": [
+    "stretched",
+    "pulled so it becomes longer and thinner",
+    "volume stays constant"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "L × k → A ÷ k → R × k²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "9",
+     "how": "explicit",
+     "note": "constant volume; ER ignored it, 4.50 Ω distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "10",
+     "how": "inferred",
+     "note": "longer and thinner → R up"
+    }
+   ],
+   "picture": "You might picture only the length changing when you stretch a wire; in this world it also gets thinner, so R rises twice over.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "EL-31",
+   "name": "Uniform wire resistance follows length",
+   "statement": "In this world, a 'uniform' wire has the same area all along. So its resistance is proportional to length, and halfway along means half the resistance.",
+   "kind": "vocabulary",
+   "scope": "sliding contacts, resistance per unit length, potentiometers",
+   "switched_on_by": [
+    "uniform wire",
+    "resistance per unit length",
+    "sliding contact"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "R of section = (length/total length) × R_total, or Ω m⁻¹ × length (in m)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "uniform 16 Ω wire, midpoint 8 Ω"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(a)(i)",
+     "how": "explicit",
+     "note": "9.5 Ω m⁻¹ × 0.40 m; ER missed cm→m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(b)(i)",
+     "how": "explicit",
+     "note": "sliding contact on resistance wire"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "1.000 m potentiometer wire"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "4",
+     "how": "inferred",
+     "note": "R–L gradient ρ/A for uniform wire"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 1
+  },
+  {
+   "id": "EL-32",
+   "name": "Resistivity from R against L",
+   "statement": "In this world, the gradient of an R against L graph is ρ/A. So ρ = gradient × A, with A from a micrometer reading of diameter taken at several places and averaged.",
+   "kind": "law",
+   "scope": "resistivity experiments, graphs",
+   "switched_on_by": [
+    "graph of R against L",
+    "determine the resistivity"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "plot R vs L → gradient (large triangle) → × A → ρ",
+    "non-zero intercept → contact or lead resistance"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "4",
+     "how": "inferred",
+     "note": "gradient = ρ/A"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "micrometer; ρ = gradient × A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(i)",
+     "how": "inferred",
+     "note": "micrometer, repeat in different directions"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "calipers repeated along length"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "intercept: crocodile clips, leads, zero error"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(i)",
+     "how": "inferred",
+     "note": "whole cross-section touching; \"good contact\" refused"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EL-33",
+   "name": "Strands in parallel add area",
+   "statement": "In this world, a cable of several identical strands acts as one wire whose area is the number of strands times one strand's area.",
+   "kind": "hidden",
+   "scope": "multi-strand cables",
+   "switched_on_by": [
+    "strands",
+    "cable made of wires"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "one strand area πd²/4 → × number of strands → ρ = RA/L"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(ii)",
+     "how": "inferred",
+     "note": "factor 17 omitted scores 2; ER ignored parallel strands"
+    }
+   ],
+   "picture": "You might picture using one strand's area; in this world all strands carry current side by side.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-34",
+   "name": "Three equivalent power equations",
+   "statement": "In this world, electrical power is P = VI = I²R = V²/R. Pick the form using what is shared. Series parts share current, so use I²R. Parallel parts share p.d., so use V²/R.",
+   "kind": "law",
+   "scope": "power in components, heaters, lamps, networks",
+   "switched_on_by": [
+    "power dissipated",
+    "lamps in parallel",
+    "on the same supply"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "parallel → same V → P ∝ 1/R",
+    "series → same I → P ∝ R, V ∝ P",
+    "fixed supply → largest total R → least power"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "19",
+     "how": "inferred",
+     "note": "same V → P = V²/R, ratio 2"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "least power = largest total R"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "6",
+     "how": "inferred",
+     "note": "same current so V ∝ P"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "12",
+     "how": "inferred",
+     "note": "I = 30/12"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7(a)(i)",
+     "how": "inferred",
+     "note": "R = P/I²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "P = VI, mA to A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(a)(i)",
+     "how": "inferred",
+     "note": "powers add; I = P/V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "9",
+     "how": "inferred",
+     "note": "load P = 6 V × 1 mA"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 8
+  },
+  {
+   "id": "EL-35",
+   "name": "Rated values describe normal working",
+   "statement": "In this world, a label like '230 V, 3.5 kW' gives the power when the device has its rated p.d. across it. Then I = P/V and R = V²/P.",
+   "kind": "vocabulary",
+   "scope": "lamps, heaters, mats on mains",
+   "switched_on_by": [
+    "rated",
+    "lights normally",
+    "230 V, 3.5 kW"
+   ],
+   "overridden_by": [
+    "device on a different p.d."
+   ],
+   "concludes": [
+    "rating → I = P/V → R = V²/P (not P/V)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "15",
+     "how": "explicit",
+     "note": "120 V, 60 W lit normally: I = 0.50 A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(a)(i)",
+     "how": "explicit",
+     "note": "230 V, 3.5 kW → 15 Ω; Not 3500/230"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "300 W mats, 1.2 kW"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(a)(i)",
+     "how": "explicit",
+     "note": "rings 1100 W and 1700 W on 230 V"
+    }
+   ],
+   "picture": "You might picture P/V as the resistance; in this world P/V is the current, and R = V²/P.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "EL-36",
+   "name": "Definitions use quantities, not units",
+   "statement": "In this world, word definitions use quantities, not units. Say 'energy per unit charge', not 'joule per coulomb'. Say 'per unit time', not 'per second'.",
+   "kind": "convention",
+   "scope": "define e.m.f., p.d., power, current",
+   "switched_on_by": [
+    "define",
+    "which is a correct definition"
+   ],
+   "overridden_by": [
+    "question asks for the unit"
+   ],
+   "concludes": [
+    "write quantity ÷ quantity → e.g. power = energy transferred per unit time"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "options with seconds or amperes rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19",
+     "how": "inferred",
+     "note": "power: energy per unit time, electrical to other forms"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "17",
+     "how": "inferred",
+     "note": "e.m.f. definition"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "1",
+     "how": "inferred",
+     "note": "unit watt defined by units, not quantities"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EL-37",
+   "name": "Series parts share current",
+   "statement": "In this world, components in series carry the same current. Their resistances add, and the supply p.d. is shared between them in the ratio of their resistances.",
+   "kind": "law",
+   "scope": "series circuits, total resistance, sharing p.d.",
+   "switched_on_by": [
+    "in series",
+    "connected in series"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "R_total = R₁ + R₂ → I = ε/R_total → V across one = IR"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(a)",
+     "how": "inferred",
+     "note": "series 3R"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "6",
+     "how": "inferred",
+     "note": "same current; V ∝ P"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "168 Ω total; parallel formula misused"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(b)(ii)",
+     "how": "inferred",
+     "note": "I = 6/8000"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(ii)",
+     "how": "inferred",
+     "note": "30/50 × 9"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "9",
+     "how": "inferred",
+     "note": "same current in series wires"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EL-38",
+   "name": "Parallel parts share p.d.",
+   "statement": "In this world, components in parallel have the same p.d. Their currents add. Total resistance comes from 1/R = 1/R₁ + 1/R₂ and is smaller than the smallest branch.",
+   "kind": "law",
+   "scope": "parallel networks, identical branches, combined circuits",
+   "switched_on_by": [
+    "in parallel",
+    "network",
+    "between X and Y"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "n identical resistors in parallel → R/n",
+    "reduce network step by step → series sections add"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "7",
+     "how": "inferred",
+     "note": "solve 1/4 = 1/12 + 1/R"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "30 + 20 = 50 Ω; ER careless"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(a)(iii)",
+     "how": "inferred",
+     "note": "150 + 100 Ω"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "8",
+     "how": "inferred",
+     "note": "97 Ω, still ±10%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "5",
+     "how": "inferred",
+     "note": "ER added all in series"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "3",
+     "how": "inferred",
+     "note": "ER divided by four"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "18",
+     "how": "inferred",
+     "note": "24 Ω network"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(a)",
+     "how": "inferred",
+     "note": "R parallel with 750 Ω"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "parallel lamps at same 2.0 V"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "EL-39",
+   "name": "Removing a branch raises resistance",
+   "statement": "In this world, taking away a parallel branch makes the total resistance bigger and the supply current smaller. Adding a branch does the opposite.",
+   "kind": "law",
+   "scope": "changes to networks, meter readings after a change",
+   "switched_on_by": [
+    "removed",
+    "is disconnected",
+    "another resistor added in parallel"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "remove branch → R_total up → I down → (with r) lost volts down → terminal p.d. up"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(c)(i)",
+     "how": "inferred",
+     "note": "ammeter reading decreases"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(b)(ii)",
+     "how": "inferred",
+     "note": "wire removed → series → current falls"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-40",
+   "name": "Identical parts share equally",
+   "statement": "In this world, 'identical' resistors, lamps or cells have equal values. So identical branches in parallel split current equally, and identical series parts share p.d. equally.",
+   "kind": "vocabulary",
+   "scope": "identical lamps, cells, resistors, wires",
+   "switched_on_by": [
+    "identical",
+    "two identical lamps",
+    "five identical resistors"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "2 identical in parallel → I/2 each; 3 → I/3 each",
+    "2 identical lamps in series on 6.0 V → 3.0 V each"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "identical lamps: 3.0 V each in series"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "three identical cells"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "explicit",
+     "note": "two identical cells"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(b)(iii)",
+     "how": "inferred",
+     "note": "I/2 and I/3"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "identical resistors: n and A same"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)",
+     "how": "explicit",
+     "note": "two identical wires and two lamps"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 2
+  },
+  {
+   "id": "EL-41",
+   "name": "Internal resistance takes lost volts",
+   "statement": "In this world, a source's internal resistance r sits in series with the outside circuit. So ε = I(R + r) and terminal p.d. V = ε − Ir. Ir is the 'lost volts'.",
+   "kind": "law",
+   "scope": "cells and batteries with r, terminal p.d.",
+   "switched_on_by": [
+    "internal resistance r",
+    "terminal p.d.",
+    "lost volts"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "I = ε/(R + r) → V = IR",
+    "r = (ε − V)/I = lost volts ÷ current"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "7",
+     "how": "explicit",
+     "note": "r = 1.0 Ω; ignoring r gives 0.47 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18",
+     "how": "explicit",
+     "note": "r = 0.50 Ω; 75 mA distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "inferred",
+     "note": "ER divided terminal p.d. by I"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(a)(i)",
+     "how": "explicit",
+     "note": "r = 0.62 Ω; ER forgot r"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "16",
+     "how": "explicit",
+     "note": "r = 2.5 Ω; εI distractor"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "find r from 1.2 V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "lost volts 2.4 V ÷ 0.86 A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(a)(ii)",
+     "how": "inferred",
+     "note": "(4.57 − 4.50)/0.018"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(a)",
+     "how": "inferred",
+     "note": "E = V + Ir"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "current less due to r"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 5
+  },
+  {
+   "id": "EL-42",
+   "name": "More current means lower terminal p.d.",
+   "statement": "In this world, with internal resistance, more current means more lost volts, so the terminal p.d. falls. Less current means fewer lost volts, so it rises.",
+   "kind": "hidden",
+   "scope": "meter readings when external resistance changes",
+   "switched_on_by": [
+    "what happens to the voltmeter reading",
+    "R is decreased",
+    "resistor removed"
+   ],
+   "overridden_by": [
+    "source has negligible internal resistance"
+   ],
+   "concludes": [
+    "R_ext down → I up → Ir up → V = ε − Ir down (each link a mark)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(b)(ii)",
+     "how": "inferred",
+     "note": "M1 R up, A1 current down, then lost volts"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(d)",
+     "how": "inferred",
+     "note": "ER said V rises with I or stays same"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(c)(ii)",
+     "how": "inferred",
+     "note": "ER said reading stays the same"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "18",
+     "how": "inferred",
+     "note": "larger r lowers V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "more lost volts, less p.d. for bulb"
+    }
+   ],
+   "picture": "You might picture more current meaning more voltage, as with V = IR; in this world, at a battery's terminals, more current means less voltage.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EL-43",
+   "name": "Zero current reads the e.m.f.",
+   "statement": "In this world, when no current flows, there are no lost volts. So a voltmeter across the source reads its e.m.f. The reason to give is 'current is zero'.",
+   "kind": "hidden",
+   "scope": "switch open readings, finding e.m.f.",
+   "switched_on_by": [
+    "switch open",
+    "open circuit",
+    "no current"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "switch open → I = 0 → Ir = 0 → V = ε → then r = (ε − V)/I with switch closed"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(c)(ii)",
+     "how": "inferred",
+     "note": "ER missed open reading = e.m.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(a)(i)",
+     "how": "inferred",
+     "note": "\"switch open\" alone not enough"
+    }
+   ],
+   "picture": "You might picture the voltmeter reading the e.m.f. just because it is across the cell; in this world it does so only because no current flows.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-44",
+   "name": "Series cells add e.m.f. and r",
+   "statement": "In this world, cells in series add their e.m.f.s and their internal resistances. Cells facing opposite ways subtract, and the bigger e.m.f. sets the current direction.",
+   "kind": "law",
+   "scope": "batteries of several cells, opposing cells",
+   "switched_on_by": [
+    "three identical cells in series",
+    "cells connected in series",
+    "opposing"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "3 cells → 3ε and 3r → V = 3ε − 3Ir",
+    "5.0 V against 3.0 V → net 2.0 V drives current"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "3ε and 3r; Not 3I"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "one r only gives 5.0 Ω"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "11",
+     "how": "inferred",
+     "note": "net e.m.f. 2.0 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "27(b)",
+     "how": "inferred",
+     "note": "two cells to exceed 2.6 V"
+    }
+   ],
+   "picture": "You might picture three cells tripling the current; in this world they triple the e.m.f. and the internal resistance.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EL-45",
+   "name": "Power splits between r and load",
+   "statement": "In this world, total power from a source is εI. Power wasted inside is I²r. Power delivered to the load is VI = I²R. So a large r wastes energy and starves the load.",
+   "kind": "law",
+   "scope": "efficiency of cells, torch batteries, power in r",
+   "switched_on_by": [
+    "power wasted in the internal resistance",
+    "energy dissipated in r"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "ratio wasted = I²r ÷ εI",
+    "large r → more I²r → less p.d. and power for the bulb"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(a)(ii)",
+     "how": "inferred",
+     "note": "total power ε × I; ER omitted r"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "7(b)(i)",
+     "how": "inferred",
+     "note": "ER used energy in the 300 Ω resistors"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "16",
+     "how": "inferred",
+     "note": "I²R not εI for external"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "dimmer bulb ignored; need energy/p.d. link"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "EL-46",
+   "name": "Cell V–I graph gives ε, r",
+   "statement": "In this world, plotting terminal p.d. V against current I for a cell gives a straight line. The y-intercept is ε and r is minus the gradient.",
+   "kind": "convention",
+   "scope": "internal resistance experiments and graphs",
+   "switched_on_by": [
+    "plot V against I",
+    "determine the internal resistance"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "V = −rI + ε ↔ y = mx + c → ε = intercept, r = −gradient (write r as subject)"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "\"gradient = −r\" refused"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "vary R, plot V vs I, gradient −r"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-47",
+   "name": "Divider shares p.d. by resistance",
+   "statement": "In this world, two resistors in series share the supply p.d. in the ratio of their resistances: Vout = R₂/(R₁ + R₂) × Vin and V₁/V₂ = R₁/R₂.",
+   "kind": "law",
+   "scope": "potential dividers, sensor circuits, voltmeter readings",
+   "switched_on_by": [
+    "potential divider",
+    "voltmeter across the resistor",
+    "calculate the voltmeter reading"
+   ],
+   "overridden_by": [
+    "question forbids the divider equation"
+   ],
+   "concludes": [
+    "identify which resistor the voltmeter is across → its share → × supply"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "1.2/(1.2 + 2.6) × 4.8"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(ii)",
+     "how": "inferred",
+     "note": "swap of which p.d. is pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(b)(i)",
+     "how": "inferred",
+     "note": "R/1200 = 5.1/0.9"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(c)(i)",
+     "how": "inferred",
+     "note": "1.1/9.3 × 6; omitted resistor"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(ii)",
+     "how": "inferred",
+     "note": "30/50 × 9"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "10",
+     "how": "inferred",
+     "note": "0 to 3.0 V"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "55/85 × 5"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(ii)",
+     "how": "inferred",
+     "note": "2.4 = R/(R + 12) × 6.0"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(b)(ii)",
+     "how": "inferred",
+     "note": "halves to 0.75 V at B"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "EL-48",
+   "name": "Sensor change runs through a chain",
+   "statement": "In this world, explaining a sensor reading means a chain: stimulus changes sensor resistance, total resistance and current change, the p.d. share shifts, then the meter reading changes.",
+   "kind": "hidden",
+   "scope": "explain-how-the-reading-changes questions",
+   "switched_on_by": [
+    "explain what happens to the readings",
+    "without using the potential divider equation"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "light up → LDR R down → I up → fixed resistor p.d. up → LDR p.d. down",
+    "final mark often depends on the share step"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(c)",
+     "how": "explicit",
+     "note": "forbids divider equation; four links"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "A depends on M share step"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "9",
+     "how": "inferred",
+     "note": "less light → both readings fall"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "light up → meter up"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(i)",
+     "how": "inferred",
+     "note": "R falls → V falls"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "EL-49",
+   "name": "Output position decides direction",
+   "statement": "In this world, a divider output across the fixed resistor rises when the sensor's resistance falls. Output across the sensor falls instead.",
+   "kind": "hidden",
+   "scope": "designing light and temperature sensors",
+   "switched_on_by": [
+    "design a circuit",
+    "reading rises as light increases"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "want reading to rise with light → voltmeter across fixed resistor (or ammeter in series)"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "voltmeter across LDR gives falling reading"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "output across LDR gives opposite behaviour"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(ii)",
+     "how": "inferred",
+     "note": "thermistor p.d. 4.8 − 3.2"
+    }
+   ],
+   "picture": "You might picture putting the voltmeter across the sensor to 'watch' it; in this world that makes the reading fall when you want it to rise.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-50",
+   "name": "Choose a comparable fixed resistor",
+   "statement": "In this world, a divider is most sensitive when the fixed resistor is similar in size to the sensor's resistance. A much larger fixed resistor takes almost all the p.d., so the output hardly changes.",
+   "kind": "law",
+   "scope": "choosing resistor values for sensors",
+   "switched_on_by": [
+    "which fixed resistor",
+    "suitable value",
+    "unsuitable"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "sensor range 1–5 kΩ, fixed 120 kΩ → output stuck near supply → choose value within sensor range"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "3(b)(iii)",
+     "how": "inferred",
+     "note": "120 kΩ: reading stays 4.7–4.8 V"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "750 Ω gives largest change"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "choose fixed and variable values; check both ends"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-51",
+   "name": "Output can never beat supply",
+   "statement": "In this world, a divider's output is always less than the supply p.d. So to get more than 5 V out, you need a supply of at least 6 V.",
+   "kind": "hidden",
+   "scope": "sensor design with output targets",
+   "switched_on_by": [
+    "output greater than 5.0 V"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "required Vout → choose Vin larger → then pick resistor values"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "supply below 6 V cannot give >5 V"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "EL-52",
+   "name": "A load draws current from divider",
+   "statement": "In this world, if something is connected to a divider's output and draws current, the two divider resistors no longer carry the same current. Work out each current first.",
+   "kind": "hidden",
+   "scope": "loaded potential dividers",
+   "switched_on_by": [
+    "connected to another circuit that draws a current"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "battery 3 mA, load 1 mA → 3 mA in top resistor → its p.d. → output = supply − that"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "9",
+     "how": "explicit",
+     "note": "load draws 1 mA, battery 3 mA"
+    }
+   ],
+   "picture": "You might picture the same current in both divider resistors; in this world a load steals some, so the bottom one carries less.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "EL-53",
+   "name": "Potentiometer finds a balance point",
+   "statement": "In this world, a potentiometer is a uniform wire used as a divider: p.d. is proportional to length. At the balance point the galvanometer reads zero, and e.m.f.s compare as balance lengths.",
+   "kind": "topic-model",
+   "scope": "potentiometer experiments comparing e.m.f.s",
+   "switched_on_by": [
+    "potentiometer",
+    "balance point",
+    "galvanometer"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "driver cell across wire → slide to null → l_A, l_B → E_A/E_B = l_A/l_B (calibrate with known 2.2 V)"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "ER: treated like a meter; few found balance point"
+    }
+   ],
+   "picture": "You might picture a potentiometer as a kind of meter; in this world it is a wire divider you balance against.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 0
+  },
+  {
+   "id": "EL-54",
+   "name": "Ammeter in series, voltmeter across",
+   "statement": "In this world, an ammeter goes in series and a voltmeter goes in parallel across only the component being tested. If a variable resistor is added, the voltmeter must stay across the component.",
+   "kind": "convention",
+   "scope": "circuit diagrams in practical descriptions",
+   "switched_on_by": [
+    "draw a circuit diagram",
+    "measure the resistance",
+    "describe an experiment"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "measure V and I → R = V/I for each reading → several readings → graph"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "voltmeter in series pitfall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "ammeter series, voltmeter across thermistor"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(i)",
+     "how": "inferred",
+     "note": "ER meters wrong positions"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "ammeter series, voltmeter across motor"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "voltmeter across LED"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "wrong voltmeter drops to Level 1"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "EL-55",
+   "name": "Circuit symbols must be exact",
+   "statement": "In this world, circuit diagrams must use the standard symbols for cells, LDRs, thermistors, LEDs and variable resistors. A home-made symbol costs marks.",
+   "kind": "convention",
+   "scope": "circuit drawing questions",
+   "switched_on_by": [
+    "draw a circuit",
+    "with the aid of a diagram"
+   ],
+   "overridden_by": [
+    "scheme allows ECF for a wrong variable-resistor symbol"
+   ],
+   "concludes": [
+    "draw standard symbols → right polarity for LED/diode"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(i)",
+     "how": "inferred",
+     "note": "correct symbols including four cells"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "wrong LDR symbol limits level"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "all symbols must be correct"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "6",
+     "how": "inferred",
+     "note": "ER mistook LED symbol for LDR"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "ECF for variable resistor symbol"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EL-56",
+   "name": "Improve with resolution and graphs",
+   "statement": "In this world, a good improvement is to take more readings by varying the p.d. and plot V against I, or to use meters with finer resolution. 'More accurate' or 'digital' meters score nothing.",
+   "kind": "convention",
+   "scope": "improving electrical experiments",
+   "switched_on_by": [
+    "suggest improvements",
+    "more precise"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "vary R or supply → several V, I pairs → gradient = R"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "Not more accurate or digital; supply ≤ 12 V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "decimal places show meter resolution"
+    }
+   ],
+   "picture": "You might picture 'a more accurate meter' as a fix; in this world you must say what improves, like resolution or more readings.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-57",
+   "name": "Limitations raise measured resistance",
+   "statement": "In this world, contact resistance at clips, lead resistance, wire heating and meter resistance are the named limitations. Each must be linked to its effect: measured resistance comes out too big.",
+   "kind": "hidden",
+   "scope": "evaluating resistivity and resistance experiments",
+   "switched_on_by": [
+    "suggest a limitation",
+    "value is too large",
+    "line does not pass through origin"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "limitation → extra or changing R → measured R larger → ρ larger"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "limitation plus effect on R"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "systematic: clips, leads, ohmmeter"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-58",
+   "name": "Electrical safety means limiting heating",
+   "statement": "In this world, electrical experiments are made safe by switching off between readings so wires do not heat, adding a resistor to limit current, and not using supplies above about 12 V.",
+   "kind": "convention",
+   "scope": "six-mark practical plans",
+   "switched_on_by": [
+    "safe",
+    "describe a safe experiment"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "state hazard → state control, e.g. switch off between readings"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "switch off to avoid heating; limiting resistor"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "do not allow supply > 12 V"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "EL-59",
+   "name": "Volt in base units",
+   "statement": "In this world, the ampere is the SI base unit and the coulomb is an ampere second. So the volt, one joule per coulomb, is kg m² A⁻¹ s⁻³.",
+   "kind": "convention",
+   "scope": "base units of electrical quantities",
+   "switched_on_by": [
+    "base units",
+    "show that the volt"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "V = W/Q → J/(A s) → kg m² s⁻² ÷ A s → kg m² A⁻¹ s⁻³"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "coulomb treated as base unit is pitfall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "1",
+     "how": "inferred",
+     "note": "ampere is the base unit"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "16",
+     "how": "inferred",
+     "note": "charge in coulombs"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "EL-60",
+   "name": "Percentage uncertainties add, powers multiply",
+   "statement": "In this world, for a product or quotient you add percentage uncertainties. A squared quantity counts twice.",
+   "kind": "convention",
+   "scope": "uncertainty in R, P, ρ, W",
+   "switched_on_by": [
+    "percentage uncertainty",
+    "± values given"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "R = V/I → %R = %V + %I",
+    "P = I²R → %P = 2 × %I + %R"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "13",
+     "how": "inferred",
+     "note": "4.0% + 2.5%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "8",
+     "how": "inferred",
+     "note": "2 × 5% + 10%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "8",
+     "how": "inferred",
+     "note": "same scale factor keeps 10%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "19",
+     "how": "inferred",
+     "note": "W = VIt: add"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(iii)",
+     "how": "inferred",
+     "note": "diameter percentage doubled"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "EL-61",
+   "name": "Give ratios as decimals",
+   "statement": "In this world, give a ratio as a decimal to be safe. A fraction like 31/92 was refused, though 2/9 was once allowed.",
+   "kind": "convention",
+   "scope": "ratio answers in circuits",
+   "switched_on_by": [
+    "ratio",
+    "calculate the ratio"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "divide out → 0.34"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(a)(ii)",
+     "how": "inferred",
+     "note": "reject fraction form"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(a)",
+     "how": "inferred",
+     "note": "allow 2/9"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "EL-1",
+    "EL-41"
+   ],
+   "case": "A 1.50 V chemical cell across 10.0 Ω gives less than 0.150 A, though no internal resistance was mentioned.",
+   "resolution": "The data win. The expected answer is the cell's internal resistance. Wire resistance is ignored.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-2",
+    "EL-57"
+   ],
+   "case": "Meters are ideal in calculations, but evaluation of a resistivity result allows a finite ammeter resistance.",
+   "resolution": "In 'suggest a limitation' parts the ideal-meter default is switched off. The limitation must be linked to a larger measured R.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-3",
+    "EL-28"
+   ],
+   "case": "Wires to two lamps are given resistance, against the zero-resistance default.",
+   "resolution": "Once wires get length and area, they are the component. Their p.d. is supply minus lamp p.d.s.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "25(c)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-24",
+    "EL-21"
+   ],
+   "case": "A curved I–V graph was meant as a filament lamp, but a candidate could read it as a ptc thermistor.",
+   "resolution": "Scheme allows ptc thermistor or heater element, though the spec only teaches NTC.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-20",
+    "EL-21"
+   ],
+   "case": "Treating identical lamps as fixed 12 Ω resistors gives a tidy answer of 4.",
+   "resolution": "Constant resistance for a filament lamp is wrong physics. The graph must be read at each p.d.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-47",
+    "EL-48"
+   ],
+   "case": "A question explains sensor readings but forbids the potential divider equation.",
+   "resolution": "The explicit ban wins. Marks come from the resistance-current-share chain instead.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(c)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-61",
+    "EL-45"
+   ],
+   "case": "Ratio of powers given as 31/92 was refused, but 2/9 was allowed in the specimen.",
+   "resolution": "No firm rule. A decimal is always accepted.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "EL-42",
+    "EL-1"
+   ],
+   "case": "Heating an NTC thermistor raises current; candidates said the voltmeter across the supply falls.",
+   "resolution": "Negligible internal resistance was stated, so the reading stays 3.0 V. Lost-volts reasoning needs a given r.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "24(a)(ii)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Explicit stem wording beats defaults: 'internal resistance r' turns on lost volts; 'negligible internal resistance' keeps the supply p.d. fixed even when current changes.",
+  "Measured data beat silence: when the current is less than e.m.f./R with no r mentioned, the scheme expects internal resistance, and explicitly ignores wire resistance.",
+  "The no-internal-resistance and ideal-meter defaults are usually written out in the stem (over 20 stems); the papers rarely rely on silence, but when they do (jun2016 Q9) the default still holds.",
+  "Context switches defaults off: in evaluation and limitation parts, contact, lead and ammeter resistance become creditworthy, while in calculations they are never needed.",
+  "Component topic models beat neat arithmetic: filament lamps must be read from their I–V graph, and constant resistance is labelled wrong physics even when it gives a tidy number.",
+  "A ban in the question beats the usual method: 'without using the potential divider equation' forces the qualitative chain.",
+  "Topic cues decide the electron model: in a photocell circuit the battery's e.m.f. plays no part in photon power; in diffraction, λ = h/p, not hc/λ, is credited."
+ ]
+}

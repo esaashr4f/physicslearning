@@ -1043,6 +1043,12 @@ pre.model {
 .plan-row > span:first-child { font-weight: 600; }
 
 .cheat-wrap { max-width: 880px; }
+.cheat .gcard { margin: 0 0 12px; padding: 10px 12px; border-radius: 8px; background: var(--surface); box-shadow: 0 0 0 1px var(--line); break-inside: avoid; }
+.cheat .gcard h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--f-body); color: var(--ink); }
+.cheat .gcard p { margin: 0 0 5px; } .cheat .gcard .rules { font-size: 12.5px; color: var(--ink-3); } .cheat .gcard .rules span { color: var(--pen); font-weight: 600; }
+.cheat .refs { font-size: 12.5px; color: var(--ink-3); } .cheat .kind { display: inline-block; margin-right: 4px; padding: 0 6px; border-radius: 4px; background: var(--surface-2); box-shadow: 0 0 0 1px var(--line); font-size: 11.5px; color: var(--ink-2); }
+.cheat ul.pic li i, .cheat dl.book i { color: var(--ink-2); } .cheat .mk { font-size: 12px; color: var(--pen); font-weight: 600; } .cheat details { margin-top: 4px; font-size: 12.5px; } .cheat summary { cursor: pointer; color: var(--accent); }
+.cheat h3.gsec { margin-top: 18px; }
 .wordsbtn + .searchbtn { margin-left: 8px; }
 .wordsbtn { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: 13px; white-space: nowrap; box-shadow: 0 0 0 1px var(--line); }
 .wordsbtn:hover { color: var(--ink); background: var(--surface-2); }
@@ -3329,6 +3335,7 @@ const ICONS = {
   cheatsheet: "M6 3h12v18H6zM9 7h6M9 11h6M9 15h4",
   words: "M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12M9 8h6",
   traps: "M12 3l9 16H3zM12 10v4M12 17v.01",
+  givens: "M5 4h14v16H5zM8 8h8M8 12h8M8 16h5M3 8h2M3 12h2M3 16h2",
   check: "M5 12.5l4.5 4.5L19 7",
 };
 function Icon({ n, size = 18 }) {
@@ -3336,11 +3343,11 @@ function Icon({ n, size = 18 }) {
 }
 const NAV = [
   { group: null, items: [["home", "Study plan"]] },
-  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["words", "Words explained"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["gaps", "Final gap check"]] },
+  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["words", "Words explained"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["givens", "The Givens"], ["gaps", "Final gap check"]] },
   { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["practice", "Practice set"], ["progress", "My progress"]] },
   { group: "Reference", items: [["papers", "Full papers"], ["spec", "Specification"], ["strategy", "Exam strategy"], ["analysis", "Paper analysis"], ["textbook", "Textbook guide"]] },
 ];
-const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The problem-solving steps behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", words: "Plain meanings of the exam and app jargon", cheatsheet: "Every definition, fact and equation on a few pages", traps: "Misconceptions, traps and near misses by topic", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome (spec point) and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
+const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The problem-solving steps behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", words: "Plain meanings of the exam and app jargon", cheatsheet: "Every definition, fact and equation on a few pages", givens: "The exam world’s rules, and where they clash", traps: "Misconceptions, traps and near misses by topic", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome (spec point) and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
 const HUBS = { learn: "Learn", practise: "Practise", library: "Reference" };
 const PAGE = Object.fromEntries(NAV.flatMap(g => g.items.map(([id, label]) => [id, { id, label, group: g.group }])));
 PAGE.hub = { id: "hub", label: "Sections", group: null };
@@ -3370,7 +3377,7 @@ function CheatSheet({ src = "data/cheatsheet.html", title = "Cheat sheet", intro
   useEffect(() => { setH(null); fetch(src).then(r => r.ok ? r.text() : "").then(setH).catch(() => setH("")); }, [src]);
   return html`<div class="ins"><div class="ins-inner pg cheat-wrap">
     <header class="page-head"><h1>${title}</h1><p>${intro || html`Everything the papers expect you to know: the principles to reason from, equations (and which ones you must carry yourself), definitions in mark-scheme wording, graph meanings, facts, practical know-how, conversions, marking rules and the explanation chains worth learning by heart. The same sheet is in the repo as a printable PDF.`}</p></header>
-    ${h == null ? html`<div class="skel"><i></i><i></i><i></i></div>` : html`<div class="cheat" onClick=${e => { const a = e.target.closest("a[data-jump]"); if (a) { e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "start" }); } }} dangerouslySetInnerHTML=${{ __html: h }}></div>`}
+    ${h == null ? html`<div class="skel"><i></i><i></i><i></i></div>` : html`<div class="cheat" onClick=${e => { const qa = e.target.closest("a[data-q]"); if (qa) { e.preventDefault(); const [pp, sl, qq] = qa.dataset.q.split("|"); goQuestion(+pp, sl, qq); return; } const a = e.target.closest("a[data-jump]"); if (a) { e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "start" }); } }} dangerouslySetInnerHTML=${{ __html: h }}></div>`}
   </div></div>`;
 }
 function Page({ children, narrow }) {
@@ -3612,6 +3619,7 @@ function App() {
     : v === "knowledge" ? html`<${Page}><${KnowledgeMap} data=${data} open=${open} /></${Page}>`
     : v === "gaps" ? html`<${Page}><${GapCheck} data=${data} /></${Page}>`
     : v === "words" ? html`<${CheatSheet} src="data/glossary.html" title="Words explained" intro="What the exam words, mark-scheme codes, specification terms and this app's own labels mean, in plain English, with examples." />`
+    : v === "givens" ? html`<${CheatSheet} src="data/givens.html" title="The Givens" intro="The rules of the exam world: what you can assume, what the question can switch off, and which rule wins when two clash. Tap a past-paper reference to open that question." />`
     : v === "cheatsheet" ? html`<${CheatSheet} />`
     : v === "traps" ? html`<${CheatSheet} src="data/traps.html" title="Traps and misconceptions" intro="The companion to the cheat sheet: the tempting wrong ideas, the slips mark schemes punish and real near misses, topic by topic. Read a topic before practising it and again after marking." />`
     : v === "mock" ? html`<${Page}><${MockExam} data=${data} onSaved=${() => {}} /></${Page}>`

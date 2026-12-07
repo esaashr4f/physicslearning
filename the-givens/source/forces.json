@@ -1,0 +1,4387 @@
+{
+ "section": "Forces and motion",
+ "premises": [
+  {
+   "id": "FM-1",
+   "name": "Air resistance negligible",
+   "statement": "In this world, if air resistance is negligible, the only force on a flying or falling body is its weight. So it accelerates downwards at g = 9.81 m s⁻², all the time.",
+   "kind": "vocabulary",
+   "scope": "free fall, projectiles, dropped and thrown balls, suvat falls",
+   "switched_on_by": [
+    "'air resistance has negligible effect'",
+    "'ignore air resistance'",
+    "'falls freely under gravity'"
+   ],
+   "overridden_by": [
+    "'affected by air resistance'",
+    "'reaches terminal velocity'",
+    "a drag expression such as F = kv² given"
+   ],
+   "concludes": [
+    "negligible air resistance → a = g down at every instant → suvat with a = 9.81 → horizontal velocity constant",
+    "only weight acts → mass cancels → all objects fall with the same acceleration"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "18",
+     "how": "explicit",
+     "note": "stem: air resistance negligible; KE at top from horizontal component"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "5",
+     "how": "explicit",
+     "note": "'Ignore air resistance'; horizontal velocity constant"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18",
+     "how": "explicit",
+     "note": "stem states negligible; suvat fall time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "stem states negligible; v = gt or v² = 2gs"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(d)",
+     "how": "explicit",
+     "note": "stem states negligible; s = ½gt²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "14",
+     "how": "explicit",
+     "note": "'falls freely under gravity. Air resistance is negligible'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "'Air resistance can be assumed to be negligible'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "stem states negligible; impact speed 6.3 m/s"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "11",
+     "how": "explicit",
+     "note": "stem states negligible; speed after 2.0 m fall"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18",
+     "how": "explicit",
+     "note": "bullet flight; range = horizontal speed × time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "explicit",
+     "note": "stem states negligible; t = u/g"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "'effect of air resistance is negligible'; more refs exist"
+    }
+   ],
+   "explicit": 12,
+   "inferred": 0
+  },
+  {
+   "id": "FM-2",
+   "name": "Affected by air resistance",
+   "statement": "In this world, if a body is 'affected by air resistance', drag pushes against its motion. Drag gets bigger as the body speeds up. So the acceleration gets smaller and the graph curves.",
+   "kind": "vocabulary",
+   "scope": "falling balls, projectiles with drag, skydivers, parachutes",
+   "switched_on_by": [
+    "'affected by air resistance'",
+    "'drag'",
+    "'paper ball', 'feather', 'skydiver', 'parachute'"
+   ],
+   "overridden_by": [
+    "'air resistance is negligible'"
+   ],
+   "concludes": [
+    "drag opposes motion and grows with v → resultant falls → v-t gradient decreases → lower speed, reached later",
+    "projectile with drag → path always below drag-free path → peak reached earlier, steeper descent"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(c)",
+     "how": "explicit",
+     "note": "path below original; peak before the goal"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "v-t curves, lower final velocity, lands later"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "3",
+     "how": "inferred",
+     "note": "resultant = weight plus small drag opposite velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "skydiver acceleration decreases with time"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "3",
+     "how": "inferred",
+     "note": "a starts at g and decreases to zero"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "acceleration falls because drag increases with speed"
+    }
+   ],
+   "picture": "You might picture drag as a fixed force; in this world drag grows with speed, so the acceleration keeps shrinking and the v-t line curves.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 4
+  },
+  {
+   "id": "FM-3",
+   "name": "From rest means u = 0",
+   "statement": "In this world, 'from rest', 'dropped', 'released' or 'initially stationary' means the starting velocity is zero. So u = 0.",
+   "kind": "vocabulary",
+   "scope": "suvat calculations, falls, trolleys, lifts, collisions with stationary targets",
+   "switched_on_by": [
+    "'released from rest'",
+    "'dropped'",
+    "'initially at rest'",
+    "'stationary' target body"
+   ],
+   "overridden_by": [
+    "an initial speed or launch velocity given"
+   ],
+   "concludes": [
+    "u = 0 → s = ½at² → t = √(2s/a)",
+    "u = 0 and constant a → final velocity = 2 × average velocity = 2s/t",
+    "stationary target → its initial momentum is zero"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "from rest: 0.80 = ½ × 3.0 × t²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "v = 2s/t because u = 0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(i)",
+     "how": "inferred",
+     "note": "must use u = 0 to reach t² = (2/g)h"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "14",
+     "how": "explicit",
+     "note": "released from rest; v-t line from origin"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "11",
+     "how": "explicit",
+     "note": "'initially at rest'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "lift accelerates 'from rest'"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "9",
+     "how": "explicit",
+     "note": "'accelerates uniformly from rest'; ratio 1:3:5:7"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "explicit",
+     "note": "car starts from rest; v = at"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "stationary carbon atom has zero momentum"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "stationary puck: impulse = final momentum"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 2
+  },
+  {
+   "id": "FM-4",
+   "name": "Uniform body: weight at centre",
+   "statement": "In this world, 'uniform' means the weight acts at the middle of the object. That is the midpoint of a rod or beam, or the centre of a cylinder or prism.",
+   "kind": "vocabulary",
+   "scope": "moments, equilibrium, hinged rods, beams, planks, toppling",
+   "switched_on_by": [
+    "'uniform rod', 'uniform beam', 'uniform plank'",
+    "'uniform cylinder', 'uniform prism'"
+   ],
+   "overridden_by": [
+    "a stated centre of gravity position",
+    "attached loads (add their own moments)"
+   ],
+   "concludes": [
+    "uniform → weight at midpoint → moment arm = L/2 from an end pivot → principle of moments",
+    "uniform rod with cable at midpoint → cable passes through centre of gravity → three-force concurrency fixes hinge force"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "9",
+     "how": "inferred",
+     "note": "ER: missed 'uniform'; strong candidates underlined it"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "uniform platform; weight at 2.5 m of 5 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "uniform plank; weight 0.7 m from P"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "10",
+     "how": "explicit",
+     "note": "uniform beam; moment W(L/2)cosθ"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "15",
+     "how": "explicit",
+     "note": "uniform 0.80 m beam; weight at 0.40 m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "15",
+     "how": "explicit",
+     "note": "uniform rod balanced horizontally"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "3(b)(ii)",
+     "how": "inferred",
+     "note": "rod weight at centre 0.300 m; ER: ignored it"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "uniform rod weight ALρg at centre"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(b)(ii)",
+     "how": "explicit",
+     "note": "uniform prism: centre of gravity from medians"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "uniform cylinder: weight acts on axis, 16 mm"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(a)",
+     "how": "inferred",
+     "note": "rod weight at l/2, wire at l"
+    }
+   ],
+   "picture": "You might picture a beam's weight spread out or ignored; in this world a uniform body's weight acts at its centre and has a moment.",
+   "clash": true,
+   "explicit": 8,
+   "inferred": 3
+  },
+  {
+   "id": "FM-5",
+   "name": "Smooth or frictionless surface",
+   "statement": "In this world, 'smooth' or 'friction negligible' means there is no friction. On a slope the only force pulling it down the slope is mg sinθ. So a = g sinθ.",
+   "kind": "vocabulary",
+   "scope": "ramps, trolleys, ice pucks, horizontal surfaces",
+   "switched_on_by": [
+    "'smooth ramp'",
+    "'smooth horizontal surface'",
+    "'frictional force is negligible'"
+   ],
+   "overridden_by": [
+    "a friction or resistive force value given"
+   ],
+   "concludes": [
+    "smooth slope → forces are weight and normal contact (plus any tension) → along slope a = g sinθ → θ = sin⁻¹(a/g)",
+    "smooth horizontal surface → resultant = applied horizontal forces → a = F/m"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "smooth ramp: only tension and weight besides normal force"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "frictional forces negligible; a = g sinθ; tan rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "smooth horizontal surface; a = resultant/m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(ii)",
+     "how": "explicit",
+     "note": "friction between ice and puck negligible; momentum conserved"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "FM-6",
+   "name": "Constant velocity means zero resultant",
+   "statement": "In this world, 'constant speed', 'constant velocity', 'at rest', 'stationary' and 'in equilibrium' all mean the same thing for forces. The resultant force is zero. This is true moving up or down.",
+   "kind": "vocabulary",
+   "scope": "free-body diagrams, lifts, pushing at steady speed, floating, equilibrium",
+   "switched_on_by": [
+    "'constant speed', 'constant velocity'",
+    "'at rest', 'stationary'",
+    "'in equilibrium'",
+    "'descends at constant speed'"
+   ],
+   "overridden_by": [
+    "'accelerates', 'decelerates', 'momentarily at rest'"
+   ],
+   "concludes": [
+    "constant velocity → a = 0 → resultant F = 0 → forward force = resistive force; normal force = weight",
+    "lift moving at constant speed → scale reading = weight (700 N), up or down"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "constant speed: equal arrows for T and friction"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "push = friction = 24 N; ER: used mv"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "descending at constant speed: reading stays 700 N"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "16",
+     "how": "inferred",
+     "note": "equilibrium need not mean at rest"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "no resultant force so trolley stays at rest"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "15",
+     "how": "explicit",
+     "note": "stationary submerged object: forces balance"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "11",
+     "how": "explicit",
+     "note": "floating at rest: upthrust = weight"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "point X in equilibrium: resultant of springs = W upward"
+    }
+   ],
+   "picture": "You might picture a body moving downward as pressing less, or motion needing a net force; in this world constant velocity, up or down, means zero resultant force.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 2
+  },
+  {
+   "id": "FM-7",
+   "name": "Terminal velocity: forces balance",
+   "statement": "In this world, at terminal velocity the drag (plus any upthrust) equals the weight. So the resultant force is zero. The acceleration is zero and the velocity stays constant.",
+   "kind": "vocabulary",
+   "scope": "falling feathers, paper balls, spheres in liquids, parachutes",
+   "switched_on_by": [
+    "'terminal velocity'",
+    "'reaches a constant speed in the liquid'"
+   ],
+   "overridden_by": [
+    "question states the body is still accelerating"
+   ],
+   "concludes": [
+    "terminal velocity → weight = drag (+ upthrust) → resultant zero → a = 0 → v constant",
+    "given drag = kv² → mg = kv_t² → v_t = √(mg/k)",
+    "in a liquid: drag = weight − upthrust → solve for η or r"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "weight = air resistance; resultant zero; a zero"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "4",
+     "how": "explicit",
+     "note": "0.13v² = 0.030 × 9.81 gives 1.5 m/s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(d)(i)",
+     "how": "explicit",
+     "note": "terminal velocity = constant velocity; 'a = 0' allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "explicit",
+     "note": "drag = weight − upthrust at 1.8 m/s"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "equal distances per interval show terminal velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "3",
+     "how": "inferred",
+     "note": "acceleration falls to zero at terminal velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "7",
+     "how": "explicit",
+     "note": "both balls reach terminal velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(d)",
+     "how": "explicit",
+     "note": "terminal velocity formula used to find radius"
+    }
+   ],
+   "picture": "You might picture the weight shrinking or the object stopping as it slows; in this world weight is unchanged and drag has grown to match it, so velocity is constant.",
+   "clash": true,
+   "explicit": 7,
+   "inferred": 1
+  },
+  {
+   "id": "FM-8",
+   "name": "Momentarily at rest still accelerates",
+   "statement": "In this world, a body that is momentarily at rest still accelerates. At the top of a throw its velocity is zero, but the forces on it have not gone away.",
+   "kind": "vocabulary",
+   "scope": "maximum height, bounces, turning points, diving birds",
+   "switched_on_by": [
+    "'maximum height'",
+    "'momentarily at rest'",
+    "'briefly stationary at its greatest depth'"
+   ],
+   "overridden_by": [
+    "'at rest' with forces balanced (equilibrium)"
+   ],
+   "concludes": [
+    "at the top → vertical velocity = 0 → only horizontal component remains → KE = K cos²θ",
+    "stationary at greatest depth → drag zero → upthrust > weight → upward acceleration"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "14",
+     "how": "inferred",
+     "note": "max height where velocity is zero after rebound"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "14",
+     "how": "explicit",
+     "note": "seabird briefly stationary: acceleration upward"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(a)",
+     "how": "inferred",
+     "note": "vertical component zero at highest point"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "18",
+     "how": "inferred",
+     "note": "KE at top = 0.75K, not zero"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "time to top: vertical velocity reaches zero"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(ii)",
+     "how": "inferred",
+     "note": "v-t line to v = 0 with same gradient g"
+    }
+   ],
+   "picture": "You might picture zero velocity as zero acceleration, or KE zero at the top; in this world the acceleration continues and only the vertical velocity is zero.",
+   "clash": true,
+   "explicit": 1,
+   "inferred": 5
+  },
+  {
+   "id": "FM-9",
+   "name": "Perfectly elastic collision",
+   "statement": "In this world, 'perfectly elastic' means kinetic energy is conserved, as well as momentum. The bodies separate at the same relative speed they approached with.",
+   "kind": "vocabulary",
+   "scope": "collision calculations, definitions, glider and atom collisions",
+   "switched_on_by": [
+    "'perfectly elastic'",
+    "'elastic collision'"
+   ],
+   "overridden_by": [
+    "'sticks', 'inelastic', or speeds showing KE lost"
+   ],
+   "concludes": [
+    "elastic → momentum and KE equations both hold → solve for unknown velocity or mass",
+    "identical masses, equal speeds, head-on, elastic → each rebounds at the same speed v"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "perfectly elastic; momentum or KE method credited"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "conserved: momentum and kinetic energy"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(i)",
+     "how": "explicit",
+     "note": "KE conserved; ER: 'energy conserved' refused"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(ii)",
+     "how": "explicit",
+     "note": "momentum or KE route gives 0.48 kg"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "14",
+     "how": "explicit",
+     "note": "elastic identical particles rebound at v"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(iii)",
+     "how": "explicit",
+     "note": "approach speed = separation speed accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "elastic: KE 0.015 J before and after"
+    }
+   ],
+   "picture": "You might picture 'elastic' as springy or 'energy conserved'; in this world the word means kinetic energy specifically is conserved.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 1
+  },
+  {
+   "id": "FM-10",
+   "name": "Inelastic and sticking collisions",
+   "statement": "In this world, every collision conserves momentum and total energy. An inelastic collision loses kinetic energy. Bodies that stick together move off as one combined mass.",
+   "kind": "vocabulary",
+   "scope": "collisions, sticking gliders, comet impacts, KE checks",
+   "switched_on_by": [
+    "'inelastic'",
+    "'sticks to', 'stick together', 'move off together'"
+   ],
+   "overridden_by": [
+    "'perfectly elastic'",
+    "an external force acting during the collision"
+   ],
+   "concludes": [
+    "stick together → (m₁ + m₂)v = total momentum → v",
+    "compute KE before and after → KE after smaller → collision inelastic",
+    "list conserved quantities → momentum, total energy, mass; never kinetic energy"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "conserved: momentum, total energy, mass; KE rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "10",
+     "how": "explicit",
+     "note": "inelastic, no external forces: total momentum conserved"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "combined 5.0 kg: (2.0+3.0)v = 10"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "sticks: KE falls, so inelastic; 'energy' alone refused"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "glider A sticks to B; KE falls to 0.0056 J"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "10",
+     "how": "inferred",
+     "note": "trolleys stick; external force zero"
+    }
+   ],
+   "picture": "You might picture energy being lost in a crash; in this world total energy is always conserved and only kinetic energy is lost in an inelastic collision.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 2
+  },
+  {
+   "id": "FM-11",
+   "name": "Stopping distance vocabulary",
+   "statement": "In this world, stopping distance = thinking distance + braking distance. During the reaction time the car keeps its full speed. Then the brakes give a constant deceleration.",
+   "kind": "vocabulary",
+   "scope": "vehicle stopping, v-t graphs of braking cars and trains",
+   "switched_on_by": [
+    "'stopping distance'",
+    "'thinking distance', 'reaction time'",
+    "'braking distance'",
+    "tired driver, slippery or resistive surface"
+   ],
+   "overridden_by": [
+    "question asks for braking distance only"
+   ],
+   "concludes": [
+    "v-t: flat section = reaction time, area = thinking distance; sloping section area = braking distance; total area = stopping distance",
+    "tired driver → flat section longer, slope unchanged; better grip → slope steeper, flat section unchanged",
+    "halve speed, same braking force → thinking distance halves, braking time halves, braking distance quarters"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "stopping = thinking + braking"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "10",
+     "how": "inferred",
+     "note": "ER: took braking area only"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "13",
+     "how": "inferred",
+     "note": "constant-v section = reaction time; slope area = braking"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(iii)",
+     "how": "explicit",
+     "note": "37 m; braking-only 24 m scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(c)(i)",
+     "how": "explicit",
+     "note": "tired driver: flat section longer only"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(c)(ii)",
+     "how": "explicit",
+     "note": "resistive surface: slope steeper only"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "half speed: same gradient, same 0.7 s"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(e)",
+     "how": "inferred",
+     "note": "braking distance quartered, thinking distance halved"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(d)",
+     "how": "inferred",
+     "note": "braking time excludes reaction time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(b)",
+     "how": "explicit",
+     "note": "total stopping distance from t = 0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "braking area ½ × 3 × 14 = 21 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(a)",
+     "how": "inferred",
+     "note": "deceleration from braking section only"
+    }
+   ],
+   "picture": "You might picture stopping distance as how far the brakes take; in this world it also includes the distance covered at full speed before braking starts.",
+   "clash": true,
+   "explicit": 5,
+   "inferred": 7
+  },
+  {
+   "id": "FM-12",
+   "name": "Negligible mass components",
+   "statement": "In this world, if a wire, string or stick has negligible mass, it has no weight of its own. All the weight belongs to the load it holds.",
+   "kind": "vocabulary",
+   "scope": "hanging wires, pogo sticks, springs supporting loads",
+   "switched_on_by": [
+    "'negligible mass'",
+    "'mass of the stick is negligible compared with'"
+   ],
+   "overridden_by": [
+    "mass of the support given"
+   ],
+   "concludes": [
+    "massless wire → tension equals load weight → stress = mg/A",
+    "pogo stick mass negligible → energy calculations use the clown's 68 kg only"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "12",
+     "how": "explicit",
+     "note": "wire of negligible mass holds 3.0 kg; stress = mg/A"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "pogo stick mass negligible; GPE route uses 68 kg"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "FM-13",
+   "name": "g is 9.81 everywhere",
+   "statement": "In this world, g = 9.81 m s⁻² at every height. Take it from the data booklet. Using g = 10 loses a mark, except in estimates.",
+   "kind": "default",
+   "scope": "every weight, free-fall and moment calculation",
+   "switched_on_by": [
+    "any mass in kg needing a weight",
+    "any free fall or projectile"
+   ],
+   "overridden_by": [
+    "a different acceleration stated for the body",
+    "an estimate question (g = 10 then allowed)"
+   ],
+   "concludes": [
+    "mass → W = m × 9.81 → use in F = ma, moments, upthrust",
+    "free fall → a = 9.81 in suvat → answers to 2–3 s.f."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "g = 9.8 accepted; g = 10 only gets C1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "g = 10 not allowed unless already penalised"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "explicit",
+     "note": "'Not g = 10 m s⁻²'"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "g = 10 used: maximum 2/3"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(i)",
+     "how": "inferred",
+     "note": "ER: use 9.81 not 10"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "ER: used 10 N/kg instead of 9.81"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "estimate: g = 10 allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "explicit",
+     "note": "g = 10 allowed here (40 N)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "ER: not using g from the data sheet"
+    }
+   ],
+   "picture": "You might picture g as a round 10; in this world it is 9.81 m s⁻², and 10 costs a mark outside estimates.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 3
+  },
+  {
+   "id": "FM-14",
+   "name": "Given acceleration overrides g",
+   "statement": "In this world, if the question gives a body its own acceleration, use that number. A trolley on a ramp or a lift does not accelerate at g. Using 9.81 is wrong physics.",
+   "kind": "default",
+   "scope": "suvat for trolleys, lifts, vehicles with stated acceleration",
+   "switched_on_by": [
+    "'acceleration of 3.0 m s⁻²'",
+    "'lift accelerates upwards at 2.4 m s⁻²'"
+   ],
+   "overridden_by": [
+    "body falls freely with no other force"
+   ],
+   "concludes": [
+    "stated a → use it in suvat → g appears only in weight mg"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "0.40 s from 9.8 scores 1 only"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "use of 9.81 is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "ER: confused 2.4 with 9.81"
+    }
+   ],
+   "picture": "You might picture every falling-type problem using g; in this world g belongs only to free fall, and the stated acceleration governs everything else.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "FM-15",
+   "name": "Bounces lose kinetic energy",
+   "statement": "In this world, a bouncing ball comes back up slower than it hit the ground. So it rises lower than it fell from, unless the question says the bounce is elastic.",
+   "kind": "default",
+   "scope": "bouncing balls, s-t and v-t graphs with impacts",
+   "switched_on_by": [
+    "'bounces', 'rebounds', 'hits the floor'"
+   ],
+   "overridden_by": [
+    "'perfectly elastic' bounce stated"
+   ],
+   "concludes": [
+    "impact → velocity reverses sign → rebound speed < impact speed → max height < drop height",
+    "rebound speed < impact speed → KE not conserved → bounce not elastic"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(e)",
+     "how": "explicit",
+     "note": "max after bounce below 2 m; ER: full height"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "rebound speed less than impact speed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(iii)",
+     "how": "explicit",
+     "note": "speeds differ so KE not conserved"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(iii)",
+     "how": "inferred",
+     "note": "rebound height 0.90 m from 4.2 m/s"
+    }
+   ],
+   "picture": "You might picture a ball bouncing back to its drop height; in this world a bounce loses kinetic energy, so it rises lower.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FM-16",
+   "name": "Earth belongs to the system",
+   "statement": "In this world, a falling ball and the Earth pull on each other. The Earth gains equal and opposite momentum. So with the Earth included, total momentum is conserved.",
+   "kind": "default",
+   "scope": "falling objects and momentum conservation, N3 partner of weight",
+   "switched_on_by": [
+    "'falling ball gains momentum'",
+    "'pair force to the weight'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "ball gains downward momentum → Earth gains equal upward momentum → total unchanged",
+    "weight is Earth pulling ball → partner force: ball pulling Earth, acting on the Earth"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "Earth in system; 'ground' rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "partner of weight acts on Earth; planet/ground allowed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(b)(i)",
+     "how": "inferred",
+     "note": "ER: named ball or table"
+    }
+   ],
+   "picture": "You might picture a falling ball breaking momentum conservation; in this world the Earth gains equal and opposite momentum.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "FM-17",
+   "name": "Moving bodies are particles",
+   "statement": "In this world, moving bodies are treated as particles. Each has one velocity along a line. At AS, collisions are head-on, in one dimension.",
+   "kind": "topic-model",
+   "scope": "suvat, F = ma, momentum, collisions",
+   "switched_on_by": [
+    "'collides', 'head-on', 'rebounds normally'",
+    "velocity, acceleration, momentum questions"
+   ],
+   "overridden_by": [
+    "moments, couples, equilibrium of extended bodies",
+    "ball size matters for distance fallen"
+   ],
+   "concludes": [
+    "particle model → one velocity per body → p = mv along a line with signs → conservation in 1D"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "head-on collision, rebound along same line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "incident and rebounding normally to the wall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(ii)",
+     "how": "inferred",
+     "note": "1D momentum with −12 m/s"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "gliders on one line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "14",
+     "how": "explicit",
+     "note": "head-on collision of identical particles"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 2
+  },
+  {
+   "id": "FM-18",
+   "name": "Statics: rigid bodies with moments",
+   "statement": "In this world, beams, rods and planks in balance questions are rigid. They do not bend. Each force can turn the body about any point.",
+   "kind": "topic-model",
+   "scope": "moments, couples, hinges, toppling, centre of gravity",
+   "switched_on_by": [
+    "'pivot', 'hinge', 'beam', 'rod', 'plank', 'balances', 'topple'"
+   ],
+   "overridden_by": [
+    "materials questions about sagging or stretching (deformation model)"
+   ],
+   "concludes": [
+    "extended body → two conditions: ΣF = 0 and Σmoments = 0 → choose pivot at unknown force → solve"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "platform pivoted at wall, moments about pivot"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "plank horizontal and rigid; moments about P"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(c)",
+     "how": "inferred",
+     "note": "cylinder topples about edge X"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "spine as pivot with moments"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(c)",
+     "how": "inferred",
+     "note": "lever pivot; moment arms"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "FM-19",
+   "name": "Fluid model: density, pressure, upthrust",
+   "statement": "In this world, a fluid pushes on every surface of an object in it. The push is bigger deeper down. This difference gives an upward force called upthrust.",
+   "kind": "topic-model",
+   "scope": "density, pressure, upthrust, floating, submerged objects",
+   "switched_on_by": [
+    "'submerged', 'immersed', 'floats', 'water', 'oil'",
+    "'upthrust', 'buoyancy force'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "immersed body → upthrust U → forces: weight, upthrust, plus tension/drag/applied force → balance or F = ma"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "forces: weight, upthrust, tension; ER: missed two"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "inferred",
+     "note": "drag = weight − upthrust"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "14",
+     "how": "inferred",
+     "note": "seabird: upthrust exceeds weight"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "5",
+     "how": "explicit",
+     "note": "balloon: upthrust, weight, drag"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2
+  },
+  {
+   "id": "FM-20",
+   "name": "suvat for constant acceleration",
+   "statement": "In this world, the four suvat equations in the booklet work whenever acceleration is constant along a straight line. Free fall with no air resistance counts.",
+   "kind": "law",
+   "scope": "linear motion, free fall, vertical projectile motion, braking",
+   "switched_on_by": [
+    "'uniformly accelerates'",
+    "'constant deceleration'",
+    "free fall"
+   ],
+   "overridden_by": [
+    "changing acceleration (drag, curved v-t graph): use graph areas and gradients"
+   ],
+   "concludes": [
+    "list s, u, v, a, t → pick equation missing the unwanted one → rearrange → substitute SI values",
+    "v² against x straight line → gradient = 2a → braking force = m × gradient/2",
+    "uniform a from rest → distances in successive seconds in ratio 1:3:5:7"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "s = ½at², other suvat routes accepted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "u² vs x gradient = 2a"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "v² = u² + 2as"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "student takes deceleration as constant"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)2",
+     "how": "explicit",
+     "note": "0 = 17² + 2a × 310"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "9",
+     "how": "inferred",
+     "note": "1:3:5:7 ratio from uniform acceleration"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(d)",
+     "how": "explicit",
+     "note": "120 = ½ × 9.81 × t²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "vv² = 2.33² + 2 × 9.81 × 2.4"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "v² = 2 × 9.81 × 1.23 or v = gt"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "h = ut − ½gt²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "8.5 = ½ × 2.4 × t²"
+    }
+   ],
+   "explicit": 9,
+   "inferred": 2
+  },
+  {
+   "id": "FM-21",
+   "name": "Projectile components are independent",
+   "statement": "In this world, a projectile's horizontal and vertical motions are separate. Horizontal velocity stays constant. Vertical motion has acceleration g. The two share only the flight time.",
+   "kind": "law",
+   "scope": "projectiles, horizontally launched balls, kicked and thrown balls",
+   "switched_on_by": [
+    "'thrown', 'kicked', 'fired', 'launched at θ'",
+    "'leaves a horizontal surface'"
+   ],
+   "overridden_by": [
+    "air resistance acting on the projectile"
+   ],
+   "concludes": [
+    "resolve launch: uH = u cosθ, uV = u sinθ → vertical suvat gives t → range = uH × t",
+    "horizontal launch → initial vertical velocity zero → t from s = ½gt² → x = uH t",
+    "level ground → flight symmetric → total time = 2 × time to top → range = 2 × uH × t_top"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "5",
+     "how": "explicit",
+     "note": "horizontal velocity-time graph is constant"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(d)",
+     "how": "inferred",
+     "note": "ER: horizontal speed used as vertical u"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(b)",
+     "how": "explicit",
+     "note": "horizontal distance 3.6 × 0.58"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "vH = 18/0.64; no horizontal acceleration"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(b)(i)",
+     "how": "explicit",
+     "note": "R = 12 × 0.71"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18",
+     "how": "explicit",
+     "note": "R = 200 cos30° × t"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "range = 2 × 8.5 × 1.5"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(c)",
+     "how": "explicit",
+     "note": "t = 2u sin30°/g; range 25.4 m"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "ball leaves horizontal surface; R = v√(2h/g)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(b)(iii)",
+     "how": "inferred",
+     "note": "impact angle tan⁻¹(vV/vH)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "18",
+     "how": "inferred",
+     "note": "top KE from horizontal component only"
+    }
+   ],
+   "picture": "You might picture the ball slowing sideways, or a horizontal throw falling with its throw speed; in this world sideways speed stays constant and vertical speed starts at zero.",
+   "clash": true,
+   "explicit": 7,
+   "inferred": 4
+  },
+  {
+   "id": "FM-22",
+   "name": "Kinematic graph gradients and areas",
+   "statement": "In this world, the gradient of a displacement–time graph is velocity. The gradient of a velocity–time graph is acceleration. The area under a velocity–time graph is displacement.",
+   "kind": "law",
+   "scope": "s-t and v-t graph reading, sketching, describing motion",
+   "switched_on_by": [
+    "displacement–time graph",
+    "velocity–time graph",
+    "'describe and explain the velocity'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "s-t: steeper → faster; straight → constant v; curving flatter → decelerating; gradient = 0 → at rest",
+    "v-t: negative gradient → deceleration; straight → constant a; area (counted for curves) → displacement",
+    "sketch falling height–time → curve with increasing steepness, never straight lines"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(b)",
+     "how": "explicit",
+     "note": "velocity equals gradient must be stated"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "B1 'velocity = gradient' must be explicit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "1",
+     "how": "inferred",
+     "note": "max velocity at steepest gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "negative gradient; straight line → constant deceleration"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "distance = area including initial velocity area"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "acceleration = 6.0/3.0"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "acceleration = gradient; area refused"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(b)",
+     "how": "explicit",
+     "note": "gradient decreases → decelerating; 'changes' too vague"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(e)",
+     "how": "explicit",
+     "note": "not straight lines on height–time sketch"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(i)",
+     "how": "explicit",
+     "note": "deceleration = 18/2.7"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "14",
+     "how": "inferred",
+     "note": "free fall v-t straight line from origin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(a)(i)",
+     "how": "explicit",
+     "note": "gradient of v-t ≈ 9.8 m/s²"
+    }
+   ],
+   "picture": "You might picture a displacement–time graph as a picture of the path or speed; in this world its gradient is velocity, and a v-t graph's area is displacement.",
+   "clash": true,
+   "explicit": 10,
+   "inferred": 2
+  },
+  {
+   "id": "FM-23",
+   "name": "Resultant force equals mass times acceleration",
+   "statement": "In this world, resultant force = mass × acceleration. Add up every force first, including the weight mg. One force is the resultant only if it acts alone.",
+   "kind": "law",
+   "scope": "lifts, cables lifting loads, braking, buggies, accelerating tubes",
+   "switched_on_by": [
+    "'accelerates', 'decelerates'",
+    "tension, normal force or drag plus weight"
+   ],
+   "overridden_by": [
+    "constant velocity (resultant zero)"
+   ],
+   "concludes": [
+    "lift up at a: R − mg = ma → R = m(g + a) → reading above weight",
+    "tension − resistance = ma → resistance = tension component − ma",
+    "braking force = m × deceleration (from v-t gradient)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "11",
+     "how": "explicit",
+     "note": "T = W + (W/g)a = 48 N"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "2",
+     "how": "explicit",
+     "note": "T = m(g + a); mg − ma rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "R − 700 = 71.4 × 2.4; ER: gave resultant"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "resultant 4.2 − 0.8 N; m = W/g"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "680cos55° − R = 150 × 2.0"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "resultant of two forces 4.5 N then a = F/m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(ii)",
+     "how": "explicit",
+     "note": "braking force 1200 × 6.7"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(d)",
+     "how": "explicit",
+     "note": "F = 950 × 20/2.5"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "accelerating up: tension > weight; decelerating: less"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "5",
+     "how": "explicit",
+     "note": "downward acceleration needs W > U + F"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "3(b)(i)",
+     "how": "explicit",
+     "note": "a = 48/0.6"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)3",
+     "how": "explicit",
+     "note": "F = 1.9 × 10⁵ × 0.47"
+    }
+   ],
+   "picture": "You might picture the scale reading in a rising lift as just the extra force, or as less; in this world it is weight plus ma.",
+   "clash": true,
+   "explicit": 11,
+   "inferred": 1
+  },
+  {
+   "id": "FM-24",
+   "name": "Newton's second law as momentum rate",
+   "statement": "In this world, Newton's second law says: resultant force is proportional to the rate of change of momentum. F = ma is only a special case of it.",
+   "kind": "law",
+   "scope": "N2 statements, p-t graphs, force from Δp/Δt",
+   "switched_on_by": [
+    "'State Newton's second law'",
+    "'rate of change of momentum'",
+    "momentum–time graph"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "define N2 → 'resultant force ∝ rate of change of momentum' → F = ma alone scores zero",
+    "p-t graph → gradient = force → steepest part = largest force",
+    "force × time asked as 'rate of change of momentum' → answer is the force itself, unit N"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "F = ma and 'change over time' rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "F = ma ignored; ER: impulse wording"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "F = ma alone not credited"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "11",
+     "how": "explicit",
+     "note": "rate of change of momentum = 100 N"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "3000 N; unit kg m s⁻² or N"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "6",
+     "how": "inferred",
+     "note": "acceleration has the shape of F"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "16",
+     "how": "inferred",
+     "note": "steepest v-t part: greatest rate of change of momentum"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "gradients of p-t graphs are forces"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(d)",
+     "how": "explicit",
+     "note": "gravity acts so momentum changes"
+    }
+   ],
+   "picture": "You might picture F = ma as Newton's second law; in this world it is only a special case, and the definition must say rate of change of momentum.",
+   "clash": true,
+   "explicit": 7,
+   "inferred": 2
+  },
+  {
+   "id": "FM-25",
+   "name": "Newton's first law",
+   "statement": "In this world, a body stays at rest, or keeps moving at constant velocity, unless a resultant force acts on it.",
+   "kind": "law",
+   "scope": "trolleys on accelerating trucks, objects coasting, equilibrium explanations",
+   "switched_on_by": [
+    "'explain using Newton's laws why it stays still'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "no resultant force → no acceleration → velocity unchanged; explanation must name zero resultant force"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(b)",
+     "how": "explicit",
+     "note": "stays at rest: no resultant force; third law refused"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "constant speed: resultant force zero, reading 700 N"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "16",
+     "how": "inferred",
+     "note": "equilibrium: may move at constant velocity"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "FM-26",
+   "name": "Newton's third law pairs",
+   "statement": "In this world, a Newton's third law pair is two forces of the same type. They are equal and opposite. They act on two different bodies.",
+   "kind": "law",
+   "scope": "N3 statements, weight and normal force, collision forces",
+   "switched_on_by": [
+    "'Newton's third law'",
+    "'force pair'",
+    "'interaction'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "W and N on one body → same body and different types → not an N3 pair → equal only by equilibrium",
+    "collision → forces on each body equal and opposite at every instant → F-t graphs mirror"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(b)(ii)",
+     "how": "explicit",
+     "note": "equal magnitude, opposite direction at all times"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "W = N not N3: same object, different types"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "16",
+     "how": "inferred",
+     "note": "equal and opposite forces on one body are not N3"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "9",
+     "how": "explicit",
+     "note": "N3 pair do not act on same body"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "different types, same body, so no pair"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "ER: 'action and reaction' too vague"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "equal and opposite forces for equal time"
+    }
+   ],
+   "picture": "You might picture any two equal, opposite forces as an action–reaction pair; in this world a pair acts on two different bodies and is one type of force.",
+   "clash": true,
+   "explicit": 5,
+   "inferred": 2
+  },
+  {
+   "id": "FM-27",
+   "name": "Momentum is a conserved vector",
+   "statement": "In this world, momentum p = mv has a direction. If no external force acts, the total momentum before an interaction equals the total momentum after.",
+   "kind": "law",
+   "scope": "collisions, explosions, throwing, recoil",
+   "switched_on_by": [
+    "'collide', 'throws', 'pushes off', 'sticks'",
+    "'no external forces act', 'closed system'"
+   ],
+   "overridden_by": [
+    "an external force (friction, weight) acting during the interaction"
+   ],
+   "concludes": [
+    "state the principle → 'total momentum before = after' + 'no external force' (or closed system)",
+    "start at rest → total momentum zero → pieces move apart with equal and opposite momenta",
+    "momentum lost by one body = momentum gained by the other"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "must add 'provided no external force'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "10",
+     "how": "explicit",
+     "note": "no external forces: total momentum conserved"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "4",
+     "how": "inferred",
+     "note": "Q gains the 30 kg m/s P loses"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(b)",
+     "how": "explicit",
+     "note": "person moves left with smaller speed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "−10 kg m/s before and after"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "p-t graph of Y keeps total constant"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(ii)",
+     "how": "explicit",
+     "note": "0.16 × 20 = (m+0.16)×8 + 0.16×(−12)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(b)(iii)",
+     "how": "explicit",
+     "note": "R's momentum = impulse from L"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(i)",
+     "how": "explicit",
+     "note": "p = 0.062 × 14"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "10",
+     "how": "explicit",
+     "note": "total external force zero; each trolley's momentum not conserved"
+    }
+   ],
+   "picture": "You might picture each body keeping its own momentum; in this world only the system total is conserved, and only when no external force acts.",
+   "clash": true,
+   "explicit": 8,
+   "inferred": 2
+  },
+  {
+   "id": "FM-28",
+   "name": "Impulse is area under F-t",
+   "statement": "In this world, impulse = force × time = change in momentum. On a force–time graph, impulse is the area under the line. That area is never work done.",
+   "kind": "law",
+   "scope": "kicks, hits, bounces, F-t graphs, data-logger force traces",
+   "switched_on_by": [
+    "force–time graph",
+    "'impulse'",
+    "'contact time'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "F-t area (triangle ½Fmax t, or counted squares) → Δp → final speed = Δp/m",
+    "impulse known → average force = impulse/contact time",
+    "impulse unit → N s ≡ kg m s⁻¹"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "4",
+     "how": "explicit",
+     "note": "area under F-t is not work done"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "20",
+     "how": "explicit",
+     "note": "force–time area gives impulse"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "17",
+     "how": "explicit",
+     "note": "area in ms gives 0.20 N s; ER: triangle only"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(ii)",
+     "how": "explicit",
+     "note": "½ × 17 × 0.18 = 1.53 N s"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "½ × 0.4 × 18 = 3.6 N s"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "count squares; Fmax × t refused"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "6",
+     "how": "explicit",
+     "note": "impulse with mass gives final speed"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "12",
+     "how": "explicit",
+     "note": "Δp = FΔt = 7.0"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "15",
+     "how": "explicit",
+     "note": "2.0 − 4.5 = −2.5 kg m/s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "3.2 N s; unit N or N s⁻¹ wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "F = 3.2/0.033"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "3(b)(ii)",
+     "how": "explicit",
+     "note": "v = 6.5/0.6"
+    }
+   ],
+   "picture": "You might picture the area under a force graph as work; in this world area under force–time is impulse, a change of momentum.",
+   "clash": true,
+   "explicit": 12,
+   "inferred": 0
+  },
+  {
+   "id": "FM-29",
+   "name": "Drag opposes motion, grows with speed",
+   "statement": "In this world, drag is the friction from air or a liquid. It always pushes against the direction of motion. It gets bigger as speed increases.",
+   "kind": "law",
+   "scope": "drag, power against drag, falling objects, vehicles",
+   "switched_on_by": [
+    "'drag', 'air resistance', 'F = kv²'"
+   ],
+   "overridden_by": [
+    "air resistance stated negligible"
+   ],
+   "concludes": [
+    "drag ∝ v² and P = Fv → P ∝ v³",
+    "body moving down → drag acts up → a = (W − U − D)/m",
+    "ball in flight → resultant = weight plus small drag opposite velocity → nearly vertical"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "3",
+     "how": "explicit",
+     "note": "resultant nearly vertical: weight plus small drag"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(c)",
+     "how": "explicit",
+     "note": "acceleration falls as drag increases"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "k in F = kv² has units kg m⁻¹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "13",
+     "how": "explicit",
+     "note": "drag ∝ v² and P = Fv give P ∝ v³"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "5",
+     "how": "inferred",
+     "note": "drag upward on balloon moving down"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "braking and resistive forces vary with speed"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "4",
+     "how": "explicit",
+     "note": "drag 0.13v²"
+    }
+   ],
+   "picture": "You might picture air resistance acting downward on a falling body or as a constant; in this world it always opposes velocity and grows with speed.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 1
+  },
+  {
+   "id": "FM-30",
+   "name": "Falling with drag",
+   "statement": "In this world, a body dropped into air or liquid starts with acceleration g, because drag is zero at rest. Then its acceleration shrinks, along a curve, towards zero.",
+   "kind": "law",
+   "scope": "falling paper balls, skydivers, balls in oil, feathers",
+   "switched_on_by": [
+    "'dropped from rest' with drag",
+    "'reaches terminal velocity before it hits the ground'"
+   ],
+   "overridden_by": [
+    "air resistance negligible"
+   ],
+   "concludes": [
+    "drag zero at release → a = g → v rises → drag rises → resultant falls → a → 0",
+    "two same-size balls of different mass → equal initial accelerations g → heavier has larger terminal velocity"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "7",
+     "how": "explicit",
+     "note": "initial accelerations equal"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "3",
+     "how": "explicit",
+     "note": "a starts at g, falls non-linearly to zero"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "acceleration decreases with time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "v-t curves with decreasing gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "drag grows until equal to weight"
+    }
+   ],
+   "picture": "You might picture a heavier ball falling faster from the start; in this world both start at g, and the difference appears only in the terminal velocity.",
+   "clash": true,
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "FM-31",
+   "name": "Moment uses perpendicular distance",
+   "statement": "In this world, moment = force × perpendicular distance from the pivot to the force's line. Always measure from the pivot. Never measure between two forces.",
+   "kind": "law",
+   "scope": "moments, levers, spines, beams raised at angles, toppling",
+   "switched_on_by": [
+    "'moment', 'turning effect', 'about the pivot'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "force at an angle → take perpendicular component or perpendicular distance → moment",
+    "bend knees → load's line of action closer to hips → smaller moment → smaller force on spine",
+    "attachment moved further from pivot, same tension → larger moment arm → balancing force must increase"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "9",
+     "how": "explicit",
+     "note": "greatest moment from scaled perpendicular distance"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "5 × 9.81 × 0.6 = 29.4 N m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "perpendicular distance reduced → moment reduced"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "4.5 − 1.5 as distance is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "T unchanged, perpendicular distance increases, F increases"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(c)",
+     "how": "explicit",
+     "note": "F × 100 = 7.0 × 16"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "ER: used 0.50 m (0.75 − 0.25)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "10",
+     "how": "explicit",
+     "note": "moment W(L/2)cosθ falls to zero at 90°"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "T sin30° × 1.5 = 490.5 × 0.7"
+    }
+   ],
+   "picture": "You might picture distances measured between the two forces, or the slanted length; in this world each distance is perpendicular from the pivot to that force's line.",
+   "clash": true,
+   "explicit": 8,
+   "inferred": 1
+  },
+  {
+   "id": "FM-32",
+   "name": "Principle of moments",
+   "statement": "In this world, if a body is balanced, the total clockwise moment equals the total anticlockwise moment. Both are taken about the same point.",
+   "kind": "law",
+   "scope": "balanced beams, hinged platforms, levers, suspended rods",
+   "switched_on_by": [
+    "'balanced', 'in equilibrium', 'held horizontal'",
+    "'State the principle of moments'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "choose pivot at the unknown force (wall, hinge) → it has no moment → one equation, one unknown",
+    "Σ clockwise = Σ anticlockwise → solve for force or distance → include every weight, beam included",
+    "fixed W balanced by F at distance x → Fx constant → x ∝ 1/F"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "'in equilibrium', 'sum of', 'about same point'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "9100 × 2.5 = F × 3.5"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "15",
+     "how": "explicit",
+     "note": "0.75W x = 0.40W"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "15",
+     "how": "explicit",
+     "note": "x inversely proportional to F"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "3(b)(ii)",
+     "how": "explicit",
+     "note": "total clockwise 0.946 N m about A"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "moments about rod–wall contact remove unknown force"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "ALρg × y = F × x"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "explicit",
+     "note": "3.98 × 9.81 × 0.25 = F × 0.75"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "explicit",
+     "note": "340 × 4.5 = T × 1.5"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "moments about P give T ≈ 460 N"
+    }
+   ],
+   "explicit": 10,
+   "inferred": 0
+  },
+  {
+   "id": "FM-33",
+   "name": "Two conditions for equilibrium",
+   "statement": "In this world, equilibrium needs two things. The resultant force is zero in every direction. The resultant moment is zero about every point. The body may still be moving.",
+   "kind": "law",
+   "scope": "equilibrium definitions, resolving, beams, prisms, hanging objects",
+   "switched_on_by": [
+    "'State the two conditions for equilibrium'",
+    "'is in equilibrium'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "equilibrium → ΣF up = ΣF down and Σ left = Σ right → resolve tensions → unknown force or weight",
+    "define → full marks need 'in any direction' and 'about any point'",
+    "explain a reading → say 'resultant force is zero'; 'equilibrium' alone scores nothing"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "resultant moment zero; ER: wrote momentum"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "A1 needs 'any direction' and 'any point'"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(i)",
+     "how": "explicit",
+     "note": "'about any point' required"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "16",
+     "how": "explicit",
+     "note": "equilibrium does not mean at rest"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "'equilibrium' alone ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "3(b)(i)",
+     "how": "explicit",
+     "note": "3.9 − (2.1 + 0.49) = weight of M"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(i)",
+     "how": "explicit",
+     "note": "vertical components 87.4cos50° + 68.0sin10°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "15",
+     "how": "explicit",
+     "note": "W = 2T cosθ"
+    }
+   ],
+   "picture": "You might picture equilibrium as standing still; in this world it means zero resultant force and moment, and the body may move at constant velocity.",
+   "clash": true,
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "FM-34",
+   "name": "Three forces: closed triangle, concurrent",
+   "statement": "In this world, three forces that balance join tip-to-tail into a closed triangle. Their lines of action also cross at one point.",
+   "kind": "law",
+   "scope": "triangle of forces, scale drawings, hinged rods, hanging cylinders",
+   "switched_on_by": [
+    "'three coplanar forces'",
+    "'triangle of forces'",
+    "'force at the hinge'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "draw forces to scale tip-to-tail, arrows one way round → closing side gives third force size and angle",
+    "two lines of action meet → third force passes through that point → hinge force direction",
+    "two perpendicular forces → third = √(F₁² + F₂²), opposite their resultant"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "7",
+     "how": "explicit",
+     "note": "closed loop tip-to-tail on ramp"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "9",
+     "how": "explicit",
+     "note": "ER: three forces must be concurrent"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "labelled triangle, arrows consistently round"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "explicit",
+     "note": "which three-force set closes a triangle"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "13",
+     "how": "explicit",
+     "note": "7.8 N at 40°; ER: added 5 + 6"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "2",
+     "how": "explicit",
+     "note": "7.7 N; 10.7 N scalar sum wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(b)(ii)",
+     "how": "explicit",
+     "note": "closed triangle; TA = 6.4 N from scale"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(c)(i)",
+     "how": "explicit",
+     "note": "wall force through intersection of T and W"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(c)(ii)",
+     "how": "explicit",
+     "note": "closed triangle / common point"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "2T sin45° = 4.8 N"
+    }
+   ],
+   "picture": "You might picture forces adding like numbers (5 N + 6 N = 11 N); in this world they add as vectors, closing a triangle when balanced.",
+   "clash": true,
+   "explicit": 10,
+   "inferred": 0
+  },
+  {
+   "id": "FM-35",
+   "name": "Couple and torque",
+   "statement": "In this world, a couple is two equal, opposite, parallel forces that are not in line. Its torque = one force × the gap between them. The resultant force is zero.",
+   "kind": "law",
+   "scope": "couples, steering, torque of beam forces, work by a couple",
+   "switched_on_by": [
+    "'couple'",
+    "'torque'",
+    "'two equal and opposite forces'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "couple → torque = F × perpendicular distance between lines → angled forces use F sinθ × full length",
+    "couple turning one revolution → work = torque × 2π"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "7",
+     "how": "explicit",
+     "note": "couple: equal, opposite, parallel, not in line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "2",
+     "how": "explicit",
+     "note": "5400 N m; ER: moment of one force"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "5",
+     "how": "explicit",
+     "note": "work = torque × 2π; ER: torque or one force"
+    }
+   ],
+   "picture": "You might picture a couple's turning effect as one force's moment, or as doing no work; in this world both forces count and it does work as it turns.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "FM-36",
+   "name": "Centre of gravity defined",
+   "statement": "In this world, the centre of gravity is the point where the whole weight seems to act. For a uniform triangle it is where the medians cross.",
+   "kind": "law",
+   "scope": "centre of gravity definitions, constructions, toppling",
+   "switched_on_by": [
+    "'centre of gravity'",
+    "'centre of mass'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "define → 'weight appears to act' (not mass, not gravity)",
+    "uniform triangle → draw two medians → intersection is centre of gravity → scale to real distance"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(b)(i)",
+     "how": "explicit",
+     "note": "weight not mass; 'gravity' refused"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(b)(ii)",
+     "how": "explicit",
+     "note": "medians intersect; scale × 0.05"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "9",
+     "how": "inferred",
+     "note": "cable at midpoint = centre of gravity"
+    }
+   ],
+   "picture": "You might picture the centre of gravity as where the mass is; in this world the definition must say where the weight acts.",
+   "clash": true,
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "FM-37",
+   "name": "Weight is mg, not mass",
+   "statement": "In this world, weight is a force: W = mg, in newtons. Mass is in kilograms. Multiply a mass by g before using it as a force.",
+   "kind": "law",
+   "scope": "stress, moments, upthrust, k from loads, density from weight",
+   "switched_on_by": [
+    "mass given in kg or g with a force needed",
+    "newtonmeter or weight given in N"
+   ],
+   "overridden_by": [
+    "value already given as a weight in N"
+   ],
+   "concludes": [
+    "mass in g → convert to kg → × 9.81 → force",
+    "weight in N → divide by 9.81 for mass → never multiply by g again"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "12",
+     "how": "inferred",
+     "note": "stress: forgetting g gives wrong option"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "9",
+     "how": "explicit",
+     "note": "k = 0.20 × 9.81/0.015"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "weight = 0.023 × 9.81"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "5 × 9.81 × 0.6"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "explicit",
+     "note": "1.3 (g omitted) scores 2"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "7.5 N × g special case 1 mark"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "m = 7.0/9.81"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "mass = 0.8/9.81; m = 0.08 refused"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "weight via newtonmeter or mass × g"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "ER: used weight as the force"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "68 = m × 9.81"
+    }
+   ],
+   "picture": "You might picture 'weight' as kilograms; in this world weight is a force in newtons, mg.",
+   "clash": true,
+   "explicit": 9,
+   "inferred": 2
+  },
+  {
+   "id": "FM-38",
+   "name": "Free-body diagram rules",
+   "statement": "In this world, a free-body diagram shows forces on one body only. Weight points straight down. Normal force is at right angles to the surface. Tension pulls along the string.",
+   "kind": "law",
+   "scope": "free-body diagrams, force identification, ramps, trolleys",
+   "switched_on_by": [
+    "'draw the forces acting on'",
+    "'free-body diagram'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identify body → weight down, contact force normal, tension along string, friction/drag opposite motion → equal lengths if constant velocity"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "weight perpendicular to ramp rejected; tension along string"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(i)",
+     "how": "explicit",
+     "note": "equal vertical arrows; 'gravity' label refused"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "weight, upthrust, tension named"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "7",
+     "how": "inferred",
+     "note": "weight, friction, normal force on block at rest"
+    }
+   ],
+   "picture": "You might picture weight acting into a slope or a force called 'gravity'; in this world weight is labelled weight and always points vertically down.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FM-39",
+   "name": "Resolve with correct angle",
+   "statement": "In this world, a force F at angle θ to a line has component F cosθ along that line. The part at right angles is F sinθ. Check which line the angle is measured from.",
+   "kind": "law",
+   "scope": "tensions at angles, inclines, projectile launch, cables, ropes",
+   "switched_on_by": [
+    "'at an angle of θ to the horizontal/vertical'",
+    "'resolve'",
+    "inclined slope"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "angle to vertical → vertical component = F cosθ → horizontal = F sinθ",
+    "slope at θ → weight component down slope mg sinθ → adds to braking on an incline"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "680cos55°; sin55° wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(i)",
+     "how": "explicit",
+     "note": "87.4 cos50° or 68.0 sin10°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "15",
+     "how": "explicit",
+     "note": "W = 2T cosθ, angle to vertical"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "T sin30°; ER: did not resolve"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "22.3 cos84°, angle to vertical"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "17 cos60 horizontal"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(iii)",
+     "how": "explicit",
+     "note": "weight component down incline adds to braking"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "a = g sinθ; tan or cos wrong; 78° scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "2",
+     "how": "inferred",
+     "note": "perpendicular component F sin40°"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 1
+  },
+  {
+   "id": "FM-40",
+   "name": "Density from mass and volume",
+   "statement": "In this world, density = mass ÷ volume, in kg m⁻³. Use mass in kg and volume in m³. Work out volume with the radius, which is half the diameter.",
+   "kind": "law",
+   "scope": "density calculations, spheres, cylinders, prisms, percentage uncertainty",
+   "switched_on_by": [
+    "'density'",
+    "diameter or dimensions in cm or mm"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "d → r = d/2 → V = 4/3πr³ or πr²h → convert to m³ → ρ = m/V",
+    "density uncertainty → % mass + 3 × % side or radius"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "V = 0.1/5300; 100 g not converted wrong"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "V = 4/3π(0.014)³"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "radius 1.26 × 10⁻² m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "explicit",
+     "note": "2.7 × 10³ to 2 s.f.; g not converted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(b)",
+     "how": "explicit",
+     "note": "powers of ten for both mass and volume"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(a)(ii)",
+     "how": "explicit",
+     "note": "prism volume with ½; cm to m"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "explicit",
+     "note": "diameter used as radius scores 2"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(a)(ii)",
+     "how": "explicit",
+     "note": "W from ρ × V × g"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "mean diameter then radius 0.280 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "1",
+     "how": "explicit",
+     "note": "6% + 3 × 5% = 21%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "15",
+     "how": "explicit",
+     "note": "8% + 3 × 2% = 14%"
+    }
+   ],
+   "picture": "You might picture the measured diameter going straight into πr²; in this world the radius is half of it, and g and cm³ convert to kg and m³ first.",
+   "clash": true,
+   "explicit": 11,
+   "inferred": 0
+  },
+  {
+   "id": "FM-41",
+   "name": "Pressure is force per area",
+   "statement": "In this world, pressure = force ÷ area. In a liquid, pressure = hρg. It depends on depth, liquid density and g, not on the container's shape.",
+   "kind": "law",
+   "scope": "bricks on tables, pistons, cylinders resting on bases, fluid pressure",
+   "switched_on_by": [
+    "'pressure exerted'",
+    "'piston of diameter d'",
+    "'depth'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "same weight, smallest face → largest pressure",
+    "piston diameter d → A = πd²/4 → p = 4F/πd²"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "6",
+     "how": "explicit",
+     "note": "maximum pressure on smallest face"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "11",
+     "how": "explicit",
+     "note": "p = 4F/πd²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "p = W/A; p = hρg method allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(c)(ii)",
+     "how": "inferred",
+     "note": "ER: liquid pressure equation not needed for upthrust"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FM-42",
+   "name": "Archimedes: weight of fluid displaced",
+   "statement": "In this world, upthrust equals the weight of fluid pushed aside. So U = ρ × V × g, using the fluid's density. It is never the mass or volume pushed aside.",
+   "kind": "law",
+   "scope": "upthrust definitions and calculations, submerged and floating bodies",
+   "switched_on_by": [
+    "'Archimedes' principle'",
+    "'upthrust'",
+    "'fully submerged'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "fully submerged → V displaced = body volume → U = ρ_fluid V g",
+    "define → 'upthrust = weight of fluid displaced'; 'mass' or 'volume' displaced refused"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "upthrust = weight of fluid displaced"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "1",
+     "how": "explicit",
+     "note": "missing word is 'weight'"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20",
+     "how": "explicit",
+     "note": "mass of water displaced × g"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "mass/volume of water displaced rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "U = 840 × 9.81 × V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(c)(ii)",
+     "how": "explicit",
+     "note": "ρ = U/(gV)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "U = 1000 × 1.15 × 10⁻⁵ × 9.81"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "3",
+     "how": "explicit",
+     "note": "weight (not mass) of water displaced"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "V = 1.2/(9.81 × 1000)"
+    }
+   ],
+   "picture": "You might picture upthrust as the mass or volume of water pushed aside; in this world it is the weight of that water, a force.",
+   "clash": true,
+   "explicit": 9,
+   "inferred": 0
+  },
+  {
+   "id": "FM-43",
+   "name": "Floating: upthrust equals weight",
+   "statement": "In this world, a floating object is balanced. So the upthrust equals its whole weight. The water it pushes aside has the same mass as the object.",
+   "kind": "law",
+   "scope": "floating blocks, cylinders, loaded tubes, sea water versus tap water",
+   "switched_on_by": [
+    "'floats'",
+    "'at rest with 80% of its volume under the surface'"
+   ],
+   "overridden_by": [
+    "body held under or pulled down by a string"
+   ],
+   "concludes": [
+    "floating → U = W → mass displaced = body mass → depth = displaced volume / cross-section area",
+    "denser fluid → same weight displaced → smaller volume → floats higher (depth ∝ 1/ρ)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "11",
+     "how": "explicit",
+     "note": "upthrust 6.0 N, not 80% of weight"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(b)",
+     "how": "explicit",
+     "note": "displaced mass = weight/g; depth = V/A"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(c)",
+     "how": "explicit",
+     "note": "oil: same weight displaced, larger volume, deeper"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "include cylinder mass; depth 3.7 cm"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(b)(ii)",
+     "how": "explicit",
+     "note": "sea water denser: x increases"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "3",
+     "how": "explicit",
+     "note": "floating cork: weight equals upthrust"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "10",
+     "how": "inferred",
+     "note": "withdrawn: upthrust on floater depends on its weight"
+    }
+   ],
+   "picture": "You might picture upthrust weaker in a lighter liquid, or set by the fraction submerged; in this world a floating body's upthrust always equals its weight.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 1
+  },
+  {
+   "id": "FM-44",
+   "name": "Apparent weight in fluid",
+   "statement": "In this world, a newtonmeter or spring holding an object under water reads weight minus upthrust. The drop in the reading is the upthrust.",
+   "kind": "law",
+   "scope": "newtonmeter in water, spring-held ball in liquid, strings on submerged tubes",
+   "switched_on_by": [
+    "reading 'in air' and 'fully submerged'",
+    "spring length shorter in liquid"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "air reading − submerged reading = upthrust → V = U/(ρ_water g) → body density = m/V",
+    "spring in liquid → tension = kx → upthrust = weight − kx",
+    "tube held under by string → tension = upthrust − weight"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(b)(ii)",
+     "how": "explicit",
+     "note": "9.0 − 7.8 = 1.2 N; ER/PIT: 7.8 as weight"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(c)(i)",
+     "how": "explicit",
+     "note": "U = 0.226 − 0.13; ER: apparent weight as upthrust"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "F = U − W while submerged"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "string cut: resultant U − W"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "hold-down force = U − W"
+    }
+   ],
+   "picture": "You might picture the spring reading in water as the upthrust; in this world the reading is weight minus upthrust.",
+   "clash": true,
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "FM-45",
+   "name": "Positive direction and rebound sign",
+   "statement": "In this world, you pick one direction as positive. A velocity in the other direction is negative. So when a ball rebounds, its change in velocity is the two speeds added.",
+   "kind": "convention",
+   "scope": "bounces, rebounds off walls, collisions with reversal, v-t after bounce",
+   "switched_on_by": [
+    "'rebounds', 'bounces back', 'reverses direction'"
+   ],
+   "overridden_by": [
+    "motion stays in one direction"
+   ],
+   "concludes": [
+    "rebound → Δv = v_out + v_in → Δp = m(v + u) → F = Δp/Δt",
+    "v-t through a bounce → velocity jumps from +v to −v → new line parallel to the old"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)",
+     "how": "explicit",
+     "note": "Δv = 4.9 + 3.5; 44 N scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "0.058 × (7.2 − (−3.6)); 4.0 N scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "3(c)",
+     "how": "explicit",
+     "note": "Ft = mv + mu; 17 N scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(b)(ii)",
+     "how": "explicit",
+     "note": "0.0090 − (−0.045); 0.036 scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(ii)",
+     "how": "explicit",
+     "note": "0.062(v + 14) = 1.53"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "rebound velocity negative in momentum equation"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(b)(ii)",
+     "how": "explicit",
+     "note": "line starts at −4.2 m/s, parallel"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(c)(ii)",
+     "how": "explicit",
+     "note": "−12 m/s sign required"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)",
+     "how": "explicit",
+     "note": "−10 kg m/s total with B negative"
+    }
+   ],
+   "picture": "You might picture a rebound as a smaller change (subtract the speeds); in this world reversal makes the change the sum of the speeds.",
+   "clash": true,
+   "explicit": 9,
+   "inferred": 0
+  },
+  {
+   "id": "FM-46",
+   "name": "Signs of final answers ignored",
+   "statement": "In this world, the minus sign on a final deceleration, braking force or momentum change does not matter for marks. The size of the answer scores.",
+   "kind": "convention",
+   "scope": "marking of kinematics and momentum answers",
+   "switched_on_by": [
+    "'deceleration', 'braking force', 'average force'"
+   ],
+   "overridden_by": [
+    "a question asking for direction, or a sign inside working such as rebound"
+   ],
+   "concludes": [
+    "compute with signs consistently → report the magnitude → minus sign neither needed nor penalised"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "sign ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)",
+     "how": "explicit",
+     "note": "ignore sign; 80 N scores zero"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(c)",
+     "how": "explicit",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)2",
+     "how": "explicit",
+     "note": "ignore negative sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "1(b)",
+     "how": "explicit",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(d)",
+     "how": "explicit",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(i)",
+     "how": "explicit",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(ii)",
+     "how": "explicit",
+     "note": "ignore minus sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(ii)",
+     "how": "explicit",
+     "note": "ignore minus sign"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(a)",
+     "how": "explicit",
+     "note": "asks for average magnitude of the force"
+    }
+   ],
+   "explicit": 10,
+   "inferred": 0
+  },
+  {
+   "id": "FM-47",
+   "name": "Instantaneous velocity needs a tangent",
+   "statement": "In this world, the velocity at one instant on a curved displacement–time graph is the gradient of a tangent at that time. Distance ÷ time only gives the average.",
+   "kind": "convention",
+   "scope": "graph-gradient questions on s-t graphs",
+   "switched_on_by": [
+    "'velocity at t = ...' on a curved s-t graph",
+    "'draw a tangent'"
+   ],
+   "overridden_by": [
+    "straight s-t section (any two points give the gradient)"
+   ],
+   "concludes": [
+    "draw tangent at stated t → triangle spanning ≥ half the line → Δs/Δt → velocity within the range",
+    "show-that with suvat → read s or t from graph, not the gradient method"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "tangent at 0.50 s; A1 needs correct point"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(d)(ii)",
+     "how": "explicit",
+     "note": "tangent spanning ≥ 0.2 s; ER: used s/t"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(c)",
+     "how": "explicit",
+     "note": "tangent at 1.75 s; chord wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "explicit",
+     "note": "tangent at 4.0 s; s/t gives 5 m/s"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "u²/x from one point refused; use line"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "1(a)(i)",
+     "how": "explicit",
+     "note": "Δt ≥ 0.20 s for gradient"
+    }
+   ],
+   "picture": "You might picture velocity at an instant as distance divided by time so far; in this world it is the slope of the tangent at that instant.",
+   "clash": true,
+   "explicit": 6,
+   "inferred": 0
+  },
+  {
+   "id": "FM-48",
+   "name": "Average versus final velocity",
+   "statement": "In this world, distance ÷ time gives the average velocity. If something speeds up steadily from rest, its final velocity is twice that average.",
+   "kind": "convention",
+   "scope": "ruler-and-stopwatch speed methods, light gates, laps",
+   "switched_on_by": [
+    "'ruler and stopwatch'",
+    "'speed at P'",
+    "'average speed'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "ruler + stopwatch, from rest → v = 2s/t",
+    "speed at a point → one light gate with card length/time, not two gates over d",
+    "circular lap → average speed = 2πr/T"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "v = 2s/t; v = s/t gives average"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "ER: two gates' average ≠ speed at P"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "2π × 0.60/20"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "2π × 1190/period"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "6(b)(i)",
+     "how": "explicit",
+     "note": "v = 0.065/0.26 card over gate"
+    }
+   ],
+   "picture": "You might picture distance over time as the speed reached; in this world that is the average, half the final speed for uniform acceleration from rest.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 1
+  },
+  {
+   "id": "FM-49",
+   "name": "Displacement and velocity are vectors",
+   "statement": "In this world, displacement and velocity have a direction. Distance and speed do not. Two equal speeds in different directions are different velocities.",
+   "kind": "convention",
+   "scope": "circular laps, displacement graphs, comparisons of velocities",
+   "switched_on_by": [
+    "'displacement from the start'",
+    "'compare the velocity at P and half an orbit later'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "one lap → distance 2πr, displacement 0 → max displacement = diameter at half lap",
+    "same speed, opposite direction → velocities differ; momentum changes"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "displacement max 1.2 m at 10 s, zero at 20 s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(b)",
+     "how": "explicit",
+     "note": "'same velocity' refused"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(d)",
+     "how": "explicit",
+     "note": "same speed, different angles"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(d)",
+     "how": "explicit",
+     "note": "momentum vector: direction change changes it"
+    }
+   ],
+   "picture": "You might picture a lap as covering 2πr of displacement; in this world displacement returns to zero, and equal speeds in different directions are different velocities.",
+   "clash": true,
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "FM-50",
+   "name": "SI units and compound units",
+   "statement": "In this world, 1 N = 1 kg m s⁻². Moment is in N m, never J or N/m. Impulse is in N s, the same as kg m s⁻¹.",
+   "kind": "convention",
+   "scope": "unit questions, unit marks on force, moment, impulse, viscosity",
+   "switched_on_by": [
+    "'with unit'",
+    "'S.I. base units'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "moment → N m; work and moment share base units kg m² s⁻² but moment is never 'J'",
+    "rate of change of momentum → kg m s⁻² = N; impulse → N s"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "unit N m required; N/m or J wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17",
+     "how": "explicit",
+     "note": "work and moment share base units"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "unit kg m s⁻² or N"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "kg m⁻¹ by unit algebra"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "N s or kg m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "explicit",
+     "note": "Pa s or kg m⁻¹ s⁻¹; N s⁻¹ m⁻² wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "11",
+     "how": "inferred",
+     "note": "kg m s⁻² is the newton"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 1
+  },
+  {
+   "id": "FM-51",
+   "name": "Significant figures and show-that",
+   "statement": "In this world, give answers to at least 2 significant figures. Going down to 1 s.f. loses a mark once per paper. In a show-that, give more figures than printed.",
+   "kind": "convention",
+   "scope": "all numerical mechanics answers",
+   "switched_on_by": [
+    "'show that ... is about'",
+    "'to an appropriate number of significant figures'"
+   ],
+   "overridden_by": [
+    "a scheme line allowing 1 s.f. for that part"
+   ],
+   "concludes": [
+    "calculate → keep full values → round to 2–3 s.f.; show-that → give 0.64 for 'about 0.6'"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "0.7 s alone incurs SF penalty"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)",
+     "how": "inferred",
+     "note": "ER: 1 s.f. answer penalised once"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)2",
+     "how": "explicit",
+     "note": "'Not 0.5'"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "explicit",
+     "note": "must be 2 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "explicit",
+     "note": "show 3.39 N (≥ 3 s.f.)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(i)",
+     "how": "inferred",
+     "note": "ER: gave '7'; 6.6 rounding wrong"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(c)",
+     "how": "explicit",
+     "note": "2 (1 s.f.) allowed without penalty"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "explicit",
+     "note": "show-that: t must be calculated, A0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(a)(ii)",
+     "how": "explicit",
+     "note": "allow 1 s.f. here"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 2
+  },
+  {
+   "id": "FM-52",
+   "name": "Estimates use standard values",
+   "statement": "In this world, an estimate uses standard values. A car is about 1000 kg. An adult is about 70 kg; anything from 50 to 150 kg is accepted. g = 10 is allowed.",
+   "kind": "convention",
+   "scope": "order-of-magnitude and estimate questions",
+   "switched_on_by": [
+    "'estimate'",
+    "'order of magnitude'",
+    "a person or car with no mass given"
+   ],
+   "overridden_by": [
+    "a mass stated in the question"
+   ],
+   "concludes": [
+    "car at 10 m/s → p ≈ 10³ × 10 = 10⁴ kg m s⁻¹",
+    "adult ~70 kg → weight ~700 N → share among supports"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19",
+     "how": "inferred",
+     "note": "car mass ~10³ kg"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "explicit",
+     "note": "adult mass 50–150 kg, g = 10 allowed"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "FM-53",
+   "name": "Free-fall practical conventions",
+   "statement": "In this world, g is measured by timing a drop electronically. Use an electromagnet and trapdoor, or light gates with a timer. A hand stopwatch is too slow for millisecond times.",
+   "kind": "convention",
+   "scope": "g experiments, timing methods, improvement questions",
+   "switched_on_by": [
+    "'determine g'",
+    "times to 0.001 s",
+    "'suggest one improvement'"
+   ],
+   "overridden_by": [
+    "times of several seconds where a stopwatch suffices"
+   ],
+   "concludes": [
+    "timer starts when magnet switched off → stops when ball opens trapdoor → plot t² vs h → g = 2/gradient",
+    "t vs √h → gradient = √(2/g) → % uncertainty in g = 2 × % in gradient",
+    "improvement → electronic timing removes reaction time, or larger h reduces % uncertainty"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "stopwatch refused; light gates must be explained"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(i)",
+     "how": "explicit",
+     "note": "t² = (2/g)h from u = 0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(ii)",
+     "how": "explicit",
+     "note": "g = 2/gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "explicit",
+     "note": "gradient √(2/g); allow for ball diameter"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "explicit",
+     "note": "'human error' ignored; reaction time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(c)",
+     "how": "explicit",
+     "note": "mean of three times; anomaly may be excluded"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "0.1 s intervals vs ~0.2 s reaction time"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "metre rule for 0.100 ± 0.002 m"
+    }
+   ],
+   "explicit": 8,
+   "inferred": 0
+  },
+  {
+   "id": "FM-54",
+   "name": "Terminal velocity practical conventions",
+   "statement": "In this world, a terminal velocity experiment starts timing below the surface. Equal times over equal distances prove the speed is constant. Then plot a straight-line graph.",
+   "kind": "convention",
+   "scope": "ball in viscous liquid, cones in air, level-of-response plans",
+   "switched_on_by": [
+    "'investigate terminal velocity'",
+    "'v = Kr²'",
+    "'tall glass cylinder'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "start timing below the surface → equal intervals confirm terminal v → v = distance/time",
+    "v ∝ r² → plot v against r² (or d²) → straight line through origin → constant from gradient",
+    "safety → tray for spills, clamp tube, magnet to retrieve balls"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "explicit",
+     "note": "check terminal velocity reached; plot v vs r²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "explicit",
+     "note": "ER: timed from surface; plot v vs d²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(b)",
+     "how": "explicit",
+     "note": "precaution: avoid parallax"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(c)",
+     "how": "explicit",
+     "note": "constant distance per interval"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(d)(i)",
+     "how": "explicit",
+     "note": "gradient of straight section"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "FM-55",
+   "name": "Scale reads the normal contact force",
+   "statement": "In this world, bathroom scales read the push of the floor on you, not your weight. The reading only changes when the lift speeds up or slows down.",
+   "kind": "hidden",
+   "scope": "lifts, scales, accelerating supports, drones lifting loads",
+   "switched_on_by": [
+    "'scales read', 'reading on the scales' in a lift"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "accelerate up or decelerate going down → R > mg; accelerate down → R < mg; constant velocity → R = mg"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(i)",
+     "how": "inferred",
+     "note": "870 N; 530 N subtracted ma"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(c)",
+     "how": "inferred",
+     "note": "constant speed down: 700 N"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "wire tension > weight when accelerating up"
+    }
+   ],
+   "picture": "You might picture scales always showing your weight; in this world they show the contact force, which changes when the lift accelerates.",
+   "clash": true,
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "FM-56",
+   "name": "Fall distance to the bottom",
+   "statement": "In this world, the distance fallen is the distance the body moves. For a ball, measure from its bottom to the ground, or allow for its diameter.",
+   "kind": "hidden",
+   "scope": "drop timing, falls from given heights, g experiments",
+   "switched_on_by": [
+    "'bottom of the ball is ... above the ground'",
+    "'falls from 4.5 m to 2.5 m above the ground'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "identify the actual distance moved → subtract heights or diameters → suvat with that s"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18",
+     "how": "explicit",
+     "note": "fall is 10.2 cm; ER: used 12.7 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "11",
+     "how": "explicit",
+     "note": "fallen 2.0 m; ER: used 2.5 or 4.5 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "explicit",
+     "note": "allow for ball diameter in h"
+    }
+   ],
+   "picture": "You might picture plugging the printed height straight in; in this world use the distance the body moves.",
+   "clash": true,
+   "explicit": 3,
+   "inferred": 0
+  },
+  {
+   "id": "FM-57",
+   "name": "Unknown wall force eliminated",
+   "statement": "In this world, the smartest pivot for moments is the point where an unknown force acts. That force then has no moment, so it drops out.",
+   "kind": "hidden",
+   "scope": "hinged rods, walls, pivots, cables at angles",
+   "switched_on_by": [
+    "force at a wall, hinge or pivot unknown"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "unknown hinge force → moments about hinge → solve cable tension → resolve for hinge components"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(a)",
+     "how": "explicit",
+     "note": "moments about rod–wall contact"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "moments about P avoid wall force"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "moments about the wall fixing"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  },
+  {
+   "id": "FM-58",
+   "name": "Simple v-t models for vehicles",
+   "statement": "In this world, a braking vehicle's velocity–time graph is a flat line then a straight slope to zero. A question may then ask why forces that change would curve it.",
+   "kind": "hidden",
+   "scope": "train and car braking graphs, evaluation questions",
+   "switched_on_by": [
+    "'the graph is a simplified version'",
+    "'suggest why the motion is different'"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "straight sloping line → constant deceleration in calculation",
+    "evaluate → braking/resistive forces vary with speed → deceleration not constant, builds up gradually → line curves"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(c)",
+     "how": "explicit",
+     "note": "deceleration not constant, would not change suddenly"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "constant deceleration taken during crash"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(i)",
+     "how": "inferred",
+     "note": "braking line straight"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "FM-13",
+    "FM-14"
+   ],
+   "case": "A trolley released from rest or a lift accelerating: g = 9.81 is the default acceleration, but the stem states 3.0 or 2.4 m s⁻².",
+   "resolution": "The stated acceleration wins; using 9.81 is wrong physics (XP) or caps the part at one mark.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-13",
+    "FM-52"
+   ],
+   "case": "g = 10 is penalised throughout, yet estimate questions involve rough values.",
+   "resolution": "In estimates and where the effect is negligible, g = 10 is allowed; elsewhere 9.81 (or 9.8) only.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-24",
+    "FM-23"
+   ],
+   "case": "F = ma is used to calculate forces everywhere, but a statement of Newton's second law as F = ma scores zero.",
+   "resolution": "F = ma is accepted inside calculations; the law itself must be stated as rate of change of momentum.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-27",
+    "FM-16"
+   ],
+   "case": "A ball released from rest gains momentum while falling, seeming to break conservation of momentum.",
+   "resolution": "The Earth is part of the system and gains equal and opposite momentum; 'ground' is refused.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-26",
+    "FM-33"
+   ],
+   "case": "Weight and normal contact force on a body at rest are equal and opposite, like a third-law pair.",
+   "resolution": "They balance by equilibrium (N1/N2); not a pair because same body and different types.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "16"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-45",
+    "FM-46"
+   ],
+   "case": "Signs are 'ignored', yet subtracting rebound speeds loses marks.",
+   "resolution": "Signs are needed inside working for reversals; only the sign of the final magnitude is ignored.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "24(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-15",
+    "FM-9"
+   ],
+   "case": "A ball's bounce could be taken as elastic, giving rebound to full height.",
+   "resolution": "Elastic only when stated or shown by equal speeds; otherwise rebound is lower and KE not conserved.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(e)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "5(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "14"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-43",
+    "FM-42"
+   ],
+   "case": "Upthrust on a floating body: Archimedes suggests fluid density and g matter, floating says upthrust = weight.",
+   "resolution": "OCR withdrew the item; for a floating body the object's weight fixes upthrust.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "10"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "11"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-1",
+    "FM-58"
+   ],
+   "case": "Straight-line constant-deceleration graphs are used for calculations, yet a question asks why the motion would differ.",
+   "resolution": "Calculations use the straight lines; the evaluation part credits varying, gradually applied braking and resistive forces.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "1(c)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FM-6",
+    "FM-55"
+   ],
+   "case": "A lift moving down at constant speed: students expect a lower scale reading.",
+   "resolution": "Constant velocity means zero resultant; the reading equals the weight, 700 N.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(c)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Explicit stem wording beats defaults: a stated acceleration replaces g (jun2016 21(b)(ii), jun2025 21(b)(ii)), and 'affected by air resistance' switches off the drag-free projectile model (P2 jun2016 3(c)).",
+  "OCR states 'air resistance negligible' explicitly in nearly every free-fall or projectile item; the drag-free model is announced, not left silent.",
+  "Data-booklet constants beat rounded values: g = 9.81 (9.8 accepted) wins over 10, except where a scheme names an estimate leniency.",
+  "Topic model decides the law's wording: in a definition, the momentum form of Newton's second law wins over F = ma; in calculations F = ma is fine.",
+  "Marking conventions sit on top of physics: rebound signs must be right inside working, but the final sign is ignored; ECF carries slips but never wrong physics (XP).",
+  "A defined word in the stem ('uniform', 'smooth', 'perfectly elastic', 'from rest') is treated as a binding rule; examiners reward candidates who underline it (jun2018 9).",
+  "When two answers fit, the scheme takes the stem's model: a bounce is inelastic unless stated elastic; a floating body's upthrust equals its weight."
+ ]
+}

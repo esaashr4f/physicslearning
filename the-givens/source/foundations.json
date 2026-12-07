@@ -1,0 +1,2728 @@
+{
+ "section": "Foundations of physics",
+ "premises": [
+  {
+   "id": "FD-1",
+   "name": "Six SI base units",
+   "statement": "In this world the S.I. base units are exactly kg, m, s, A, K and mol; every other unit, including the coulomb, volt, ohm and newton, is derived.",
+   "kind": "law",
+   "scope": "SI unit recognition MCQs, base-unit derivations",
+   "switched_on_by": [
+    "\"S.I. base unit\"",
+    "\"base units\"",
+    "which unit is not a base unit"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Asked for a base unit → choose from kg, m, s, A, K, mol → coulomb is A s, so it is derived"
+   ],
+   "picture": "You might picture the coulomb or volt as basic electrical units; in this world only the ampere is a base unit and the others are built from it.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "20",
+     "how": "explicit",
+     "note": "coulomb is the non-base unit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "1",
+     "how": "explicit",
+     "note": "ampere is the only base unit listed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "C = A s needed; coulomb as base unit is an error"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "20",
+     "how": "explicit",
+     "note": "energy expressed in base units"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FD-2",
+   "name": "Derived units from defining equations",
+   "statement": "In this world every derived unit reduces to base units through its defining equation: N = kg m s⁻², J = kg m² s⁻², W = kg m² s⁻³, C = A s.",
+   "kind": "law",
+   "scope": "base-unit expressions, units of constants, unit of answer",
+   "switched_on_by": [
+    "\"in S.I. base units\"",
+    "\"show that the unit of k is\"",
+    "unit of a constant in a formula"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Unit of constant k in F = kv² → k = F/v² → kg m s⁻² ÷ m² s⁻² → kg m⁻¹",
+    "Volt → J/C → kg m² s⁻² ÷ A s → kg m² A⁻¹ s⁻³"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "20",
+     "how": "explicit",
+     "note": "J = N m = kg m² s⁻²"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "17",
+     "how": "explicit",
+     "note": "intensity: divide power base units by m²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "volt in base units via W = VQ"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "units of k in F = kv²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "explicit",
+     "note": "unit of viscosity η required"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "8",
+     "how": "explicit",
+     "note": "stress and Young modulus share units"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17",
+     "how": "explicit",
+     "note": "work done and moment both kg m² s⁻²"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 0
+  },
+  {
+   "id": "FD-3",
+   "name": "Equations must be homogeneous",
+   "statement": "In this world a correct equation has the same base units on both sides. That is what \"homogeneous\" means. To check it, write every term in base units and show the cancelling.",
+   "kind": "law",
+   "scope": "homogeneity proofs, choosing correct equation in MCQs",
+   "switched_on_by": [
+    "\"show that the equation is homogeneous\"",
+    "\"using base units\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Write each quantity in base units → substitute into both sides → cancel visibly → both sides equal, e.g. √(T/μ) → m s⁻¹"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "show v = √(T/μ) is homogeneous"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "division must be shown clearly"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "show-that: each unit step must be visible"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  },
+  {
+   "id": "FD-4",
+   "name": "Units defined by units",
+   "statement": "In this world a unit is defined in terms of other units (watt = joule per second), while a quantity is defined in terms of other quantities (e.m.f. = energy per unit charge).",
+   "kind": "convention",
+   "scope": "define-a-unit and define-a-quantity questions",
+   "switched_on_by": [
+    "\"define the watt\"",
+    "\"define e.m.f.\"",
+    "definition MCQs"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Define a unit → use units only → watt = J s⁻¹",
+    "Define a quantity → use quantities, never \"per second\" or \"per coulomb\" → e.m.f. = energy transferred per unit charge"
+   ],
+   "picture": "You might picture \"power is a joule per second\" as a fine definition; in this world joules and seconds belong in the unit's definition, not the quantity's.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "1",
+     "how": "explicit",
+     "note": "watt is a joule per second"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "definitions with seconds or amperes rejected"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "FD-5",
+   "name": "Different quantities can share units",
+   "statement": "In this world quantities with the same base units can be different physical things: work and moment are both N m, stress and Young modulus are both Pa, and strain has no unit.",
+   "kind": "law",
+   "scope": "unit-pairing MCQs, units of moments, strain",
+   "switched_on_by": [
+    "\"which pair has the same units\"",
+    "unit of moment",
+    "strain"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Moment → force × perpendicular distance → unit N m (not J, not N/m)",
+    "Young modulus = stress/strain → strain unitless → unit Pa"
+   ],
+   "picture": "You might picture N m and J as the same thing; in this world a moment is given in N m, and J is reserved for energy.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17",
+     "how": "explicit",
+     "note": "work done and moment share N m"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "8",
+     "how": "explicit",
+     "note": "stress and Young modulus pair"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "1",
+     "how": "explicit",
+     "note": "strain has no unit"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "moment unit N m; J or N/m rejected"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FD-6",
+   "name": "Prefixes have fixed powers",
+   "statement": "In this world the prefixes are fixed: p 10⁻¹², n 10⁻⁹, µ 10⁻⁶, m 10⁻³, c 10⁻², d 10⁻¹, k 10³, M 10⁶, G 10⁹, T 10¹².",
+   "kind": "convention",
+   "scope": "every calculation with prefixed data; prefix-choice MCQs",
+   "switched_on_by": [
+    "GHz, THz, nm, µs, mA, MPa, GPa",
+    "\"express with a prefix\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "2.1 × 10⁹ Pa → giga = 10⁹ → 2.1 GPa",
+    "f = 11 GHz → 11 × 10⁹ Hz → λ = c/f = 0.027 m"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "9",
+     "how": "explicit",
+     "note": "2.1 × 10⁹ Pa = 2.1 GPa"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "5",
+     "how": "inferred",
+     "note": "50 µm placed in infrared"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(a)(i)",
+     "how": "inferred",
+     "note": "GHz conversion for microwave wavelength"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(i)",
+     "how": "inferred",
+     "note": "nm and THz prefixes"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "10",
+     "how": "inferred",
+     "note": "µs converted for current"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "inferred",
+     "note": "mm converted in λ = ax/D"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "1(b)(i)",
+     "how": "inferred",
+     "note": "microwave 2 cm, X-ray 200 pm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "1",
+     "how": "explicit",
+     "note": "microwave wavelength in cm"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 6
+  },
+  {
+   "id": "FD-7",
+   "name": "Convert to SI before substituting",
+   "statement": "In this world every value is converted to SI (mm²→10⁻⁶ m², g→kg, km h⁻¹→m s⁻¹, minutes→s, eV→J) before it enters an equation.",
+   "kind": "convention",
+   "scope": "all numerical answers",
+   "switched_on_by": [
+    "data in mm, cm, g, minutes, hours, km h⁻¹, eV"
+   ],
+   "overridden_by": [
+    "answer requested in a stated non-SI unit, e.g. \"in km\""
+   ],
+   "concludes": [
+    "1.0 mm² → 1.0 × 10⁻⁶ m² → P = IA",
+    "61 km h⁻¹ → 61000/3600 → 16.9 m s⁻¹",
+    "5.0 minutes → 300 s → Q = It"
+   ],
+   "picture": "You might picture tacking a power of ten on at the end; in this world each prefix is converted before substitution, or a POT mark is lost.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "16",
+     "how": "inferred",
+     "note": "mm² to m²; 10⁻³ is the trap"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(i)",
+     "how": "explicit",
+     "note": "61 km h⁻¹ to m s⁻¹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "mm not converted scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iii)",
+     "how": "inferred",
+     "note": "cm to m in sphere volume"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "inferred",
+     "note": "g to kg for density"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)",
+     "how": "inferred",
+     "note": "320 g to kg"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(c)(i)",
+     "how": "inferred",
+     "note": "hours and minutes to seconds"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(c)(iii)",
+     "how": "explicit",
+     "note": "5.0 minutes for charge"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "mm² area POT error"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "210 eV to joules"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(c)(ii)",
+     "how": "explicit",
+     "note": "answer required in km"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 8
+  },
+  {
+   "id": "FD-8",
+   "name": "Units marked only when asked",
+   "statement": "In this world a unit earns its own mark only when the question asks for it. A unit printed on the answer line need not be repeated. Your unit must match your number.",
+   "kind": "convention",
+   "scope": "calculation answers, \"with unit\" questions",
+   "switched_on_by": [
+    "\"give a suitable unit\"",
+    "\"include the unit\"",
+    "blank answer line without unit"
+   ],
+   "overridden_by": [
+    "unit already printed on the answer line"
+   ],
+   "concludes": [
+    "Asked for unit → B1 for N s, C, Ω m, Pa s → wrong unit loses that mark only",
+    "k = 55 → write 0.55 N cm⁻¹ or 55 N m⁻¹, never mixed"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "moment with unit, N m required"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(ii)",
+     "how": "explicit",
+     "note": "kg m s⁻² or N accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(e)",
+     "how": "explicit",
+     "note": "unit Ω m mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "inferred",
+     "note": "unit must match the power of ten"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "B1 for coulomb"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "explicit",
+     "note": "unit of η: kg m⁻¹ s⁻¹ or Pa s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "2(b)(i)",
+     "how": "explicit",
+     "note": "N s or kg m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(c)(iii)",
+     "how": "explicit",
+     "note": "unit C"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "POT must match unit; kg s⁻² allowed"
+    }
+   ],
+   "explicit": 7,
+   "inferred": 2
+  },
+  {
+   "id": "FD-9",
+   "name": "Estimates use standard everyday values",
+   "statement": "In this world an estimate uses a stated everyday value: adult mass about 70 kg (50–150 kg accepted), car mass about 10³ kg (500–3000 kg accepted).",
+   "kind": "default",
+   "scope": "estimate questions, order-of-magnitude MCQs",
+   "switched_on_by": [
+    "\"estimate\"",
+    "\"an adult\"",
+    "\"a car\"",
+    "\"order of magnitude\""
+   ],
+   "overridden_by": [
+    "a mass or value given in the stem"
+   ],
+   "concludes": [
+    "Adult on stool → state m ≈ 70 kg → W ≈ 700 N → share between legs → A = F/stress",
+    "Car at 10 m s⁻¹ → m ~ 10³ kg → p ~ 10⁴ kg m s⁻¹"
+   ],
+   "picture": "You might picture needing an exact value you were not given; in this world you state a sensible everyday value and the scheme accepts a wide range.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "adult mass 50–150 kg must be stated"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19",
+     "how": "inferred",
+     "note": "car mass ~10³ kg"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "inferred",
+     "note": "car mass estimate 500–3000 kg"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "FD-10",
+   "name": "Order of magnitude is nearest power",
+   "statement": "In this world \"order of magnitude\" means the nearest power of ten to the calculated value, so 6 × 10¹⁷ is of order 10¹⁸.",
+   "kind": "vocabulary",
+   "scope": "order-of-magnitude MCQs",
+   "switched_on_by": [
+    "\"order of magnitude\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Q = It = 0.10 C → N = Q/e ≈ 6 × 10¹⁷ → nearest power → 10¹⁸"
+   ],
+   "picture": "You might picture 6 × 10¹⁷ as \"order 10¹⁷\" by its exponent; in this world it rounds to the nearest power, 10¹⁸.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "16",
+     "how": "explicit",
+     "note": "6 × 10¹⁷ electrons is order 10¹⁸"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19",
+     "how": "explicit",
+     "note": "car momentum of order 10⁴"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "FD-11",
+   "name": "g is 9.81 m s⁻²",
+   "statement": "In this world the acceleration of free fall is g = 9.81 m s⁻² from the data booklet; 9.8 is accepted, while g = 10 costs a mark where it changes the answer.",
+   "kind": "default",
+   "scope": "every weight, free-fall and projectile calculation",
+   "switched_on_by": [
+    "weight",
+    "falling",
+    "projectile",
+    "mass to weight"
+   ],
+   "overridden_by": [
+    "\"estimate\", where g = 10 is allowed",
+    "acceleration of a lift or trolley is not g"
+   ],
+   "concludes": [
+    "Weight of 5 kg → 5 × 9.81 = 49.1 N → moment = 29.4 N m",
+    "Using g = 10 → first use penalised → later marks by ECF"
+   ],
+   "picture": "You might picture g = 10 as close enough; in this world g = 9.81 m s⁻², and 10 loses a mark wherever it shifts the answer.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(ii)",
+     "how": "inferred",
+     "note": "9.8 accepted; g = 10 only gets C1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "g = 10 not allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "Not g = 10"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(i)",
+     "how": "inferred",
+     "note": "g = 10 maximum 2/3"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "estimate: g = 10 allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "g = 10 allowed here"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(i)",
+     "how": "inferred",
+     "note": "ECF for g = 10"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "5 × 9.81 × 0.6"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "9.81 for a lift is XP"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "FD-12",
+   "name": "Booklet constants are fixed values",
+   "statement": "In this world constants come from the data booklet, to 3 s.f. So e = 1.60 × 10⁻¹⁹ C and c = 3.00 × 10⁸ m s⁻¹. One eV is 1.60 × 10⁻¹⁹ J.",
+   "kind": "law",
+   "scope": "quantum, charge, waves calculations; accepted values in evaluation",
+   "switched_on_by": [
+    "e, c, h, electron mass",
+    "eV",
+    "\"accepted value\""
+   ],
+   "overridden_by": [
+    "the stem gives a different measured value to use"
+   ],
+   "concludes": [
+    "KE = 210 eV → × 1.60 × 10⁻¹⁹ → J → ½mₑv² = KE",
+    "Compare measured h with accepted 6.63 × 10⁻³⁴ J s → percentage difference"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "eV to J and electron mass from booklet"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "inferred",
+     "note": "h = gradient × e/c"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iii)",
+     "how": "inferred",
+     "note": "eV to J with 1.6 × 10⁻¹⁹"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "h = gradient × e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(c)",
+     "how": "explicit",
+     "note": "accepted h = 6.63 × 10⁻³⁴"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "8(a)",
+     "how": "inferred",
+     "note": "eV = ½mv² for electrons"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "16",
+     "how": "inferred",
+     "note": "N = Q/e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "10",
+     "how": "inferred",
+     "note": "charge = number × e"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "2",
+     "how": "inferred",
+     "note": "accepted g = 9.81"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 8
+  },
+  {
+   "id": "FD-13",
+   "name": "Booklet geometry and trig given",
+   "statement": "In this world the booklet gives circle area, sphere volume, Pythagoras, the sine and cosine rules and Fx = F cos θ. For small angles, sin θ ≈ θ.",
+   "kind": "law",
+   "scope": "areas, volumes, vector triangles",
+   "switched_on_by": [
+    "circle area",
+    "sphere volume",
+    "non-right-angled triangle"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Ball diameter → r = d/2 → V = 4/3 πr³",
+    "Two vectors at 50° → cosine rule → resultant"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "sphere volume 4/3 πr³"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(a)(i)",
+     "how": "explicit",
+     "note": "circle area πd²/4"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(i)",
+     "how": "explicit",
+     "note": "sphere volume from mean diameter"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(a)(ii)",
+     "how": "explicit",
+     "note": "cosine rule for resultant velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)",
+     "how": "explicit",
+     "note": "cosine rule or components"
+    }
+   ],
+   "explicit": 5,
+   "inferred": 0
+  },
+  {
+   "id": "FD-14",
+   "name": "Vectors carry magnitude and direction",
+   "statement": "In this world a vector has magnitude and direction (displacement, velocity, force, momentum, acceleration) and a scalar has magnitude only (mass, speed, distance, energy).",
+   "kind": "law",
+   "scope": "definitions, adding quantities, comparing velocities",
+   "switched_on_by": [
+    "\"vector\"",
+    "\"scalar\"",
+    "velocity",
+    "momentum change"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Same speed, opposite direction → velocity differs → only \"same magnitude\" is a similarity",
+    "Mass adds arithmetically; velocities add with direction"
+   ],
+   "picture": "You might picture velocity unchanged if speed is unchanged; in this world any change of direction is a change of velocity.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "define vector and give example"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "adding velocities vs adding masses"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "\"same velocity\" rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "velocity reversal: speeds add"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2
+  },
+  {
+   "id": "FD-15",
+   "name": "Vectors add tip to tail",
+   "statement": "In this world vectors add tip to tail, and the resultant runs from the tail of the first vector to the head of the last.",
+   "kind": "law",
+   "scope": "vector diagrams, scale drawings, resultant velocity",
+   "switched_on_by": [
+    "\"resultant\"",
+    "\"vector triangle\"",
+    "cross-wind, current"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Drone 9.0 m s⁻¹ plus wind 4.2 m s⁻¹ → draw tip to tail → join start to end → measure or cosine rule"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "16",
+     "how": "explicit",
+     "note": "diagram showing correct resultant"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(a)(i)",
+     "how": "explicit",
+     "note": "draw resultant on vector diagram"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "direction matters when adding"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 1
+  },
+  {
+   "id": "FD-16",
+   "name": "Resultant between difference and sum",
+   "statement": "In this world the resultant of two vectors of unknown directions lies between the difference of their magnitudes (opposite) and their sum (parallel).",
+   "kind": "law",
+   "scope": "resultant-range MCQs, scalar-adding traps",
+   "switched_on_by": [
+    "\"directions unknown\"",
+    "\"possible magnitude\""
+   ],
+   "overridden_by": [
+    "directions given"
+   ],
+   "concludes": [
+    "3.0 N and 4.0 N, directions unknown → 1.0 N ≤ F ≤ 7.0 N"
+   ],
+   "picture": "You might picture the 3-4-5 answer of 5.0 N; in this world nothing says the forces are perpendicular, so any value from 1 N to 7 N is possible.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "4",
+     "how": "explicit",
+     "note": "range of resultant of 3.0 N and 4.0 N"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "13",
+     "how": "inferred",
+     "note": "scalar sum 11 N was the distractor"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 1
+  },
+  {
+   "id": "FD-17",
+   "name": "Perpendicular vectors: Pythagoras and tan",
+   "statement": "In this world perpendicular vectors combine by Pythagoras for magnitude and tan⁻¹(opposite/adjacent) for direction, with the angle reported from the reference line the question names.",
+   "kind": "law",
+   "scope": "perpendicular forces, velocity components, impact angles",
+   "switched_on_by": [
+    "\"at right angles\"",
+    "horizontal and vertical components",
+    "\"angle to the ground\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "6.0 N ⊥ 5.0 N → √(36 + 25) = 7.8 N → tan⁻¹(5/6) = 40°",
+    "vₓ = 12, v_y = 7 → angle to ground = tan⁻¹(7/12) = 30°"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "launch speed from components"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "13",
+     "how": "explicit",
+     "note": "7.8 N, 40°; 50° is the trap"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "2",
+     "how": "explicit",
+     "note": "√(6.2² + 4.5²)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "4(b)(iii)",
+     "how": "explicit",
+     "note": "angle to ground, not vertical"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 0
+  },
+  {
+   "id": "FD-18",
+   "name": "Non-perpendicular: rule or scale drawing",
+   "statement": "In this world two vectors at any angle combine by cosine/sine rule, by resolving into components, or by a scale drawing read within the stated tolerance; all score fully.",
+   "kind": "law",
+   "scope": "vector triangles, triangle of forces",
+   "switched_on_by": [
+    "\"by scale drawing\"",
+    "\"by calculation\"",
+    "angle not 90°"
+   ],
+   "overridden_by": [
+    "\"by calculation\" only"
+   ],
+   "concludes": [
+    "Scale drawing → measure line → multiply by scale → answer within ±0.2 accepted",
+    "5.0 N and 7.0 N at 40° → cosine rule → 4.5 N → a = F/m"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)",
+     "how": "inferred",
+     "note": "scale drawing 4.5 ± 0.1 N full marks"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(a)(ii)",
+     "how": "inferred",
+     "note": "scale drawing ±0.20 m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(b)(i)",
+     "how": "explicit",
+     "note": "tension from scale drawing"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(b)(ii)",
+     "how": "explicit",
+     "note": "triangle of forces to scale"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "sine/cosine rule accepted"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 3
+  },
+  {
+   "id": "FD-19",
+   "name": "Adjacent component uses cosine",
+   "statement": "In this world the component of F along a direction at angle θ from F is F cos θ and the perpendicular component is F sin θ; the angle's reference line decides which.",
+   "kind": "law",
+   "scope": "resolving forces and velocities, power, moments, projectiles",
+   "switched_on_by": [
+    "\"component\"",
+    "\"at θ to the vertical/horizontal\"",
+    "\"resolve\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "22.3 m s⁻¹ at 84° to vertical → vertical = 22.3 cos 84° = 2.33",
+    "Pull 250 N at 15° → P = F cos 15° × v = 510 W"
+   ],
+   "picture": "You might picture \"vertical is always sin\"; in this world the component next to the given angle is F cos θ, whichever way it points.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "cos 84° for angle to vertical"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "T = 60/sin 30"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "6",
+     "how": "inferred",
+     "note": "sin 15° gives the trap 140 W"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "horizontal 680 cos 55°"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "mixing sine and cosine loses marks"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18",
+     "how": "explicit",
+     "note": "range = 200 cos 30° × t"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(a)",
+     "how": "explicit",
+     "note": "horizontal 17 cos 60"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "15",
+     "how": "explicit",
+     "note": "W = 2T cos θ"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "2T sin 45° = 4.8"
+    }
+   ],
+   "explicit": 4,
+   "inferred": 5
+  },
+  {
+   "id": "FD-20",
+   "name": "Equilibrium forces close a triangle",
+   "statement": "In this world three forces in equilibrium form a closed head-to-tail triangle, so any one force equals the resultant of the other two in size and is opposite in direction.",
+   "kind": "law",
+   "scope": "equilibrium of three forces, missing force MCQs",
+   "switched_on_by": [
+    "\"in equilibrium\"",
+    "\"third force\"",
+    "\"triangle of forces\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Two ⊥ forces 6.2 N and 4.5 N → resultant 7.7 N → third force 7.7 N opposite",
+    "Spring tensions balance 4.8 N weight → resultant 4.8 N upwards"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "2",
+     "how": "explicit",
+     "note": "third force balancing two perpendicular forces"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "13",
+     "how": "explicit",
+     "note": "F and θ for equilibrium"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(b)(ii)",
+     "how": "explicit",
+     "note": "closed triangle with arrows nose-to-tail"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "resultant equal to W, upwards"
+    }
+   ],
+   "explicit": 3,
+   "inferred": 1
+  },
+  {
+   "id": "FD-21",
+   "name": "Opposite directions: magnitudes add",
+   "statement": "In this world a change in a vector is final minus initial with direction kept, so a reversal of direction makes the magnitudes add.",
+   "kind": "hidden",
+   "scope": "change in velocity or momentum, impulse, average force",
+   "switched_on_by": [
+    "\"rebounds\"",
+    "\"bounces back\"",
+    "opposite direction after collision"
+   ],
+   "overridden_by": [
+    "both velocities in the same direction"
+   ],
+   "concludes": [
+    "Ball 4.9 m s⁻¹ down, 3.5 m s⁻¹ up → Δv = 4.9 + 3.5 = 8.4 → F = mΔv/Δt"
+   ],
+   "picture": "You might picture subtracting the speeds for the change; in this world a rebound adds them, since velocity flips sign.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "4.9 − 3.5 scores only 1 mark"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "same direction: (10 + 6)/0.2 scores zero"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "FD-22",
+   "name": "Final sign ignored for magnitudes",
+   "statement": "In this world a minus sign on a final deceleration, force or momentum change is ignored. If the question asks for its value, the size is enough.",
+   "kind": "convention",
+   "scope": "decelerations, braking forces, momentum changes",
+   "switched_on_by": [
+    "\"deceleration\"",
+    "\"braking force\"",
+    "\"magnitude\""
+   ],
+   "overridden_by": [
+    "question asks for direction or a signed quantity"
+   ],
+   "concludes": [
+    "a = −6.7 m s⁻² → state deceleration 6.7 m s⁻² → full marks"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(c)",
+     "how": "inferred",
+     "note": "sign ignored"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)2",
+     "how": "inferred",
+     "note": "ignore negative sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "1(a)(i)",
+     "how": "inferred",
+     "note": "ignore sign"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(ii)",
+     "how": "inferred",
+     "note": "ignore minus sign"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(d)",
+     "how": "inferred",
+     "note": "ignore sign"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "FD-23",
+   "name": "Mass and weight are distinct",
+   "statement": "In this world mass (kg, from a balance) and weight (N, W = mg) are distinct; a mass value never stands in for a force.",
+   "kind": "hidden",
+   "scope": "moments, stress, springs, planning with loads",
+   "switched_on_by": [
+    "\"load\"",
+    "\"masses added\"",
+    "kg given where force needed"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "5 kg box → weight 49 N → moment = 49 × 0.6",
+    "Added masses → convert to weight mg → plot force against compression"
+   ],
+   "picture": "You might picture kilograms as a weight; in this world weight is mg in newtons and kg values must be multiplied by g.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "using mass not weight is a pitfall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "masses not converted to weight"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "using mass not weight"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "m = 7.0/9.81"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(c)(ii)",
+     "how": "inferred",
+     "note": "68 = m × 9.81"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)",
+     "how": "inferred",
+     "note": "g omitted scores two"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "mass × g; \"gravity\" for g rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "\"weigh\" for weight not mass"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 8
+  },
+  {
+   "id": "FD-24",
+   "name": "Two significant figures minimum",
+   "statement": "In this world, when data are given to 2 s.f., an answer of 2 or more s.f. is accepted, extra figures are never penalised, and too few is penalised once per paper.",
+   "kind": "convention",
+   "scope": "every numerical final answer",
+   "switched_on_by": [
+    "data given to 2 or 3 s.f."
+   ],
+   "overridden_by": [
+    "question demands a set number of s.f.",
+    "guidance allows 1 s.f."
+   ],
+   "concludes": [
+    "Data to 2 s.f. → compute → quote 0.73 s (not 0.7) → keep extra figures if unsure"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "0.7 s alone incurs SF penalty"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(ii)2",
+     "how": "inferred",
+     "note": "0.47 accepted, not 0.5"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(c)",
+     "how": "inferred",
+     "note": "accept 25 or 26 to 2 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "allow 29 (2 s.f.)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "26(a)(i)",
+     "how": "inferred",
+     "note": "SF penalty possible for 0.03 m"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(ii)",
+     "how": "inferred",
+     "note": "2 or 3 s.f. accepted"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "FD-25",
+   "name": "Requested s.f. must be exact",
+   "statement": "In this world, when a question asks for a set number of significant figures, the final mark needs exactly that number.",
+   "kind": "convention",
+   "scope": "parts that state \"to 2 s.f.\" or \"to 3 s.f.\"",
+   "switched_on_by": [
+    "\"to 2 significant figures\"",
+    "\"to 3 s.f.\"",
+    "\"to an appropriate number\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Asked for 3 s.f. → 2.51 × 10⁻⁴ m scores; 2.5 × 10⁻⁴ m loses the A mark"
+   ],
+   "picture": "You might picture more figures as always safer; in this world, when the question names a number of s.f., any other number loses the mark.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)3",
+     "how": "explicit",
+     "note": "absolute uncertainty to 2 s.f. only"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "must be 2 s.f. as asked"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "answer to 2 s.f. required"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "5(a)",
+     "how": "explicit",
+     "note": "speeds to 3 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "explicit",
+     "note": "mass to 2 s.f.; 0.06 scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(c)(ii)",
+     "how": "explicit",
+     "note": "radius in km to 3 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(iii)",
+     "how": "explicit",
+     "note": "2.5 × 10⁻⁴ scores one mark"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(ii)",
+     "how": "explicit",
+     "note": "3 s.f. required"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "explicit",
+     "note": "h to 2 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "explicit",
+     "note": "appropriate s.f. means 2 here"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "2 s.f. working scores max 3"
+    }
+   ],
+   "explicit": 10,
+   "inferred": 1
+  },
+  {
+   "id": "FD-26",
+   "name": "Some parts waive the s.f. rule",
+   "statement": "In this world a part's guidance can allow a 1 s.f. answer without penalty, typically for exact counts, ratios and simple whole-number results.",
+   "kind": "convention",
+   "scope": "counts, ratios, simple results, intermediate uncertainties",
+   "switched_on_by": [
+    "answer is a whole number",
+    "guidance \"allow 1 s.f.\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "1200 W ÷ 300 W → 4 mats → 1 s.f. accepted"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(c)",
+     "how": "inferred",
+     "note": "1 s.f. allowed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "allow 2 (1 SF)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "4 mats, 1 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)(ii)",
+     "how": "inferred",
+     "note": "allow 8 (1 SF)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "allow 8 × 10³"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "allow 1 s.f. in estimate"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "1 s.f. for intermediate uncertainties"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "FD-27",
+   "name": "Round, never truncate; zeros count",
+   "statement": "In this world values are rounded (7.26 → 7.3), never truncated, and trailing zeros are significant: 0.060 is 2 s.f., 0.06 is 1 s.f.",
+   "kind": "convention",
+   "scope": "final answers, table entries, s.f. MCQs",
+   "switched_on_by": [
+    "\"to 2 s.f.\"",
+    "table values",
+    "answers ending in zero"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "7 260 000 Pa to 2 s.f. → 7.3 × 10⁶ Pa",
+    "Mass 0.0600 kg to 2 s.f. → write 0.060, not 0.06"
+   ],
+   "picture": "You might picture 0.06 and 0.060 as the same number; in this world the trailing zero is a significant figure and decides the mark.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "17",
+     "how": "explicit",
+     "note": "7.3 not 7.2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(iii)",
+     "how": "inferred",
+     "note": "0.06 is 1 s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "truncation or 4 s.f. lost marks"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  },
+  {
+   "id": "FD-28",
+   "name": "Carry unrounded values through",
+   "statement": "In this world intermediate values are kept unrounded in the calculator; rounding only happens at the final answer.",
+   "kind": "hidden",
+   "scope": "multi-step calculations, show-that chains, uncertainties",
+   "switched_on_by": [
+    "multi-step calculation",
+    "answer feeds a later part"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Compute T sin 30° × 1.5 = 343 → T = 457.8 N → round to 458 at the end"
+   ],
+   "picture": "You might picture rounding each step neatly; in this world mid-calculation rounding drifts the final digit and loses the mark.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "premature rounding cost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "inferred",
+     "note": "gave 457.8 N before rounding"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "3.39 N kept, not 3.4"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "FD-29",
+   "name": "Show-that value scores nothing",
+   "statement": "In this world the printed value in a \"show that\" earns nothing. The marks are for your visible working, with the unknown as subject. End with more s.f. than the printed value.",
+   "kind": "convention",
+   "scope": "\"show that\" calculations",
+   "switched_on_by": [
+    "\"show that\"",
+    "\"about\"",
+    "\"approximately\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Show T ≈ 3.4 N → write 2T sin 45° = 4.8 → T = 3.39 N → state ≈ 3.4 N"
+   ],
+   "picture": "You might picture working back from the given value as proof; in this world reverse working and the printed number score nothing.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "3.39 N needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "more than 1 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(a)",
+     "how": "explicit",
+     "note": "A0 statement scores no mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "A0 for kg m² A⁻¹ s⁻³"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "t must be the unknown"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "final 10 worth nothing"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "show more s.f. than given"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(i)",
+     "how": "inferred",
+     "note": "v must be the subject"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "4(a)",
+     "how": "explicit",
+     "note": "A0: T = 458 N"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "A0: 2.33"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(b)(i)",
+     "how": "explicit",
+     "note": "A0: 2.0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iii)",
+     "how": "explicit",
+     "note": "A0 on volume"
+    }
+   ],
+   "explicit": 6,
+   "inferred": 6
+  },
+  {
+   "id": "FD-30",
+   "name": "Printed value usable later",
+   "statement": "In this world a later part may use the printed show-that value instead of the candidate's own unrounded one and still earn full credit.",
+   "kind": "convention",
+   "scope": "parts following a show-that",
+   "switched_on_by": [
+    "previous part was \"show that\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "(b) shows k ≈ 90 000 N m⁻¹ → (c) uses 90 000 → E = 6.5 J accepted alongside 6.1 J"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(ii)",
+     "how": "inferred",
+     "note": "6.1 J or 6.5 J using 90 000"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(ii)",
+     "how": "inferred",
+     "note": "given 9 × 10⁶ m s⁻¹ usable"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "FD-31",
+   "name": "Slips cost one mark only",
+   "statement": "In this world a slip with arithmetic, copying or a power of ten loses only the mark where it happens. Later marks in that question still count if you use your wrong value correctly.",
+   "kind": "convention",
+   "scope": "multi-part and multi-step numerical questions",
+   "switched_on_by": [
+    "earlier answer wrong",
+    "prefix conversion missed"
+   ],
+   "overridden_by": [
+    "wrong physics (XP)",
+    "guidance says \"no ECF\""
+   ],
+   "concludes": [
+    "mm not converted → POT → lose one mark → rest scores with ECF → e.g. 4 N m⁻¹ scores 1 of 2"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(ii)",
+     "how": "inferred",
+     "note": "6000 ± 300 (cm POT) scores 2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "4 N m⁻¹ scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "wrong power of ten scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(a)",
+     "how": "inferred",
+     "note": "1.7 any power of ten scores 1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(e)",
+     "how": "inferred",
+     "note": "POT answers score one mark"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "inferred",
+     "note": "2.7 × 10⁶ scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "mm² POT scores 2"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "diameter as radius scores two"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "ECF on out-of-range gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(e)",
+     "how": "inferred",
+     "note": "ECF from gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(iii)",
+     "how": "inferred",
+     "note": "ECF from uncertainty"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(d)",
+     "how": "inferred",
+     "note": "no ECF from (c) here"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 12
+  },
+  {
+   "id": "FD-32",
+   "name": "Wrong physics gets nothing",
+   "statement": "In this world a wrong equation is \"wrong physics\". It earns nothing, and nothing after it is carried forward. This holds even when the number comes out right.",
+   "kind": "convention",
+   "scope": "all calculations",
+   "switched_on_by": [
+    "wrong formula",
+    "πr² for a sphere's surface",
+    "g used for non-free-fall"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Squaring A in R = ρL/A → XP → no further credit",
+    "Using 9.81 for a lift's acceleration → XP → zero for that route"
+   ],
+   "picture": "You might picture a correct final number as earning the marks; in this world a wrong equation scores nothing even if the number matches.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)",
+     "how": "inferred",
+     "note": "squaring area is wrong physics"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "27(b)(i)",
+     "how": "inferred",
+     "note": "πr² is wrong physics: no marks"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "9.81 is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "4.5 − 1.5 as distance is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "R∥ = 15 Ω is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "27(c)",
+     "how": "inferred",
+     "note": "x = 1800 m is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(b)(ii)",
+     "how": "inferred",
+     "note": "tan⁻¹ is wrong physics"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "25(b)(i)",
+     "how": "inferred",
+     "note": "KE = 210 J is XP"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "(10 + 6)/0.2 scores zero"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "FD-33",
+   "name": "Any subject unless guidance says",
+   "statement": "In this world a substitution may be written with any quantity as subject, unless the guidance requires the unknown as subject, as in show-thats and gradient statements.",
+   "kind": "convention",
+   "scope": "substitution marks, describing gradient meaning",
+   "switched_on_by": [
+    "equation substitution",
+    "\"how E and r are obtained\""
+   ],
+   "overridden_by": [
+    "guidance: \"must be the subject\""
+   ],
+   "concludes": [
+    "Asked how r comes from the graph → write r = −gradient, not \"gradient = −r\""
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "\"gradient = −r\" not accepted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "reject s = ½vt without v as subject"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "allow k = F/x with k subject"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "t must be the unknown"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "1(b)(i)",
+     "how": "inferred",
+     "note": "v must be the subject"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "FD-34",
+   "name": "B and M seen, C implied",
+   "statement": "In this world B and M marks need the step written down. Lose an M mark and its answer mark goes too. C marks are given if later correct working shows the step.",
+   "kind": "convention",
+   "scope": "all structured questions",
+   "switched_on_by": [
+    "B1, M1, C1, A1 marks"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Correct final answer with sparse working → C marks implied → full marks",
+    "Missing M1 → dependent A1 lost even if conclusion right"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "C1 C1 A1 structure"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "A1 requires at least one M"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "M1 allowed, A1 needs correct tangent"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "working essential; A0 for 10"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "FD-35",
+   "name": "Contradictions and hedges score zero",
+   "statement": "In this world two answers that contradict each other score nothing, even if one is right. Two letters on an MCQ score zero. Only the number of answers asked for is marked.",
+   "kind": "convention",
+   "scope": "MCQs, list questions, explanations",
+   "switched_on_by": [
+    "\"state one\"",
+    "\"suggest two\"",
+    "MCQ"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "\"Suggest one factor\" → write one → extra wrong factor before it uses the slot → mark lost"
+   ],
+   "picture": "You might picture listing many answers to catch the right one; in this world only the first answers in the requested number are marked.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(ii)",
+     "how": "inferred",
+     "note": "one other factor marked"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "any two improvements marked"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iv)",
+     "how": "inferred",
+     "note": "one improvement marked"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "FD-36",
+   "name": "Level marking for six-mark answers",
+   "statement": "In this world a six-mark answer goes in Level 1 (1–2), 2 (3–4) or 3 (5–6) by its physics. Cover every part asked for. Clear writing picks the mark within the level.",
+   "kind": "convention",
+   "scope": "asterisked 6-mark questions, mostly Paper 2 practical",
+   "switched_on_by": [
+    "six-mark asterisked question",
+    "\"describe … and explain how\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Detailed method but no analysis → capped in L2 → add the graph and gradient step → L3"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "no analysis caps lower level"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "L3 needs procedure, measurements, analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "levels by strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "levels by strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "L2 for detailed method, limited analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "8",
+     "how": "inferred",
+     "note": "explanation and calculation strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "levels by strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "method plus v and uncertainty"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "method, g and % uncertainty"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "inferred",
+     "note": "experiment and comparison strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "diagram, method, analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "more: also nov2020 4, specimen 7(a)"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 12
+  },
+  {
+   "id": "FD-37",
+   "name": "Brackets optional, underlines essential",
+   "statement": "In this world words in brackets in the scheme are optional and underlined words are essential. Other wording with the same meaning scores. Material marked \"ignore\" neither gains nor loses.",
+   "kind": "convention",
+   "scope": "written explanations",
+   "switched_on_by": [
+    "explain",
+    "describe",
+    "suggest"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Argue the opposite case correctly (ORA) → same mark",
+    "Add \"human error\" → ignored, earns nothing"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "ORA credited"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(ii)",
+     "how": "inferred",
+     "note": "ORA credited"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "ORA credited"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(ii)",
+     "how": "inferred",
+     "note": "AW accepted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "ignore \"human error\""
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "FD-38",
+   "name": "Define symbols you use",
+   "statement": "In this world symbols in a written answer must be defined or replaced by named quantities, unless the guidance allows an undefined standard equation.",
+   "kind": "hidden",
+   "scope": "method descriptions, definitions written as equations",
+   "switched_on_by": [
+    "equation used in a written answer",
+    "\"describe how\""
+   ],
+   "overridden_by": [
+    "guidance \"allow undefined\""
+   ],
+   "concludes": [
+    "Write p = W/A → say p is pressure, W weight, A cross-sectional area → mark awarded"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "symbols must be defined"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "allow v = 2x/t undefined"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "FD-39",
+   "name": "Given data must be used",
+   "statement": "In this world, when a question points to a graph, table or figure, the answer must come from that data, not from known values or single points.",
+   "kind": "hidden",
+   "scope": "graph and table questions",
+   "switched_on_by": [
+    "\"use the graph\"",
+    "\"use Fig.\"",
+    "\"use the data in the table\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "\"Use the graph\" for h → take gradient → do not substitute 6.63 × 10⁻³⁴",
+    "Use gradient, not one table point"
+   ],
+   "picture": "You might picture a known textbook value as the safest answer; in this world it scores nothing when the question says use the data.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "used known h, not gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(ii)",
+     "how": "inferred",
+     "note": "table data instead of gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "u²/x from one point rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "explicit",
+     "note": "use table data to justify"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(c)",
+     "how": "inferred",
+     "note": "data from 0.2 s onwards"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "FD-40",
+   "name": "Answers as decimals, sensible size",
+   "statement": "In this world final answers are decimals to at least 2 s.f., not surds or fractions, and must be physically possible: no speed exceeds c.",
+   "kind": "hidden",
+   "scope": "final answers, wave speeds, scale drawings",
+   "switched_on_by": [
+    "answer comes out as a surd",
+    "speed of light in a medium"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "T = 2√5 N → write 4.5 N",
+    "v in glass = c/n → must be below 3.00 × 10⁸ m s⁻¹"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(b)(i)",
+     "how": "inferred",
+     "note": "answer left as surd lost"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "speed above c given"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "FD-41",
+   "name": "Speed accepted for velocity sometimes",
+   "statement": "In this world \"speed\" is accepted for \"velocity\" when describing motion from an s–t graph, but not when direction is the point being tested.",
+   "kind": "vocabulary",
+   "scope": "describing graphs vs comparing vectors",
+   "switched_on_by": [
+    "describe the motion",
+    "compare velocities"
+   ],
+   "overridden_by": [
+    "question tests direction or vector nature"
+   ],
+   "concludes": [
+    "Describe s–t gradient → \"speed\" fine",
+    "Velocity at two orbit points → \"same velocity\" rejected → same speed, different direction"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "speed accepted for velocity"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "speed accepted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(b)",
+     "how": "inferred",
+     "note": "\"same velocity\" not allowed"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "FD-42",
+   "name": "Booklet equations are given",
+   "statement": "In this world the data, formulae and relationships booklet is always available and its equations and constants are the ones to use; selecting the right one is the skill.",
+   "kind": "topic-model",
+   "scope": "all calculations",
+   "switched_on_by": [
+    "constants or equations needed"
+   ],
+   "overridden_by": [
+    "stem gives its own equation or value"
+   ],
+   "concludes": [
+    "Need λ from fringes → booklet λ = ax/D → substitute converted values",
+    "Stem gives v = (ρ−σ)gd²/18K → use the stem's equation"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "inferred",
+     "note": "λ = ax/D from booklet"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "inferred",
+     "note": "booklet e and c"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(d)",
+     "how": "explicit",
+     "note": "stem supplies the terminal velocity formula"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(b)(ii)",
+     "how": "explicit",
+     "note": "given a = g sin θ"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "FD-22",
+    "FD-21"
+   ],
+   "case": "Signs are ignored on final decelerations and forces, yet a rebound requires velocities with opposite signs.",
+   "resolution": "Direction is kept inside the calculation (Δv = 4.9 + 3.5); only the sign of the final magnitude is ignored.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "5(a)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-41",
+    "FD-14"
+   ],
+   "case": "\"Speed\" is accepted for velocity describing an s–t graph, but \"same velocity\" is rejected for an orbit.",
+   "resolution": "Vocabulary leniency applies only when direction is not being tested; vector questions demand the direction distinction.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "1(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-38",
+    "FD-37"
+   ],
+   "case": "One scheme demands defined symbols in a pressure method; another allows v = 2x/t undefined.",
+   "resolution": "Part guidance decides; the safe rule is to define every symbol.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-11",
+    "FD-9"
+   ],
+   "case": "g = 10 is penalised in most calculations but allowed in the stool estimate and a prism moment.",
+   "resolution": "Part-level \"allow g = 10\" overrides the default; in estimates g = 10 is accepted.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "2(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-24",
+    "FD-25"
+   ],
+   "case": "Two or more s.f. is normally accepted, yet 2.5 × 10⁻⁴ m loses a mark in a 3 s.f. question.",
+   "resolution": "A stated s.f. requirement overrides the general rule for that part.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-24",
+    "FD-26"
+   ],
+   "case": "Fewer than 2 s.f. is penalised, yet answers like 4 mats or 2 m s⁻¹ are accepted.",
+   "resolution": "Guidance names the waiver per part; the general penalty applies once per paper otherwise.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "21(b)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "FD-31",
+    "FD-32"
+   ],
+   "case": "A wrong earlier value normally carries forward, but some wrong routes get nothing.",
+   "resolution": "ECF covers AE, TE and POT slips only; a wrong equation (XP) gets no follow-through.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "24(b)(i)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Part guidance beats general rules: the general instructions state the s.f. rule holds unless the guidance names an exception, and parts demanding 2 or 3 s.f. override it.",
+  "An explicit stem instruction beats a default: \"allow g = 10\" in estimates and some parts overrides the g = 9.81 default.",
+  "Wrong physics beats a right number: an XP route earns nothing even when the final value matches the scheme.",
+  "Data in the question beats remembered values: using known h instead of the graph gradient scored nothing.",
+  "A stem-given equation beats the booklet: when the stem supplies a relation, it is the one marked.",
+  "Show-that conventions beat ordinary credit: the printed value earns A0, and working is credited only with the unknown as subject."
+ ]
+}

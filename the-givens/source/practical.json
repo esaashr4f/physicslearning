@@ -1,0 +1,3727 @@
+{
+ "section": "Practical and measurement",
+ "premises": [
+  {
+   "id": "PR-1",
+   "name": "Instrument must match the reading",
+   "statement": "In this world a metre rule reads to 1 mm, vernier callipers to 0.1 mm and a micrometer to 0.01 mm. Pick the one whose resolution and range fit the length.",
+   "kind": "law",
+   "scope": "choosing instruments for lengths, diameters, thicknesses",
+   "switched_on_by": [
+    "\"name a suitable instrument\"",
+    "length given to 0.1 mm or 0.01 mm",
+    "diameter of wire or ball"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Thin wire diameter → micrometer",
+    "Ball of 2.5 cm or prism thickness to 0.1 mm → callipers",
+    "10 cm height to ±2 mm → ruler, not callipers or micrometer"
+   ],
+   "picture": "You might picture the most precise tool as always best; in this world it must also fit the length, so no micrometer for 10 cm.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "ruler; callipers or micrometer rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(i)",
+     "how": "explicit",
+     "note": "±0.1 mm → callipers"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "callipers or micrometer, not ruler"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "not ruler"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(i)",
+     "how": "inferred",
+     "note": "micrometer for thin wire"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "callipers; not ruler"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(ii)",
+     "how": "inferred",
+     "note": "callipers, not ruler or micrometer"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "micrometer for copper wire"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(a)",
+     "how": "inferred",
+     "note": "micrometer or callipers"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "micrometer for graphite diameter"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "ruler allowed for putty"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 10
+  },
+  {
+   "id": "PR-2",
+   "name": "Decimal places reveal the instrument",
+   "statement": "In this world the number of decimal places in recorded data shows the instrument's resolution. Times to 0.001 s rule out a hand stopwatch.",
+   "kind": "hidden",
+   "scope": "instrument-choice MCQs, planning from given data",
+   "switched_on_by": [
+    "data table with given decimal places",
+    "\"which meter was used\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Reading 5.72 V → resolution 0.01 V → range must exceed 5.72 V → 0–20 V meter",
+    "Times to 0.001 s → electronic timer"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "6(b)",
+     "how": "explicit",
+     "note": "range and resolution from 5.72 V"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "times to 0.001 s: stopwatch unsuitable"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(ii)",
+     "how": "inferred",
+     "note": "fringe width to 0.01 mm → callipers"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 2
+  },
+  {
+   "id": "PR-3",
+   "name": "Stated resolution is the uncertainty",
+   "statement": "In this world a single reading \"to the nearest mm\" has an absolute uncertainty of ±1 mm, unless the question gives another value.",
+   "kind": "default",
+   "scope": "single-reading uncertainties",
+   "switched_on_by": [
+    "\"measured to the nearest mm\"",
+    "\"±0.002 m\""
+   ],
+   "overridden_by": [
+    "uncertainty value stated in the stem"
+   ],
+   "concludes": [
+    "L = 0.049 m to nearest mm → ΔL = 0.001 m → %L² = 2 × 0.001/0.049 = 4.1%"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(c)(ii)",
+     "how": "explicit",
+     "note": "nearest mm; 0.5 mm was the error"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(a)",
+     "how": "explicit",
+     "note": "height 0.100 ± 0.002 m"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 0
+  },
+  {
+   "id": "PR-4",
+   "name": "Repeats: mean and half range",
+   "statement": "In this world repeated readings are averaged. The absolute uncertainty of the mean is half the range of the readings.",
+   "kind": "convention",
+   "scope": "repeat readings, diameters, timings",
+   "switched_on_by": [
+    "\"three readings\"",
+    "\"mean\"",
+    "\"absolute uncertainty\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Diameters 2.48, 2.56, 2.52 cm → mean 2.52 cm → range 0.16 → ±0.08 cm"
+   ],
+   "picture": "You might picture the instrument's resolution as the uncertainty of a mean; in this world it is half the spread of the repeats.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "± 0.08 cm half range"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "Δd = half range = 0.005 cm"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iv)",
+     "how": "inferred",
+     "note": "½ range ÷ mean × 100"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(c)",
+     "how": "inferred",
+     "note": "mean of three timings"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-5",
+   "name": "Anomalies dropped only when named",
+   "statement": "In this world a reading can be left out of a mean only if you clearly say it is anomalous. Otherwise every reading goes in.",
+   "kind": "convention",
+   "scope": "averaging repeated data",
+   "switched_on_by": [
+    "one reading far from the others"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Times 0.62, 0.68, 0.60 s → either mean all three, or say 0.68 s is anomalous and drop it"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(c)",
+     "how": "inferred",
+     "note": "exclusion credited only if identified"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-6",
+   "name": "Sums and differences: add absolutes",
+   "statement": "In this world, when two readings are added or subtracted, their absolute uncertainties add.",
+   "kind": "law",
+   "scope": "extensions, differences of lengths or times",
+   "switched_on_by": [
+    "extension from two length readings",
+    "difference of readings"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Lengths ±0.1 mm each → extension = difference → ±0.2 mm"
+   ],
+   "picture": "You might picture a difference as having a smaller uncertainty; in this world subtracting two readings adds their uncertainties.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(a)(ii)",
+     "how": "inferred",
+     "note": "32.7 ± 0.2 mm; ±0.1 is wrong"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-7",
+   "name": "Products and quotients: add percentages",
+   "statement": "In this world, when quantities are multiplied or divided, their percentage uncertainties add. They are never multiplied, subtracted or averaged.",
+   "kind": "law",
+   "scope": "uncertainty in a calculated result",
+   "switched_on_by": [
+    "\"percentage uncertainty in R\"",
+    "result from V/I, VIt, m/V"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "R = V/I → %R = %V + %I → 4.0% + 2.5% = 6.5%"
+   ],
+   "picture": "You might picture multiplying the percentages because the quantities multiply; in this world the percentages always add.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "13",
+     "how": "inferred",
+     "note": "4.0% + 2.5%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "19",
+     "how": "inferred",
+     "note": "W = VIt"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(ii)",
+     "how": "inferred",
+     "note": "multiplying percentages was the error"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(iii)",
+     "how": "inferred",
+     "note": "5.9 + 3.2 = 9.1%"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "5(b)(ii)2",
+     "how": "inferred",
+     "note": "adding percentages for λ"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(iii)",
+     "how": "inferred",
+     "note": "combine L, R, d"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "2 × 10 + 6 = 26%"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "2 × 7.1% + 2%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)3",
+     "how": "inferred",
+     "note": "2 × 2.5 + 1.0 + 0.5"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "add density uncertainty"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "15",
+     "how": "inferred",
+     "note": "D was multiplying 2% by 8%"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 11
+  },
+  {
+   "id": "PR-8",
+   "name": "A power multiplies the percentage",
+   "statement": "In this world a quantity raised to a power n has n times the percentage uncertainty. So a square doubles it and a cube triples it.",
+   "kind": "law",
+   "scope": "areas from diameters, volumes, squared speeds or times",
+   "switched_on_by": [
+    "d², r³, v², L³ in the formula",
+    "cross-sectional area",
+    "sphere or cube volume"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Density of a cube → V = L³ → 3 × 2% = 6% → + 8% mass → 14%",
+    "A = πd²/4 → %A = 2 × %d"
+   ],
+   "picture": "You might picture the uncertainty in d² as the same as in d; in this world squaring doubles it and cubing triples it.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "8",
+     "how": "inferred",
+     "note": "2 × 5% + 10%"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "15",
+     "how": "inferred",
+     "note": "3 × 2% + 8% = 14%"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "1",
+     "how": "inferred",
+     "note": "3 × 5% + 6%"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(c)(ii)",
+     "how": "inferred",
+     "note": "doubling for L²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(v)",
+     "how": "inferred",
+     "note": "tripling diameter uncertainty"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(iii)",
+     "how": "inferred",
+     "note": "9.88% (not doubled) scores 1"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "v² doubles 10%"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "forgot to double for v"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)3",
+     "how": "inferred",
+     "note": "4% from not doubling"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "3 × %d"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "% in g = 2 × % in gradient"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 11
+  },
+  {
+   "id": "PR-9",
+   "name": "Exact factors leave percentages alone",
+   "statement": "In this world exact numbers like π, 2 or 4/3 carry no uncertainty. Scaling every input by the same fraction keeps the percentage uncertainty the same.",
+   "kind": "hidden",
+   "scope": "uncertainty MCQs with constants or parallel resistors",
+   "switched_on_by": [
+    "π, ½, 4/3 in a formula",
+    "both values ±10%"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "120 Ω and 500 Ω each ±10% in parallel → both scale together → total ±10%, not 20%"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "8",
+     "how": "inferred",
+     "note": "parallel total keeps 10%"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(v)",
+     "how": "inferred",
+     "note": "4/3 π adds nothing"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-10",
+   "name": "Max/min method also accepted",
+   "statement": "In this world you may find an uncertainty by working out the largest and smallest possible results. Half their difference is the absolute uncertainty.",
+   "kind": "convention",
+   "scope": "calculated uncertainties",
+   "switched_on_by": [
+    "\"absolute uncertainty in k\"",
+    "any combined uncertainty"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "g_max 11.48, g_min 8.28 → range 3.2 → Δg = 1.6 m s⁻²",
+    "Pair extremes correctly: biggest top over smallest bottom"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "max/min method accepted"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "g max/min alternative"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(iii)",
+     "how": "inferred",
+     "note": "wrong pairing of extremes lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(v)",
+     "how": "inferred",
+     "note": "max/min allowed"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(iii)",
+     "how": "inferred",
+     "note": "6.4/0.32 and 6.0/0.36"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "0.85 and 0.79 g"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-11",
+   "name": "Percentage back to absolute",
+   "statement": "In this world absolute uncertainty = percentage uncertainty × value. It is quoted to 1 or 2 s.f. as asked, with no extra marks for the value itself.",
+   "kind": "convention",
+   "scope": "final uncertainty answers",
+   "switched_on_by": [
+    "\"absolute uncertainty\"",
+    "\"value ± uncertainty\""
+   ],
+   "overridden_by": [
+    "question demands a set number of s.f."
+   ],
+   "concludes": [
+    "v = 60 m s⁻¹ with 5% → ±3 m s⁻¹",
+    "n = 1.52 ± 1.5% → ±0.023 → range 1.497 to 1.543"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "26(a)(ii)",
+     "how": "inferred",
+     "note": "5% × 60 = 3.0"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)",
+     "how": "explicit",
+     "note": "0.72 kg m⁻¹ to 2 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "ignore g value on answer line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(ii)3",
+     "how": "explicit",
+     "note": "0.53 N to 2 s.f."
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "0.015 × 1.52 = 0.023"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 3
+  },
+  {
+   "id": "PR-12",
+   "name": "Accuracy means close to true",
+   "statement": "In this world an accurate result is close to the true or accepted value. A small percentage uncertainty does not make a result accurate.",
+   "kind": "vocabulary",
+   "scope": "accuracy MCQs, evaluating results",
+   "switched_on_by": [
+    "\"accurate\"",
+    "\"least accurate\"",
+    "\"accepted value\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Four values of g with uncertainties → least accurate is furthest from 9.81 → ignore the uncertainty sizes"
+   ],
+   "picture": "You might picture the value with the biggest error bar as least accurate; in this world accuracy is about distance from the true value.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "2",
+     "how": "inferred",
+     "note": "furthest from 9.81 is least accurate"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "accuracy linked to percentage uncertainty in lengths"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-13",
+   "name": "Precision comes from finer resolution",
+   "statement": "In this world precise readings have little spread. Precision improves with a finer-resolution instrument. Some schemes say repeating improves accuracy, not precision.",
+   "kind": "vocabulary",
+   "scope": "improving precision, choosing improvements",
+   "switched_on_by": [
+    "\"more precise\"",
+    "\"improve the precision\""
+   ],
+   "overridden_by": [
+    "scheme says misuse of accuracy/precision is ignored"
+   ],
+   "concludes": [
+    "Improve precision → micrometer instead of ruler, finer balance → not \"repeat readings\""
+   ],
+   "picture": "You might picture \"repeat it\" as making a reading more precise; in this world precision comes from an instrument with finer divisions.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "repeats improve accuracy, not precision"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "misuse of terms ignored"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "\"more accurate\"/\"digital\" meters rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "video gives finer resolution"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-14",
+   "name": "Systematic errors shift every reading",
+   "statement": "In this world a systematic error, such as a zero error, shifts every reading by the same amount. It moves a graph's intercept but leaves the gradient unchanged.",
+   "kind": "law",
+   "scope": "zero errors, intercepts, gradient methods",
+   "switched_on_by": [
+    "\"zero error\"",
+    "\"systematic error\"",
+    "line misses the origin"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Line of R against L misses origin → systematic error (lead resistance or meter not zeroed)",
+    "Systematic error in x → line shifted → gradient and result unchanged"
+   ],
+   "picture": "You might picture any error spoiling a gradient result; in this world a constant shift moves the line but keeps its gradient.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "gradient unchanged; line shifted"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "non-zero intercept from zero error"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "10",
+     "how": "explicit",
+     "note": "ruler zero offset is systematic"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "meter zero errors raise R"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 3
+  },
+  {
+   "id": "PR-15",
+   "name": "Random error is always present",
+   "statement": "In this world every reading has random error, which scatters readings either way. Reaction time with a stopwatch is a random error.",
+   "kind": "law",
+   "scope": "error-type MCQs, timing explanations",
+   "switched_on_by": [
+    "\"random error\"",
+    "stopwatch timing",
+    "scatter of repeats"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Ruler with zero offset → systematic plus random → answer \"both\"",
+    "Short intervals timed by hand → reaction time random error → large uncertainty"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "10",
+     "how": "inferred",
+     "note": "reading always has random error"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "reaction time as random error"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-16",
+   "name": "Trace an error through the equation",
+   "statement": "In this world, to judge how an error changes a result, follow it through the equation. Each step says whether the answer goes up or down.",
+   "kind": "hidden",
+   "scope": "evaluating systematic errors and limitations",
+   "switched_on_by": [
+    "\"effect on the value of E\"",
+    "\"why the value is too large\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Micrometer reads diameter too big → area too big → stress too small → gradient too small → true E larger",
+    "Contact resistance → measured R too big → ρ too big"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "zero error direction to Young modulus"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "limitation plus effect on R"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-17",
+   "name": "\"Human error\" earns nothing",
+   "statement": "In this world \"human error\" and \"more accurate\" earn nothing. You must name the actual cause, like reaction time or parallax, and its effect.",
+   "kind": "hidden",
+   "scope": "evaluation and improvement explanations",
+   "switched_on_by": [
+    "\"explain why\"",
+    "\"suggest an improvement\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Why video? → intervals of 0.1 s near reaction time 0.2 s → video can be replayed frame by frame"
+   ],
+   "picture": "You might picture \"human error\" as a full answer; in this world it scores nothing until you name the specific error.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "ignore \"human error\""
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "ignore \"human error\""
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "\"more accurate\" not allowed"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "PR-18",
+   "name": "Bigger measurements, smaller percentage",
+   "statement": "In this world the same absolute uncertainty is a smaller percentage of a bigger measurement. So measure across many fringes, nodes or swings, or use a larger height.",
+   "kind": "law",
+   "scope": "improvements, fringe and node spacings, timing",
+   "switched_on_by": [
+    "\"reduce the percentage uncertainty\"",
+    "small lengths",
+    "short times"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Measure across 10 fringes → divide by 10 → smaller % uncertainty",
+    "Lower frequency → longer λ → bigger L → smaller %",
+    "Higher drop → longer time → smaller % in t"
+   ],
+   "picture": "You might picture measuring one fringe or one swing carefully; in this world you measure many together and divide.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(iv)",
+     "how": "inferred",
+     "note": "lower f or several node spacings"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iv)",
+     "how": "inferred",
+     "note": "across several minima"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "increase height option"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(b)",
+     "how": "inferred",
+     "note": "5000 Hz gives shorter lengths, larger %"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(ii)",
+     "how": "inferred",
+     "note": "across n fringes ÷ n"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "time many oscillations"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "explicit",
+     "note": "6 fringe spacings = 9 mm"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 6
+  },
+  {
+   "id": "PR-19",
+   "name": "\"Repeat readings\" alone scores nothing",
+   "statement": "In this world \"repeat and average\" on its own is not an improvement or a precaution. An improvement must say what changes and why that cuts uncertainty.",
+   "kind": "hidden",
+   "scope": "improvement and precaution questions",
+   "switched_on_by": [
+    "\"suggest an improvement\"",
+    "\"one other precaution\""
+   ],
+   "overridden_by": [
+    "improvement is specific, e.g. repeat at different positions"
+   ],
+   "concludes": [
+    "Improvement → name the change (larger L, light gates) → state the effect (smaller % uncertainty, no reaction time)"
+   ],
+   "picture": "You might picture \"repeat and average\" as the standard fix; in this world it earns nothing unless you say what it improves.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "repeat readings rejected for precision"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "\"repeat measurements\" alone rejected"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(iv)",
+     "how": "inferred",
+     "note": "focused on averaging; lost marks"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "repeating given instead of a precaution"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "\"repeat and average\" alone"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "vague \"repeat readings\""
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "\"repeat and average\" without detail"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 7
+  },
+  {
+   "id": "PR-20",
+   "name": "Improvement: method plus effect",
+   "statement": "In this world an improvement mark needs two parts. Say what you would do, then say how it lowers the uncertainty.",
+   "kind": "convention",
+   "scope": "2-mark improvement questions",
+   "switched_on_by": [
+    "\"suggest one improvement\"",
+    "\"explain how this improves\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Use trap door and timer (method) → removes reaction time (effect)"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "M1 method, A1 effect"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(iv)",
+     "how": "inferred",
+     "note": "method then consequence"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(a)",
+     "how": "inferred",
+     "note": "tube then easier to judge onset"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "PR-21",
+   "name": "Read scales at eye level",
+   "statement": "In this world a scale is read with the eye level with, and at right angles to, the reading. This avoids parallax error.",
+   "kind": "law",
+   "scope": "reading scales, video analysis precautions",
+   "switched_on_by": [
+    "\"precaution\"",
+    "reading a ruler beside a moving object"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Precaution for video of falling particle → camera level with and perpendicular to scale"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "method to avoid parallax"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-22",
+   "name": "Hand timing has 0.2 s reaction",
+   "statement": "In this world human reaction time is about 0.2 s. A hand stopwatch is unsuitable for short or millisecond times, so electronic timing is used.",
+   "kind": "default",
+   "scope": "timing methods, free fall, terminal velocity",
+   "switched_on_by": [
+    "times under about 1 s",
+    "times given to 0.001 s",
+    "\"stopwatch\""
+   ],
+   "overridden_by": [
+    "stem says to use a ruler and stopwatch"
+   ],
+   "concludes": [
+    "Free-fall time 0.6 s → reaction time comparable → electromagnet release and trap door to an electronic timer"
+   ],
+   "picture": "You might picture a careful person with a stopwatch as good enough; in this world 0.2 s of reaction time ruins short timings.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "0.1 s intervals vs 0.2 s reaction time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "electronic timing removes reaction time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "not stopwatch"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "stopwatch for ms timing was an error"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "explicit",
+     "note": "ruler and stopwatch named in stem"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "PR-23",
+   "name": "Light gate: card length over time",
+   "statement": "In this world a light gate must be connected to a timer or data logger. Speed = length of card ÷ time the beam is blocked, measured at one point.",
+   "kind": "law",
+   "scope": "speed measurement in planning answers",
+   "switched_on_by": [
+    "\"speed at P\"",
+    "\"light gate\"",
+    "trolley, ball, car on ramp"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "One gate at P → card of measured length on trolley → v = length/time → instantaneous speed at P",
+    "Two gates far apart → average speed only → not speed at P"
+   ],
+   "picture": "You might picture two gates far apart giving the speed at a point; in this world that is an average, so one gate sits at the point.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "speed = card length ÷ time"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "two gates gave average, not speed at P"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "ball diameter for one gate"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "light gates without timer: 1 mark only"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "gates without timer connection lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "light gates with timer"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-24",
+   "name": "Free fall: magnet and trapdoor",
+   "statement": "In this world g is measured by timing a ball from an electromagnet to a trap door with an electronic timer. Height is measured with a metre rule.",
+   "kind": "topic-model",
+   "scope": "determining g by free fall",
+   "switched_on_by": [
+    "\"determine g\"",
+    "\"ball dropped from height h\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Switch off magnet → timer starts → ball hits trap door → timer stops",
+    "h = ½gt² → plot t² against h → gradient 2/g → g = 2/gradient",
+    "Plot t against √h → gradient √(2/g) → % in g = 2 × % in gradient"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "inferred",
+     "note": "electromagnet start, trapdoor stop"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(ii)",
+     "how": "inferred",
+     "note": "g = 2/gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "t against √h; allow for ball diameter"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(c)",
+     "how": "inferred",
+     "note": "g from mean time"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "24(d)",
+     "how": "inferred",
+     "note": "trap door and timer improvement"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-25",
+   "name": "Ruler and stopwatch: v = 2s/t",
+   "statement": "In this world, for an object starting from rest with steady acceleration, final speed is twice the average speed. So v = 2s/t, not s/t.",
+   "kind": "law",
+   "scope": "ramp experiments with ruler and stopwatch",
+   "switched_on_by": [
+    "\"released from rest\"",
+    "\"ruler and stopwatch\""
+   ],
+   "overridden_by": [
+    "acceleration not uniform"
+   ],
+   "concludes": [
+    "Measure ramp length s and time t → average speed s/t → final speed 2s/t"
+   ],
+   "picture": "You might picture speed = distance ÷ time as the final speed; in this world that is the average, and from rest the final is double.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "v = 2 × average velocity"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-26",
+   "name": "Diameter at several places, averaged",
+   "statement": "In this world a diameter is measured at several places along the object and in different directions. The readings are averaged, then halved for the radius.",
+   "kind": "convention",
+   "scope": "wire, ball, cylinder, putty diameters",
+   "switched_on_by": [
+    "\"measure the diameter accurately\"",
+    "\"cross-sectional area\"",
+    "radius of a ball"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Micrometer → diameter at 3+ places and orientations → mean → r = d/2 → A = πr²"
+   ],
+   "picture": "You might picture one careful reading of the diameter; in this world you measure at several places and directions and average.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "several places then average"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "repeat along the length"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "different orientations, average"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(i)",
+     "how": "inferred",
+     "note": "different directions and places"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(a)",
+     "how": "inferred",
+     "note": "average then halve"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "different positions, mean"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "several places and averaged"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "measuring radius directly rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "diameter averaged at several places"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "diameter in different directions"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 10
+  },
+  {
+   "id": "PR-27",
+   "name": "Diameter is not radius",
+   "statement": "In this world area and volume use the radius, which is half the measured diameter. So A = πd²/4 and V = 4/3 π(d/2)³.",
+   "kind": "hidden",
+   "scope": "areas, volumes, density, stress",
+   "switched_on_by": [
+    "\"diameter\"",
+    "wire, sphere, cylinder"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "d = 0.29 mm → r = 0.145 mm → A = π r² in m²",
+    "Using d as r → area ×4 → POT-style loss"
+   ],
+   "picture": "You might picture plugging the measured width straight into πr²; in this world you halve it first.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "4(a)(i)",
+     "how": "inferred",
+     "note": "diameter as radius a pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iii)",
+     "how": "inferred",
+     "note": "diameter as radius"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(i)",
+     "how": "inferred",
+     "note": "diameter as radius"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "diameter as radius scores two"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(d)",
+     "how": "inferred",
+     "note": "radius not doubled to diameter"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)",
+     "how": "inferred",
+     "note": "forgot to halve diameter"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-28",
+   "name": "Name and fix control variables",
+   "statement": "In this world a fair method changes one variable, measures another, and keeps the rest the same. Planning answers must say what is kept constant.",
+   "kind": "convention",
+   "scope": "planning, \"factor to control\" questions",
+   "switched_on_by": [
+    "\"other factor to control\"",
+    "\"plan an experiment\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Index matching → keep light wavelength and liquid temperature the same",
+    "Vary M → keep d and W constant → mark start line"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(ii)",
+     "how": "inferred",
+     "note": "wavelength or temperature controlled"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "not stating what is constant lost marks"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(i)",
+     "how": "inferred",
+     "note": "clean glass so liquid film does not change n"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "PR-29",
+   "name": "Plans cover every strand",
+   "statement": "In this world a full plan has a labelled diagram, what is varied and how, what is measured and with what, what is kept fixed, a safety step, and the graph analysis.",
+   "kind": "convention",
+   "scope": "six-mark planning questions",
+   "switched_on_by": [
+    "\"describe how … and how the data is analysed\"",
+    "\"plan\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Diagram → change IV → measure DV with named instrument → controls → safety → plot linear graph → constant from gradient/intercept"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "procedure, measurements, analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "three strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "diagram with meters required"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "method for frequency missing lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "light gate position diagram"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "how IV and DV measured"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "method and analysis strands"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "method and analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "measurement and analysis strands"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "diagram, procedure, analysis"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "inferred",
+     "note": "experiment and processing points"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "instruments for each quantity"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 12
+  },
+  {
+   "id": "PR-30",
+   "name": "Methods use standard lab kit",
+   "statement": "In this world a method must work in a school lab with standard equipment. Each measurement needs a named instrument, not \"read the meters\".",
+   "kind": "hidden",
+   "scope": "method descriptions",
+   "switched_on_by": [
+    "\"using standard laboratory equipment\"",
+    "\"describe how\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Find k → known slotted masses on spring, ruler → not \"hang the clown\"",
+    "Thermistor → say \"record current and p.d.\", not \"read the meters\""
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "non-lab methods (adding a person) rejected"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)",
+     "how": "explicit",
+     "note": "standard lab equipment"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "\"read the meters\" lacked detail"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "explicit",
+     "note": "using laboratory instruments"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 2
+  },
+  {
+   "id": "PR-31",
+   "name": "Enough readings over a range",
+   "statement": "In this world a graph method needs at least five or six readings spread over a wide range, taken at regular steps.",
+   "kind": "convention",
+   "scope": "planning answers, graph experiments",
+   "switched_on_by": [
+    "\"obtain enough data\"",
+    "\"a range of\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Vary load in steps → 6 readings → plot → gradient"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "at least 5 readings at intervals"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "vary resistance for multiple readings"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "range of loads"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "7(c)(v)",
+     "how": "inferred",
+     "note": "more readings and a V–I graph"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-32",
+   "name": "Safety step matches the hazard",
+   "statement": "In this world a safety point must fit the hazard. Goggles for snapping wires, cushions for falling masses, trays for spills, ear protection for loud sound, insulated leads for high voltage.",
+   "kind": "convention",
+   "scope": "six-mark planning answers",
+   "switched_on_by": [
+    "\"safe\"",
+    "wires under tension",
+    "falling loads",
+    "liquids",
+    "high voltage"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Breaking stress → wire may snap → goggles and safety screen",
+    "Load lifted by motor → may fall → cushion below"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "safety screen, goggles, G-clamp"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "tray, gloves, clamp tube"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "cushion under load"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "ear defenders"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "cushion or sand for trolley"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "container in a tray"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "inferred",
+     "note": "avoid high-voltage terminals"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "switch off to stop wire heating"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "stop ball rolling around lab"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 9
+  },
+  {
+   "id": "PR-33",
+   "name": "Circuit symbols and meter placement",
+   "statement": "In this world circuit diagrams use correct symbols. The ammeter goes in series and the voltmeter goes in parallel, with a way to vary the p.d.",
+   "kind": "convention",
+   "scope": "electrical method descriptions with diagrams",
+   "switched_on_by": [
+    "\"with the aid of a circuit diagram\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Thermistor R → supply, ammeter in series, voltmeter across thermistor → R = V/I"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "voltmeter in series a pitfall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "all symbols must be correct"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "LED polarity and variable p.d."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "ammeter series, voltmeter across motor"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "6",
+     "how": "inferred",
+     "note": "correct symbols and voltmeter placement"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "workable potentiometer circuit"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-34",
+   "name": "Tables: quantity / unit, consistent",
+   "statement": "In this world table headings read quantity / unit, with any power of ten in the heading. Values in a column keep the same decimal places as the raw data.",
+   "kind": "convention",
+   "scope": "completing tables, reading tables",
+   "switched_on_by": [
+    "blank table cells",
+    "\"complete the table\"",
+    "heading like stress / 10⁶ Pa"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Stress 7 260 000 Pa → heading stress / 10⁶ Pa → entry 7.3",
+    "Extensions 1.0, 1.8 → write 1.0 not 1"
+   ],
+   "picture": "You might picture a heading in brackets or a missing unit as fine; in this world it is quantity / unit, and the column keeps its decimal places.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "17",
+     "how": "explicit",
+     "note": "stress / 10⁶ Pa heading"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(a)",
+     "how": "inferred",
+     "note": "not 1 for 1.0"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "t² to 3 s.f. like raw data"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(c)(i)",
+     "how": "inferred",
+     "note": "keep table units and s.f."
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(a)(i)",
+     "how": "inferred",
+     "note": "THz unit in heading ignored by many"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 4
+  },
+  {
+   "id": "PR-35",
+   "name": "Axes: labels, units, simple scale",
+   "statement": "In this world graph axes are labelled quantity / unit. Scales go up in simple steps like 1, 2 or 5, and the points fill at least half the grid.",
+   "kind": "convention",
+   "scope": "plotting graphs",
+   "switched_on_by": [
+    "\"plot a graph\"",
+    "blank grid"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Plot e against F → y-axis \"e / cm\" → scale 1 cm per square → points use over half the grid"
+   ],
+   "picture": "You might picture any scale that fits as acceptable; in this world steps of 3 lose the mark.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "labels, simple scale, half the grid"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-36",
+   "name": "Plot within half a square",
+   "statement": "In this world each point is plotted to within half a small square, as a small neat mark. Blobs bigger than half a square lose the mark.",
+   "kind": "convention",
+   "scope": "plotting points",
+   "switched_on_by": [
+    "\"plot the missing point\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Plot missing point → sharp pencil → small cross → within ½ small square"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(ii)",
+     "how": "inferred",
+     "note": "within ½ small square"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "±½ small square"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(d)(i)",
+     "how": "inferred",
+     "note": "blobs ≥ half square penalised"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(c)(i)",
+     "how": "inferred",
+     "note": "within half a small square"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "blobs under half a small square"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-37",
+   "name": "Best-fit line: ruled and balanced",
+   "statement": "In this world a best-fit line is one thin ruled line with points scattered evenly either side. It is not forced through a point, the origin or the end points.",
+   "kind": "convention",
+   "scope": "drawing lines of best fit",
+   "switched_on_by": [
+    "\"draw a line of best fit\""
+   ],
+   "overridden_by": [
+    "the question says the line passes through the origin"
+   ],
+   "concludes": [
+    "Straight trend → 30 cm ruler → balance points above and below → ignore the corner point"
+   ],
+   "picture": "You might picture the line joining the first and last points; in this world it balances all the points, touching none on purpose.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(ii)",
+     "how": "inferred",
+     "note": "reject freehand line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(i)",
+     "how": "inferred",
+     "note": "not forced through corner point"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(d)(i)",
+     "how": "inferred",
+     "note": "not joining top and bottom points"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(c)(i)",
+     "how": "inferred",
+     "note": "line did not balance the points"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "thick lines a common error"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(b)(i)",
+     "how": "inferred",
+     "note": "straight best-fit line"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(b)",
+     "how": "inferred",
+     "note": "not freehand or wobbly"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)",
+     "how": "inferred",
+     "note": "correct best-fit line"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 8
+  },
+  {
+   "id": "PR-38",
+   "name": "Gradient from a large triangle",
+   "statement": "In this world a gradient uses two points read from the line, at least half its length apart. Table points off the line and single points are rejected, and axis powers of ten count.",
+   "kind": "convention",
+   "scope": "every gradient from a graph",
+   "switched_on_by": [
+    "\"determine the gradient\"",
+    "axis labels with ×10ⁿ"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Pick two easy points on the line far apart → Δy/Δx with powers of ten → e.g. 1.2 × 10⁻⁶ V m"
+   ],
+   "picture": "You might picture using two neat rows from the table; in this world the points must come from your line, far apart.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(i)",
+     "how": "inferred",
+     "note": "triangle at least half the line"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(i)",
+     "how": "inferred",
+     "note": "Δx over half the line"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "half the line; 10¹⁴ omitted"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(d)(ii)",
+     "how": "inferred",
+     "note": "not a single data point"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(c)(ii)",
+     "how": "inferred",
+     "note": "table points off the line"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(c)",
+     "how": "inferred",
+     "note": "small triangle a pitfall"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "large triangle; POT error 0.17"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "axis multipliers forgotten"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "gradient must be from line"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "ignored powers of ten on axes"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "table points used for gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(b)(i)",
+     "how": "inferred",
+     "note": "small triangle a pitfall"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 12
+  },
+  {
+   "id": "PR-39",
+   "name": "Graph answers have a range",
+   "statement": "In this world graph readings and gradients are marked within a range, such as 160–180 Hz m. Any value inside the range scores.",
+   "kind": "convention",
+   "scope": "gradient and read-off answers",
+   "switched_on_by": [
+    "read-off",
+    "gradient",
+    "tangent value"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Your gradient 168 → inside 160–180 → full marks even though the scheme shows 170"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "gradient 15.5–16.5"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "160–180 Hz m"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iii)",
+     "how": "inferred",
+     "note": "h 6.4–7.4 × 10⁻³⁴"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "φ 2.4–3.0 × 10⁻¹⁹ J"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(c)",
+     "how": "inferred",
+     "note": "1.80–1.94"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(c)(ii)",
+     "how": "inferred",
+     "note": "0.210–0.225"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)2",
+     "how": "inferred",
+     "note": "±0.25 × 10¹⁴ Hz"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "9.50–10.50 m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(d)(ii)",
+     "how": "inferred",
+     "note": "1.10–1.30 m s⁻¹"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(c)",
+     "how": "inferred",
+     "note": "11–13 m s⁻¹"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 10
+  },
+  {
+   "id": "PR-40",
+   "name": "Linearise, then read gradient meaning",
+   "statement": "In this world a relationship is tested by plotting the pair of variables that give a straight line. Matching to y = mx + c tells you what gradient and intercept mean.",
+   "kind": "law",
+   "scope": "linearising, gradient meaning, finding constants",
+   "switched_on_by": [
+    "\"what does the gradient represent\"",
+    "\"plot a suitable graph\"",
+    "squares, roots, reciprocals"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "ε = V + Ir → V = −rI + ε → plot V against I → r = −gradient, ε = intercept",
+    "v = 2fL → f = (v/2)(1/L) → gradient = v/2",
+    "t² = (2/g)h → gradient 2/g"
+   ],
+   "picture": "You might picture plotting the two measured quantities directly; in this world you plot whatever gives a straight line, like v against d².",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(ii)",
+     "how": "inferred",
+     "note": "compare with y = mx"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(d)(ii)",
+     "how": "inferred",
+     "note": "gradient = 2/g"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "gradient of u² against x is 2a"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "E = intercept, r = −gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "2",
+     "how": "inferred",
+     "note": "plot 1/v² against M"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "plot v against d²"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "gradient = −4/v"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "explicit",
+     "note": "gradient = g/k"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "inferred",
+     "note": "e against F gives 1/k"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "4",
+     "how": "inferred",
+     "note": "gradient of R–L is ρ/A"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(e)",
+     "how": "explicit",
+     "note": "gradient = ρ/V"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "gradient equated to expression"
+    }
+   ],
+   "explicit": 2,
+   "inferred": 10
+  },
+  {
+   "id": "PR-41",
+   "name": "Proportional means straight through origin",
+   "statement": "In this world \"directly proportional\" shows as a straight line through the origin. A straight line alone is not enough.",
+   "kind": "law",
+   "scope": "Hooke's law, testing proportional relationships",
+   "switched_on_by": [
+    "\"directly proportional\"",
+    "\"does the graph show\"",
+    "\"obeys Hooke's law\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Extension against force → straight and through origin → Hooke's law obeyed"
+   ],
+   "picture": "You might picture any straight line as proof of proportion; in this world it must also pass through the origin.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(e)",
+     "how": "inferred",
+     "note": "straight line through the origin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "straight line through origin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "line through origin if relationship holds"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "expect line through origin"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "inferred",
+     "note": "best-fit line through origin"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "straight line through origin confirms"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-42",
+   "name": "Intercept needs x = 0",
+   "statement": "In this world a y-intercept is the value of y where x = 0. If an axis does not start at zero, use c = y − mx. Do not read the grid edge.",
+   "kind": "hidden",
+   "scope": "intercepts on graphs with false origins",
+   "switched_on_by": [
+    "\"y-intercept\"",
+    "axis not starting at zero",
+    "\"work function from the graph\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "KEmax = hf − φ → read point on line → φ = hf − KEmax → not read at the grid corner"
+   ],
+   "picture": "You might picture the intercept as where the line hits the left edge; in this world it is where x = 0, which may be off the grid.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "false origin pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "intercept read at x = 2.0 wrongly"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "E = y-intercept"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(ii)",
+     "how": "inferred",
+     "note": "threshold f is axis intercept"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)2",
+     "how": "inferred",
+     "note": "threshold from graph"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-43",
+   "name": "Instant rate needs a tangent",
+   "statement": "In this world the rate at one instant is the gradient of a tangent drawn at that point. It is not distance ÷ time from the origin.",
+   "kind": "law",
+   "scope": "s–t and curved graphs",
+   "switched_on_by": [
+    "\"at t = 0.50 s\"",
+    "\"instantaneous\"",
+    "curved graph"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Tangent at t = 4.0 s → long ruler line → gradient → 10 m s⁻¹",
+    "Using s/t → average speed → no credit"
+   ],
+   "picture": "You might picture speed = distance ÷ time at that moment; in this world that gives the average, and only a tangent gives the instant value.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "22(c)",
+     "how": "inferred",
+     "note": "tangent at t = 0.50 s"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(c)(i)",
+     "how": "inferred",
+     "note": "s/t gives average 5 m/s"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(d)(ii)",
+     "how": "inferred",
+     "note": "tangent spanning at least 0.2 s"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "5(c)",
+     "how": "inferred",
+     "note": "chord instead of tangent"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-44",
+   "name": "Area under a curve: count squares",
+   "statement": "In this world the area under a curve is found by counting squares and multiplying by what one square is worth. ½Fx only works for a straight line.",
+   "kind": "law",
+   "scope": "energy from F–x graphs, impulse from F–t graphs",
+   "switched_on_by": [
+    "\"estimate the work done\"",
+    "\"area under the graph\"",
+    "curved line"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "One square = 0.025 m × 2.5 N = 0.0625 J → ≈31 squares → ≈1.9 J"
+   ],
+   "picture": "You might picture ½ × force × extension for any graph; in this world that only fits a straight line, so curves need counted squares.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "4(b)(ii)",
+     "how": "inferred",
+     "note": "area by counting squares"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "2(a)(ii)",
+     "how": "inferred",
+     "note": "0.5Fx rejected for curve"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "counting squares for impulse"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "17",
+     "how": "inferred",
+     "note": "impulse = area, ms to s"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-45",
+   "name": "Worst line through all error bars",
+   "statement": "In this world the worst acceptable line is the steepest or shallowest straight line that still passes through every error bar.",
+   "kind": "convention",
+   "scope": "graph uncertainty questions",
+   "switched_on_by": [
+    "\"worst acceptable line\"",
+    "error bars on graph"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Draw steepest line through all bars → find its gradient → compare with best gradient"
+   ],
+   "picture": "You might picture the worst line as through the outermost points; in this world it is the steepest or shallowest line through every error bar.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(b)(i)",
+     "how": "inferred",
+     "note": "steepest or shallowest through all bars"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(iii)",
+     "how": "inferred",
+     "note": "line missing a bar fails"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "worst line through all error bars"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "worst acceptable line"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "worst acceptable line"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-46",
+   "name": "Gradient uncertainty: best minus worst",
+   "statement": "In this world percentage uncertainty in a gradient = |best − worst| ÷ best × 100. A result found from the gradient gets that percentage, times any power.",
+   "kind": "law",
+   "scope": "uncertainty in h, k, g, v from graphs",
+   "switched_on_by": [
+    "\"percentage uncertainty in h\"",
+    "worst line drawn"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Best 0.12, worst 0.13 → 0.01/0.12 = 8.3% → k has 8.3%",
+    "g = 2/gradient² → % in g = 2 × % in gradient"
+   ],
+   "picture": "You might picture dividing by the worst gradient; in this world you always divide by the best one.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iv)",
+     "how": "inferred",
+     "note": "difference ÷ best × 100"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(b)(iii)",
+     "how": "inferred",
+     "note": "dividing by worst gradient a pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(iv)",
+     "how": "inferred",
+     "note": "Δgradient/gradient × 100"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "% in v = % in gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "3",
+     "how": "inferred",
+     "note": "% in g = 2 × % in gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "% in h = % in gradient"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-47",
+   "name": "Percentage difference uses accepted value",
+   "statement": "In this world percentage difference = (accepted − measured) ÷ accepted × 100. It is not the ratio of the two values.",
+   "kind": "convention",
+   "scope": "comparing an experimental result with an accepted value",
+   "switched_on_by": [
+    "\"percentage difference\"",
+    "\"accepted value\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "h measured 3.5, accepted 6.63 → (6.63 − 3.5)/6.63 = 47%"
+   ],
+   "picture": "You might picture dividing by your own result or taking a ratio; in this world you divide the difference by the accepted value.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(c)",
+     "how": "inferred",
+     "note": "not 52.8% ratio; divide by accepted"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(iii)",
+     "how": "inferred",
+     "note": "divided by calculated value an error"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-48",
+   "name": "Agreement means within uncertainty",
+   "statement": "In this world a result agrees with a value if that value lies inside the result's uncertainty range. You must show this with numbers, not say \"close\".",
+   "kind": "law",
+   "scope": "evaluating conclusions, identifying materials",
+   "switched_on_by": [
+    "\"is the result consistent\"",
+    "\"evaluate the conclusion\"",
+    "value with ± uncertainty"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "1.52 ± 0.023 → range 1.497–1.543 → covers types Y and Z → conclusion not secure",
+    "% difference 2.6% < % uncertainty 3.3% → consistent"
+   ],
+   "picture": "You might picture \"close enough\" as agreement; in this world you need numbers showing the value sits inside the uncertainty range.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(iii)",
+     "how": "inferred",
+     "note": "quantitative comparison needed"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(b)",
+     "how": "inferred",
+     "note": "range includes Y as well as Z"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-49",
+   "name": "Validation by peer review",
+   "statement": "In this world new scientific ideas are accepted through peer review and other scientists repeating the experiment.",
+   "kind": "law",
+   "scope": "how science validates results",
+   "switched_on_by": [
+    "\"how could scientists validate\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Publish method and results → peer review → independent replication → idea validated"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "26(b)(iii)",
+     "how": "inferred",
+     "note": "peer review or replication"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-50",
+   "name": "Frequency from oscilloscope period",
+   "statement": "In this world frequency is found from an oscilloscope trace (f = 1/T, T = divisions × time-base) or a signal generator, timing many cycles.",
+   "kind": "topic-model",
+   "scope": "sound and wave experiments",
+   "switched_on_by": [
+    "\"how the frequency was found\"",
+    "microphone",
+    "signal generator"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Microphone to oscilloscope → count divisions for several cycles → × time-base → T → f = 1/T"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "24(b)(i)",
+     "how": "inferred",
+     "note": "signal generator, oscilloscope or strobe"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "period on oscilloscope"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "f from generator or time-base"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "PR-51",
+   "name": "Resistivity from R against L",
+   "statement": "In this world resistivity comes from a graph of R against length. Gradient = ρ/A, so ρ = gradient × A, with A from micrometer readings.",
+   "kind": "topic-model",
+   "scope": "resistivity practical",
+   "switched_on_by": [
+    "\"determine the resistivity\"",
+    "wire or putty between clips"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Vary L → R each time → gradient ρ/A → ρ = gradient × πd²/4",
+    "Contact resistance or heating → R too big → ρ too big"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "ρ = gradient × A"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "4",
+     "how": "explicit",
+     "note": "gradient = ρ/A"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "24(c)(ii)",
+     "how": "inferred",
+     "note": "contact resistance, heating raise R"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(i)",
+     "how": "inferred",
+     "note": "whole cross-section touches plates"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(e)",
+     "how": "inferred",
+     "note": "gradient used, not table points"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)(i)",
+     "how": "inferred",
+     "note": "non-zero intercept from leads"
+    }
+   ],
+   "explicit": 1,
+   "inferred": 5
+  },
+  {
+   "id": "PR-52",
+   "name": "Young modulus from stress–strain",
+   "statement": "In this world a wire is clamped and loaded in steps. Young modulus is the gradient of the straight part of the stress–strain graph, and goggles are worn.",
+   "kind": "topic-model",
+   "scope": "Young modulus and breaking stress practicals",
+   "switched_on_by": [
+    "\"Young modulus\"",
+    "\"breaking stress\"",
+    "wire loaded with masses"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Load in steps → extension each time → stress = F/A, strain = x/L → gradient = E"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "clamp, add masses, micrometer, goggles"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(ii)",
+     "how": "inferred",
+     "note": "E = gradient"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)(ii)",
+     "how": "inferred",
+     "note": "E from k, L, A"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(c)",
+     "how": "inferred",
+     "note": "diameter error changes E"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-53",
+   "name": "Spring constant from force–extension",
+   "statement": "In this world k is the gradient of force against extension. Extension is the change in length, not the length.",
+   "kind": "topic-model",
+   "scope": "spring and Hooke's law practicals",
+   "switched_on_by": [
+    "\"force constant\"",
+    "\"extension\"",
+    "loads added"
+   ],
+   "overridden_by": [
+    "axes swapped: extension against force"
+   ],
+   "concludes": [
+    "Add masses → W = mg → measure extension → plot F against x → k = gradient",
+    "Plot x against F → gradient = 1/k"
+   ],
+   "picture": "You might picture the stretched length as the extension; in this world extension is how much longer it got.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)",
+     "how": "inferred",
+     "note": "not length for compression"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(a)",
+     "how": "inferred",
+     "note": "extension = length − original"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "2(d)",
+     "how": "inferred",
+     "note": "k = 1/gradient here"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(a)",
+     "how": "inferred",
+     "note": "mm to m in gradient"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "3(a)(ii)",
+     "how": "inferred",
+     "note": "taking k = gradient a pitfall"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-54",
+   "name": "Time only after terminal velocity",
+   "statement": "In this world terminal velocity is timed between marks well below the surface. Equal times over equal distances prove it is reached.",
+   "kind": "topic-model",
+   "scope": "falling-ball viscosity and terminal velocity practicals",
+   "switched_on_by": [
+    "\"terminal velocity\"",
+    "ball falling in liquid"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Marks on tube → time between successive marks → times equal → terminal → v = distance/time → plot v against d²"
+   ],
+   "picture": "You might picture timing the whole fall from the surface; in this world the ball is still speeding up there, so you time lower down.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(b)",
+     "how": "inferred",
+     "note": "check terminal velocity reached"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "2",
+     "how": "inferred",
+     "note": "timing from the surface an error"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(c)",
+     "how": "inferred",
+     "note": "constant distance per interval"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(a)",
+     "how": "inferred",
+     "note": "video for short intervals"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "parallax precaution"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-55",
+   "name": "Internal resistance from V–I",
+   "statement": "In this world e.m.f. and internal resistance come from a V against I graph made by varying an external resistor. E is the intercept and r = −gradient.",
+   "kind": "topic-model",
+   "scope": "internal resistance practical",
+   "switched_on_by": [
+    "\"internal resistance\"",
+    "cell with variable resistor"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Vary R → record V and I → plot V against I → E = y-intercept → r = −gradient"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "25(b)",
+     "how": "inferred",
+     "note": "gradient = −r"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "E intercept, r = −gradient"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-56",
+   "name": "LED just lights: Planck constant",
+   "statement": "In this world the LED threshold p.d. is found by raising the p.d. until the LED just lights, viewed through a tube. Then eV = hc/λ.",
+   "kind": "topic-model",
+   "scope": "LED Planck constant practical",
+   "switched_on_by": [
+    "\"LED\"",
+    "\"just lights\"",
+    "\"threshold voltage\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Tube over LED → raise p.d. until first glow → repeat → plot V against 1/λ → h = e × gradient/c"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)",
+     "how": "inferred",
+     "note": "shield LED in opaque tube"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "tube or lights off in bright lab"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(a)",
+     "how": "inferred",
+     "note": "tube excludes ambient light"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "26(b)",
+     "how": "inferred",
+     "note": "h = gradient × e"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "8",
+     "how": "inferred",
+     "note": "h from gradient, K from intercept"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "7(a)(ii)",
+     "how": "inferred",
+     "note": "gradient = hc/e"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 6
+  },
+  {
+   "id": "PR-57",
+   "name": "Photoelectric graph: gradient h",
+   "statement": "In this world a graph of maximum kinetic energy against frequency has gradient h. It cuts the frequency axis at the threshold frequency, and its intercept gives −φ.",
+   "kind": "topic-model",
+   "scope": "photoelectric graph analysis",
+   "switched_on_by": [
+    "KEmax against f graph",
+    "\"work function from the graph\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "hf = φ + KEmax → gradient h → f-intercept f₀ → φ = hf₀"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "27(b)(iii)",
+     "how": "inferred",
+     "note": "gradient is h"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(ii)",
+     "how": "inferred",
+     "note": "intercept gives φ"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)1",
+     "how": "inferred",
+     "note": "gradient h"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "6(a)(ii)",
+     "how": "inferred",
+     "note": "threshold f from intercept"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(b)(ii)2",
+     "how": "inferred",
+     "note": "threshold f from graph"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 5
+  },
+  {
+   "id": "PR-58",
+   "name": "Angles measured from the normal",
+   "statement": "In this world angles of incidence and refraction are measured from the normal with a protractor. Rays are traced with crosses far apart, using a narrow beam in a dim room.",
+   "kind": "topic-model",
+   "scope": "refractive index and critical angle practicals",
+   "switched_on_by": [
+    "\"ray box\"",
+    "\"refractive index\"",
+    "\"critical angle\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Draw round block → mark rays with crosses → remove block → join → draw normal → measure i and r → n = sin i/sin r",
+    "Critical angle → ray through curved side to centre of flat edge → adjust until refracted ray grazes"
+   ],
+   "picture": "You might picture measuring the angle from the glass surface; in this world every angle is measured from the normal.",
+   "clash": true,
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(a)",
+     "how": "inferred",
+     "note": "angles from surface lost marks"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "5(b)(ii)",
+     "how": "inferred",
+     "note": "crosses far apart, dim room"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(c)(ii)",
+     "how": "inferred",
+     "note": "enter curved side to centre"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(i)",
+     "how": "inferred",
+     "note": "clean glass between liquids"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-59",
+   "name": "Resonance and node spacing methods",
+   "statement": "In this world adjacent nodes are λ/2 apart. Speed of sound is found by measuring across several node spacings or resonance lengths, then using v = fλ.",
+   "kind": "topic-model",
+   "scope": "stationary wave and resonance tube practicals",
+   "switched_on_by": [
+    "\"resonance\"",
+    "\"nodes\"",
+    "microphone moved along"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Two resonance lengths → difference = λ/2 → λ → v = fλ",
+    "Fundamental → raise f from low until first loud sound"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "tube moved λ/2 between resonances"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(b)(ii)",
+     "how": "inferred",
+     "note": "λ = 2L"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iv)",
+     "how": "inferred",
+     "note": "across several minima"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "7",
+     "how": "inferred",
+     "note": "lowest resonance is fundamental"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-60",
+   "name": "Two-source: one signal generator",
+   "statement": "In this world two loudspeakers are driven by one signal generator so they stay coherent. Fringe spacing is measured across many fringes, with D much bigger than a.",
+   "kind": "topic-model",
+   "scope": "two-source interference practicals with sound or light",
+   "switched_on_by": [
+    "\"two loudspeakers\"",
+    "\"fringe spacing\"",
+    "\"double slit\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "One generator, two speakers → microphone along line → x across several maxima → plot x against 1/f → v = a × gradient/D"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "5(b)",
+     "how": "inferred",
+     "note": "two generators not coherent a pitfall"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "7(b)(ii)",
+     "how": "inferred",
+     "note": "across n fringes ÷ n"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "13",
+     "how": "inferred",
+     "note": "9 mm ÷ 6 spacings"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 3
+  },
+  {
+   "id": "PR-61",
+   "name": "Potentiometer balance gives e.m.f. ratio",
+   "statement": "In this world, at the balance point the meter reads zero. The ratio of two e.m.f.s equals the ratio of their balance lengths on the uniform wire.",
+   "kind": "topic-model",
+   "scope": "potentiometer practical",
+   "switched_on_by": [
+    "\"potentiometer\"",
+    "\"balance point\"",
+    "\"compare e.m.f.s\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Slide contact until meter reads zero → measure lA and lB → EA/EB = lA/lB"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "4(b)",
+     "how": "inferred",
+     "note": "balance lengths compared"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-62",
+   "name": "Thermistor: record T, V, I",
+   "statement": "In this world a thermistor's resistance against temperature is found by recording temperature, p.d. and current as water cools, then R = V/I.",
+   "kind": "topic-model",
+   "scope": "thermistor and component identification",
+   "switched_on_by": [
+    "\"thermistor\"",
+    "water bath cooling"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Thermistor in water with thermometer → record T, V, I at intervals → R = V/I → plot R against T"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "record T, V, I; R = V/I"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(a)(ii)",
+     "how": "inferred",
+     "note": "R from data identifies thermistor"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 2
+  },
+  {
+   "id": "PR-63",
+   "name": "Efficiency: mgh over IVt",
+   "statement": "In this world a motor's efficiency is the useful energy mgh divided by the electrical energy IVt.",
+   "kind": "topic-model",
+   "scope": "motor efficiency practical",
+   "switched_on_by": [
+    "\"efficiency\"",
+    "motor lifting a load"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Balance for m, ruler for h, stopwatch for t, ammeter and voltmeter → efficiency = mgh/(IVt)"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "2",
+     "how": "inferred",
+     "note": "input IVt, output mgh"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-64",
+   "name": "Projectile range: mark the landing",
+   "statement": "In this world a projectile's landing point is marked with carbon paper or sand. Launch speed comes from light gates or from ramp height.",
+   "kind": "topic-model",
+   "scope": "projectile practicals",
+   "switched_on_by": [
+    "\"range\"",
+    "ball leaving a table"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Release from fixed ramp heights → light gate gives v → carbon paper marks landing → measure R → plot R against v"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "4",
+     "how": "inferred",
+     "note": "carbon paper/sand and light gates"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-65",
+   "name": "Density: balance and dimensions",
+   "statement": "In this world density is mass from a balance divided by volume from measured dimensions, quoted to the s.f. of the least precise data.",
+   "kind": "topic-model",
+   "scope": "density and pressure practicals",
+   "switched_on_by": [
+    "\"density\"",
+    "\"pressure exerted by\""
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Balance → m in kg → callipers → r → V = 4/3 πr³ → ρ = m/V to 2 s.f."
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)",
+     "how": "inferred",
+     "note": "balance and diameter for pressure"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(iv)",
+     "how": "inferred",
+     "note": "2 s.f. required"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "6(a)",
+     "how": "inferred",
+     "note": "volume from dimensions"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "2(a)(i)",
+     "how": "inferred",
+     "note": "mass from density × volume"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 4
+  },
+  {
+   "id": "PR-66",
+   "name": "Electron diffraction shows rings",
+   "statement": "In this world electrons fired at graphite in a vacuum tube make rings. This shows they behave as waves, with λ about the atomic spacing.",
+   "kind": "topic-model",
+   "scope": "electron diffraction practical",
+   "switched_on_by": [
+    "\"electron diffraction\"",
+    "graphite target"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "High p.d. accelerates electrons → graphite → rings → higher p.d. → smaller rings"
+   ],
+   "evidence": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "8",
+     "how": "inferred",
+     "note": "rings from graphite, high-voltage safety"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  },
+  {
+   "id": "PR-67",
+   "name": "Sound diffraction through a gap",
+   "statement": "In this world sound diffraction is shown with a loudspeaker, a gap and a microphone. The sound spreads out most when the gap is about the wavelength.",
+   "kind": "topic-model",
+   "scope": "diffraction demonstrations",
+   "switched_on_by": [
+    "\"demonstrate diffraction\"",
+    "doorway, gap"
+   ],
+   "overridden_by": [],
+   "concludes": [
+    "Speaker → gap about λ wide → microphone detects sound beyond the edges"
+   ],
+   "evidence": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "25(a)(ii)",
+     "how": "inferred",
+     "note": "speaker, gap, microphone"
+    }
+   ],
+   "explicit": 0,
+   "inferred": 1
+  }
+ ],
+ "conflicts": [
+  {
+   "between": [
+    "PR-13",
+    "PR-19"
+   ],
+   "case": "One scheme says repeat readings improve accuracy not precision; another ignores misuse of accuracy and precision.",
+   "resolution": "The wording of each part rules. Finer resolution is always safe for precision.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2016",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(b)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-19",
+    "PR-26"
+   ],
+   "case": "\"Repeat readings\" alone scores nothing, yet repeating diameter readings and averaging earns a mark.",
+   "resolution": "Repeats score when they are specific: at different places or orientations, then averaged.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "26(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "1(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22(b)(iv)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-4",
+    "PR-3"
+   ],
+   "case": "Uncertainty could be the instrument resolution or the spread of repeats.",
+   "resolution": "With repeats, half the range; largest deviation from mean is also allowed. With one reading, the stated resolution.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(c)(ii)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-22",
+    "PR-25"
+   ],
+   "case": "Stopwatches are rejected for short timings, yet a ruler-and-stopwatch method scores.",
+   "resolution": "When the stem names the equipment, it wins; otherwise electronic timing is expected.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "3(a)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-1",
+    "PR-26"
+   ],
+   "case": "A ruler is rejected for ball diameters but allowed for the putty cylinder.",
+   "resolution": "The scheme for each part sets what is acceptable; callipers or micrometer is always safe for diameters.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2016",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "3(a)(i)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-7",
+    "PR-10"
+   ],
+   "case": "Percentage adding and the max/min method give slightly different uncertainties.",
+   "resolution": "Both are accepted; pairing extremes wrongly in max/min loses marks.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "6(c)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "3(a)(v)"
+    }
+   ]
+  },
+  {
+   "between": [
+    "PR-37",
+    "PR-41"
+   ],
+   "case": "Best-fit lines must not be forced through points, yet proportional graphs should pass through the origin.",
+   "resolution": "Draw the honest best fit; whether it passes through the origin is then your evidence, unless told to draw through it.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "26(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "7(a)"
+    }
+   ]
+  }
+ ],
+ "precedence_observations": [
+  "Equipment named in the stem beats the usual preference: ruler and stopwatch scored when the question supplied them, though stopwatches are rejected elsewhere.",
+  "Stated uncertainty beats an assumed one: \"to the nearest mm\" means ±1 mm, and using ±0.5 mm lost the mark.",
+  "Data in the question beats generic method: decimal places in the table decide the instrument, not a general rule.",
+  "Specific beats generic in improvements: \"repeat readings\" fails, but repeating at different positions and averaging scores.",
+  "The question's own equation decides the graph: plot what makes it linear, then read constants from gradient and intercept."
+ ]
+}
