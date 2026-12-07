@@ -1,0 +1,675 @@
+{
+ "general": [
+  "A wrong equation (eV as J, πr² for a sphere) is wrong physics: no follow-through, even if the number comes out right.",
+  "Over-rounding mid-calculation (0.0815 kg as 0.08 kg) can cost that step’s mark; carry three or more s.f.",
+  "If the question names the s.f. (“to 2 s.f.”), give exactly that many; “extra s.f. is fine” no longer applies.",
+  "After a show-that, use the printed value in the next part: always credited, while your own wrong value may not be followed through.",
+  "In a show-that, calculate the asked quantity from the data; substituting the given answer back to “check” it scores nothing.",
+  "Answer the quantity actually asked: input not useful power, diameter not radius, wavelength not speed, impulse not force.",
+  "Finish the last step: square root after v² = … or Pythagoras, radius to diameter, divide by efficiency.",
+  "A bare conclusion (“not a pair”, “destructive”) scores nothing when the reason is the method mark. Give the reason first.",
+  "Say what stays constant (tension, frequency, supply p.d.) as well as what changes; it is often a marking point.",
+  "Mass is not force: multiply kg by g for weights and moments, but a load given in newtons is already a force."
+ ],
+ "topics": [
+  {
+   "topic": "Units, vectors and measurement",
+   "spec": "2.1–2.3",
+   "wrong_right": [
+    {
+     "wrong": "The volt, ohm and coulomb are SI base units.",
+     "right": "Of the electrical units only the ampere is a base unit; V, Ω and C are derived."
+    },
+    {
+     "wrong": "Forces of 5 N and 6 N always give a resultant of 11 N.",
+     "right": "Only if parallel. At an angle add tip-to-tail or resolve; the resultant lies between 1 N and 11 N."
+    },
+    {
+     "wrong": "Sin is always for the vertical component and cos for the horizontal.",
+     "right": "Cos goes with the component next to the angle; first check what the angle is measured from."
+    },
+    {
+     "wrong": "Equal speeds at opposite points of a circular path are the same velocity.",
+     "right": "Same speed (magnitude) but different direction, so the velocity is different."
+    }
+   ],
+   "traps": [
+    "Writing 680 cos 55° and 680 sin 55° without saying which is horizontal loses the mark.",
+    "A resultant or balancing force needs its direction (“4.8 N upwards”); the size alone drops the direction mark.",
+    "Homogeneity: “both sides are m s⁻¹” scores nothing; write each quantity in base units and show the cancelling."
+   ],
+   "near_misses": [
+    {
+     "looks": "Falling object with small drag: resultant force “vertically downwards”, judged from the weight alone.",
+     "scores": "Add drag (opposite to velocity) tip-to-tail to the weight: the resultant tilts slightly from vertical."
+    },
+    {
+     "looks": "“A vector has magnitude and direction”, with no example or with speed as the example.",
+     "scores": "Definition plus a correct example such as velocity, force or displacement; the one mark needs both."
+    }
+   ]
+  },
+  {
+   "topic": "Motion and projectiles",
+   "spec": "3.1.1–3.1.3",
+   "wrong_right": [
+    {
+     "wrong": "Momentarily at rest means zero acceleration.",
+     "right": "At the top of a throw v = 0, but a resultant force still acts, so a ≠ 0."
+    },
+    {
+     "wrong": "Kinetic energy at landing comes from the vertical velocity.",
+     "right": "KE uses the full speed: combine both components by Pythagoras, or use initial KE plus GPE lost."
+    },
+    {
+     "wrong": "A ball launched horizontally starts with some vertical velocity.",
+     "right": "Perpendicular motions are independent: launched horizontally, the initial vertical velocity is zero."
+    },
+    {
+     "wrong": "Use g = 9.81 m s⁻² in every suvat question.",
+     "right": "Only in free fall. On a ramp or in a lift use the acceleration given or calculated."
+    }
+   ],
+   "traps": [
+    "Stopping distance is the whole area under the v–t graph (rectangle + triangle), not just the braking triangle.",
+    "Braking deceleration uses the braking interval only; leave out the thinking time.",
+    "Use a section’s duration, not its end time: braking from 1.5 s to 4.5 s lasts 3.0 s.",
+    "A slower reaction only lengthens the flat part of a v–t graph; a different braking force changes the slope."
+   ],
+   "near_misses": [
+    {
+     "looks": "Air resistance makes the v–t line “less steep” or “a smaller gradient”.",
+     "scores": "Say the line curves, its gradient decreasing with time, reaching a lower final velocity later."
+    },
+    {
+     "looks": "Bounce on a v–t graph drawn as a fresh line sloping back to zero.",
+     "scores": "Start at the negative rebound velocity and draw it parallel to the falling line: the acceleration is still g."
+    },
+    {
+     "looks": "Height–time sketch of a bouncing ball with straight lines, rising back to full height.",
+     "scores": "Curves (gradient is velocity): falling steepens, rising flattens, and an inelastic bounce reaches a lower peak."
+    }
+   ]
+  },
+  {
+   "topic": "Forces, drag and equilibrium",
+   "spec": "3.2.1–3.2.3",
+   "wrong_right": [
+    {
+     "wrong": "Weight and normal contact force on a book are a Newton’s third law pair.",
+     "right": "Both act on the book and are different types; the weight’s partner is the book’s pull on the Earth."
+    },
+    {
+     "wrong": "Equilibrium means the object is at rest.",
+     "right": "It means zero resultant force and zero resultant moment; the object may be moving at constant velocity."
+    },
+    {
+     "wrong": "Drag and upthrust together make the acceleration fall.",
+     "right": "Upthrust is constant once fully submerged; it is the growing drag that reduces the resultant force and acceleration."
+    },
+    {
+     "wrong": "Bending the knees helps because it moves the centre of mass or makes the knees the pivot.",
+     "right": "It cuts the perpendicular distance from the hips to the load’s line of action, so moment and spine force fall."
+    },
+    {
+     "wrong": "The torque of a couple is the moment of one force about the pivot.",
+     "right": "Torque = one force × perpendicular separation of the pair; work done = torque × angle turned (2π per turn)."
+    }
+   ],
+   "traps": [
+    "Never subtract lever arms (4.5 − 1.5 m); each force uses its own perpendicular distance from the pivot.",
+    "Convert masses to weights (× g) before taking moments, and include the beam’s own weight at its midpoint.",
+    "State what stays the same (e.g. the spring tension) before arguing how a perpendicular distance changes the moment."
+   ],
+   "near_misses": [
+    {
+     "looks": "“Not a third-law pair because they are different sizes” or “point different ways”.",
+     "scores": "Size and direction are ignored; only “same object” or “different types of force” earns it."
+    },
+    {
+     "looks": "Lift accelerating upwards: R = 700 − (700/9.81) × 2.4 = 530 N.",
+     "scores": "R − mg = ma, so R > weight: 700 + 71.4 × 2.4 ≈ 870 N."
+    }
+   ]
+  },
+  {
+   "topic": "Density, pressure and upthrust",
+   "spec": "3.2.4",
+   "wrong_right": [
+    {
+     "wrong": "A block floating 80% submerged has upthrust equal to 80% of its weight.",
+     "right": "Any floating object has upthrust equal to its whole weight."
+    },
+    {
+     "wrong": "An object floats lower in a denser liquid.",
+     "right": "A smaller volume of denser liquid weighs the same, so less needs displacing and it floats higher."
+    },
+    {
+     "wrong": "Upthrust keeps increasing as a submerged object goes deeper.",
+     "right": "Once fully submerged the displaced volume is fixed, so upthrust is constant."
+    },
+    {
+     "wrong": "A spring balance reading for an object in water is the upthrust.",
+     "right": "That is the apparent weight. Upthrust = true weight − apparent weight."
+    }
+   ],
+   "traps": [
+    "Finding a liquid’s density from upthrust: use ρ = U/(Vg), not the pressure equation p = hρg.",
+    "Convert before ρ = m/V: g to kg (÷ 1000), cm³ to m³ (× 10⁻⁶); halve d for a sphere.",
+    "Triangular prism volume = ½ × base × height × length; dropping the ½ leaves one mark."
+   ],
+   "near_misses": [
+    {
+     "looks": "Explaining a changing upthrust by quoting Archimedes’ principle.",
+     "scores": "Apply it: the weight of water displaced increases as more goes under, then stays constant once fully submerged."
+    },
+    {
+     "looks": "Density given as 2738 kg m⁻³ when the question demands 2 s.f.",
+     "scores": "2.7 × 10³ kg m⁻³: a named s.f. requirement must be met exactly."
+    }
+   ]
+  },
+  {
+   "topic": "Work, energy and power",
+   "spec": "3.3",
+   "wrong_right": [
+    {
+     "wrong": "Work against gravity = weight × distance moved along a slope.",
+     "right": "Only height gained counts: mgh, or mg sin θ × distance along the slope."
+    },
+    {
+     "wrong": "Above the spring’s natural length, KE turns into elastic PE.",
+     "right": "A spring at its natural length stores nothing; from there up, KE is transferred to GPE."
+    },
+    {
+     "wrong": "Losing 25% of the kinetic energy cuts the speed by 25%.",
+     "right": "KE ∝ v², so the speed falls to √0.75 ≈ 0.87 of its value."
+    },
+    {
+     "wrong": "Power to push a load up a slope needs only the force to raise it.",
+     "right": "Add every opposing force (weight component plus friction), then P = Fv."
+    }
+   ],
+   "traps": [
+    "Efficiency as a percentage when asked: 61%, not 0.61.",
+    "Deriving P = Fv: start from P = W/t and W = Fx; quoting P = Fv earns nothing.",
+    "Combine proportionalities: P = Fv with drag ∝ v² gives P ∝ v³.",
+    "kW h cost = power in kW × time in hours × price; 150 W is 0.150 kW."
+   ],
+   "near_misses": [
+    {
+     "looks": "Stopping at the useful output power when the power supplied is asked.",
+     "scores": "Divide by the efficiency: input power = useful output ÷ efficiency."
+    },
+    {
+     "looks": "Work done by the brakes using the whole stopping distance.",
+     "scores": "Brakes act only over the braking distance: W = braking force × braking distance."
+    }
+   ]
+  },
+  {
+   "topic": "Materials",
+   "spec": "3.4",
+   "wrong_right": [
+    {
+     "wrong": "Brittle means it breaks easily.",
+     "right": "Brittle: elastic right up to fracture, with no plastic region. Ductile: a large plastic region before breaking."
+    },
+    {
+     "wrong": "Doubling a wire’s diameter halves its extension.",
+     "right": "Area ∝ d², so the extension (and the energy stored at that load) falls to a quarter."
+    },
+    {
+     "wrong": "A third of the extension always stores a ninth of the energy.",
+     "right": "Only for the same spring. Same force, stiffer spring: E = ½Fx, so a third."
+    },
+    {
+     "wrong": "A micrometer zero error that makes readings too big makes the calculated E too big.",
+     "right": "Diameter too big → area too big → stress too small → calculated E too small."
+    }
+   ],
+   "traps": [
+    "Young modulus E is not energy: don’t use ½Fx or ½kx² when the question needs stress ÷ strain.",
+    "For a wire the F–x gradient is AE/L: write y = mx to see what a gradient means.",
+    "Scale by every factor: x = FL/(AE), so 1.5 × length with 3 × E halves the extension."
+   ],
+   "near_misses": [
+    {
+     "looks": "E = ½ × 1.7 × 10⁴ × 0.25², using the compressed length.",
+     "scores": "Use the compression: x = 0.45 − 0.25 = 0.20 m, so E = ½kx² = 340 J."
+    },
+    {
+     "looks": "Materials six-marker that defines brittle, ductile and UTS but compares nothing.",
+     "scores": "Also compare the two materials from the graph (gradient, UTS, plastic region), or it caps at Level 2."
+    }
+   ]
+  },
+  {
+   "topic": "Momentum and collisions",
+   "spec": "3.5",
+   "wrong_right": [
+    {
+     "wrong": "Rate of change of momentum = force × time.",
+     "right": "Rate of change of momentum is the force itself (in N); force × time is the change, the impulse."
+    },
+    {
+     "wrong": "The area under a force–time graph is the work done.",
+     "right": "It is the impulse, equal to the change in momentum. Work needs force against distance."
+    },
+    {
+     "wrong": "A falling ball gains momentum, so momentum is not conserved.",
+     "right": "The Earth gains equal and opposite momentum. Name “the Earth”, not “the ground”, as part of the system."
+    },
+    {
+     "wrong": "The collision is inelastic because the ball heats up.",
+     "right": "Show it with numbers: total KE before ≠ total KE after (or speed of approach ≠ speed of separation)."
+    }
+   ],
+   "traps": [
+    "Impulse is the whole area under the F–t graph (count squares or split shapes); watch for ms.",
+    "A body at rest given an impulse: v = impulse ÷ mass."
+   ],
+   "near_misses": [
+    {
+     "looks": "Δv = 7.2 − 3.6 m s⁻¹ for a ball that bounces back.",
+     "scores": "Magnitudes add: Δv = 7.2 − (−3.6) = 10.8 m s⁻¹. The difference earns one mark at most."
+    },
+    {
+     "looks": "Momentum–time graphs explained with “action equals reaction”.",
+     "scores": "Use the graph: the gradients (the forces) are equal in size and opposite in sign at every instant."
+    },
+    {
+     "looks": "Skateboarder throws a ball: “moves back because of the force of the throw”.",
+     "scores": "Total momentum stays zero, so the person’s momentum equals the ball’s, opposite in direction; larger mass, smaller speed."
+    }
+   ]
+  },
+  {
+   "topic": "Charge and current",
+   "spec": "4.1",
+   "wrong_right": [
+    {
+     "wrong": "A positively charged object has gained protons.",
+     "right": "In charging only electrons move: positive means electrons lost. The number lost is charge ÷ e."
+    },
+    {
+     "wrong": "A thinner wire has a slower drift velocity.",
+     "right": "Same current and material: v = I/(nAe), so a smaller area means faster drift."
+    },
+    {
+     "wrong": "n in I = nAve is the number of free electrons in the wire.",
+     "right": "n is per unit volume: divide the total by the volume (A × L) first."
+    }
+   ],
+   "traps": [
+    "Q = It needs t in seconds and the current in that branch, not the total supply current.",
+    "A power rating in watts is not a current; find I = P/V first.",
+    "Comparing drift velocities: quote I = nAve, compare currents (or areas), give the ratio; each is a mark."
+   ],
+   "near_misses": [
+    {
+     "looks": "Current arrow drawn the way the electrons move.",
+     "scores": "Conventional current runs + to − round the external circuit, opposite to electron drift."
+    },
+    {
+     "looks": "“Silicon has a higher resistance than nichrome.”",
+     "scores": "Compare the materials: far smaller number density of charge carriers, so much larger resistivity."
+    }
+   ]
+  },
+  {
+   "topic": "Resistance, I–V and resistivity",
+   "spec": "4.2",
+   "wrong_right": [
+    {
+     "wrong": "Ohm’s law is V = IR.",
+     "right": "V = IR defines resistance. Ohm’s law: I ∝ V provided temperature and other physical conditions stay constant."
+    },
+    {
+     "wrong": "Stretching a wire to three times its length triples its resistance.",
+     "right": "At constant volume the area falls by 3 as well, so R rises nine times."
+    },
+    {
+     "wrong": "A thermistor’s resistance falls because “the circuit gets hotter”.",
+     "right": "The thermistor itself warms; more charge carriers are freed in it, so its resistance falls."
+    },
+    {
+     "wrong": "E.m.f. belongs to cells and p.d. to resistors: that is the difference.",
+     "right": "The difference is energy direction per coulomb: e.m.f. other forms → electrical; p.d. electrical → other forms."
+    }
+   ],
+   "traps": [
+    "Resistance from power: R = V²/P. P/V is the current, not the resistance.",
+    "A multi-strand cable is strands in parallel: total area = number of strands × one strand’s area.",
+    "Resistivity “using the graph”: gradient of R against L, times A; one (R, L) pair is refused."
+   ],
+   "near_misses": [
+    {
+     "looks": "“The filament lamp is non-ohmic.”",
+     "scores": "Explain it: larger current, hotter filament, larger resistance, so current rises less than in proportion."
+    },
+    {
+     "looks": "Flat end plates on putty give “good contact” or “less contact resistance”.",
+     "scores": "So that the whole cross-sectional area of the conductor touches the plate."
+    }
+   ]
+  },
+  {
+   "topic": "Circuits, internal resistance and dividers",
+   "spec": "4.3",
+   "wrong_right": [
+    {
+     "wrong": "A voltmeter across a cell reads its e.m.f.",
+     "right": "Only with zero current (no lost volts): say “current is zero”, not just “switch open”."
+    },
+    {
+     "wrong": "More current means a higher terminal p.d.",
+     "right": "More current means larger lost volts Ir, so the terminal p.d. V = E − Ir falls."
+    },
+    {
+     "wrong": "Removing a parallel branch lowers the total resistance.",
+     "right": "Fewer parallel paths means higher total resistance and a smaller supply current."
+    },
+    {
+     "wrong": "Filament lamps keep the same resistance when the circuit is rearranged.",
+     "right": "Lamp resistance depends on its p.d.: read each lamp’s current off the I–V graph at its own p.d."
+    },
+    {
+     "wrong": "Any fixed resistor will do in a sensor divider.",
+     "right": "A much larger fixed resistor takes nearly all the p.d., so the output barely changes."
+    }
+   ],
+   "traps": [
+    "Internal resistance r = lost volts ÷ I = (E − V)/I; V/I gives the external resistance.",
+    "Include every cell’s internal resistance in the total; leaving it out lands on the multiple-choice distractor.",
+    "From a V–I graph: e.m.f. = y-intercept and r = −gradient; quote r as a positive value with its unit.",
+    "The p.d. across one component is the difference between readings (14.4 − 12.0 V), not the supply p.d."
+   ],
+   "near_misses": [
+    {
+     "looks": "“The voltmeter reading stays the same because it is in parallel.”",
+     "scores": "Load changes → current changes → lost volts change → terminal p.d. changes the opposite way to the current."
+    },
+    {
+     "looks": "“A large internal resistance makes the bulb dimmer.”",
+     "scores": "More energy is dissipated in r (larger lost volts), so less p.d. and power reach the bulb."
+    },
+    {
+     "looks": "Loaded divider: p.d. against slider position sketched as a straight line.",
+     "scores": "A curve of decreasing gradient, because the parallel combination’s resistance changes non-linearly."
+    }
+   ]
+  },
+  {
+   "topic": "Wave properties and EM waves",
+   "spec": "4.4.1–4.4.2",
+   "wrong_right": [
+    {
+     "wrong": "Halving the intensity halves the amplitude.",
+     "right": "Intensity ∝ amplitude²: square an amplitude ratio (2.4 → 5.76); a quarter of the intensity means half the amplitude."
+    },
+    {
+     "wrong": "An oscilloscope trace shows a wavelength.",
+     "right": "Its x-axis is time: period = divisions per cycle × time-base, then f = 1/T."
+    },
+    {
+     "wrong": "No TIR going into glass because the angle is below the critical angle.",
+     "right": "Light travelling into a higher refractive index has no critical angle: TIR is impossible at any angle."
+    },
+    {
+     "wrong": "The metal grille is what polarises the microwaves.",
+     "right": "The transmitter already emits plane-polarised microwaves; the grille passes only the component perpendicular to its wires."
+    }
+   ],
+   "traps": [
+    "Snell’s law uses angles to the normal (20° to the surface is 70°); leaving glass, n multiplies the glass side.",
+    "Justify TIR at the face where it happens: compute C = sin⁻¹(1/n) and compare with that face’s angle of incidence.",
+    "Between two media, sin C = n₂/n₁ (refraction angle 90°), not 1/n₁.",
+    "In a medium f is unchanged, so λ(medium) = λ(air) ÷ n; don’t stop at the speed.",
+    "Intensity at a star’s surface: power ÷ 4πr², not πr²; the wrong area is wrong physics."
+   ],
+   "near_misses": [
+    {
+     "looks": "Under TIR, “the angle of refraction is 0°”.",
+     "scores": "There is no refracted ray at all; 0° would mean a ray straight along the normal."
+    },
+    {
+     "looks": "Transmitter rotated through an angle: “the pattern shifts”.",
+     "scores": "The receiver detects only a component of the polarised wave: same pattern, lower intensity."
+    }
+   ]
+  },
+  {
+   "topic": "Superposition and interference",
+   "spec": "4.4.3",
+   "wrong_right": [
+    {
+     "wrong": "Waves in antiphase always cancel completely.",
+     "right": "Only if their amplitudes are equal; otherwise the resultant is smaller but not zero, and the point still oscillates."
+    },
+    {
+     "wrong": "Quoting “path difference = (n + ½)λ” proves a given point is a minimum.",
+     "right": "Work out that point’s path difference from the data (e.g. 17 cm = λ/2), then conclude destructive."
+    },
+    {
+     "wrong": "Path difference and phase difference mean the same thing.",
+     "right": "Path difference is a length (1.5λ); phase difference is an angle (π rad, 180°)."
+    }
+   ],
+   "traps": [
+    "Phase from path: 270° means 0.75λ; Δφ = (path difference ÷ λ) × 2π for an answer in radians.",
+    "Use the earlier part: resultant amplitude → intensity ∝ amplitude² → state how the intensity changes.",
+    "Sound interference: two speakers on one signal generator plus a microphone, not a laser; say how f is measured."
+   ],
+   "near_misses": [
+    {
+     "looks": "Using the 9 mm measured across six fringe spacings as x.",
+     "scores": "x = 9 ÷ 6 = 1.5 mm, then λ = ax/D; the undivided span scores zero."
+    },
+    {
+     "looks": "“Constructive and destructive interference happen.”",
+     "scores": "Link them: constructive at maxima (path difference nλ), destructive at minima ((n + ½)λ); unlinked earns one mark."
+    }
+   ]
+  },
+  {
+   "topic": "Stationary waves",
+   "spec": "4.4.4",
+   "wrong_right": [
+    {
+     "wrong": "Nodes always have exactly zero amplitude.",
+     "right": "If the reflected wave is weaker, cancellation is incomplete; nodes are nearest zero close to the reflector."
+    },
+    {
+     "wrong": "The 2 in f = (v/2)(1/L) is because the sound goes there and back.",
+     "right": "It comes from λ = 2L (L is half a wavelength here), so v = f × 2L."
+    },
+    {
+     "wrong": "A maximum and the next minimum are λ/2 apart.",
+     "right": "Maximum to adjacent minimum is λ/4; maximum to maximum (node to node) is λ/2."
+    }
+   ],
+   "traps": [
+    "Label nodes (N) and antinodes (A): a correct envelope without labels loses a mark.",
+    "Microwave oven: answer in context — reflection off the walls, antinodes heat most, nodes least.",
+    "To cut the uncertainty in a node spacing, measure across several spacings or lower the frequency; “repeat” isn’t enough."
+   ],
+   "near_misses": [
+    {
+     "looks": "λ = 0.62 m from a node-to-node gap of 0.62 m.",
+     "scores": "λ = 2 × 0.62 = 1.24 m; using the half-wavelength halves the speed and caps the marks."
+    },
+    {
+     "looks": "Formation explained by “the waves don’t move”, “resonance” or waves that “super-impose”.",
+     "scores": "The wave reflects; incident and reflected waves superpose, cancelling at nodes and reinforcing at antinodes."
+    }
+   ]
+  },
+  {
+   "topic": "Photons and LEDs",
+   "spec": "4.5.1",
+   "wrong_right": [
+    {
+     "wrong": "Photons per second = power ÷ 1.60 × 10⁻¹⁹.",
+     "right": "Divide the power by one photon’s energy, hc/λ, in joules (not by e, and not by λ)."
+    },
+    {
+     "wrong": "Doubling the frequency doubles the number of photons.",
+     "right": "It doubles each photon’s energy; at the same power the number per second halves."
+    },
+    {
+     "wrong": "A light beam’s power is VI of the battery driving the source.",
+     "right": "Beam power = energy per photon × photons per second; intensity = that power ÷ area."
+    }
+   ],
+   "traps": [
+    "Don’t convert the photon energy to eV and then divide a power in watts by it; stay in joules.",
+    "Told to use your gradient? Use your measured h, not 6.63 × 10⁻³⁴ J s."
+   ],
+   "near_misses": [
+    {
+     "looks": "The supply must be “at least” or “equal to” 2.6 V for the LED to light.",
+     "scores": "The p.d. must be greater than 2.6 V, with the LED forward biased."
+    },
+    {
+     "looks": "LED experiment improved by “repeat and average”.",
+     "scores": "Improve judging the onset: darkened room or viewing tube, fine control of p.d., note the p.d. when just lit."
+    }
+   ]
+  },
+  {
+   "topic": "Photoelectric effect",
+   "spec": "4.5.2",
+   "wrong_right": [
+    {
+     "wrong": "The photon energy hf is the electron’s kinetic energy.",
+     "right": "KEmax = hf − φ: subtract the work function before finding a speed or a de Broglie wavelength."
+    },
+    {
+     "wrong": "Work function and threshold frequency are the same thing.",
+     "right": "φ is an energy, f₀ a frequency; they are linked by φ = hf₀."
+    },
+    {
+     "wrong": "With UV, the gold leaf gains positive charge, or electrons leave the leaf.",
+     "right": "Electrons are emitted from the zinc plate; the electroscope loses negative charge, so the leaf falls."
+    },
+    {
+     "wrong": "Brighter light carries more energy, so the current rises.",
+     "right": "Intensity ∝ photons per second; one photon frees one electron; current is charge per second, so current ∝ intensity."
+    }
+   ],
+   "traps": [
+    "Convert eV to J before mixing with h and c, or before comparing with a photon energy in joules.",
+    "Below threshold, explain that each photon’s energy is less than φ; restating “no electrons are emitted” scores nothing.",
+    "Why the wave model fails: name the threshold frequency and KEmax depending on frequency, not intensity."
+   ],
+   "near_misses": [
+    {
+     "looks": "Radiation wavelength from hc/φ when the emitted electrons also have kinetic energy.",
+     "scores": "Photon energy = φ + KEmax, then λ = hc/E; leaving out either term scores zero."
+    },
+    {
+     "looks": "Explaining the effect with “KEmax = hf − φ” alone.",
+     "scores": "Use photons: one photon gives all its energy to one electron, which escapes only if hf ≥ φ."
+    },
+    {
+     "looks": "Maximum speed “does not increase” when intensity rises; emission rate “increases” when doubled.",
+     "scores": "“No change”, because photon energy depends only on frequency; the emission rate “doubles”."
+    }
+   ]
+  },
+  {
+   "topic": "Wave–particle duality",
+   "spec": "4.5.3",
+   "wrong_right": [
+    {
+     "wrong": "Doubling the accelerating p.d. halves the de Broglie wavelength.",
+     "right": "λ ∝ 1/√V, so doubling V divides λ by √2."
+    },
+    {
+     "wrong": "Electrons diffract because they are small.",
+     "right": "They diffract because their de Broglie wavelength is comparable to the spacing between the carbon atoms."
+    },
+    {
+     "wrong": "Use E = hc/λ to find an electron’s wavelength.",
+     "right": "That is for photons. For an electron find p (from v or KE), then λ = h/p."
+    },
+    {
+     "wrong": "Refraction or the photoelectric effect shows electrons behave as waves.",
+     "right": "The evidence is electron diffraction (rings through graphite); the photoelectric effect is evidence for photons."
+    }
+   ],
+   "traps": [
+    "Energy gained through V is eV: ½mv² = eV. Writing ½mv² = V is wrong physics.",
+    "An electron does not travel at 3.0 × 10⁸ m s⁻¹; find its speed from its kinetic energy.",
+    "Asked about electron diffraction? Describing a light double-slit experiment scores nothing."
+   ],
+   "near_misses": [
+    {
+     "looks": "Higher accelerating p.d.: “the rings get smaller”.",
+     "scores": "Rings closer together (smaller radius): greater momentum, shorter λ, less diffraction."
+    },
+    {
+     "looks": "A clear qualitative six-marker with no numbers when data are given.",
+     "scores": "Add the calculations (momentum, λ = h/p, λ ∝ 1/√V); qualitative-only answers are capped."
+    }
+   ]
+  },
+  {
+   "topic": "Practical skills and graphs",
+   "spec": "1.1–1.2",
+   "wrong_right": [
+    {
+     "wrong": "Repeating and averaging improves any measurement.",
+     "right": "It reduces random error only. For a small length, use finer resolution or measure a bigger length (several spacings)."
+    },
+    {
+     "wrong": "The most precise instrument is always the best choice.",
+     "right": "Match range and resolution: ruler 1 mm, calipers 0.1 mm, micrometer 0.01 mm (only up to about 25 mm)."
+    },
+    {
+     "wrong": "The least accurate result is the one with the largest percentage uncertainty.",
+     "right": "Accuracy is closeness to the accepted value; uncertainty describes the spread."
+    },
+    {
+     "wrong": "The absolute uncertainty of repeats is the instrument resolution or the full range.",
+     "right": "Use half the range of the repeated readings."
+    }
+   ],
+   "traps": [
+    "Use only the apparatus named. Light gates score only with a timer or data-logger named.",
+    "“Human error”, “more accurate meters”, “digital meters” and “be careful” score nothing; name the specific problem and fix.",
+    "Gradients come from the drawn line: one data point, or table values off the line, are refused.",
+    "Worst acceptable line: steepest or shallowest line through all the error bars, not through the end points."
+   ],
+   "near_misses": [
+    {
+     "looks": "“The values are close, so the result is accurate.”",
+     "scores": "Compare numbers: % difference with % uncertainty, or whether the range includes the accepted value, then conclude."
+    },
+    {
+     "looks": "Timing improvement: “repeat and average” or “reduce human error”.",
+     "scores": "Light gates with a timer, or video frame by frame, because reaction time (~0.2 s) is large compared with the interval."
+    },
+    {
+     "looks": "Refractive-index method filled with Snell’s law working, or n = c/v.",
+     "scores": "Technique: ray box, draw normals, measure i and r from the normal with a protractor, plot sin i against sin r."
+    }
+   ]
+  }
+ ],
+ "dont_worry": [
+  "A minus sign on a deceleration, braking force or momentum-change answer: the magnitude scores (keep signs in working).",
+  "g = 9.8 m s⁻² instead of 9.81.",
+  "Using the printed show-that value in the next part: full credit.",
+  "Any valid method: energy instead of suvat, sine rule, or max/min values instead of adding percentages.",
+  "Writing the equation with any subject when substituting, unless the question says otherwise.",
+  "Significant figures on percentage uncertainties, graph gradients and square-counting estimates are usually not penalised.",
+  "Graph readings within half a small square; gradients anywhere inside the scheme’s stated range.",
+  "“Torque” for moment; “total clockwise = total anticlockwise” in the principle of moments.",
+  "“Closed system” for “no external force”; “acceleration is zero” for “constant velocity” at terminal velocity.",
+  "“Interference” instead of “superposition” when explaining how a stationary wave forms.",
+  "Adding “same frequency” to coherence costs nothing — but only “constant phase difference” scores.",
+  "Equivalent units: kg s⁻² for N m⁻¹, kg m s⁻¹ for N s, Pa s for viscosity."
+ ]
+}

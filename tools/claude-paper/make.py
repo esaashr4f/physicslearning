@@ -162,6 +162,19 @@ H('''<section><h2>9 · Explanation chains worth knowing by heart</h2><ul class="
 <li><b>Electron diffraction</b>: electrons have λ = h/p comparable with the gaps between carbon atoms → they diffract → rings → so they behave as waves; higher p.d. → larger p → smaller λ → rings closer together.</li>
 <li><b>Safety features</b>: the change in momentum is fixed → increase the time Δt → force F = Δp/Δt is smaller.</li></ul></section>''')
 
+# 10 also worth knowing (medium-priority gap items)
+med = [g for g in gaps if g['priority'] == 'medium']
+order = ['Forces and motion', 'Momentum and energy', 'Materials', 'Electricity', 'Waves', 'Quantum', 'Units and data', 'Maths', 'Practical', 'How science works']
+H('<section><h2>10 · Also worth knowing</h2><p class="small">Second-tier facts: needed less often, but assumed when they are.</p>')
+for grp in order:
+    items = [g for g in med if g['group'] == grp]
+    if not items: continue
+    H(f'<h3>{e(grp)}</h3><ul class="tight">')
+    for g in items:
+        w = e(g['what']).replace('^-', '⁻').replace('10⁻19', '10⁻¹⁹').replace('⁻1', '⁻¹').replace('⁻3', '⁻³')
+        H(f'<li><b>{e(g["name"])}</b>: {w}</li>')
+    H('</ul>')
+H('</section>')
 frag = '\n'.join(out)
 open(S + '/site/data/cheatsheet.html', 'w').write(frag)
 print('fragment chars', len(frag), 'definitions', len(defs))
