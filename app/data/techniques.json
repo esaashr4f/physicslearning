@@ -1,5 +1,5 @@
 {
- "intro": "Every question part in the 22 papers was read and tagged with the moves it needs. Hard questions use the same AS physics as easy ones: what changes is which moves they need, how many, and whether the question breaks the route down for you. Learn each move on its own, then practise it on the real questions listed under it.",
+ "intro": "Every question part in the 22 papers was read and labelled with the 'moves' it needs. A move is one kind of thinking, such as linking two equations or choosing what to plot. Hard questions use the same AS physics as easy ones. What changes is which moves they need, how many, and whether the question breaks the route into steps for you. Learn each move on its own, then practise it on the real questions listed under it.",
  "lessons": [
   {
    "id": "linearise",
@@ -7,8 +7,8 @@
    "what": "Turning an equation into the straight-line form y = mx + c so that a graph of two measured quantities has a gradient or intercept that contains the thing you want to find. Hard questions often say 'determine X using a graph' without telling you what to plot.",
    "spot": [
     "'Use a graph to determine…' or 'describe how the data can be analysed'",
-    "An equation in the stem with a constant you're asked to find",
-    "Six-mark practical plans (the analysis strand needs this)",
+    "An equation in the question with a constant you're asked to find",
+    "Six-mark practical plans (the analysis part of your answer needs this)",
     "'Show that the graph should be a straight line'",
     "A table of two measured quantities and an unknown constant"
    ],
@@ -92,19 +92,19 @@
   {
    "id": "chain",
    "title": "Chaining equations",
-   "what": "Questions where no single equation gives the answer: you find an intermediate quantity with one equation and feed it into another. Unscaffolded versions don't tell you what the intermediate quantity is.",
+   "what": "Questions where no single equation gives the answer: you find an in-between quantity with one equation and feed it into another. Harder versions don't tell you what the in-between quantity is.",
    "spot": [
     "The quantity asked for isn't in any equation together with the data given",
-    "Several pieces of data in the stem, some not yet used",
+    "Several pieces of data in the question, some not yet used",
     "Long calculation parts worth 3–4 marks",
     "Words like 'hence', or a value from an earlier part that you're expected to reuse"
    ],
    "steps": [
-    "Write the target quantity and list every known with its unit converted to SI.",
+    "Write the quantity you want, and list every known value with its unit converted to SI.",
     "Pick an equation that contains the target. Circle the quantity in it that you don't know yet.",
     "Find a second equation that gives that missing quantity from your knowns. Repeat until every input is known: you have built a chain backwards from the answer.",
-    "Now work forwards, writing each equation, the substitution and the intermediate result with its unit.",
-    "Keep full calculator values for intermediates; round only the final answer.",
+    "Now work forwards, writing each equation, the values you put in, and the in-between result with its unit.",
+    "Keep full calculator values for the in-between results; round only the final answer.",
     "Check the final unit and size make sense."
    ],
    "example": {
@@ -120,21 +120,21 @@
    "traps": [
     "Using the diameter as the radius",
     "Not converting mm to m before squaring (a factor of 10⁶)",
-    "Rounding the intermediate R to 6 Ω and getting 1.5 W by luck, or a wrong 3rd s.f. in a show-that",
-    "Skipping the written intermediate: if the final answer is wrong you lose the method marks too"
+    "Rounding the in-between R to 6 Ω and getting 1.5 W by luck, or a wrong 3rd significant figure in a show-that",
+    "Not writing down the in-between value: if the final answer is wrong you lose the method marks too"
    ]
   },
   {
    "id": "explain-chain",
    "title": "Cause → change → effect explanations",
-   "what": "Written explanations marked point by point. Each mark is usually one link in a chain: what changed, the physics that connects it, what that changes, and what is observed.",
+   "what": "Written explanations where each correct point earns a mark. Each mark is usually one step in a chain: what changed, the physics that connects it, what that changes, and what you would see.",
    "spot": [
     "'Explain why…', 'Explain the effect of…', 'State and explain…'",
     "A change to a set-up (brighter light, longer wire, hotter thermistor)",
     "2–4 marks with no calculation"
    ],
    "steps": [
-    "Count the marks: that's roughly the number of links needed.",
+    "Count the marks: that's roughly the number of steps needed.",
     "Cause: state precisely what changes (use the physics name of the quantity).",
     "Mechanism: name the law or relationship that connects it (e.g. V = IR, superposition, one photon frees one electron).",
     "Consequence: say what quantity changes and in which direction ('increases', not 'changes').",
@@ -171,7 +171,7 @@
     "Gradient: draw a triangle covering at least half the line; use points on the line, not data points; gradient = Δy/Δx with units.",
     "Curve: draw a tangent touching at the required point only, then use a large triangle on the tangent.",
     "Area: decide what it means (v–t area = displacement, F–x area = work, F–t area = impulse); count squares or split into shapes; multiply by the value of one square.",
-    "Intercept: only read it at x = 0. If the x-axis starts elsewhere (a false origin), calculate it from y = mx + c instead."
+    "Intercept: only read it at x = 0. If the x-axis starts somewhere else (a 'false origin'), work it out from y = mx + c instead."
    ],
    "example": {
     "problem": "A velocity–time graph is a straight line from (0 s, 4.0 m s⁻¹) to (5.0 s, 14.0 m s⁻¹). Find the acceleration and the distance travelled.",
@@ -184,14 +184,14 @@
    "traps": [
     "Ignoring the axis multiplier",
     "A small triangle or one data point for the gradient",
-    "Reading an intercept off a false origin",
+    "Reading an intercept off an axis that does not start at zero (a false origin)",
     "Area of the triangle only, forgetting the rectangle under it"
    ]
   },
   {
    "id": "graph-draw",
    "title": "Plotting and sketching",
-   "what": "Plotting data points with a best-fit line, or sketching the shape of a relationship. Sketches are marked on features, not precision.",
+   "what": "Plotting data points with a best-fit line, or sketching the shape of a relationship. Sketches get marks for the right features; they do not need to be precise.",
    "spot": [
     "'Plot the missing point and draw the line of best fit'",
     "'Sketch a graph to show…'",
@@ -200,7 +200,7 @@
    "steps": [
     "Plotting: within half a small square; use a sharp cross or dot.",
     "Best-fit line: ruled if straight, smooth single curve otherwise; balance points either side; don't force it through the origin unless physics says so.",
-    "Sketch: label both axes with quantity (and unit if asked); start at the right point; show the correct shape (straight, curving up, levelling off, inverse); mark key values (intercepts, maximum, asymptote) the question mentions.",
+    "Sketch: label both axes with the quantity (and unit if asked); start at the right point; show the correct shape (straight, curving up, levelling off, inverse); mark key values the question mentions (intercepts, maximum, a value the line approaches but never reaches).",
     "If comparing two lines, make the difference obvious and correct in direction (steeper, higher, later)."
    ],
    "example": {
@@ -222,7 +222,7 @@
   {
    "id": "ratio",
    "title": "Ratio and scaling arguments",
-   "what": "Working out how a quantity changes when another changes by a factor, without needing all the values. Common in multiple choice and 'what happens if…' parts.",
+   "what": "Working out how a quantity changes when another changes by a factor, without needing all the values. Common in multiple choice and 'what happens if…' questions.",
    "spot": [
     "'doubled', 'halved', 'three times', 'new value'",
     "Multiple-choice options like ×2, ×4, ×½",
@@ -231,7 +231,7 @@
    "steps": [
     "Write the equation linking the quantities.",
     "List what stays constant and what changes, with the factor for each change.",
-    "Write the new/old ratio: multiply the factors with their powers (a square gives factor², a 1/x gives 1/factor).",
+    "Write the ratio new/old: multiply the factors with their powers (a square gives factor², a 1/x gives 1/factor).",
     "Watch for hidden changes: stretching a wire at constant volume changes A as well as L."
    ],
    "example": {
@@ -283,7 +283,7 @@
   {
    "id": "plan",
    "title": "Planning an experiment",
-   "what": "Describing a method that would actually work and analysing its results. Six-mark Paper 2 questions are levelled: every strand must be present for Level 3.",
+   "what": "Describing a method that would actually work, and analysing its results. Six-mark Paper 2 questions are marked by level: to reach Level 3 you must cover every area the question asks for.",
    "spot": [
     "'Describe how an experiment can be carried out…'",
     "'Plan an experiment…'",
@@ -296,7 +296,7 @@
     "Variables: what you change (and the range), what you measure, what you keep constant.",
     "Procedure: repeat readings and take means; take enough values (at least 5–6) over a wide range.",
     "Safety: one specific risk and precaution for this set-up.",
-    "Analysis: the straight-line graph you'd plot and how its gradient or intercept gives the answer (use the linearising method).",
+    "Analysis: the straight-line graph you'd plot and how its gradient or intercept gives the answer (use the 'choosing what to plot' method).",
     "Uncertainty: if asked, how you'd estimate it (worst line, or percentage uncertainties)."
    ],
    "example": {
@@ -356,12 +356,12 @@
    "what": "Using a calculation or data to make a decision: is a claim true, is it enough, which option is better. The final mark is for a conclusion that matches your number.",
    "spot": [
     "'Decide whether…', 'Is the student correct?', 'Determine whether… is enough'",
-    "A claim or target value in the stem"
+    "A claim or target value in the question"
    ],
    "steps": [
     "Calculate the deciding quantity (show it).",
     "Compare it explicitly with the threshold or claim ('2.3 s is more than 2.0 s').",
-    "State the conclusion in the question's words. If your number is wrong but the conclusion follows from it, you usually still get the conclusion mark (ecf).",
+    "State the conclusion in the question's words. If your number is wrong but your conclusion follows from it, you usually still get the conclusion mark (ecf, error carried forward).",
     "If uncertainties are given, include them in the comparison."
    ],
    "example": {
@@ -434,7 +434,7 @@
    "traps": [
     "Writing only '= 0.11 Ω'",
     "Working backwards from the printed value",
-    "Giving the same number of s.f. as printed"
+    "Giving the same number of significant figures as printed"
    ]
   },
   {
@@ -446,7 +446,7 @@
     "1–2 marks, no data"
    ],
    "steps": [
-    "Learn the exact form with its qualifier.",
+    "Learn the exact wording, including its key word (such as 'minimum').",
     "Include every part (a law often has two conditions).",
     "Don't add a second, contradictory version."
    ],
@@ -465,8 +465,8 @@
   },
   {
    "id": "units",
-   "title": "Base units and homogeneity",
-   "what": "Expressing a unit in base units (kg, m, s, A) or checking that an equation's two sides match.",
+   "title": "Base units and checking units match",
+   "what": "Writing a unit in base units (kg, m, s, A), or checking that both sides of an equation have the same units.",
    "spot": [
     "'Show that the unit of … is …'",
     "'Determine the S.I. base units of…'",
@@ -475,7 +475,7 @@
    "steps": [
     "Write the defining equation of the unit.",
     "Replace each derived unit with base units step by step.",
-    "Collect powers."
+    "Collect the powers of each unit."
    ],
    "example": {
     "problem": "Express the volt in S.I. base units.",
@@ -494,7 +494,7 @@
   {
    "id": "estimate",
    "title": "Estimates",
-   "what": "Calculating with sensible assumed values. Marked on reasonable assumptions and the right order of magnitude.",
+   "what": "Calculating with sensible values you assume. Marks are for reasonable assumptions and getting the right power of ten.",
    "spot": [
     "'Estimate…'",
     "Missing data you're expected to supply"
@@ -520,14 +520,14 @@
   {
    "id": "given-formula",
    "title": "Using an equation you've never seen",
-   "what": "The question gives a formula not on the data sheet. You don't need to know where it comes from: treat it like any other equation, often combined with linearising.",
+   "what": "The question gives a formula that is not on the data sheet. You don't need to know where it comes from: treat it like any other equation. It is often combined with choosing what to plot for a straight line.",
    "spot": [
     "'The relationship between… is given by…'",
-    "Unfamiliar symbols defined in the stem"
+    "Unfamiliar symbols explained in the question"
    ],
    "steps": [
     "Match every symbol to a quantity in the question.",
-    "Substitute in SI units, or rearrange to linear form if a graph is involved.",
+    "Substitute in SI units, or rearrange into straight-line form if a graph is involved.",
     "Check the units of the answer against what the question expects."
    ],
    "example": {
@@ -546,50 +546,50 @@
  ],
  "checks": [
   {
-   "claim": "Harder parts stack more moves on the same physics",
+   "claim": "Harder question parts need more moves on the same physics",
    "verdict": "Holds",
-   "detail": "0.9 → 1.4 → 2.0 moves and 1.3 → 2.2 → 3.4 steps per written part from easy to hard."
+   "detail": "From easy to standard to hard, written parts need 0.9 → 1.4 → 2.0 moves and 1.3 → 2.2 → 3.4 reasoning steps on average."
   },
   {
-   "claim": "Our easy / standard / hard ratings match reality",
+   "claim": "This app's easy / standard / hard ratings match how students actually did",
    "verdict": "Holds",
-   "detail": "Examiners rated 14% of easy parts poorly answered, 32% of standard and 46% of hard; 'well answered' falls from 57% to 2%."
+   "detail": "Examiners said 14% of easy parts were poorly answered, 32% of standard and 46% of hard; parts they called 'well answered' fall from 57% to 2%."
   },
   {
-   "claim": "Chaining equations marks the jump to hard",
+   "claim": "Linking equations together is what makes a part hard",
    "verdict": "Holds, smaller",
-   "detail": "4% → 15% → 25% of parts, not the 8% → 51% the first keyword estimate suggested."
+   "detail": "It is in 4% → 15% → 25% of question parts (easy → standard → hard), not the 8% → 51% that a first search for key words suggested."
   },
   {
-   "claim": "Linearising is the biggest jump",
+   "claim": "Choosing what to plot is the biggest step up",
    "verdict": "Revised",
-   "detail": "It does rise (1% → 15%) but appears in only about 30 parts. Explanations, chaining, planning and given formulae are bigger markers of hard parts."
+   "detail": "It does rise (1% → 15%) but appears in only about 30 question parts. Explanations, linking equations, planning and formulas given in the question are bigger signs of a hard part."
   },
   {
-   "claim": "Explanations peak at standard",
+   "claim": "Explanations are most common in standard parts",
    "verdict": "Wrong",
-   "detail": "Cause → effect explanations rise steadily to 26% of hard parts, the most common hard move."
+   "detail": "Cause → effect explanations rise steadily to 26% of hard parts, making them the most common move in hard parts."
   },
   {
    "claim": "Hard parts come after part (a)",
    "verdict": "Mostly",
-   "detail": "51 of 72 hard parts are (b) onwards or whole six-markers, but 15 are an (a)."
+   "detail": "51 of 72 hard parts are (b) onwards or whole six-mark questions, but 15 are an (a)."
   },
   {
    "claim": "Circuits hold the hardest marks",
    "verdict": "Partly",
-   "detail": "True for our difficulty ratings, but examiners report more poor answers on evaluation, drag, Newton's laws, moments and refraction."
+   "detail": "True for this app's difficulty ratings, but examiners report more poor answers on evaluating experiments, drag, Newton's laws, moments and refraction."
   },
   {
    "claim": "Show-that working is where the marks are",
    "verdict": "Holds",
-   "detail": "Show-that parts are the best answered move (only 8% poorly answered) but 33 near-miss references say the final value alone scores nothing."
+   "detail": "Show-that parts are the best-answered move (only 8% poorly answered), yet 33 notes on answers that just missed the mark say the final value alone scores nothing."
   }
  ],
  "examiner_view": [
-  "Ratio and scaling reasoning is the most poorly answered move (48% of rated parts), even though we rated many of those parts standard.",
+  "Ratio and scaling is the move examiners most often call poorly answered (48% of the parts they commented on), even though this app rated many of those parts as standard.",
   "Planning (41%), uncertainty (40%), explanations and judging data (36% each) come next.",
-  "Show-that (8%), rearranging (18%), reading graphs (19%) and linearising (20%) are the best handled: when you know the move, candidates usually manage it.",
+  "Show-that (8%), rearranging (18%), reading graphs (19%) and choosing what to plot (20%) are handled best: once students know the move, they usually manage it.",
   "Best-answered topics: resistance, wave–particle duality, density and pressure, photons, collisions and kinematics graphs."
  ],
  "anatomy": {
@@ -601,7 +601,7 @@
    ],
    [
     "Content",
-    "The spec point being tested (e.g. 4.3.3 potential dividers).",
+    "The point in the specification being tested (e.g. 4.3.3 potential dividers).",
     "The physics you must already know: equations, definitions, explanation chains, practical methods."
    ],
    [
@@ -611,82 +611,82 @@
    ],
    [
     "Structure",
-    "Command word + mark allocation + answer line (with unit or s.f.).",
-    "Tells you what kind of marking points exist and how many."
+    "Command word + number of marks + answer line (with unit or significant figures).",
+    "Tells you what kind of mark points there are and how many."
    ],
    [
     "Mark scheme",
-    "A list of marking points, each a code: B1, C1, M1 or A1.",
-    "Your answer scores by hitting those points visibly."
+    "A list of the points that earn marks, each with a code: B1, C1, M1 or A1.",
+    "Your answer scores by clearly hitting those points."
    ]
   ],
   "codes": [
    [
     "B1",
-    "An independent point: a correct fact, statement, link in an explanation or feature of a sketch.",
+    "A mark on its own: a correct fact, a statement, a step in an explanation, or a feature of a sketch.",
     "43% of all written marks"
    ],
    [
     "C1",
-    "A correct substitution or intermediate step in a calculation, earned even if the final answer is wrong.",
+    "A correct substitution or in-between step in a calculation, earned even if the final answer is wrong.",
     "26%"
    ],
    [
     "A1",
-    "The correct final answer (with unit or s.f. where the scheme requires).",
+    "The correct final answer (with unit or significant figures where the mark scheme requires them).",
     "23%"
    ],
    [
     "M1",
-    "A method mark, often in show-that or derivations; later A marks depend on it.",
+    "A method mark, often in show-thats or derivations; later answer (A) marks depend on it.",
     "8%"
    ]
   ],
   "type_patterns": [
    [
     "Single-step calculation",
-    "C1 A1 (69 of 113 parts)",
+    "C1 A1: a method mark, then an answer mark (69 of 113 parts)",
     "Write the equation with numbers substituted: that's half the marks."
    ],
    [
     "Multi-step calculation",
-    "C1 C1 A1 (51 of 91)",
+    "C1 C1 A1: two method marks, then an answer mark (51 of 91)",
     "Two of three marks are for working, so show each step."
    ],
    [
     "Explain",
-    "B1 B1 or B1 B1 B1 (56 of 98)",
+    "B1 B1 or B1 B1 B1: one mark per point (56 of 98)",
     "Each mark is one linked physics statement."
    ],
    [
     "Define / state",
-    "B1 (49 of 57)",
-    "One precise statement with its key qualifier."
+    "B1: a single mark (49 of 57)",
+    "One exact statement with its key word."
    ],
    [
     "Show that",
-    "Mostly M marks",
+    "Mostly method (M) marks",
     "Method only; the printed value is usually worth nothing."
    ],
    [
     "Practical method / suggest",
-    "All B marks",
+    "All marks are for separate points (B marks)",
     "Each mark is one specific, workable point."
    ],
    [
     "Six-mark answer",
-    "Level 1–3",
-    "The whole answer is judged; every strand must be present for Level 3."
+    "Marked by level, 1–3",
+    "The whole answer is judged; to reach Level 3 you must cover every area the question asks for."
    ]
   ],
   "decode": [
-   "Read the command word and the marks first: they tell you the kind and number of marking points.",
-   "Strip the setting: name the AS topic and the spec idea underneath.",
-   "Pull out the prior knowledge it needs: which equation, definition, chain or method.",
-   "Underline the data and every condition in the stem; plan which you'll use.",
-   "Choose the moves (chain, ratio, linearise, explain…) and plan the route.",
-   "Write one visible marking point per mark: equation, substitution, answer; or one linked statement per mark.",
-   "Finish to the answer line's demands: unit, significant figures, direction, a conclusion that matches your number."
+   "Read the command word and the marks first: they tell you what kind of mark points there are and how many.",
+   "Look past the story: name the AS topic and the idea from the specification underneath.",
+   "Work out what you need to already know: which equation, definition, chain of reasoning or method.",
+   "Underline the data and every condition in the question; plan which ones you'll use.",
+   "Choose the moves (linking equations, ratio, choosing what to plot, explaining…) and plan the route.",
+   "Write one clear mark point per mark: equation, substitution, answer; or one linked statement per mark.",
+   "Finish with what the answer line asks for: unit, significant figures, direction, and a conclusion that matches your number."
   ],
   "example": {
    "question": "A phone charger cable is 1.2 m long. Its two copper wires each have diameter 0.50 mm (resistivity 1.7 × 10⁻⁸ Ω m). The phone draws 2.0 A. Calculate the power wasted in the cable. [3]",
@@ -713,7 +713,7 @@
     ],
     [
      "Marking points",
-     "C1: A = π(0.50 × 10⁻³)²/4 = 1.96 × 10⁻⁷ m² and R = 1.7 × 10⁻⁸ × 2.4 / 1.96 × 10⁻⁷ = 0.208 Ω. C1: P = I²R = 2.0² × 0.208. A1: 0.83 W."
+     "C1 (method mark): A = π(0.50 × 10⁻³)²/4 = 1.96 × 10⁻⁷ m² and R = 1.7 × 10⁻⁸ × 2.4 / 1.96 × 10⁻⁷ = 0.208 Ω. C1 (method mark): P = I²R = 2.0² × 0.208. A1 (answer mark): 0.83 W."
     ]
    ]
   },
@@ -727,31 +727,31 @@
    {
     "rank": 2,
     "what": "Working habits for calculations",
-    "why": "C1 substitution marks are 26% of written marks, and in half of calculation parts the final answer is worth a third of the marks or less.",
-    "how": "Equation → substitution in SI → answer with unit and 2–3 s.f., every time, even when you're sure."
+    "why": "Method marks for substitution (C1) are 26% of written marks, and in half of calculation question parts the final answer is worth a third of the marks or less.",
+    "how": "Equation → values put in, in SI → answer with unit and 2–3 significant figures, every time, even when you're sure."
    },
    {
     "rank": 3,
     "what": "The core explanation chains",
-    "why": "Explanations are 18% of marks and most six-markers are explanations or plans; they are the most common move in hard parts.",
+    "why": "Explanations are 18% of marks, and most six-mark questions are explanations or plans; they are the most common move in hard question parts.",
     "how": "Learn about a dozen chains as linked steps: photoelectric effect, stationary wave formation, coherence and interference, potential divider sensors, internal resistance and lost volts, terminal velocity, Newton's second and third laws with momentum, elastic vs inelastic collisions, refraction and total internal reflection, filament lamp I–V, polarisation."
    },
    {
     "rank": 4,
     "what": "The practical toolkit",
-    "why": "Practical skills (Module 1) carry more marks than any single physics sub-section, inside ordinary questions as well as six-markers.",
+    "why": "Practical skills (Module 1) carry more marks than any single physics topic, inside ordinary questions as well as six-mark questions.",
     "how": "For each required practical: apparatus, instruments and resolution, method, what to plot and what the gradient gives, main sources of uncertainty."
    },
    {
     "rank": 5,
-    "what": "Definitions with their qualifiers",
+    "what": "Definitions with their key words",
     "why": "Only 4% of marks directly, but 54 multiple-choice questions are recall and one missing word costs the whole mark.",
     "how": "Learn the most-asked definitions word for word (see the Playbook list)."
    },
    {
     "rank": 6,
-    "what": "Maths moves",
-    "why": "Ratio, vectors, rearranging and unit conversions sit under almost every calculation; ratio reasoning is the worst-answered move.",
+    "what": "Maths skills",
+    "why": "Ratio, vectors, rearranging and unit conversions sit under almost every calculation; ratio reasoning is the move examiners most often call poorly answered.",
     "how": "Practise each move in the Techniques tab until you can do it without thinking."
    }
   ]

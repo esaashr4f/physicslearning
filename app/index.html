@@ -302,7 +302,7 @@ button { font: inherit; color: inherit; }
 .pb-toc span { font: 600 10px/1 var(--f-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 0 8px 8px; }
 .pb-toc button { border: 0; background: none; text-align: left; padding: 6px 8px; border-radius: 6px; cursor: pointer; color: var(--ink-2); font-size: 13px; }
 .pb-toc button:hover { background: var(--surface); color: var(--ink); }
-.pb-body { display: grid; gap: 56px; min-width: 0; }
+.pb-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 56px; min-width: 0; }
 .pb-body section { scroll-margin-top: 16px; }
 .cards2 { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
 .rule { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r); padding: 16px; display: grid; gap: 8px; align-content: start; }
@@ -548,8 +548,8 @@ button { font: inherit; color: inherit; }
 @media (max-width: 760px) { .sl { grid-template-columns: 1fr; } .sl input[type=range] { width: 100%; } }
 /* ---------- insights ---------- */
 .ins { overflow: auto; min-height: 0; }
-.ins-inner { max-width: 1180px; margin: 0 auto; padding-block: 0 80px; padding-left: var(--gutter-l); padding-right: var(--gutter-r); display: grid; gap: 56px; }
-.hero { position: relative; padding-block: 48px 8px; display: grid; gap: 18px; }
+.ins-inner { max-width: 1180px; margin: 0 auto; padding-block: 0 80px; padding-left: var(--gutter-l); padding-right: var(--gutter-r); display: grid; grid-template-columns: minmax(0, 1fr); gap: 56px; }
+.hero { position: relative; padding-block: 48px 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
 .hero canvas.wave { position: absolute; inset: 0 -200px 0 auto; width: min(640px, 70%); height: 100%; opacity: .7; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 40%); mask-image: linear-gradient(90deg, transparent, #000 40%); }
 .eyebrow { font: 600 11px/1 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
 .hero h2 { position: relative; margin: 0; font: 800 clamp(34px, 5.6vw, 64px)/0.98 var(--f-display); letter-spacing: -.025em; max-width: 14ch; text-wrap: balance; }
@@ -1043,6 +1043,11 @@ pre.model {
 .plan-row > span:first-child { font-weight: 600; }
 
 .cheat-wrap { max-width: 880px; }
+.wordsbtn + .searchbtn { margin-left: 8px; }
+.wordsbtn { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none; font-size: 13px; white-space: nowrap; box-shadow: 0 0 0 1px var(--line); }
+.wordsbtn:hover { color: var(--ink); background: var(--surface-2); }
+@media (max-width: 640px) { .wordsbtn span { display: none; } }
+.cheat dt[id]:target { background: var(--surface-2); }
 .cheat { font-size: 14.5px; line-height: 1.55; }
 .cheat section { margin: 0 0 18px; }
 .cheat h2 { break-after: avoid; margin: 16px 0 8px; padding: 6px 10px; border-radius: 4px; background: var(--group); color: var(--surface); font: 700 15px/1.25 var(--f-display); }
@@ -1496,7 +1501,7 @@ function PartNote({ p, showAnswer, nm, er, rc }) {
       ${p.pitfalls?.length ? html`<div class="blk pen"><span class="h">Where marks are lost</span>${L(p.pitfalls)}</div>` : null}
       ${p.equations?.length ? html`<div class="blk"><span class="h">Equations</span><span class="ans">${p.equations.join("  ·  ")}</span></div>` : null}
     </details>`}
-    ${p.assumed ? html`<details class="kn"><summary>What you need to know</summary><p style=${{ margin: "0 0 6px", fontSize: "13px" }}>${p.assumed}</p>${p.needs?.length ? html`<div class="need-chips">${p.needs.map(i => { const it = KNOW[i]; return html`<span key=${i} class=${it?.kind || ""} title=${it ? KIND_NAME[it.kind] : ""}>${it ? it.name : i}</span>`; })}</div>` : null}${p.reasonable === false ? html`<span class="shared">Needs something memorised (definition or fact), shown in red.</span>` : html`<span class="shared">Can be reasoned from principles, the booklet and your skills.</span>`}</details>` : null}
+    ${p.assumed ? html`<details class="kn"><summary>What you need to know</summary><p style=${{ margin: "0 0 6px", fontSize: "13px" }}>${p.assumed}</p>${p.needs?.length ? html`<div class="need-chips">${p.needs.map(i => { const it = KNOW[i]; return html`<span key=${i} class=${it?.kind || ""} title=${it ? KIND_NAME[it.kind] : ""}>${it ? it.name : i}</span>`; })}</div>` : null}${p.reasonable === false ? html`<span class="shared">Needs something memorised (definition or fact), shown in red.</span>` : html`<span class="shared">Can be worked out from core principles, the formula booklet and your skills.</span>`}</details>` : null}
     ${showAnswer && nm && nm.length ? nm.slice(0, 3).map((it, i) => html`<div class="warn" key=${i}><b>Watch out · ${it.topic}</b><span>${it.looks_right} → ${it.what_scores}</span></div>`) : null}
     ${showAnswer && er && html`<details class="er">
       <summary>Examiners' report${er.performance ? html` · <span class=${"perf " + er.performance.split(" ")[0]}>${er.performance}</span>` : null}</summary>
@@ -1680,7 +1685,7 @@ function SpecView({ data, open, query }) {
     <div class="hero">
       <span class="eyebrow">OCR A · H156 specification · ${leafs.length} learning outcomes</span>
       <h2>What the papers <em>cover</em>, and what they don't</h2>
-      <p>Every past-paper question part is tagged with the learning outcomes it tests. Click any outcome to list every question on it, then open one to see it beside its mark scheme.</p>
+      <p>Every past-paper question part (like 3(b)(ii)) is labelled with the learning outcomes it tests: the individual points in the OCR specification. Click any outcome to list every question on it, then open one to see it beside its mark scheme.</p>
       <div class="stats">
         <div class="stat"><b>${covered.length}</b><span>outcomes examined</span></div>
         <div class="stat"><b>${never.length}</b><span>never examined</span></div>
@@ -1690,21 +1695,21 @@ function SpecView({ data, open, query }) {
     </div>
 
     ${spec.divergence && html`<section>
-      <h3>How the exams diverge from the spec</h3>
+      <h3>Where the exams differ from the specification</h3>
       <p class="sub">The specification says what can be examined; 22 papers show what is examined and how. Where they differ, follow the papers.</p>
       <div class="nms">${spec.divergence.map((d, i) => html`<div class="nm" key=${i} style=${{ gap: "6px" }}><header><span class="pill">${i + 1}</span><b>${d.title}</b></header><p style=${{ margin: 0, fontSize: "13.5px", color: "var(--ink-2)" }}>${d.body}</p><p style=${{ margin: 0, fontSize: "13.5px" }}><b style=${{ font: "600 11px/1 var(--f-mono)", color: "var(--accent)" }}>WHAT TO DO </b>${d.act}</p></div>`)}</div>
     </section>`}
 
     <section class="spec-sum">
       <div class="panel">
-        <h4>Coverage by module</h4>
+        <h4>How much of each module comes up</h4>
         <div class="modbar">${modCov.map(m => html`<div class="modrow" key=${m.k} title=${`${m.c} of ${m.n} outcomes examined`}>
           <span>Module ${m.k} · ${MODULES[m.k]}</span><span class="v">${m.c}/${m.n}</span>
           <span class="track"><i style=${{ width: (m.c / Math.max(1, m.n) * 100) + "%" }}></i></span></div>`)}</div>
       </div>
       <div class="panel">
         <h4>Never examined (${never.length})</h4>
-        ${never.length ? html`<div class="never-list">${never.map(o => html`<button key=${o.code} onClick=${() => jump(o.code)}><span class="c">${o.code}</span><span class="t">${o.text}</span></button>`)}</div>` : html`<p class="sub">Every outcome has come up at least once.</p>`}
+        ${never.length ? html`<div class="never-list">${never.map(o => html`<button key=${o.code} onClick=${() => jump(o.code)}><span class="c">${o.code}</span><span class="t">${o.text}</span></button>`)}</div>` : html`<p class="sub">Every learning outcome has been tested at least once.</p>`}
       </div>
     </section>
 
@@ -1876,15 +1881,15 @@ function Playbook({ data, open, openSpec }) {
           const MOD = { "1": "M1 Practical", "2": "M2 Foundations", "3": "M3 Forces and motion", "4": "M4 Electrons, waves, photons" };
           return html`<section id="pb-stable">
           <h3>Exam to exam: what's predictable and what isn't</h3>
-          <p class="sub">Measured across all 11 sessions. The shape of each paper is very stable; the exact questions are not.</p>
+          <p class="sub">Measured across all 11 exams. The overall shape of each paper barely changes; the exact questions do.</p>
           <div class="ev" style=${{ marginBottom: "14px" }}>
-            <div><b>${all11.length} / ${sub.length}</b><span>spec sub-sections examined in every session (${ten.length} more in 10 of 11)</span></div>
-            <div><b>${oc.filter(v => v === 11).length}</b><span>individual learning outcomes examined every session</span></div>
-            <div><b>${S2.novelty.slice(-5).reduce((t, r) => t + r[2], 0)}</b><span>never-seen outcomes across the last 5 sessions combined</span></div>
-            <div><b>95% vs 74%</b><span>chance a sub-section appears if it appeared last time vs if it didn't: no rotation</span></div>
+            <div><b>${all11.length} / ${sub.length}</b><span>topic areas of the specification tested in every exam (${ten.length} more in 10 of the 11)</span></div>
+            <div><b>${oc.filter(v => v === 11).length}</b><span>learning outcomes (spec points) tested in every exam</span></div>
+            <div><b>${S2.novelty.slice(-5).reduce((t, r) => t + r[2], 0)}</b><span>learning outcomes tested for the first time in the last 5 exams combined</span></div>
+            <div><b>95% vs 74%</b><span>chance a topic area comes up if it came up last time, compared with if it didn't: OCR doesn't rotate topics</span></div>
           </div>
           <div class="cols2">${[1, 2].map(pp => { const st2 = S2["p" + pp]; const key = (rows, k) => rows.map(r => r[k] || 0);
-            return html`<div class="panel" key=${pp}><h4>${PAPERS[pp].name}: share of marks, session to session</h4>
+            return html`<div class="panel" key=${pp}><h4>${PAPERS[pp].name}: how its marks are split, exam by exam</h4>
               <table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Feature</th><th>Mean</th><th>Spread</th><th>Range</th></tr></thead><tbody>
                 ${["4", "3", "1", "2"].map(k => row(MOD[k], key(st2.module, k)))}
                 ${pp === 1 ? row("Multiple choice", key(st2.type, "mcq")) : row("Six-mark answers", key(st2.type, "level-of-response"))}
@@ -1893,31 +1898,31 @@ function Playbook({ data, open, openSpec }) {
                 ${row("Knowledge: equations", key(st2.kind, "E"))}${row("Knowledge: definitions + facts", st2.kind.map(r => (r.D || 0) + (r.F || 0)))}
               </tbody></table></div>`; })}</div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
-            <div class="panel"><h4>New outcomes per session are drying up</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Learning outcomes examined for the first time ever, by session.</p>
+            <div class="panel"><h4>Fewer new spec points are tested each exam</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Learning outcomes (spec points) tested for the first time ever, in each exam.</p>
               <div class="trend" style=${{ height: "120px" }}>${S2.novelty.map(([sl, n, nw]) => html`<div key=${sl} style=${{ height: Math.max(2, nw / 104 * 100) + "%" }} title=${`${SLABEL[sl]}: ${nw} new of ${n} outcomes`}><span>${nw}</span></div>`)}</div>
               <div class="trend-x">${S2.novelty.map(([sl]) => { const se = SESSIONS.find(x => x.slug === sl); return html`<span key=${sl}>${se.y === "SAM" ? "SAM" : (se.m === "Nov" ? "N" : "J") + se.y.slice(2)}</span>`; })}</div>
-              <p class="sub" style=${{ margin: "10px 0 0" }}>Since 2019 a session adds 0–6 outcomes never asked before. New papers mostly bring new settings and new combinations of familiar outcomes, not new content.</p></div>
-            <div class="panel"><h4>How often each learning outcome turns up</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Number of outcomes examined in exactly N of the 11 sessions.</p>
+              <p class="sub" style=${{ margin: "10px 0 0" }}>Since 2019 each exam has tested 0–6 learning outcomes never asked before. New papers mostly bring new settings and new mixes of familiar spec points; they rarely add new content.</p></div>
+            <div class="panel"><h4>How often each learning outcome turns up</h4><p class="sub" style=${{ margin: "0 0 8px" }}>How many learning outcomes were tested in exactly N of the 11 exams.</p>
               <div class="rep">${hist.map(([n, c]) => html`<div class="row" key=${n} style=${{ gridTemplateColumns: "70px minmax(0,1fr) 40px" }}><b>${n} / 11</b><span style=${{ height: "8px", background: "var(--surface-2)", borderRadius: "4px", overflow: "hidden" }}><i style=${{ display: "block", height: "100%", width: (c / hmax * 100) + "%", background: "var(--accent)" }}></i></span><span>${c}</span></div>`)}</div>
-              <p class="sub" style=${{ margin: "10px 0 0" }}>Each session samples about 90 of the 185 outcomes. Sub-sections come up every year; which outcomes inside them come up varies.</p></div>
+              <p class="sub" style=${{ margin: "10px 0 0" }}>Each exam sitting (e.g. June 2024) tests about 90 of the 185 learning outcomes, the individual points in the specification. Every topic area comes up every year, but which points within it are tested varies.</p></div>
           </div>
-          <div class="panel" style=${{ marginTop: "14px" }}><h4>The style of question shifts more than the content</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Share of each session's marks needing the move. Judging from data and using a given formula were rare before 2020 and are now regular.</p>
+          <div class="panel" style=${{ marginTop: "14px" }}><h4>The style of question shifts more than the content</h4><p class="sub" style=${{ margin: "0 0 8px" }}>The fraction of each exam's marks that need this problem-solving step. Judging from data and using a formula you are given were rare before 2020 and now come up regularly.</p>
             <div style=${{ overflowX: "auto" }}><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Move</th>${S2.order.map(sl => { const se = SESSIONS.find(x => x.slug === sl); return html`<th key=${sl}>${se.y === "SAM" ? "SAM" : (se.m === "Nov" ? "N" : "J") + se.y.slice(2)}</th>`; })}</tr></thead>
             <tbody>${Object.entries(S2.moves).map(([m, v]) => html`<tr key=${m}><td style=${{ textAlign: "left" }}>${MOVE_LABEL[m]}</td>${v.map((x, i) => html`<td key=${i} style=${{ background: `color-mix(in srgb, var(--accent) ${Math.min(80, x * 4)}%, var(--surface))`, color: x >= 15 ? "var(--surface)" : "var(--ink)" }}>${Math.round(x)}</td>`)}</tr>`)}</tbody></table></div></div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
-            <div class="panel t-score"><h4>Effectively guaranteed every session</h4><ul>
+            <div class="panel t-score"><h4>Almost certain to come up in every exam</h4><ul>
               <li>Paper 1: 20 multiple-choice marks; Paper 2: two six-mark questions (12 marks). Fixed every time.</li>
-              <li>About half the marks from Module 4 and about 40% from Module 3, within ±6%.</li>
-              <li>About a third of marks rest on equations, about 7% on memorised facts.</li>
+              <li>About half the marks come from Module 4 and about 40% from Module 3, varying by up to 6% either way.</li>
+              <li>About a third of marks depend on using equations, and about 7% on facts you have to memorise.</li>
               <li>These ${all11.length} sub-sections, every session: ${all11.map(k => `${k} ${data.spec?.sections?.[k] || ""}`).join("; ")}.</li>
               <li>In 10 of 11 sessions: ${ten.map(k => `${k} ${data.spec?.sections?.[k] || ""}`).join("; ")}.</li>
             </ul></div>
             <div class="panel"><h4>What the past papers can't tell you</h4><ul>
-              <li>Which outcomes within a sub-section come up: most outcomes appear in only 3–8 of 11 sessions.</li>
+              <li>Which points within a topic area come up: most learning outcomes appear in only 3–8 of the 11 exams.</li>
               <li>The setting: contexts are new almost every time; the physics underneath is familiar.</li>
-              <li>The mix of moves: judging data, ratio reasoning and given formulae swing from 0% to 12% of a session.</li>
-              <li>Outcomes never or rarely asked (4 never, 13 once): they are examinable and could appear.</li>
-              <li>A session doesn't avoid last year's topics, so there's no safe "skip" based on the previous paper.</li>
+              <li>The mix of problem-solving steps changes: judging from data, ratio reasoning and using given formulae each range from 0% to 12% of an exam.</li>
+              <li>Learning outcomes rarely or never tested (4 never, 13 once). They can still be examined and could appear.</li>
+              <li>An exam doesn't avoid last year's topics, so you can't safely skip anything just because it came up last time.</li>
             </ul></div>
           </div>
         </section>`; })()}
@@ -1929,12 +1934,12 @@ function Playbook({ data, open, openSpec }) {
             <thead><tr><th>Series</th><th>P1 A</th><th>P2 A</th><th>A /140</th><th>B</th><th>C</th><th>D</th><th>E</th><th>A as %</th></tr></thead>
             <tbody>${Object.entries(pb.boundaries).map(([k, [p1, p2, o]]) => html`<tr key=${k}><td>${SLABEL[k] || "June 2026"}</td><td>${p1[0]}</td><td>${p2[0]}</td><td style=${{ fontWeight: 700 }}>${o[0]}</td><td>${o[1]}</td><td>${o[2]}</td><td>${o[3]}</td><td>${o[4]}</td><td>${Math.round(o[0] / 140 * 100)}%</td></tr>`)}</tbody>
           </table></div>
-          <p class="sub" style=${{ marginTop: "12px" }}>An A has needed 89–106 marks (64–76%). The 2022 boundaries were set lower as grading returned to normal after the pandemic. June 2026 had the highest A boundary yet (106), with Paper 2 needing 55/70, which suggests a more accessible Paper 2. Across sessions, papers our ratings mark as harder did tend to have lower A boundaries (correlation −0.4), with June 2018 Paper 2 the main exception.</p>
+          <p class="sub" style=${{ marginTop: "12px" }}>An A has needed 89–106 marks (64–76%). The 2022 grade boundaries were set lower as grading returned to normal after the pandemic. June 2026 had the highest A boundary yet (106), with Paper 2 needing 55/70, which suggests Paper 2 was easier that year. Across exams, papers this app rates as harder usually had lower A boundaries (a moderate link: correlation −0.4). June 2018 Paper 2 is the main exception.</p>
         </section>`}
 
         <section id="pb-papers">
           <h3>The two papers reward different things</h3>
-          <p class="sub">Share of all marks across every session, by question type and by spec module.</p>
+          <p class="sub">How all the marks across every exam split by question type and by specification module.</p>
           <div class="cols2">${profile.map(pp => html`<div class="panel" key=${pp.p}>
             <h4>${PAPERS[pp.p].name} · ${PAPERS[pp.p].sub}</h4>
             <table class="prof"><thead><tr><th>Question type</th><th style=${{ textAlign: "right" }}>Share</th></tr></thead><tbody>
@@ -1949,7 +1954,7 @@ function Playbook({ data, open, openSpec }) {
 
         ${pb.difficulty && html`<section id="pb-diff">
           <h3>Easy, standard and hard: what each needs</h3>
-          <p class="sub">Every question part was rated by how much it asks of you. These profiles come from all ${all.length} rated parts; open an example to see one.</p>
+          <p class="sub">Every question part was rated easy, standard or hard by how much it asks of you. These summaries come from all ${all.length} rated parts; open an example to see one.</p>
           <div class="lv">${pb.difficulty.map(L1 => { const st = levels[L1.level - 1]; return html`<div class="rule" key=${L1.level}>
             <h4><span class="dot3">${[1, 2, 3].map(i => html`<i key=${i} class=${i <= L1.level ? "on" : ""}></i>`)}</span>${L1.name}</h4>
             <div class="kv"><span><b>${st.share}%</b> of marks</span><span><b>${st.avg}</b> marks per part</span><span><b>${st.cross}%</b> cross-topic</span></div>
@@ -1972,8 +1977,8 @@ function Playbook({ data, open, openSpec }) {
             <div class="legend3"><span><i class="s1"></i>Easy</span><span><i class="s2"></i>Standard</span><span><i class="s3"></i>Hard</span></div>
           </div>`)}</div>
           ${pb.moves && html`<div class="panel" style=${{ marginTop: "16px" }}>
-            <h4>What makes a part harder: the moves it needs</h4>
-            <p class="sub" style=${{ margin: "0 0 10px" }}>Share of written (non-multiple-choice) parts at each level that need each move.</p>
+            <h4>What makes a question harder: the steps it needs</h4>
+            <p class="sub" style=${{ margin: "0 0 10px" }}>How often each kind of step is needed in easy, standard and hard written questions. Hard questions need far more ratio reasoning and planning.</p>
             <div style=${{ overflowX: "auto" }}><table class="dtab">
               <thead><tr><th>Move</th><th>Easy</th><th>Std</th><th>Hard</th><th></th></tr></thead>
               <tbody>${pb.moves.rows.map(([k, a, b, c]) => html`<tr key=${k}><td>${k}</td><td>${a}%</td><td>${b}%</td><td style=${{ fontWeight: 700 }}>${c}%</td>
@@ -1982,16 +1987,16 @@ function Playbook({ data, open, openSpec }) {
             <div class="legend3"><span><i class="s1"></i>Easy</span><span><i class="s2"></i>Standard</span><span><i class="s3"></i>Hard</span></div>
           </div>
           <div class="cards2" style=${{ marginTop: "14px" }}>${pb.moves.notes.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>`}
-          <p class="sub" style=${{ marginTop: "14px" }}>Paper 2 carries about twice the hard marks of Paper 1, mostly through its six-mark answers. Easy and standard marks make up about 88% of Paper 1 and 76% of Paper 2, so securing them comes first. For mock practice, the hardest sets are June 2016 Paper 1 and June 2018 Paper 2; the gentlest are June 2018 and November 2021 Paper 1. The dots on each session button in the Questions tab show its hard-mark load. Ratings are from this analysis, not OCR.</p>
+          <p class="sub" style=${{ marginTop: "14px" }}>Paper 2 carries about twice the hard marks of Paper 1, mostly through its six-mark answers. Easy and standard marks make up about 88% of Paper 1 and 76% of Paper 2, so securing them comes first. For mock practice, the hardest sets are June 2016 Paper 1 and June 2018 Paper 2; the gentlest are June 2018 and November 2021 Paper 1. The dots on each exam button in the Questions tab show how many hard marks it has. These difficulty ratings come from this app's analysis; OCR doesn't publish them.</p>
         </section>`}
 
         ${pb.content && html`<section id="pb-content">
-          <h3>Content: what gets weight, and what's changing</h3>
-          <p class="sub">Each topic's share of marks compared with its share of the spec's learning outcomes. A ratio above 1 means the topic earns more marks than its size suggests.</p>
+          <h3>Topics: which earn the most marks, and what's changing</h3>
+          <p class="sub">Compares how many marks each topic earns with how much of the specification it takes up. A number above 1 means the topic earns more marks than its size suggests; below 1, fewer.</p>
           <div class="cols2">
-            <div class="panel"><h4>Punches above its weight</h4><div class="rep">${content.rep.slice(0, 8).map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>×${r.ratio.toFixed(1)}</span></div>`)}</div></div>
-            <div class="panel"><h4>Lighter than its size</h4><div class="rep">${content.rep.slice(-8).reverse().map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>×${r.ratio.toFixed(1)}</span></div>`)}</div></div>
-            <div class="panel"><h4>Rising: more marks since 2021</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Share of marks, Specimen–Nov 2020 → Nov 2021–June 2025.</p><div class="rep">${content.tr.slice(-7).reverse().map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>${r.e.toFixed(1)}→${r.l.toFixed(1)}%</span></div>`)}</div></div>
+            <div class="panel"><h4>More marks than its size suggests</h4><div class="rep">${content.rep.slice(0, 8).map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>×${r.ratio.toFixed(1)}</span></div>`)}</div></div>
+            <div class="panel"><h4>Fewer marks than its size suggests</h4><div class="rep">${content.rep.slice(-8).reverse().map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>×${r.ratio.toFixed(1)}</span></div>`)}</div></div>
+            <div class="panel"><h4>Rising: more marks since 2021</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Share of marks: specimen paper to Nov 2020, compared with Nov 2021 to June 2025.</p><div class="rep">${content.tr.slice(-7).reverse().map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>${r.e.toFixed(1)}→${r.l.toFixed(1)}%</span></div>`)}</div></div>
             <div class="panel"><h4>Falling: fewer marks since 2021</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Still examined, just less heavily.</p><div class="rep">${content.tr.slice(0, 7).map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>${r.e.toFixed(1)}→${r.l.toFixed(1)}%</span></div>`)}</div></div>
           </div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
@@ -2003,7 +2008,7 @@ function Playbook({ data, open, openSpec }) {
 
         ${rcd && html`<section id="pb-lost">
           <h3>Why marks were lost on the worst-answered questions</h3>
-          <p class="sub">Every part OCR's examiners rated "poorly answered" (${rcd.parts.length} parts, ${rcd.parts.reduce((t, r) => t + (+r.marks || 0), 0)} marks), diagnosed from the reports. A part can have two causes. Click a cause to see its questions.</p>
+          <p class="sub">Every part OCR's examiners rated "poorly answered" (${rcd.parts.length} parts, ${rcd.parts.reduce((t, r) => t + (+r.marks || 0), 0)} marks), with causes worked out from the examiners' reports. One question part can have two causes. Click a cause to see its questions.</p>
           <div class="panel" style=${{ overflowX: "auto" }}><table class="dtab">
             <thead><tr><th>Root cause</th><th>Parts</th><th>Marks</th><th style=${{ textAlign: "left" }}>What it looks like</th></tr></thead>
             <tbody>${rcd.summary.slice().sort((a, b) => b.marks - a.marks).map(r => html`<tr key=${r.cause}><td style=${{ textAlign: "left" }}><button class="link" onClick=${() => setRcCause(c => c === r.cause ? null : r.cause)}>${RC_LABEL[r.cause] || r.cause}</button></td><td>${r.parts}</td><td style=${{ fontWeight: 700 }}>${r.marks}</td><td style=${{ textAlign: "left", color: "var(--ink-2)" }}>${r.pattern}</td></tr>`)}</tbody>
@@ -2017,7 +2022,7 @@ function Playbook({ data, open, openSpec }) {
 
         ${nm && html`<section id="pb-near">
           <h3>Near misses: losing marks while doing it right</h3>
-          <p class="sub">Answers that look right but aren't credited, wording that is almost right, and rigid marking rules, taken from the allow / not / ignore notes in every mark scheme. ${nm.items.length} cases, most frequent first. The same warnings appear under each affected part in the Questions tab.</p>
+          <p class="sub">Answers that look right but get no mark, wording that is nearly right, and strict marking rules. They come from the notes in every mark scheme that say what to allow, reject or ignore. ${nm.items.length} cases, most common first. The same warnings appear under each affected question part in the Questions tab.</p>
           <div class="nm-tools">
             <input id="nm-search" type="search" placeholder="Search near misses…" value=${nmTxt} onInput=${e => { setNmTxt(e.target.value); setNmLimit(30); }} aria-label="Search near misses" />
             <select id="nm-cat" value=${nmCat} onChange=${e => { setNmCat(e.target.value); setNmLimit(30); }} aria-label="Category"><option value="all">All categories</option>${nmCats.map(([c, n]) => html`<option key=${c} value=${c}>${CAT[c] || c} (${n})</option>`)}</select>
@@ -2067,7 +2072,7 @@ function Playbook({ data, open, openSpec }) {
 
         <section id="pb-prac">
           <h3>Practical skills: the biggest single source of marks</h3>
-          <p class="sub">Analysis skills (1.1.3) carry more marks than any physics sub-section, and planning (1.1.1) is close behind. They turn up inside ordinary physics questions.</p>
+          <p class="sub">Analysing data (spec point 1.1.3) earns more marks than any single physics topic area, and planning experiments (1.1.1) is close behind. Both turn up inside ordinary physics questions.</p>
           <div class="cards2">${pb.practical.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>
         </section>
 
@@ -2084,8 +2089,8 @@ function Playbook({ data, open, openSpec }) {
         </section>
 
         <section id="pb-must">
-          <h3>Must-know: examined in at least 9 of 11 sessions</h3>
-          <p class="sub">${must.length} learning outcomes come up almost every year. Tick them off as you revise; ticks are saved in this browser only.</p>
+          <h3>Must-know: tested in at least 9 of the 11 exams</h3>
+          <p class="sub">${must.length} learning outcomes (individual points in the OCR specification) come up almost every year. Tick them off as you revise; ticks are saved in this browser only.</p>
           <div class="panel"><div class="must">${must.map(m => html`<label key=${m.c} class=${done[m.c] ? "done" : ""}>
             <input type="checkbox" id=${"must-" + m.c} checked=${!!done[m.c]} onChange=${e => setDone(d => ({ ...d, [m.c]: e.target.checked }))} />
             <span class="c">${m.c}</span><span class="t">${specText[m.c] || ""}</span>
@@ -2103,7 +2108,7 @@ function Playbook({ data, open, openSpec }) {
 
         <section id="pb-units">
           <h3>Unit conversions that cost marks</h3>
-          <p class="sub">Unit and prefix slips are flagged in roughly 90 mark-scheme notes. A power-of-ten slip costs one mark and is then carried forward.</p>
+          <p class="sub">Roughly 90 mark-scheme notes warn about unit and prefix slips. A power-of-ten slip costs one mark, and later working that uses the wrong value can still score (error carried forward).</p>
           <div class="panel"><div class="units">${pb.units.map(([a, b]) => html`<div key=${a}><b>${a}</b><span>${b}</span></div>`)}</div></div>
         </section>
 
@@ -2115,7 +2120,7 @@ function Playbook({ data, open, openSpec }) {
 
         <section id="pb-mcq">
           <h3>Multiple-choice tactics</h3>
-          <p class="sub">${mcqN} multiple-choice questions analysed. Correct answers: A ${letters.A}, B ${letters.B}, C ${letters.C}, D ${letters.D}.</p>
+          <p class="sub">${mcqN} multiple-choice questions checked. How often each letter was the right answer: A ${letters.A}, B ${letters.B}, C ${letters.C}, D ${letters.D}.</p>
           <div class="panel">${L(pb.mcq)}</div>
         </section>
 
@@ -2124,19 +2129,19 @@ function Playbook({ data, open, openSpec }) {
           <div class="cards2">${pb.more.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
             <div class="panel"><h4>Most-asked definitions</h4>
-              <p class="sub" style=${{ margin: "0 0 10px" }}>Learning outcomes asked as "define" or "state" in at least two parts. Learn the exact wording with its qualifiers.</p>
+              <p class="sub" style=${{ margin: "0 0 10px" }}>Learning outcomes (spec points) asked as "define" or "state" in at least two question parts. Learn the exact wording, including the small qualifying words that carry the mark.</p>
               <div class="never-list">${defs.map(([c, n]) => html`<button key=${c} onClick=${() => openSpec(c)}><span class="c" style=${{ color: "var(--accent)" }}>${c}</span><span class="t">${specText[c] || ""} <span class="shared">· ${n} parts</span></span></button>`)}</div></div>
             <div class="panel"><h4>Not examined since November 2020 (${stale.length})</h4>
-              <p class="sub" style=${{ margin: "0 0 10px" }}>Examined before but absent from the last four sessions. OCR doesn't rotate topics on a fixed cycle, so treat this as a gap to cover, not a prediction.</p>
+              <p class="sub" style=${{ margin: "0 0 10px" }}>Tested before but missing from the last four exams. OCR doesn't rotate topics on a fixed cycle, so this doesn't predict they will come up. Treat them as gaps to cover.</p>
               <div class="never-list">${stale.map(o => html`<button key=${o.c} onClick=${() => openSpec(o.c)}><span class="c">${o.c}</span><span class="t">${o.t} <span class="shared">· last ${o.last}</span></span></button>`)}</div></div>
           </div>
         </section>`}
 
         <section id="pb-trend">
-          <h3>Practical and uncertainty marks by session</h3>
-          <p class="sub">Share of each session's marks (both papers) on Module 1 practical skills and 2.2 uncertainties. It has stayed between about a fifth and a third, peaking in recent sessions.</p>
+          <h3>Practical and uncertainty marks in each exam</h3>
+          <p class="sub">The fraction of each exam's marks (both papers) that test Module 1 practical skills and 2.2 uncertainties. It has stayed between about a fifth and a third, and was highest in recent exams.</p>
           <div class="panel">
-            <div class="trend" role="img" aria-label="Practical marks share by session">${trend.map(t => html`<div key=${t.s.slug} style=${{ height: (t.pct / maxT * 100) + "%" }} title=${`${t.s.label}: ${t.pct}%`}><span>${t.pct}%</span></div>`)}</div>
+            <div class="trend" role="img" aria-label="Share of marks for practical skills in each exam">${trend.map(t => html`<div key=${t.s.slug} style=${{ height: (t.pct / maxT * 100) + "%" }} title=${`${t.s.label}: ${t.pct}%`}><span>${t.pct}%</span></div>`)}</div>
             <div class="trend-x">${trend.map(t => html`<span key=${t.s.slug}>${t.s.y === "SAM" ? "SAM" : (t.s.m === "Nov" ? "N" : "J") + t.s.y.slice(2)}</span>`)}</div>
           </div>
         </section>
@@ -2549,7 +2554,7 @@ function MockExam({ data, onSaved }) {
     ${qs.map(q => html`<div class="panel" key=${q.n} style=${{ display: "grid", gap: "12px" }}>
       <h4 style=${{ margin: 0 }}>Question ${q.n} <span class="pill mk">${q.marks} marks</span></h4>
       ${phase === "mark" && isCombo(slug) ? html`<div class="plan-row"><span>Was your 30-second plan right?</span><span class="score-btns">${[["right", "Right"], ["partly", "Partly"], ["wrong", "Wrong"]].map(([k, l]) => html`<button key=${k} aria-pressed=${plans[q.n] === k} onClick=${() => setPlans(o => ({ ...o, [q.n]: k }))}>${l}</button>`)}</span>
-        <details><summary>Decode for this question</summary>${q.parts.filter(p => p.decode).map(p => html`<p key=${p.q} style=${{ margin: "6px 0 0", fontSize: "13px" }}><b class="mono">${p.q}</b> ${p.decode.really}<br /><span class="muted">${(p.decode.route || []).join(" → ")}</span></p>`)}</details></div>` : null}
+        <details><summary>How to read this question</summary>${q.parts.filter(p => p.decode).map(p => html`<p key=${p.q} style=${{ margin: "6px 0 0", fontSize: "13px" }}><b class="mono">${p.q}</b> ${p.decode.really}<br /><span class="muted">${(p.decode.route || []).join(" → ")}</span></p>`)}</details></div>` : null}
       ${q.rows.map(r => html`<div class="qrowx" key=${r.label} style=${{ gridTemplateColumns: phase === "mark" ? "minmax(0,1.12fr) minmax(0,1fr)" : "minmax(0,1fr)" }}>
         <div class="side qp">${r.label !== String(q.n) ? html`<div class="ptag"><b>${r.label}</b></div>` : null}${r.qp.map((s, i) => html`<${Crop} key=${i} url=${qpUrl} seg=${s} box=${reg.qp} side="qp" />`)}</div>
         ${phase === "mark" && html`<div class="side ms">
@@ -2605,13 +2610,13 @@ function Progress({ data, goTech, open }) {
   return html`<div class="lesson">
     <h3>My progress</h3><p class="lead">Built from your mock exams, practice-set marks and the ticks you've made across the tool. Everything is stored in this browser only.</p>
     <div class="ev"><div><b>${attempts.length}</b><span>mock papers marked</span></div><div><b>${Object.keys(pq).length}/${P.length}</b><span>practice questions marked</span></div>
-      <div><b>${ticks.defs}/${data.definitions?.items.length || 0}</b><span>definitions known</span></div><div><b>${ticks.know}/${data.knowledge?.items.length || 0}</b><span>knowledge items secure · ${ticks.gaps}/${data.gaps?.gaps.length || 0} gaps covered</span></div></div>
+      <div><b>${ticks.defs}/${data.definitions?.items.length || 0}</b><span>definitions known</span></div><div><b>${ticks.know}/${data.knowledge?.items.length || 0}</b><span>things to know ticked as secure · ${ticks.gaps}/${data.gaps?.gaps.length || 0} gaps covered</span></div></div>
     ${(() => { const pl = attempts.flatMap(a => Object.values(a.plans || {})); if (!pl.length) return null; const c = k => pl.filter(x => x === k).length;
       return html`<div class="panel"><h4>Planning on Combination Papers</h4><p class="sub" style=${{ margin: "0 0 8px" }}>How often your 30-second plan found the right route before you started writing.</p>
         <div class="ev"><div><b>${Math.round(c("right") / pl.length * 100)}%</b><span>plans right (${c("right")} of ${pl.length})</span></div><div><b>${c("partly")}</b><span>partly right</span></div><div><b>${c("wrong")}</b><span>wrong route</span></div></div></div>`; })()}
     ${attempts.length ? html`<div class="panel" style=${{ overflowX: "auto" }}><h4>Mock results</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Paper</th><th>Date</th><th>Time</th><th>Score</th><th>Grade</th></tr></thead><tbody>
       ${attempts.slice().reverse().map((a, i) => { const s = Object.values(a.scores || {}).reduce((x, y) => x + y, 0); const g = gradeFor(data.playbook, a.slug, a.paper, s); return html`<tr key=${i}><td style=${{ textAlign: "left" }}>${PAPERS[a.paper].name} · ${SLABEL[a.slug]}</td><td>${new Date(a.date).toLocaleDateString()}</td><td>${Math.round(a.seconds / 60)} min</td><td>${s}/${a.max}</td><td>${g || Math.round(s / a.max * 100) + "%"}</td></tr>`; })}</tbody></table></div>` : null}
-    ${!has ? html`<div class="panel"><h4>Nothing marked yet</h4><p class="sub" style=${{ margin: 0 }}>Sit a mock or mark some practice questions; this page will then show your weakest topics, moves and skills, with links to the lessons that fix them.</p></div>` : html`
+    ${!has ? html`<div class="panel"><h4>Nothing marked yet</h4><p class="sub" style=${{ margin: 0 }}>Sit a mock or mark some practice questions; this page will then show your weakest topics, problem-solving steps and skills, with links to the lessons that fix them.</p></div>` : html`
       <div class="cols2">
         <div class="panel"><h4>Weakest topics</h4><div class="rep">${weakest("sub").slice(0, 8).map(([k, o, p]) => html`<div class="row" key=${k} style=${{ gridTemplateColumns: "minmax(0,1fr) 110px 70px" }}><span><b class="mono" style=${{ color: "var(--accent)" }}>${k}</b> ${data.spec?.sections?.[k] || ""}</span>${bar(p)}<span>${o.got}/${o.max}</span></div>`)}</div></div>
         <div class="panel"><h4>Weakest moves</h4><div class="rep">${weakest("move").slice(0, 8).map(([k, o, p]) => html`<div class="row" key=${k} style=${{ gridTemplateColumns: "minmax(0,1fr) 110px 70px" }}><span>${LES.has(k) ? html`<button class="link" onClick=${() => goTech(k)}>${MOVE_LABEL[k] || k}</button>` : (MOVE_LABEL[k] || k)}</span>${bar(p)}<span>${o.got}/${o.max}</span></div>`)}</div></div>
@@ -2650,13 +2655,13 @@ function TextbookView({ data, open }) {
   const MV = ["chain", "explain-chain", "graph-read", "recall-fact", "vectors", "ratio", "show-that", "plan", "uncertainty", "linearise", "energy", "definition", "evaluate", "given-formula"];
   return html`<div class="ins" ref=${ref}><div class="ins-inner">
     <div class="hero">
-      <span class="eyebrow">Oxford A Level Physics for OCR (AS half) · ${M.pages} pages · ${M.book_items} book questions vs ${M.exam_parts} exam parts</span>
+      <span class="eyebrow">Oxford A Level Physics for OCR (AS half) · ${M.pages} pages · ${M.book_items} book questions vs ${M.exam_parts} exam question parts</span>
       <h2>The textbook vs <em>the exams</em></h2>
-      <p>Every page indexed to the spec and every worked example and question tagged with the same scheme as the exam papers, so the two can be compared directly. The book's text is not reproduced here; page numbers refer to your copy.</p>
+      <p>Every page of the book is linked to the specification points it teaches, and every worked example and question is labelled the same way as the exam papers, so the two can be compared directly. The book's text isn't copied here; page numbers refer to your copy.</p>
       <div class="stats">
-        <div class="stat"><b>${T.coverage.knowledge.full}/${Object.values(T.coverage.knowledge).reduce((a, b) => a + b, 0)}</b><span>knowledge items fully taught</span></div>
-        <div class="stat"><b>${T.coverage.definitions.safe}/${Object.values(T.coverage.definitions).reduce((a, b) => a + b, 0)}</b><span>book definitions that would score</span></div>
-        <div class="stat"><b>${T.difficulty.book["1"]}%</b><span>of book questions are easy (exams ${T.difficulty.exam["1"]}%)</span></div>
+        <div class="stat"><b>${T.coverage.knowledge.full}/${Object.values(T.coverage.knowledge).reduce((a, b) => a + b, 0)}</b><span>things you need to know that the book fully teaches</span></div>
+        <div class="stat"><b>${T.coverage.definitions.safe}/${Object.values(T.coverage.definitions).reduce((a, b) => a + b, 0)}</b><span>book definitions that would get the mark</span></div>
+        <div class="stat"><b>${T.difficulty.book["1"]}%</b><span>of book questions are easy (compared with ${T.difficulty.exam["1"]}% of exam questions)</span></div>
         <div class="stat"><b>${T.types.book["level-of-response"] || 0}</b><span>six-mark practice questions in the book</span></div>
       </div>
     </div>
@@ -2666,18 +2671,18 @@ function TextbookView({ data, open }) {
     <section><h3>How to use the book alongside everything else</h3><div class="panel"><ol class="steps">${T.use.map((u, i) => html`<li key=${i}>${u}</li>`)}</ol></div></section>
 
     <section><h3>Where the book's space goes vs where the marks are</h3>
-      <p class="sub">Share of the book's teaching pages vs share of exam marks, by spec sub-section. A ratio above 1 means the exams give it more weight than the book; below 1, the book spends more space than the marks justify.</p>
+      <p class="sub">Compares how much of the book each topic area takes up with how many exam marks it earns. A number above 1 means the exams give it more weight than the book; below 1, the book spends more space on it than the marks justify.</p>
       <div class="panel" style=${{ overflowX: "auto" }}><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Sub-section</th><th>Book pages</th><th>Book %</th><th>Exam %</th><th>Exam ÷ book</th><th>Marks per page</th></tr></thead>
         <tbody>${emph.map(e => html`<tr key=${e.sec}><td style=${{ textAlign: "left" }}><b style=${{ fontFamily: "var(--f-mono)", color: "var(--accent)" }}>${e.sec}</b> ${e.title}</td><td>${e.pages}</td><td>${e.book}%</td><td>${e.exam}%</td>
           <td style=${{ fontWeight: 700, color: e.ratio == null ? "var(--pen)" : e.ratio >= 1.3 ? "var(--pen)" : e.ratio <= 0.6 ? "var(--ink-3)" : "var(--ink)" }}>${e.ratio == null ? "not in book" : "×" + e.ratio}</td><td>${e.marks_per_page ?? "–"}</td></tr>`)}</tbody></table>
-      <p class="sub" style=${{ margin: "10px 0 0" }}>Red: the exams weight it far more than the book does, so supplement it. Grey: the book over-invests; skim.</p></div>
+      <p class="sub" style=${{ margin: "10px 0 0" }}>Red: the exams give it far more marks than the book gives it space, so add practice from elsewhere. Grey: the book spends more space on it than the marks justify, so skim it.</p></div>
     </section>
 
     <section><h3>The book's practice vs real exam questions</h3>
       <div class="cols2">
-        <div class="panel" style=${{ overflowX: "auto" }}><h4>Question types (share of items)</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Type</th><th>Book</th><th>Exam</th><th></th></tr></thead><tbody>${TYPE_ORDER.map(k => cmpRow(tl(k), T.types.book[k], T.types.exam[k]))}</tbody></table>
+        <div class="panel" style=${{ overflowX: "auto" }}><h4>Question types (% of question parts)</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Type</th><th>Book</th><th>Exam</th><th></th></tr></thead><tbody>${TYPE_ORDER.map(k => cmpRow(tl(k), T.types.book[k], T.types.exam[k]))}</tbody></table>
           <div class="legend3"><span><i class="s1"></i>Book</span><span><i class="s3"></i>Exam</span></div></div>
-        <div class="panel" style=${{ overflowX: "auto" }}><h4>Moves needed (share of items)</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Move</th><th>Book</th><th>Exam</th><th></th></tr></thead><tbody>${MV.map(k => cmpRow(MOVE_LABEL[k], T.moves.book[k], T.moves.exam[k]))}</tbody></table>
+        <div class="panel" style=${{ overflowX: "auto" }}><h4>Problem-solving steps needed (% of question parts)</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Move</th><th>Book</th><th>Exam</th><th></th></tr></thead><tbody>${MV.map(k => cmpRow(MOVE_LABEL[k], T.moves.book[k], T.moves.exam[k]))}</tbody></table>
           <div class="legend3"><span><i class="s1"></i>Book</span><span><i class="s3"></i>Exam</span></div></div>
       </div>
       <div class="panel" style=${{ marginTop: "14px" }}><h4>Difficulty</h4><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}></th><th>Easy</th><th>Standard</th><th>Hard</th></tr></thead><tbody>
@@ -2686,13 +2691,13 @@ function TextbookView({ data, open }) {
     </section>
 
     <section><h3>Definitions: book wording vs mark-scheme wording</h3>
-      <p class="sub">${T.coverage.definitions.safe} safe, ${T.coverage.definitions.risky} risky, ${T.coverage.definitions.absent} not defined in the book. For the risky ones, learn the mark-scheme version in the Definitions drill.</p>
+      <p class="sub">${T.coverage.definitions.safe} book definitions would get the mark, ${T.coverage.definitions.risky} might lose it, and ${T.coverage.definitions.absent} aren't defined in the book at all. For the ones that might lose the mark, learn the mark-scheme wording in the Definitions drill.</p>
       <div class="nms">${risky.map(([id, v]) => { const d = defs.find(x => x.id === id); return html`<div class="nm" key=${id} style=${{ gap: "6px" }}><header><b>${d?.term || id}</b><span class=${"sev" + (v.verdict === "risky" ? " all" : "")}>${v.verdict === "risky" ? "risky in the book" : "not defined in the book"}</span>${v.pages.length ? html`<span class="pill">${pagesTxt(v.pages)}</span>` : null}</header>
         ${v.note ? html`<p style=${{ margin: 0, fontSize: "13.5px" }}>${v.note}</p>` : null}${d ? html`<p style=${{ margin: 0, fontSize: "13px", color: "var(--accent)" }}>Mark-scheme version: ${d.model}</p>` : null}</div>`; })}</div>
     </section>
 
     <section class="cols2">
-      <div class="panel"><h4>In the book but never examined</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Real page space with no exam marks across 22 papers. Read for interest; skip for revision.</p>
+      <div class="panel"><h4>In the book but never examined</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Pages in the book on things that earned no marks in any of the 22 papers. Read them for interest; skip them for revision.</p>
         <ul>${T.not_examined.slice().sort((a, b) => (b.words_approx || 0) - (a.words_approx || 0)).map((x, i) => html`<li key=${i}><b>${x.what}</b>${x.pages.length ? html` <span class="shared">${pagesTxt(x.pages)}</span>` : null}${x.why_not ? html` · <span class="shared">${x.why_not}</span>` : null}</li>`)}</ul></div>
       <div class="panel"><h4>Needed in exams but not taught in the book</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Learn these elsewhere: the Techniques lessons, Definitions drill and Final gap check cover them.</p>
         <ul>${T.exam_not_in_book.map((x, i) => html`<li key=${i}><b>${x.what || x.id}</b>${x.note ? html` · <span class="shared">${x.note}</span>` : null}</li>`)}</ul></div>
@@ -2700,10 +2705,10 @@ function TextbookView({ data, open }) {
 
     <section class="cols2">
       <div class="panel t-lose"><h4>Errors and scan problems in the book</h4><ul>${T.errors.map((e, i) => html`<li key=${i}><b>p.${e.page}:</b> ${e.issue} <span style=${{ color: "var(--accent)" }}>${e.fix}</span></li>`)}</ul></div>
-      <div class="panel"><h4>Pages beyond the AS spec (${T.beyond.length})</h4><ul>${T.beyond.map((b, i) => html`<li key=${i}><b>p.${b.page}</b> ${b.note}</li>`)}</ul></div>
+      <div class="panel"><h4>Pages that go beyond the AS course (${T.beyond.length})</h4><ul>${T.beyond.map((b, i) => html`<li key=${i}><b>p.${b.page}</b> ${b.note}</li>`)}</ul></div>
     </section>
 
-    <section><h3>Knowledge items and where the book teaches them</h3>
+    <section><h3>Things you need to know and where the book teaches them</h3>
       <div class="panel" style=${{ overflowX: "auto" }}><table class="forms"><tbody>${K.map(it => { const L2 = T.links.knowledge[it.id]; return html`<tr key=${it.id}><td style=${{ fontFamily: "var(--f-body)", whiteSpace: "normal" }}>${it.name}</td><td style=${{ fontFamily: "var(--f-mono)" }}>${L2 ? pagesTxt(L2.pages) : ""}</td><td style=${{ color: L2?.coverage === "full" ? "var(--ink-3)" : "var(--pen)" }}>${L2?.coverage || ""}${L2?.note ? " · " + L2.note : ""}</td></tr>`; })}</tbody></table></div>
     </section>
   </div></div>`;
@@ -2719,7 +2724,7 @@ function SkillsBreakdown({ data, open }) {
   return html`<div class="lesson">
     <span class="eyebrow">Skills breakdown · ${all.length} parts tagged</span>
     <h3>Every skill the papers use, defined</h3>
-    <p class="lead">Each part was re-read and tagged with the specific maths skills, practical skills, and ways of using equations, definitions, facts and principles it needs. Counts are parts and the marks those parts carry (a part can need several skills). Click any skill to see the questions and the exact instance in each.</p>
+    <p class="lead">Each question part was re-read and labelled with the maths skills, practical skills, and ways of using equations, definitions, facts and principles it needs. The numbers show how many parts need each skill and how many marks those parts are worth (one part can need several skills). Click any skill to see the questions and exactly where it is used in each.</p>
     ${Object.entries(SS.groups).map(([g, gname]) => { const items = SS.items.filter(i => i.g === g).sort((a, b) => (st[b.id]?.parts.length || 0) - (st[a.id]?.parts.length || 0));
       return html`<div class="sk-grp" key=${g}><h4>${gname}</h4>
         ${items.map(it => { const o = st[it.id] || { parts: [], marks: 0 }; const on = openId === it.id;
@@ -2753,7 +2758,7 @@ function GapCheck({ data }) {
   const list = G.gaps.filter(g => (grp === "all" || g.group === grp) && (pr === "all" || g.priority === pr)).sort((a, b) => (rank[a.priority] - rank[b.priority]) || (b.seen - a.seen));
   const doneN = G.gaps.filter(g => done[g.id]).length;
   return html`<div class="lesson">
-    <span class="eyebrow">${G.gaps.length} possible holes · go through these last</span>
+    <span class="eyebrow">${G.gaps.length} possible gaps in your knowledge · go through these last</span>
     <h3>Final gap check</h3>
     <p class="lead">Things the exam can assume that sit outside the main knowledge list: details in the spec's guidance column, its maths requirements, How Science Works, and GCSE knowledge that AS questions build on. Go through this once everything else is secure. Try each check question before revealing the answer; tick what you know.</p>
     <div class="dd-tools">
@@ -2791,18 +2796,18 @@ function KnowledgeMap({ data, open }) {
   const ticked = Kn.items.filter(i => ticks[i.id]).length;
   const kinds = ["P", "E", "K", "M", "D", "F"];
   return html`<div class="lesson">
-    <span class="eyebrow">Knowledge map · ${Kn.items.length} items · every part tagged</span>
+    <span class="eyebrow">Knowledge map · ${Kn.items.length} things to know · linked to every question part</span>
     <h3>Everything the papers assume you know</h3>
-    <p class="lead">Each of the ${all.length} question parts was tagged with the prior knowledge it needs. It is a short, finite list: a handful of principles, equations that are mostly printed in the booklet, practical and maths skills, and a smaller set of definitions and facts you have to memorise.</p>
+    <p class="lead">Each of the ${all.length} question parts (numbered pieces like 3(b)(ii)) was labelled with what you need to know already to answer it. It is a short, limited list: a handful of principles, equations that are mostly printed in the formula booklet, practical and maths skills, and a smaller set of definitions and facts you have to memorise.</p>
     <div class="ev">
       <div><b>${st.c50} / ${st.c80}</b><span>items carry 50% / 80% of all marks</span></div>
-      <div><b>${st.reas}%</b><span>of marks can be reasoned from principles, the booklet and skills</span></div>
+      <div><b>${st.reas}%</b><span>of marks can be worked out from core principles, the formula booklet and your skills</span></div>
       <div><b>${Math.round(((st.byKind.D || 0) + (st.byKind.F || 0)) / st.tot * 100)}%</b><span>of marks rest on memorised definitions and facts</span></div>
       <div><b>${ticked}/${Kn.items.length}</b><span>items you've ticked as secure</span></div>
     </div>
     <div class="panel"><h4>Where the marks come from, by kind of knowledge</h4><div class="rep">${kinds.map(k => html`<div class="row" key=${k} style=${{ gridTemplateColumns: "190px minmax(0,1fr) 50px" }}><span>${KIND_PLURAL[k]}</span><span style=${{ height: "8px", background: "var(--surface-2)", borderRadius: "4px", overflow: "hidden" }}><i style=${{ display: "block", height: "100%", width: Math.round((st.byKind[k] || 0) / st.tot * 100 * 2.5) + "%", background: (k === "D" || k === "F") ? "var(--pen)" : "var(--accent)" }}></i></span><span>${Math.round((st.byKind[k] || 0) / st.tot * 100)}%</span></div>`)}</div>
-      <p class="sub" style=${{ margin: "10px 0 0" }}>Marks are shared equally between the items a part needs. Red kinds have to be memorised; blue kinds can be worked out or are given in the booklet.</p></div>
-    ${Kn.extras && html`<div class="panel"><h4>The 12 one-off extras</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Knowledge that ${Kn.extras.reduce((t, e) => t + e.parts, 0)} parts needed but the main list didn't include. Five are in the spec and were simply missing from the list; the rest are worked out from principles, GCSE knowledge, or supplied by the question.</p>
+      <p class="sub" style=${{ margin: "10px 0 0" }}>Each question part's marks are split equally between the things it needs you to know. Red types have to be memorised; blue types can be worked out or are given in the formula booklet.</p></div>
+    ${Kn.extras && html`<div class="panel"><h4>The 12 one-off extras</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Knowledge that ${Kn.extras.reduce((t, e) => t + e.parts, 0)} question parts needed but the main list didn't include. Five are in the spec and were simply missing from the list; the rest are worked out from principles, GCSE knowledge, or supplied by the question.</p>
       <div style=${{ overflowX: "auto" }}><table class="forms"><tbody>${Kn.extras.map(e => html`<tr key=${e.name}><td style=${{ fontFamily: "var(--f-body)", whiteSpace: "normal", fontWeight: 600 }}>${e.name}</td><td>${e.class}</td><td style=${{ fontFamily: "var(--f-mono)" }}>${e.parts} part${e.parts === 1 ? "" : "s"}</td></tr>`)}</tbody></table></div></div>`}
     ${kinds.map(k => { const items = Kn.items.filter(i => i.kind === k).sort((a, b) => (st.m[b.id]?.marks || 0) - (st.m[a.id]?.marks || 0));
       return html`<div class="km-kind" key=${k}><h4>${KIND_PLURAL[k]} <small>${Kn.kinds[k]}</small></h4>
@@ -2930,7 +2935,7 @@ function Techniques({ data, open, item, setItem }) {
       <div class="ev">
         <div><b>${s2.parts.length}</b><span>question parts need it (${s2.marks} marks)</span></div>
         <div><b>${st.share(L.id, 1)}% → ${st.share(L.id, 3)}%</b><span>of easy → hard written parts</span></div>
-        <div><b>${s2.parts.length ? Math.round(s2.unscaf / s2.parts.length * 100) : 0}%</b><span>where you find the route yourself</span></div>
+        <div><b>${s2.parts.length ? Math.round(s2.unscaf / s2.parts.length * 100) : 0}%</b><span>where you work out the method yourself</span></div>
         <div><b>${s2.judged ? Math.round(s2.poor / s2.judged * 100) + "%" : "–"}</b><span>rated poorly answered by examiners${st.poorBase != null ? ` (all parts: ${st.poorBase}%)` : ""}</span></div>
       </div>
       <div class="cols2">
@@ -2944,7 +2949,7 @@ function Techniques({ data, open, item, setItem }) {
       <div class="worked"><span class="eyebrow">Worked example (original)</span><div class="prob">${L.example.problem}</div><ol>${L.example.solution.map((x, i) => html`<li key=${i}>${x}</li>`)}</ol><div class="ans">Answer: ${L.example.answer}</div></div>
       <div>
         <h4 style=${{ margin: "0 0 8px", font: "700 18px/1.2 var(--f-display)" }}>Practise on real questions (${list.length})</h4>
-        <div class="prac-tools"><label style=${{ fontSize: "13px", display: "flex", gap: "6px", alignItems: "center" }}><input type="checkbox" id="only-unscaf" checked=${onlyUnscaf} onChange=${e => setOnlyUnscaf(e.target.checked)} /> Only parts where you must find the route yourself</label><span class="shared">Ordered easy → hard, newest first.</span></div>
+        <div class="prac-tools"><label style=${{ fontSize: "13px", display: "flex", gap: "6px", alignItems: "center" }}><input type="checkbox" id="only-unscaf" checked=${onlyUnscaf} onChange=${e => setOnlyUnscaf(e.target.checked)} /> Only question parts where you plan the method yourself</label><span class="shared">Ordered easy → hard, newest first.</span></div>
         <div class="prac">${list.slice(0, limit).map(q => html`<button key=${q.paper + q.slug + q.q} onClick=${() => open(q.paper, q.slug, q)}>
           <span class="dot3" title=${["", "Easy", "Standard", "Hard"][q.difficulty]}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= q.difficulty ? "on" : ""}></i>`)}</span>
           <span class="ref">P${q.paper} ${SLABEL[q.slug]} Q${q.q}</span>
@@ -2957,37 +2962,37 @@ function Techniques({ data, open, item, setItem }) {
   const A = T.anatomy;
   const anatomyView = A && html`<div class="lesson">
         <h3>How a question turns knowledge into marks</h3>
-    <p class="lead">Every question combines a setting, a piece of spec content, some data and conditions, and a structure (command word, marks, answer line). The mark scheme then awards marks for specific visible points. Knowing how these fit together tells you what to write.</p>
+    <p class="lead">Every question mixes a setting, a piece of physics from the specification, some data and conditions, and a format (command word, marks, answer line). The mark scheme then gives marks for specific points it can see written down. Knowing how these fit together tells you what to write.</p>
     <div class="panel"><h4>The five layers of a question</h4><div style=${{ overflowX: "auto" }}><table class="forms"><thead><tr><th>Layer</th><th>What it is</th><th>What you do with it</th></tr></thead>
       <tbody>${A.layers.map((r, i) => html`<tr key=${i}><td style=${{ fontFamily: "var(--f-display)", fontWeight: 700 }}>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`)}</tbody></table></div></div>
     <div class="cols2">
       <div class="panel"><h4>What each mark code rewards</h4><dl class="codes">${A.codes.map(c => html`<${React.Fragment} key=${c[0]}><dt>${c[0]}</dt><dd>${c[1]} <span class="shared">· ${c[2]}</span></dd></${React.Fragment}>`)}</dl></div>
       <div class="panel"><h4>Typical mark pattern by question type</h4><div style=${{ overflowX: "auto" }}><table class="forms"><tbody>${A.type_patterns.map((r, i) => html`<tr key=${i}><td style=${{ fontFamily: "var(--f-body)", whiteSpace: "normal" }}>${r[0]}</td><td style=${{ fontFamily: "var(--f-mono)" }}>${r[1]}</td><td>${r[2]}</td></tr>`)}</tbody></table></div></div>
     </div>
-    <div class="panel t-work"><h4>Decoding any question</h4><ol class="steps">${A.decode.map((x, i) => html`<li key=${i}>${x}</li>`)}</ol></div>
+    <div class="panel t-work"><h4>How to read any question</h4><ol class="steps">${A.decode.map((x, i) => html`<li key=${i}>${x}</li>`)}</ol></div>
     <div class="worked"><span class="eyebrow">Dissection (original example)</span><div class="prob">${A.example.question}</div>
       <div style=${{ overflowX: "auto" }}><table class="forms"><tbody>${A.example.dissection.map((r, i) => html`<tr key=${i}><td style=${{ fontFamily: "var(--f-display)", fontWeight: 700 }}>${r[0]}</td><td>${r[1]}</td></tr>`)}</tbody></table></div></div>
     <div class="panel"><h4>What you need to know, in priority order</h4>
       <div class="nms">${A.priorities.map(pr => html`<div class="nm" key=${pr.rank} style=${{ gap: "6px" }}><header><span class="pill mk">${pr.rank}</span><b>${pr.what}</b></header><p style=${{ margin: 0, fontSize: "13px", color: "var(--ink-2)" }}>${pr.why}</p><p style=${{ margin: 0, fontSize: "13px" }}><b style=${{ font: "600 11px/1 var(--f-mono)", color: "var(--accent)" }}>HOW </b>${pr.how}</p></div>`)}</div></div>
   </div>`;
   const overview = html`<div class="lesson">
-    <span class="eyebrow">Techniques · ${st.tagged} of ${all.length} parts tagged by reading each question and mark scheme</span>
-    <h3>The moves behind every question</h3>
+    <span class="eyebrow">Techniques · ${st.tagged} of ${all.length} question parts labelled by reading each question and its mark scheme</span>
+    <h3>The problem-solving steps behind every question</h3>
     <p class="lead">${T.intro}</p>
     <div class="ev">
-      <div><b>${st.nmoves[0]} → ${st.nmoves[2]}</b><span>moves per written part, easy → hard</span></div>
+      <div><b>${st.nmoves[0]} → ${st.nmoves[2]}</b><span>steps per written question, easy → hard</span></div>
       <div><b>${st.steps[0]} → ${st.steps[2]}</b><span>reasoning steps, easy → hard</span></div>
-      <div><b>${st.scaf[1][0]}% → ${st.scaf[1][1]}%</b><span>Paper 2 parts that guide you through the route, easy → hard (Paper 1: ${st.scaf[0][0]}% → ${st.scaf[0][1]}%)</span></div>
-      <div><b>${st.poorBase != null ? st.poorBase + "%" : "–"}</b><span>of ${st.judged} examiner-rated parts were poorly answered</span></div>
+      <div><b>${st.scaf[1][0]}% → ${st.scaf[1][1]}%</b><span>Paper 2 question parts that lead you step by step, from easy to hard (Paper 1: ${st.scaf[0][0]}% → ${st.scaf[0][1]}%)</span></div>
+      <div><b>${st.poorBase != null ? st.poorBase + "%" : "–"}</b><span>of the ${st.judged} question parts the examiners' reports rated were answered poorly</span></div>
     </div>
-    ${T.checks && html`<div class="panel"><h4>What we checked</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Earlier claims re-tested against the hand-read tags and the examiners' reports.</p>
+    ${T.checks && html`<div class="panel"><h4>What we checked</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Earlier findings checked again against the labels added by reading each question by hand, and against the examiners' reports.</p>
       <div style=${{ overflowX: "auto" }}><table class="dtab"><thead><tr><th>Claim</th><th style=${{ textAlign: "left" }}>Verdict</th><th style=${{ textAlign: "left" }}>Evidence</th></tr></thead>
       <tbody>${T.checks.map((c, i) => html`<tr key=${i}><td style=${{ textAlign: "left" }}>${c.claim}</td><td style=${{ textAlign: "left", fontWeight: 700, color: /Wrong|Revised|Partly/.test(c.verdict) ? "var(--pen)" : "var(--accent)" }}>${c.verdict}</td><td style=${{ textAlign: "left", color: "var(--ink-2)" }}>${c.detail}</td></tr>`)}</tbody></table></div></div>`}
     ${T.examiner_view && html`<div class="panel"><h4>What the examiners' reports add</h4><ul>${T.examiner_view.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul>
       <div class="rep" style=${{ marginTop: "12px" }}>${Object.entries(st.by).filter(([m, o]) => o.judged >= 8).sort((a, b) => b[1].poor / b[1].judged - a[1].poor / a[1].judged).map(([m, o]) => html`<div class="row" key=${m} style=${{ gridTemplateColumns: "minmax(0,1fr) 120px 60px" }}><span>${MOVE_LABEL[m]}</span><span class="track" style=${{ height: "8px", background: "var(--surface-2)", borderRadius: "4px", overflow: "hidden" }}><i style=${{ display: "block", height: "100%", width: Math.round(o.poor / o.judged * 100) + "%", background: "var(--pen)" }}></i></span><span>${Math.round(o.poor / o.judged * 100)}%</span></div>`)}</div>
-      <p class="sub" style=${{ margin: "8px 0 0" }}>Share of examiner-rated parts needing each move that were rated poorly answered (moves with at least 8 rated parts).</p></div>`}
-    <div class="panel"><h4>Which moves each level needs (verified)</h4>
-      <p class="sub" style=${{ margin: "0 0 10px" }}>Share of written parts (not multiple choice) at each level that need the move: ${st.lvlN[0]} easy, ${st.lvlN[1]} standard, ${st.lvlN[2]} hard. Click a move to learn it.</p>
+      <p class="sub" style=${{ margin: "8px 0 0" }}>For each kind of step, the percentage of question parts needing it that the examiners' reports said were answered poorly. Only steps needed in at least 8 parts the reports rated are shown.</p></div>`}
+    <div class="panel"><h4>Which steps easy, standard and hard questions need (checked)</h4>
+      <p class="sub" style=${{ margin: "0 0 10px" }}>How often this kind of step is needed in easy, standard and hard written questions (not multiple choice). Based on ${st.lvlN[0]} easy, ${st.lvlN[1]} standard and ${st.lvlN[2]} hard question parts. Click a step to learn it.</p>
       <div style=${{ overflowX: "auto" }}><table class="dtab vt"><thead><tr><th>Move</th><th>Easy</th><th>Std</th><th>Hard</th><th></th></tr></thead>
       <tbody>${moveRows.map(m => { const v = [1, 2, 3].map(d => st.share(m, d)); const has = lessons.some(l => l.id === m);
         return html`<tr key=${m}><td>${has ? html`<button class="link" onClick=${() => setCur(m)}>${MOVE_LABEL[m]}</button>` : MOVE_LABEL[m]}</td><td>${v[0]}%</td><td>${v[1]}%</td><td class="hi">${v[2]}%</td>
@@ -3071,7 +3076,7 @@ function Insights({ data, open }) {
     <div class="hero">
       <span class="eyebrow">OCR A · H156 · ${papersN} papers read line by line</span>
       <h2>What the mark scheme <em>actually</em> pays for</h2>
-      <p>${ins.headline || "Every question part from both AS papers, tagged by type, topic and command word, with the creditworthy points, the allow/reject rules and the usual ways marks are lost."}</p>
+      <p>${ins.headline || "Every question part from both AS papers, sorted by type, topic and command word. Each one shows the points that earn marks, what the mark scheme allows or rejects, and the usual ways marks are lost."}</p>
       <div class="stats">
         <div class="stat"><b>${all.length}</b><span>question parts</span></div>
         <div class="stat"><b>${totalMarks}</b><span>marks analysed</span></div>
@@ -3101,7 +3106,7 @@ function Insights({ data, open }) {
 
     ${(ins.patterns || []).length ? html`<section>
       <h3>Questions that keep coming back</h3>
-      <p class="sub">Set-ups OCR reuses across sessions, with what the mark scheme expects each time.</p>
+      <p class="sub">Set-ups OCR reuses from exam to exam, with what the mark scheme expects each time.</p>
       <div class="patterns">${ins.patterns.map((p, i) => html`<div class="panel" key=${i}>
         <h4>${p.title}</h4>
         <div class="blk"><span class="h">${p.topic || "Pattern"}</span><p style=${{ margin: 0, fontSize: "13px", color: "var(--ink-2)" }}>${p.detail}</p></div>
@@ -3112,7 +3117,7 @@ function Insights({ data, open }) {
 
     <section>
       <h3>Where the marks sit in the specification</h3>
-      <p class="sub">Marks per spec topic in each session. Darker cells carry more marks.</p>
+      <p class="sub">Marks for each specification topic in each exam. Darker squares mean more marks.</p>
       <div class="seg" style=${{ marginBottom: "12px" }}>
         ${["all", "1", "2"].map(v => html`<button key=${v} aria-pressed=${heatPaper === v} onClick=${() => setHeatPaper(v)}><b>${v === "all" ? "Both papers" : "Paper " + v}</b></button>`)}
       </div>
@@ -3146,7 +3151,7 @@ function Insights({ data, open }) {
 
     <section class="explorer" ref=${exRef}>
       <h3>Every question part</h3>
-      <p class="sub">${filtered.length} of ${all.length} parts. Open one to see the marking points, then jump straight to it in the viewer.</p>
+      <p class="sub">Showing ${filtered.length} of ${all.length} question parts (a part is one numbered piece, like 3(b)(ii)). Open one to see what earns each mark, then jump straight to it in the paper viewer.</p>
       <div class="filters">
         <input id="q-search" type="search" placeholder="Search topics, equations, answers…" value=${qtxt} onInput=${e => { setQtxt(e.target.value); setLimit(40); }} aria-label="Search questions" />
         <select id="q-paper" value=${fPaper} onChange=${e => setFPaper(e.target.value)} aria-label="Paper"><option value="all">Both papers</option><option value="1">Paper 1</option><option value="2">Paper 2</option></select>
@@ -3203,7 +3208,7 @@ const GUIDE = {
     tpl: ["Label both axes with quantity (and unit if drawing).", "Mark the key values: intercepts, maxima, where the curve meets the axis.", "Get the shape right: straight through the origin, curve, levels off, asymptote.", "If comparing two cases, draw both on the same axes and label each line."],
     ex: "I–V for a filament lamp: through the origin, gradient decreasing as V increases, symmetric in the third quadrant." },
   "level-of-response": { cmd: ["Describe and explain", "Plan"], tech: "plan",
-    tpl: ["Plan for 1 minute: list the strands the question names.", "Write in labelled blocks: Diagram · Method · Measurements · Analysis · Safety or accuracy.", "Method: vary, measure, control, with named instruments.", "Analysis: the straight-line graph you plot and how the gradient or intercept gives the answer.", "Level 3 needs every strand present and the analysis complete; a strong method with no analysis caps at Level 2."],
+    tpl: ["Plan for 1 minute: list each thing the question asks you to cover.", "Write in labelled blocks: Diagram · Method · Measurements · Analysis · Safety or accuracy.", "Method: vary, measure, control, with named instruments.", "Analysis: the straight-line graph you plot and how the gradient or intercept gives the answer.", "For six-mark answers: Level 3 (the top band) needs every part the question asks for, with the analysis finished. A strong method with no analysis can't get above Level 2."],
     ex: "Diagram (labelled)\nMethod: vary …, measure … with …, keep … constant\nAnalysis: plot … against …; gradient = …, so … = …\nAccuracy: repeat and average; use a large range" },
   "graph-read": { cmd: ["Use the graph", "Determine"], tech: "graph-read",
     tpl: ["Read from the line, not from a plotted point.", "Draw construction lines on the graph so the examiner can see your reading.", "Apply the axis multiplier (×10⁻³ and so on) and the unit.", "Then use the value in the equation the question needs."],
@@ -3279,7 +3284,7 @@ function QuestionGuide({ data, open, item, setItem, goTech }) {
       ${L ? html`<div class="panel gnext"><div><h4 style=${{ margin: 0 }}>Go deeper: ${L.title.split(":")[0]}</h4><p class="sub" style=${{ margin: "4px 0 0" }}>The full technique lesson, with a worked example and a practice list.</p></div><button class="btn ghost" onClick=${() => goTech(L.id)}>Open lesson</button></div>` : null}
       <div>
         <h4 style=${{ margin: "0 0 8px", font: "700 18px/1.2 var(--f-display)" }}>Every ${tl(cur.type).toLowerCase()} question (${list.length})</h4>
-        <p class="sub" style=${{ margin: "0 0 10px" }}>Easiest first, newest first within each level.</p>
+        <p class="sub" style=${{ margin: "0 0 10px" }}>Easiest first; within each difficulty level, newest first.</p>
         <div class="prac">${list.slice(0, limit).map(q => html`<button key=${q.paper + q.slug + q.q} onClick=${() => open(q.paper, q.slug, q)}>
           <span class="dot3" title=${["", "Easy", "Standard", "Hard"][q.difficulty]}>${[1, 2, 3].map(i => html`<i key=${i} class=${i <= q.difficulty ? "on" : ""}></i>`)}</span>
           <span class="ref">P${q.paper} ${SLABEL[q.slug]} Q${q.q}</span><span class="ctx">${q.context}</span><span class="mk">${q.marks} m</span></button>`)}</div>
@@ -3322,6 +3327,7 @@ const ICONS = {
   arrow: "M5 12h14M13 6l6 6-6 6",
   guide: "M4 5h16v11H9l-5 4zM9 9.5h6M9 12.5h4",
   cheatsheet: "M6 3h12v18H6zM9 7h6M9 11h6M9 15h4",
+  words: "M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12M9 8h6",
   traps: "M12 3l9 16H3zM12 10v4M12 17v.01",
   check: "M5 12.5l4.5 4.5L19 7",
 };
@@ -3330,11 +3336,11 @@ function Icon({ n, size = 18 }) {
 }
 const NAV = [
   { group: null, items: [["home", "Study plan"]] },
-  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["gaps", "Final gap check"]] },
+  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["words", "Words explained"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["gaps", "Final gap check"]] },
   { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["practice", "Practice set"], ["progress", "My progress"]] },
   { group: "Reference", items: [["papers", "Full papers"], ["spec", "Specification"], ["strategy", "Exam strategy"], ["analysis", "Paper analysis"], ["textbook", "Textbook guide"]] },
 ];
-const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The moves behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", cheatsheet: "Every definition, fact and equation on a few pages", traps: "Misconceptions, traps and near misses by topic", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
+const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The problem-solving steps behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", words: "Plain meanings of the exam and app jargon", cheatsheet: "Every definition, fact and equation on a few pages", traps: "Misconceptions, traps and near misses by topic", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome (spec point) and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
 const HUBS = { learn: "Learn", practise: "Practise", library: "Reference" };
 const PAGE = Object.fromEntries(NAV.flatMap(g => g.items.map(([id, label]) => [id, { id, label, group: g.group }])));
 PAGE.hub = { id: "hub", label: "Sections", group: null };
@@ -3364,7 +3370,7 @@ function CheatSheet({ src = "data/cheatsheet.html", title = "Cheat sheet", intro
   useEffect(() => { setH(null); fetch(src).then(r => r.ok ? r.text() : "").then(setH).catch(() => setH("")); }, [src]);
   return html`<div class="ins"><div class="ins-inner pg cheat-wrap">
     <header class="page-head"><h1>${title}</h1><p>${intro || html`Everything the papers expect you to know: the principles to reason from, equations (and which ones you must carry yourself), definitions in mark-scheme wording, graph meanings, facts, practical know-how, conversions, marking rules and the explanation chains worth learning by heart. The same sheet is in the repo as a printable PDF.`}</p></header>
-    ${h == null ? html`<div class="skel"><i></i><i></i><i></i></div>` : html`<div class="cheat" dangerouslySetInnerHTML=${{ __html: h }}></div>`}
+    ${h == null ? html`<div class="skel"><i></i><i></i><i></i></div>` : html`<div class="cheat" onClick=${e => { const a = e.target.closest("a[data-jump]"); if (a) { e.preventDefault(); document.getElementById(a.dataset.jump)?.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "start" }); } }} dangerouslySetInnerHTML=${{ __html: h }}></div>`}
   </div></div>`;
 }
 function Page({ children, narrow }) {
@@ -3510,7 +3516,7 @@ function Home({ data, nav, openSpec }) {
         </section>
         <section class="side-card">
           <h2>Where the marks are</h2>
-          <p class="muted">Share of all marks in the ${SESSIONS.length * 2} papers, by specification section.</p>
+          <p class="muted">How the marks in all ${SESSIONS.length * 2} papers split across the sections of the specification.</p>
           <div class="secbars">${secRows.map(([k, v]) => html`<button key=${k} class="secbar" onClick=${() => openSpec(k)} title=${"Open " + k + " in the specification"}>
             <span class="sb-k mono">${k}</span><span class="sb-n">${data.spec?.sections?.[k] || ""}</span><span class="sb-v mono">${pct(v)}</span>
             <span class="sb-track"><i style=${{ width: (v / maxSec * 100) + "%" }}></i></span></button>`)}</div>
@@ -3605,6 +3611,7 @@ function App() {
     : v === "definitions" ? html`<${Page}><${DefDrill} data=${data} open=${open} /></${Page}>`
     : v === "knowledge" ? html`<${Page}><${KnowledgeMap} data=${data} open=${open} /></${Page}>`
     : v === "gaps" ? html`<${Page}><${GapCheck} data=${data} /></${Page}>`
+    : v === "words" ? html`<${CheatSheet} src="data/glossary.html" title="Words explained" intro="What the exam words, mark-scheme codes, specification terms and this app's own labels mean, in plain English, with examples." />`
     : v === "cheatsheet" ? html`<${CheatSheet} />`
     : v === "traps" ? html`<${CheatSheet} src="data/traps.html" title="Traps and misconceptions" intro="The companion to the cheat sheet: the tempting wrong ideas, the slips mark schemes punish and real near misses, topic by topic. Read a topic before practising it and again after marking." />`
     : v === "mock" ? html`<${Page}><${MockExam} data=${data} onSaved=${() => {}} /></${Page}>`
@@ -3634,6 +3641,7 @@ function App() {
         <header class="topbar">
           ${back ? html`<button class="backbtn" onClick=${() => nav("hub", back)} aria-label=${"Back to " + (back === "library" ? "Library" : HUBS[back])}><svg width="11" height="19" viewBox="0 0 11 19" aria-hidden="true"><path d="M9.5 1.5l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${back === "library" ? "Library" : HUBS[back]}</span></button>` : null}
           <div class="crumb">${P.group ? html`<span>${P.group}</span><span aria-hidden="true">/</span>` : null}<b>${v === "hub" ? (route.item === "library" ? "Library" : HUBS[route.item] || "Sections") : P.label}</b></div>
+          ${v !== "words" ? html`<a class="wordsbtn" href="#words" onClick=${e => { e.preventDefault(); nav("words"); }} title="Plain meanings of the jargon"><${Icon} n="words" size=${16} /><span>Words explained</span></a>` : null}
           <button class="searchbtn" onClick=${() => setPal(true)} aria-label="Search"><${Icon} n="search" size=${16} /><span>Search questions, concepts, spec…</span><kbd>⌘K</kbd></button>
         </header>
         <main class="main" id="main" tabindex="-1">${body}</main>
