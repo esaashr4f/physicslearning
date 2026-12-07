@@ -1043,6 +1043,14 @@ pre.model {
 .plan-row > span:first-child { font-weight: 600; }
 
 .cheat-wrap { max-width: 880px; }
+.wex { display: grid; gap: 8px; border-left: 4px solid var(--pen); }
+.wex p { margin: 0; } .wsteps { margin: 4px 0; padding-left: 22px; display: grid; gap: 12px; }
+.wsteps li::marker { font-weight: 700; color: var(--pen); }
+.wthink { font-size: 14px; } .wmark { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 4px; background: var(--pen-soft); color: var(--pen); font: 600 12px/1.6 var(--f-mono); }
+.wrules { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; } .wrule { border: 0; cursor: pointer; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font: 500 12px/1.6 var(--f-body); text-align: left; }
+.wsteps pre.model { margin: 6px 0 0; white-space: pre-wrap; } .wtrap { padding: 8px 10px; border-radius: 6px; background: var(--pen-soft); }
+.cheat dt.hit { background: var(--accent-soft); border-radius: 4px; }
+
 .cheat .gcard { margin: 0 0 12px; padding: 10px 12px; border-radius: 8px; background: var(--surface); box-shadow: 0 0 0 1px var(--line); break-inside: avoid; }
 .cheat .gcard h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--f-body); color: var(--ink); }
 .cheat .gcard p { margin: 0 0 5px; } .cheat .gcard .rules { font-size: 12.5px; color: var(--ink-3); } .cheat .gcard .rules span { color: var(--pen); font-weight: 600; }
@@ -3247,6 +3255,31 @@ const GUIDE = {
     tpl: ["State each assumed value with its unit (an adult's mass is about 70 kg).", "Do one simple calculation.", "Answer to 1 or 2 s.f. with a unit; an order of magnitude is enough."],
     ex: "Mass ≈ 70 kg, height of stairs ≈ 3 m: Ep = 70 × 9.81 × 3 ≈ 2000 J" },
 };
+let WORKED = null;
+function WorkedReal({ type }) {
+  const [w, setW] = useState(WORKED);
+  useEffect(() => { if (!WORKED) fetch("data/worked.json").then(r => r.ok ? r.json() : null).then(j => { WORKED = j || { examples: [], rules: {} }; setW(WORKED); }).catch(() => {}); }, []);
+  if (!w) return null;
+  const ex = (w.examples || []).find(e => e.type === type); if (!ex) return null;
+  const R = w.rules || {};
+  const toRule = id => { window.__jump = "r-" + id; location.hash = "#givens"; };
+  const src = ex.source ? `Paper ${ex.source.paper} · ${SLABEL[ex.source.slug] || ex.source.slug} · Q${ex.source.q}` : "Original question, written in exam style";
+  return html`<div class="panel wex">
+    <span class="eyebrow">Worked example, step by step · ${ex.marks} mark${ex.marks == 1 ? "" : "s"}</span>
+    <h4 style=${{ margin: "2px 0 0" }}>${src}${ex.source ? html` <button class="link" onClick=${() => goQuestion(ex.source.paper, ex.source.slug, ex.source.q)}>Open the real question</button>` : null}</h4>
+    <p class="sub">${ex.why_this_one}</p>
+    <p><b>The question:</b> ${ex.setup}</p>
+    ${ex.spot ? html`<p><b>Before you write:</b> ${ex.spot}</p>` : null}
+    <ol class="wsteps">${ex.steps.map((s, i) => html`<li key=${i}>
+      <div class="wthink">${s.think}${s.mark ? html` <span class="wmark">${s.mark}</span>` : null}</div>
+      ${s.rules?.length ? html`<div class="wrules">${s.rules.filter(r => R[r]).map(r => html`<button key=${r} class="wrule" title=${R[r].s} onClick=${() => toRule(r)}>Given: ${R[r].n}</button>`)}</div>` : null}
+      ${s.write ? html`<pre class="model">${s.write}</pre>` : null}
+    </li>`)}</ol>
+    <p><b>Answer:</b> ${ex.answer}</p>
+    ${type === "level-of-response" ? html`<p class="sub">Six-mark answers are marked as a whole, by level. The +numbers show roughly what each strand adds; missing a strand drops you a level.</p>` : null}
+    ${ex.trap ? html`<p class="wtrap"><b>The usual wrong answer:</b> ${ex.trap}</p>` : null}
+  </div>`;
+}
 function QuestionGuide({ data, open, item, setItem, goTech }) {
   const ins = data.ins || {};
   const all = useMemo(() => data.all.filter(q => !q.withdrawn), [data.all]);
@@ -3283,6 +3316,7 @@ function QuestionGuide({ data, open, item, setItem, goTech }) {
       </div>
       <div class="panel t-work"><h4>What to write</h4><ol class="steps">${G.tpl.map((x, i) => html`<li key=${i}>${x}</li>`)}</ol></div>
       <div class="worked"><span class="eyebrow">Model layout (original example)</span><pre class="model">${G.ex}</pre></div>
+      <${WorkedReal} type=${cur.type} />
       <div class="cols2">
         <div class="panel t-score"><h4>Habits that score</h4><ul>${cur.how_to_score.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul></div>
         <div class="panel t-lose"><h4>Where marks are lost</h4><ul>${cur.pitfalls.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul></div>
@@ -3374,6 +3408,7 @@ const TABS = [["home", "Plan", "home"], ["learn", "Learn", "concepts"], ["practi
 const hubOf = page => { const g = PAGE[page]?.group; return g === "Learn" ? "learn" : g === "Practise" ? "practise" : g === "Reference" ? "library" : null; };
 function CheatSheet({ src = "data/cheatsheet.html", title = "Cheat sheet", intro }) {
   const [h, setH] = useState(null);
+  useEffect(() => { if (h && window.__jump) { const id = window.__jump; window.__jump = null; setTimeout(() => { const el = document.getElementById(id); if (el) { el.scrollIntoView({ block: "start" }); el.classList.add("hit"); } }, 60); } }, [h]);
   useEffect(() => { setH(null); fetch(src).then(r => r.ok ? r.text() : "").then(setH).catch(() => setH("")); }, [src]);
   return html`<div class="ins"><div class="ins-inner pg cheat-wrap">
     <header class="page-head"><h1>${title}</h1><p>${intro || html`Everything the papers expect you to know: the principles to reason from, equations (and which ones you must carry yourself), definitions in mark-scheme wording, graph meanings, facts, practical know-how, conversions, marking rules and the explanation chains worth learning by heart. The same sheet is in the repo as a printable PDF.`}</p></header>

@@ -1,0 +1,316 @@
+[
+ {
+  "type": "mcq",
+  "source": {
+   "paper": 1,
+   "slug": "jun2017",
+   "q": "14"
+  },
+  "marks": 1,
+  "why_this_one": "A ratio MCQ where the tempting option (λ0/2) comes straight from the photon-versus-electron clash, so the right equation decides the letter.",
+  "setup": "An electron accelerated through a p.d. V has de Broglie wavelength λ0. The p.d. is doubled. Which is the new wavelength: A λ0/2, B λ0/√2, C √2 λ0, D 2λ0?",
+  "spot": "It is an electron, not a photon, so use λ = h/p (QU-34) and never E = hc/λ (QU-11). 'Accelerated through a p.d.' means it starts from rest and gains energy eV (QU-36). 'Doubled' tells you to do new ÷ old.",
+  "steps": [
+   {
+    "think": "Pick the wavelength equation. An electron has mass, so its wavelength comes from its momentum. E = hc/λ is for photons only and would wrongly give λ halving.",
+    "rules": [
+     "QU-34",
+     "QU-11"
+    ],
+    "write": "λ = h/p",
+    "mark": ""
+   },
+   {
+    "think": "Link momentum to the p.d. The electron starts at rest, so all its kinetic energy is eV. Kinetic energy = p²/2m, so p depends on the square root of V.",
+    "rules": [
+     "QU-36",
+     "QU-35"
+    ],
+    "write": "eV = p²/2m  →  p = √(2meV)\nλ = h/√(2meV), so λ ∝ 1/√V",
+    "mark": ""
+   },
+   {
+    "think": "Now do the ratio. V doubles, so the wavelength is divided by √2, not by 2.",
+    "rules": [
+     "QU-35"
+    ],
+    "write": "λnew/λ0 = √(V/2V) = 1/√2\nλnew = λ0/√2",
+    "mark": ""
+   },
+   {
+    "think": "Cross out A (that is the photon slip or a missing square root) and C and D (wavelength must get shorter as the electron speeds up). Write one letter only.",
+    "rules": [
+     "FD-35"
+    ],
+    "write": "B",
+    "mark": "B1"
+   }
+  ],
+  "answer": "B (λ0/√2)",
+  "trap": "A (λ0/2) is the common wrong answer: it comes from treating the electron like a photon with E = hc/λ, or from forgetting that p goes with √V. It scores 0.",
+  "concepts": [
+   "c-duality",
+   "c-photons"
+  ],
+  "clash": "E = hc/λ is only for photons; electrons use λ = h/p (QU-11 vs QU-34)"
+ },
+ {
+  "type": "calculation-single-step",
+  "source": {
+   "paper": 2,
+   "slug": "jun2025",
+   "q": "7(b)(iii)"
+  },
+  "marks": 2,
+  "why_this_one": "A standard one-equation calculation where the final mark depends on giving exactly the number of significant figures (s.f.) the question asks for, which the examiners' report says many missed.",
+  "setup": "Laser light of wavelength 5.32 × 10⁻⁷ m passes through a double slit. The screen is 1.80 m away and the fringe width is 3.82 mm. Calculate the slit separation a, to 3 significant figures.",
+  "spot": "'Give your answer to 3 significant figures' switches off the usual '2 or more s.f. is fine' rule (FD-24): now it must be exactly 3 s.f. (FD-25). The fringe width is in mm, so convert to metres first (FD-7). The equation is λ = ax/D (WA-52).",
+  "steps": [
+   {
+    "think": "Convert every value to SI before it goes into the equation. Only the fringe width needs changing.",
+    "rules": [
+     "FD-7"
+    ],
+    "write": "x = 3.82 mm = 3.82 × 10⁻³ m",
+    "mark": ""
+   },
+   {
+    "think": "Write the data-booklet equation, make a the subject, and substitute. This line earns the method mark even if the arithmetic later slips.",
+    "rules": [
+     "WA-52"
+    ],
+    "write": "λ = ax/D  →  a = λD/x\na = (5.32 × 10⁻⁷ × 1.80) / 3.82 × 10⁻³",
+    "mark": "C1"
+   },
+   {
+    "think": "The calculator gives 2.5068... × 10⁻⁴. Round to exactly 3 s.f. as asked, and add the unit.",
+    "rules": [
+     "FD-25",
+     "WA-71"
+    ],
+    "write": "a = 2.51 × 10⁻⁴ m",
+    "mark": "A1"
+   }
+  ],
+  "answer": "a = 2.51 × 10⁻⁴ m",
+  "trap": "Writing 2.5 × 10⁻⁴ m. The physics is right but it is only 2 s.f., so the mark scheme gives 1 mark out of 2. Forgetting to convert mm gives 2.51 × 10⁻⁷ m and also loses the A1 mark.",
+  "concepts": [
+   "c-superposition"
+  ],
+  "clash": "Two s.f. is normally fine, but a stated s.f. must be met exactly (FD-24 vs FD-25)"
+ },
+ {
+  "type": "calculation-multi-step",
+  "source": {
+   "paper": 1,
+   "slug": "jun2022",
+   "q": "25(c)(i)"
+  },
+  "marks": 4,
+  "why_this_one": "A four-mark chain (p.d., then resistance, then resistivity) where the key move is noticing the wires have resistance, and the examiners' report says most candidates missed it.",
+  "setup": "A 14.4 V supply with negligible internal resistance is joined to two filament lamps in series by two metal wires. The current is 3.0 A and the p.d. across each lamp is 6.0 V. The wire has total length 25.0 m and cross-sectional area 0.54 mm². Calculate the resistivity of the wire's metal.",
+  "spot": "The wires are given a length and an area, so here they are not the usual zero-resistance wires (EL-3 is switched off, EL-28 is switched on). Negligible internal resistance means the full 14.4 V is shared round the circuit (EL-1). There are TWO lamps. Area is in mm², so convert (EL-29).",
+  "steps": [
+   {
+    "think": "Everything is in series, so the supply p.d. is shared. The lamps take 6.0 V each, and whatever is left is across the wires.",
+    "rules": [
+     "EL-37",
+     "EL-1",
+     "EL-3"
+    ],
+    "write": "p.d. across wires = 14.4 − (2 × 6.0) = 2.4 V",
+    "mark": "C1"
+   },
+   {
+    "think": "Series parts share the same current, so the wires carry 3.0 A. Use R = V/I with the wires' own p.d., not a lamp's.",
+    "rules": [
+     "EL-37",
+     "EL-19"
+    ],
+    "write": "R = V/I = 2.4 / 3.0 = 0.80 Ω",
+    "mark": "C1"
+   },
+   {
+    "think": "Now use R = ρL/A. Convert the area: 1 mm² is 10⁻⁶ m², not 10⁻³ m². Substitute before rearranging.",
+    "rules": [
+     "EL-28",
+     "EL-29"
+    ],
+    "write": "R = ρL/A\n0.80 = ρ × 25.0 / (0.54 × 10⁻⁶)",
+    "mark": "C1"
+   },
+   {
+    "think": "Rearrange for ρ and give 2 s.f. to match the data, with the unit Ω m.",
+    "rules": [
+     "FD-24"
+    ],
+    "write": "ρ = 0.80 × 0.54 × 10⁻⁶ / 25.0\nρ = 1.7 × 10⁻⁸ Ω m",
+    "mark": "A1"
+   }
+  ],
+  "answer": "ρ = 1.7 × 10⁻⁸ Ω m",
+  "trap": "The examiners' report says many used R = 6.0/3.0 = 2.0 Ω, which is one lamp's resistance, not the wires'. Using only one lamp (8.4 V across the wires, R = 2.8 Ω, ρ = 6.0 × 10⁻⁸ Ω m) is carried forward and scores 3 out of 4. Using 10⁻³ for mm² loses the last mark.",
+  "concepts": [
+   "c-resistivity",
+   "c-kirchhoff"
+  ],
+  "clash": "Wires normally have no resistance, but here they are the component (EL-3 vs EL-28)"
+ },
+ {
+  "type": "show-that",
+  "source": {
+   "paper": 1,
+   "slug": "jun2019",
+   "q": "22(b)"
+  },
+  "marks": 2,
+  "why_this_one": "A typical two-mark show-that where the wording forces a suvat route and the printed answer (4.9) is easy to fake with g = 10 or a graph gradient, neither of which scores.",
+  "setup": "A metal ball is released from rest and falls with negligible air resistance. A displacement–time graph is given, and the ball hits the ground at t = 0.50 s after falling about 1.23 m. Use an equation of motion to show the speed just before impact is 4.9 m s⁻¹.",
+  "spot": "'Released from rest' gives u = 0 (FM-3). 'Air resistance negligible' gives a = g = 9.81 m s⁻² (FM-1), so suvat works (FM-20). 'Use an equation of motion' rules out a gradient: no marks for that here. The printed 4.9 earns nothing, so show working and give more figures (FD-29).",
+  "steps": [
+   {
+    "think": "List what you know. Take t from the stem (or s from the graph). Use g = 9.81, not 10: this is not an estimate.",
+    "rules": [
+     "FM-3",
+     "FM-1",
+     "FM-13"
+    ],
+    "write": "u = 0, a = 9.81 m s⁻², t = 0.50 s",
+    "mark": "C1"
+   },
+   {
+    "think": "Choose the suvat equation with v, u, a and t. Write it in symbols, then substitute. This substitution line is the second mark.",
+    "rules": [
+     "FM-20"
+    ],
+    "write": "v = u + at\nv = 0 + 9.81 × 0.50",
+    "mark": "C1"
+   },
+   {
+    "think": "Give the value to more figures than printed, then say it rounds to 4.9. The answer line itself has no mark (A0) but must be there.",
+    "rules": [
+     "FD-29",
+     "FM-51"
+    ],
+    "write": "v = 4.905 m s⁻¹ ≈ 4.9 m s⁻¹",
+    "mark": ""
+   }
+  ],
+  "answer": "v = 4.905 m s⁻¹ ≈ 4.9 m s⁻¹",
+  "trap": "Using g = 10 gives exactly 5.0, which is not allowed here (unless already penalised earlier). Using s/t = 1.23/0.50 = 2.46 m s⁻¹ gives the average speed, not the final speed. A tangent gradient scores nothing because the question says 'use an equation of motion'.",
+  "concepts": [
+   "c-suvat",
+   "c-kin-graphs"
+  ],
+  "clash": "g = 10 is only allowed in estimates (FM-13 vs FM-52)"
+ },
+ {
+  "type": "estimate",
+  "source": {
+   "paper": 2,
+   "slug": "jun2019",
+   "q": "2(b)"
+  },
+  "marks": 3,
+  "why_this_one": "The clearest estimate on the papers: you must invent a sensible value (an adult's mass), it has a full examiners' report, and it is one of the few places where g = 10 is allowed.",
+  "setup": "A three-legged wooden stool must support an adult. The wood's maximum compressive stress is 2.3 MPa. Estimate the minimum cross-sectional area of one leg.",
+  "spot": "'Estimate' with no mass given means you choose an everyday value: adult 50 to 150 kg (FD-9). It also switches on 'g = 10 allowed' (FD-11 overridden). The load is shared by 3 legs (MA-30). MPa must become Pa (MA-19). Use weight in N, not mass (FD-23).",
+  "steps": [
+   {
+    "think": "State your assumed value with a unit, then turn mass into weight. 70 kg is safe. Using 9.81 is never wrong; 10 is allowed here only because it is an estimate.",
+    "rules": [
+     "FD-9",
+     "FD-23",
+     "FD-11"
+    ],
+    "write": "Mass of adult ≈ 70 kg\nWeight W = 70 × 9.81 ≈ 690 N",
+    "mark": "B1"
+   },
+   {
+    "think": "Stress = force ÷ area, so area = force ÷ stress. Convert 2.3 MPa to 2.3 × 10⁶ Pa before substituting.",
+    "rules": [
+     "MA-12",
+     "MA-19"
+    ],
+    "write": "stress = F/A  →  A = F/stress\nTotal area = 690 / 2.3 × 10⁶ = 3.0 × 10⁻⁴ m²",
+    "mark": "C1"
+   },
+   {
+    "think": "The question asks for ONE leg. Three identical legs share the weight equally, so each leg carries a third of it.",
+    "rules": [
+     "MA-30"
+    ],
+    "write": "Area of one leg = (1/3) × 690 / 2.3 × 10⁶\nA ≈ 1.0 × 10⁻⁴ m²",
+    "mark": "A1"
+   }
+  ],
+  "answer": "A ≈ 1 × 10⁻⁴ m² (1.0 × 10⁻⁴ m²)",
+  "trap": "The examiners' report lists: giving the total area (3 × 10⁻⁴ m²) instead of one leg, assuming four legs, treating 2.3 MPa as 2.3 Pa, and dividing the stress (not the weight) by 3. Each of these loses the final mark.",
+  "concepts": [
+   "c-materials"
+  ],
+  "clash": "g = 10 is penalised everywhere except estimates (FD-11 vs FD-9)"
+ },
+ {
+  "type": "derivation",
+  "source": {
+   "paper": 2,
+   "slug": "jun2016",
+   "q": "4(a)"
+  },
+  "marks": 3,
+  "why_this_one": "A three-mark 'show from an equation' derivation where every mark is for a visible step, and the classic slip is treating the coulomb as a base unit.",
+  "setup": "The unit of p.d. is the volt. Use W = VQ to show that the volt can be written in base units as kg m² A⁻¹ s⁻³.",
+  "spot": "Only kg, m, s, A, K and mol are base units (FD-1). The coulomb and the joule are not, so each must be broken down using its defining equation (FD-2). The printed answer earns nothing; the marks are for the steps (FD-29).",
+  "steps": [
+   {
+    "think": "Start from the given equation and make V the subject, so you know which units to replace.",
+    "rules": [
+     "EL-59"
+    ],
+    "write": "W = VQ  →  V = W/Q, so 1 V = 1 J / 1 C",
+    "mark": ""
+   },
+   {
+    "think": "The coulomb is derived, not base. Use Q = It to write it in amperes and seconds.",
+    "rules": [
+     "FD-1",
+     "EL-59"
+    ],
+    "write": "Q = It, so 1 C = 1 A s",
+    "mark": "C1"
+   },
+   {
+    "think": "The joule is derived too. Work = force × distance, and force = mass × acceleration.",
+    "rules": [
+     "FD-2"
+    ],
+    "write": "W = Fx and F = ma\n1 J = 1 N m = (kg m s⁻²) × m = kg m² s⁻²",
+    "mark": "C1"
+   },
+   {
+    "think": "Put both into V = W/Q on a clear line. This substitution line is the M1 mark (method mark).",
+    "rules": [
+     "FD-2"
+    ],
+    "write": "V = (kg m s⁻² × m) / (A s) = kg m² s⁻² / (A s)",
+    "mark": "M1"
+   },
+   {
+    "think": "Tidy the powers: dividing by A gives A⁻¹, and s⁻² ÷ s gives s⁻³. Finish with the result written exactly as given. No mark for this line (A0).",
+    "rules": [
+     "FD-29"
+    ],
+    "write": "V = kg m² A⁻¹ s⁻³",
+    "mark": ""
+   }
+  ],
+  "answer": "1 V = 1 kg m² A⁻¹ s⁻³",
+  "trap": "Leaving C (or N or J) in the working as if it were a base unit loses the matching C1 mark. Writing only 'J/C = kg m² A⁻¹ s⁻³' with no substitution line loses the M1, because the answer is printed.",
+  "concepts": [
+   "c-resistance",
+   "c-measure"
+  ],
+  "clash": ""
+ }
+]
