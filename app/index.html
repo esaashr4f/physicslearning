@@ -1041,6 +1041,20 @@ pre.model {
 .dec dt { font-weight: 600; color: var(--ink-2); } .dec dd { margin: 0; } .dec ol { margin: 0; padding-left: 18px; }
 .plan-row { display: grid; gap: 6px; padding: 10px 12px; border-radius: 6px; background: var(--surface-2); box-shadow: 0 0 0 1px var(--line); font-size: 13px; }
 .plan-row > span:first-child { font-weight: 600; }
+
+.cheat-wrap { max-width: 880px; }
+.cheat { font-size: 14.5px; line-height: 1.55; }
+.cheat section { margin: 0 0 18px; }
+.cheat h2 { break-after: avoid; margin: 16px 0 8px; padding: 6px 10px; border-radius: 4px; background: var(--group); color: var(--surface); font: 700 15px/1.25 var(--f-display); }
+.cheat h3 { break-after: avoid; margin: 12px 0 4px; font: 600 14px/1.3 var(--f-body); color: var(--ink); border-bottom: 1px solid var(--rule); padding-bottom: 2px; }
+.cheat p { margin: 0 0 8px; } .cheat .small { font-size: 13px; }
+.cheat ul { margin: 0 0 8px; padding-left: 18px; } .cheat li { margin: 0 0 4px; break-inside: avoid; }
+.cheat dl { margin: 0; } .cheat dt { font-weight: 600; margin-top: 6px; break-after: avoid; } .cheat dd { margin: 0 0 0 12px; break-inside: avoid; color: var(--ink-2); }
+.cheat dd b { color: var(--ink); }
+.cheat .not { font: 700 11px/1 var(--f-body); color: var(--pen); letter-spacing: .04em; text-transform: uppercase; }
+.cheat table { width: 100%; border-collapse: collapse; margin: 4px 0 10px; font-size: 13px; break-inside: avoid; }
+.cheat td, .cheat th { border: 1px solid var(--rule); padding: 4px 6px; vertical-align: top; text-align: left; }
+.cheat th { background: var(--surface-2); }
 </style>
 
 <div id="root"></div>
@@ -3303,6 +3317,7 @@ const ICONS = {
   close: "M6 6l12 12M18 6L6 18",
   arrow: "M5 12h14M13 6l6 6-6 6",
   guide: "M4 5h16v11H9l-5 4zM9 9.5h6M9 12.5h4",
+  cheatsheet: "M6 3h12v18H6zM9 7h6M9 11h6M9 15h4",
   check: "M5 12.5l4.5 4.5L19 7",
 };
 function Icon({ n, size = 18 }) {
@@ -3310,11 +3325,11 @@ function Icon({ n, size = 18 }) {
 }
 const NAV = [
   { group: null, items: [["home", "Study plan"]] },
-  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["gaps", "Final gap check"]] },
+  { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["cheatsheet", "Cheat sheet"], ["gaps", "Final gap check"]] },
   { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["practice", "Practice set"], ["progress", "My progress"]] },
   { group: "Reference", items: [["papers", "Full papers"], ["spec", "Specification"], ["strategy", "Exam strategy"], ["analysis", "Paper analysis"], ["textbook", "Textbook guide"]] },
 ];
-const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The moves behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
+const DESC = { home: "What to do next, in order", concepts: "Understand each topic, with simulations", guide: "What to write for each type of question", techniques: "The moves behind every question", skills: "The 72 maths and practical skills, as lessons", definitions: "Learn them word for word, as index cards", knowledge: "Everything the exam assumes, to tick off", cheatsheet: "Every definition, fact and equation on five pages", gaps: "Holes to check last", questions: "Every past question with its mark scheme", mock: "Sit a timed paper, then mark it", practice: "36 original exam-style questions", progress: "Your weak spots and what to fix next", papers: "Whole papers next to their mark schemes", spec: "Every learning outcome and where it's tested", strategy: "How to approach the papers", analysis: "Patterns across all 22 papers", textbook: "What the textbook covers and misses" };
 const HUBS = { learn: "Learn", practise: "Practise", library: "Reference" };
 const PAGE = Object.fromEntries(NAV.flatMap(g => g.items.map(([id, label]) => [id, { id, label, group: g.group }])));
 PAGE.hub = { id: "hub", label: "Sections", group: null };
@@ -3339,6 +3354,14 @@ function Hub({ which, nav, counts }) {
 }
 const TABS = [["home", "Plan", "home"], ["learn", "Learn", "concepts"], ["practise", "Practise", "practice"], ["library", "Library", "papers"]];
 const hubOf = page => { const g = PAGE[page]?.group; return g === "Learn" ? "learn" : g === "Practise" ? "practise" : g === "Reference" ? "library" : null; };
+function CheatSheet() {
+  const [h, setH] = useState(null);
+  useEffect(() => { fetch("data/cheatsheet.html").then(r => r.ok ? r.text() : "").then(setH).catch(() => setH("")); }, []);
+  return html`<div class="ins"><div class="ins-inner pg cheat-wrap">
+    <header class="page-head"><h1>Cheat sheet</h1><p>Everything the papers expect you to know: the principles to reason from, equations (and which ones you must carry yourself), definitions in mark-scheme wording, graph meanings, facts, practical know-how, conversions, marking rules and the explanation chains worth learning by heart. The same sheet is in the repo as a printable PDF.</p></header>
+    ${h == null ? html`<div class="skel"><i></i><i></i><i></i></div>` : html`<div class="cheat" dangerouslySetInnerHTML=${{ __html: h }}></div>`}
+  </div></div>`;
+}
 function Page({ children, narrow }) {
   return html`<div class="ins"><div class=${"ins-inner pg" + (narrow ? " narrow" : "")}>${children}</div></div>`;
 }
@@ -3577,6 +3600,7 @@ function App() {
     : v === "definitions" ? html`<${Page}><${DefDrill} data=${data} open=${open} /></${Page}>`
     : v === "knowledge" ? html`<${Page}><${KnowledgeMap} data=${data} open=${open} /></${Page}>`
     : v === "gaps" ? html`<${Page}><${GapCheck} data=${data} /></${Page}>`
+    : v === "cheatsheet" ? html`<${CheatSheet} />`
     : v === "mock" ? html`<${Page}><${MockExam} data=${data} onSaved=${() => {}} /></${Page}>`
     : v === "practice" ? html`<${Page}><${PracticeSet} data=${data} onSaved=${() => {}} /></${Page}>`
     : v === "progress" ? html`<${Page}><${Progress} data=${data} goTech=${goTech} open=${open} /></${Page}>`
