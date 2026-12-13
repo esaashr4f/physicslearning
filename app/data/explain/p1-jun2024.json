@@ -1,0 +1,1844 @@
+[
+ {
+  "q": "1",
+  "asked": "Asked: which of four units is one of the S.I. base units.",
+  "given": [],
+  "words": [
+   [
+    "S.I. base unit",
+    "One of the seven units everything else is built from: metre, kilogram, second, ampere, kelvin, mole, candela."
+   ],
+   [
+    "Derived unit",
+    "A unit made by combining base units, like the coulomb (ampere × second)."
+   ],
+   [
+    "Amp (A)",
+    "Short for ampere, the unit of electric current: how much charge flows past a point each second."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Building blocks",
+    "body": "Think of base units as Lego bricks and derived units as models built from them. There are only seven bricks, and you have to memorise them. For electricity, the brick is the ampere.\n\nThe coulomb, ohm and volt are all built from bricks: a coulomb is one amp flowing for one second (A s)."
+   }
+  ],
+  "working": [],
+  "answer": "A: amp",
+  "write": [],
+  "traps": [
+   "B: coulomb is derived: 1 C = 1 A s. This was the most common wrong answer that year, because charge feels more basic than current. In S.I. it is the other way round.",
+   "C: ohm is derived: resistance = V/I, built from the volt and the amp.",
+   "D: volt is derived: energy per unit charge (J/C), which needs kg, m, s and A."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2",
+  "asked": "Asked: which path difference gives constructive interference between two waves of wavelength λ.",
+  "given": [
+   [
+    "Wavelength",
+    "λ",
+    "The length of one complete wave, crest to crest"
+   ]
+  ],
+  "words": [
+   [
+    "Path difference",
+    "How much further one wave has travelled than the other to reach the same point."
+   ],
+   [
+    "Constructive interference",
+    "Two waves meet in step (crest on crest) and add to make a bigger wave."
+   ],
+   [
+    "Destructive interference",
+    "Two waves meet out of step (crest on trough) and cancel."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "In step or out of step?",
+    "body": "If one wave travels exactly one whole wavelength further, it has done one complete extra wiggle. It arrives looking exactly the same as if it had travelled no extra distance, so crest meets crest. Any whole number of wavelengths (0, λ, 2λ…) does this.\n\nIf the extra distance is half a wavelength, the crest of one arrives with the trough of the other, and they cancel. That happens for λ/2, 3λ/2, 5λ/2…"
+   }
+  ],
+  "working": [],
+  "answer": "D: λ",
+  "write": [],
+  "traps": [
+   "A: λ/4 is a quarter of a wave: the waves are partly out of step, neither fully adding nor cancelling.",
+   "B: λ/2 gives destructive interference (crest on trough). Mixing up the two rules was the most common wrong answer.",
+   "C: 3λ/2 is one and a half waves, which is also destructive."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "3",
+  "asked": "Asked: wire Q is the same copper as P, same thickness, twice as long. What are its resistance and number density of charge carriers?",
+  "given": [
+   [
+    "Wire P",
+    "resistance R, number density n",
+    "Our starting wire"
+   ],
+   [
+    "Wire Q",
+    "same area, 2 × length",
+    "Same thickness, twice as long"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance",
+    "How much a wire opposes current. Unit: ohm (Ω)."
+   ],
+   [
+    "Resistivity (ρ)",
+    "How resistive the material itself is. Unit: Ω m."
+   ],
+   [
+    "Number density (n)",
+    "How many free electrons (charge carriers) there are in each cubic metre. Unit: m⁻³."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Longer wire, more resistance",
+    "body": "The booklet gives R = ρL/A, where L is length and A is cross-sectional area. The electrons have twice as far to struggle through, so doubling L doubles R to 2R."
+   },
+   {
+    "h": "n belongs to the material",
+    "body": "A longer piece of copper has more electrons in total, but also more cubic metres, so the number per cubic metre is unchanged. Same copper, same n."
+   }
+  ],
+  "working": [
+   "R = ρL/A: L doubled, so 2R; n is set by the material, so n"
+  ],
+  "answer": "C: 2R, n",
+  "write": [],
+  "traps": [
+   "A: R/2 would be a shorter or thicker wire. Length and resistance go up together.",
+   "B: gets both wrong: halves R and thinks more wire means more carriers per cubic metre.",
+   "D: right resistance, but doubles n. More electrons in total, not more per cubic metre. The most common wrong answer that year."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4",
+  "asked": "Asked: the laptop's polarised light looks normal through a filter. How does it look after turning the filter 90°, then 180°?",
+  "given": [
+   [
+    "Start",
+    "normal brightness",
+    "Filter lined up with the screen's light"
+   ],
+   [
+    "Rotations",
+    "90°, then 180°",
+    "Quarter turn, then half turn"
+   ]
+  ],
+  "words": [
+   [
+    "Polarised light",
+    "Light whose vibrations are all in one direction (say, all up and down)."
+   ],
+   [
+    "Polarising filter",
+    "A sheet that only lets through vibrations in one direction, like a fence with vertical slats."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The fence picture",
+    "body": "Imagine the light as ropes shaken up and down, passing through a fence of vertical slats. Lined up: the waves pass, so the screen looks normal.\n\nTurn the fence 90° so the slats are horizontal: up-and-down waves are blocked. The screen looks dark.\n\nTurn it 180°: the slats are vertical again (upside down, but a slot is the same either way up). The light passes, so it looks normal again."
+   }
+  ],
+  "working": [],
+  "answer": "B: dark, normal",
+  "write": [],
+  "traps": [
+   "A: dark after 180° forgets that half a turn brings the filter back into line.",
+   "C: swaps the two: normal at 90° is wrong because that is when the filter is crossed.",
+   "D: normal at both would only happen for unpolarised light, but the question says the screen's light is polarised."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5",
+  "asked": "Asked: the total resistance between P and Q in a square of four resistors.",
+  "given": [
+   [
+    "Diagram",
+    "square of four resistors",
+    "P top-left, Q bottom-right"
+   ],
+   [
+    "Routes P to Q",
+    "100 Ω + 100 Ω (top, right); 200 Ω + 200 Ω (left, bottom)",
+    "Two separate routes"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance",
+    "How much a component opposes current. Unit: ohm (Ω)."
+   ],
+   [
+    "Series",
+    "One after another on a single path: resistances add."
+   ],
+   [
+    "Parallel",
+    "Side by side on separate paths: the total is less than the smallest one."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Two roads from P to Q",
+    "body": "Each road has two resistors in series: 200 Ω and 400 Ω. The two roads are side by side, so they are in parallel. Two roads let more current through than either alone, so the total must be below 200 Ω. The booklet gives 1/R = 1/R₁ + 1/R₂."
+   }
+  ],
+  "working": [
+   "Roads: 100 + 100 = 200 Ω and 200 + 200 = 400 Ω",
+   "1/R = 1/200 + 1/400 = 0.0075, so R = 133 Ω"
+  ],
+  "answer": "B: 133 Ω",
+  "write": [],
+  "traps": [
+   "A: 50 Ω is just the two 100 Ω resistors in parallel. No standard slip on this circuit gives it.",
+   "C: 150 Ω pairs equal resistors in parallel and adds: 50 + 100. Each road's resistors are in series, not parallel.",
+   "D: 600 Ω adds all four in series. The most common wrong answer."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6",
+  "asked": "Asked: the phase difference between points X and Y on a stationary wave.",
+  "given": [
+   [
+    "Diagram",
+    "3 loops",
+    "A string vibrating in three loops, with still points between them"
+   ],
+   [
+    "X and Y",
+    "X in the first loop, Y in the second",
+    "X on the upper curve, Y on the lower curve just past the first still point"
+   ]
+  ],
+  "words": [
+   [
+    "Stationary wave",
+    "A wave that stays in place, making loops, like a skipping rope swung in sections."
+   ],
+   [
+    "Node",
+    "A point on it that never moves."
+   ],
+   [
+    "Phase difference",
+    "How far out of step two points are. In step is 0; exactly opposite is π (half a cycle)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Loops move as a team",
+    "body": "Every point in one loop moves up and down together: in phase (0). Neighbouring loops do the opposite, like a seesaw over the node.\n\nX is in the first loop and Y in the second, so they are exactly opposite: π. How far apart they are within their loops does not matter."
+   }
+  ],
+  "working": [],
+  "answer": "D: π",
+  "write": [],
+  "traps": [
+   "A: 0 would be true if X and Y were in the same loop (or loops two apart).",
+   "B: π/4 works it out from distance as if it were a travelling wave. On a stationary wave phase only jumps between 0 and π.",
+   "C: π/2 is another distance-based guess. This was the most common wrong answer."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7",
+  "asked": "Asked: what happens to the released electrons when the light's intensity goes up.",
+  "given": [],
+  "words": [
+   [
+    "Photon",
+    "A single packet of light energy. Its energy is E = hf (booklet): it depends only on frequency f, the number of waves per second."
+   ],
+   [
+    "Intensity",
+    "How much light energy arrives per second on each square metre. More intense means more photons each second, not stronger ones."
+   ],
+   [
+    "Work function",
+    "The minimum energy an electron needs to escape from the metal."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "More photons, not bigger ones",
+    "body": "Brighter light of the same colour means more photons arriving each second. Each photon still has the same energy.\n\nEach photon can free one electron. So more photons per second means more electrons per second: the rate of emission goes up.\n\nBecause each photon's energy is unchanged, each electron gets the same energy as before, so the maximum kinetic energy does not change."
+   }
+  ],
+  "working": [],
+  "answer": "B: The rate of emission of electrons increases.",
+  "write": [],
+  "traps": [
+   "A: photon energy depends on frequency, not intensity.",
+   "C: maximum kinetic energy = photon energy − work function. Neither changes, so it does not change.",
+   "D: there is a change: more electrons per second."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "8",
+  "asked": "Asked: which of these waves spreads out a lot through a 3 cm gap.",
+  "given": [
+   [
+    "Gap width",
+    "about 3 cm",
+    "Roughly the width of a thumb and finger spread apart"
+   ]
+  ],
+  "words": [
+   [
+    "Diffraction",
+    "Waves spreading out as they pass through a gap or round an edge."
+   ],
+   [
+    "Wavelength",
+    "The length of one complete wave."
+   ],
+   [
+    "Microwaves",
+    "Electromagnetic waves with wavelengths roughly from 1 mm to 30 cm."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Match the gap to the wave",
+    "body": "Diffraction is biggest when the gap is about the same size as the wavelength. Think of sea waves passing through a harbour entrance a few wave-lengths wide: they fan out.\n\nMicrowaves have wavelengths of centimetres, so a 3 cm gap suits them. Visible light is about 0.0005 mm, ultraviolet and X-rays even shorter. A 3 cm gap is enormous to them, so they go straight through with almost no spreading."
+   }
+  ],
+  "working": [],
+  "answer": "A: microwaves",
+  "write": [],
+  "traps": [
+   "B: ultraviolet has a wavelength around 10⁻⁸ m, about a million times smaller than the gap.",
+   "C: visible light (about 5 × 10⁻⁷ m) is far too short to diffract much through 3 cm.",
+   "D: X-rays (about 10⁻¹⁰ m) are even shorter."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "9",
+  "asked": "Asked: which statement is NOT true for a pair of forces from Newton's third law.",
+  "given": [],
+  "words": [
+   [
+    "Newton's third law",
+    "If object A pushes or pulls on object B, then B pushes or pulls back on A with a force of the same size, opposite direction, same type."
+   ],
+   [
+    "Force",
+    "A push or pull. Unit: newton (N). Lifting an apple takes about 1 N."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Two objects, always",
+    "body": "You push a wall; the wall pushes back on you. One force is on the wall, the other is on you. The pair always acts on two different objects. That is why they do not cancel each other out.\n\nThe pair are also the same type: if Earth pulls you by gravity, you pull Earth by gravity. They are equal in size and opposite in direction.\n\nThe question says 'not true', so you want the false statement: acting on the same body."
+   }
+  ],
+  "working": [],
+  "answer": "B: The forces are acting on the same body.",
+  "write": [],
+  "traps": [
+   "A: true. The pair always point in opposite directions.",
+   "C: true. The pair are always equal in size.",
+   "D: true, so wrong here. Pairs are always the same type (gravity with gravity). The most common wrong answer: some students pair weight with the floor's push, but those both act on you, so they are not a third-law pair."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "10",
+  "asked": "Asked: in an inelastic collision of X into stationary Y, with no outside forces, what is conserved?",
+  "given": [
+   [
+    "Collision type",
+    "inelastic",
+    "Some kinetic energy turns into heat, sound or damage"
+   ],
+   [
+    "External forces",
+    "none",
+    "Nothing outside pushes on X or Y"
+   ]
+  ],
+  "words": [
+   [
+    "Momentum",
+    "Mass × velocity (kg m s⁻¹). It measures how hard something is to stop."
+   ],
+   [
+    "Conserved",
+    "The total stays the same before and after."
+   ],
+   [
+    "Inelastic",
+    "A collision where total kinetic energy is not conserved."
+   ],
+   [
+    "Kinetic energy",
+    "Energy of movement, ½mv². Unit: joule (J)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Total momentum always survives",
+    "body": "With no outside forces, the total momentum of everything involved stays the same in any collision. Momentum just moves from X to Y. Like snooker: the cue ball slows, the other ball speeds up.\n\nSo X's momentum alone changes, and Y's alone changes, but their sum does not.\n\n'Inelastic' means some kinetic energy is lost to heat and sound, so total kinetic energy is not conserved."
+   }
+  ],
+  "working": [],
+  "answer": "C: momentum of X + momentum of Y",
+  "write": [],
+  "traps": [
+   "A: X slows down in the collision, so its momentum changes.",
+   "B: Y starts still and gets moving, so its momentum changes.",
+   "D: total kinetic energy is only conserved in an elastic collision; this one is inelastic."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "11",
+  "asked": "Asked: which of four junction diagrams could be correct.",
+  "given": [
+   [
+    "A",
+    "in: 1 A; out: 2 A, 4 A, 5 A",
+    "1 A in, 11 A out"
+   ],
+   [
+    "B",
+    "all four 1 A arrows point in",
+    "4 A in, nothing out"
+   ],
+   [
+    "C",
+    "in: three 1 A; out: one 1 A",
+    "3 A in, 1 A out"
+   ],
+   [
+    "D",
+    "in: 1 A, 5 A; out: 2 A, 4 A",
+    "6 A in, 6 A out"
+   ]
+  ],
+  "words": [
+   [
+    "Junction",
+    "A point where wires meet and the current splits or joins."
+   ],
+   [
+    "Current",
+    "The rate of flow of charge. Unit: amp (A)."
+   ],
+   [
+    "Kirchhoff's first law",
+    "Total current into a junction = total current out. Charge cannot pile up or vanish."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Water in pipes",
+    "body": "Whatever flows into a junction must flow out, like water where pipes meet. Check each arrow: towards the junction (in) or away (out)? Then add up each side."
+   }
+  ],
+  "working": [
+   "A: in 1, out 2 + 4 + 5 = 11 ✗",
+   "B: in 4, out 0 ✗",
+   "C: in 3, out 1 ✗",
+   "D: in 1 + 5 = 6, out 2 + 4 = 6 ✓"
+  ],
+  "answer": "D",
+  "write": [],
+  "traps": [
+   "A: 1 A in but 11 A out.",
+   "B: every arrow points in, so charge would pile up.",
+   "C: 3 A in, only 1 A out. It is B with one arrow reversed, so check each arrow."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "12",
+  "asked": "Asked: which property of light the double-slit experiment does NOT show.",
+  "given": [],
+  "words": [
+   [
+    "Diffraction",
+    "Waves spreading out after passing through a gap."
+   ],
+   [
+    "Refraction",
+    "A wave changing direction because it changes speed when going into a different material (like light entering glass)."
+   ],
+   [
+    "Superposition",
+    "Where two waves meet, they add together."
+   ],
+   [
+    "Young double-slit experiment",
+    "Light through two narrow slits makes a pattern of bright and dark stripes on a screen."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "What actually happens",
+    "body": "Light passes through each narrow slit and spreads out (diffraction). The two spread-out beams overlap and add up (superposition), making bright stripes where they arrive in step and dark ones where they cancel. Only waves do this, so it shows light's wave nature.\n\nThe light never goes into a different material, such as glass or water, so there is no change of speed and no refraction."
+   }
+  ],
+  "working": [],
+  "answer": "B: refraction",
+  "write": [],
+  "traps": [
+   "A: diffraction is needed: without spreading at the slits, the two beams would never overlap.",
+   "C: bright and dark stripes from overlapping waves are something only waves do, so this does show wave nature.",
+   "D: superposition is what makes the bright and dark stripes."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "13",
+  "asked": "Asked: the wavelength, from a double-slit set-up where the central and 6th bright fringes are 9 mm apart.",
+  "given": [
+   [
+    "D",
+    "3.5 m",
+    "Slits to screen"
+   ],
+   [
+    "a",
+    "1.5 mm",
+    "Gap between the slits"
+   ],
+   [
+    "Central to 6th fringe",
+    "9 mm",
+    "Covers 6 fringe gaps"
+   ]
+  ],
+  "words": [
+   [
+    "Fringe",
+    "One of the bright stripes on the screen."
+   ],
+   [
+    "Fringe separation (x)",
+    "Distance from one bright stripe to the next."
+   ],
+   [
+    "Wavelength (λ)",
+    "The length of one complete wave. Unit: m."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Count the gaps",
+    "body": "From the central fringe to the 6th you step across 6 gaps, like 6 stairs. So one gap is 9 mm ÷ 6 = 1.5 mm."
+   },
+   {
+    "h": "The formula",
+    "body": "The booklet gives λ = ax/D. Longer waves spread the stripes wider (bigger x); a further screen spreads them anyway, so divide by D. Convert to metres first."
+   }
+  ],
+  "working": [
+   "x = 9 ÷ 6 = 1.5 mm = 1.5 × 10⁻³ m",
+   "λ = ax/D = (1.5 × 10⁻³ × 1.5 × 10⁻³)/3.5 = 6.4 × 10⁻⁷ m"
+  ],
+  "answer": "A: 6.4 × 10⁻⁷ m",
+  "write": [],
+  "traps": [
+   "B: 3.9 × 10⁻⁶ m uses 9 mm as one gap: (1.5 × 10⁻³ × 9 × 10⁻³)/3.5 = 3.86 × 10⁻⁶. The most common wrong answer that year.",
+   "C: 6.4 × 10⁻¹ m leaves a and x in mm: 1.5 × 1.5/3.5 = 0.643.",
+   "D: 2.3 × 10⁻⁵ m multiplies by 6 instead of dividing: x = 54 mm gives 2.31 × 10⁻⁵."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "14",
+  "asked": "Asked: the frequency of a stationary sound wave whose adjacent nodes are 0.7 m apart.",
+  "given": [
+   [
+    "Node to node",
+    "0.7 m",
+    "Distance between two neighbouring still points"
+   ],
+   [
+    "Speed of sound, v",
+    "340 m s⁻¹",
+    "How fast sound travels in air"
+   ]
+  ],
+  "words": [
+   [
+    "Stationary wave",
+    "A wave trapped in place, making loops that vibrate without moving along."
+   ],
+   [
+    "Node",
+    "A point on it with no vibration."
+   ],
+   [
+    "Wavelength (λ)",
+    "The length of one complete wave. Unit: m."
+   ],
+   [
+    "Frequency (f)",
+    "Waves per second. Unit: hertz (Hz)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Nodes are half a wave apart",
+    "body": "Each loop sits between two nodes, and one loop is half a wavelength: a full wave has an up-hump and a down-hump. So λ = 2 × 0.7 = 1.4 m.\n\nThen the booklet's v = fλ (f waves, each λ long, pass per second) gives f = v/λ."
+   }
+  ],
+  "working": [
+   "λ = 2 × 0.7 = 1.4 m",
+   "f = v/λ = 340 / 1.4 = 243 Hz"
+  ],
+  "answer": "A: 243 Hz",
+  "write": [],
+  "traps": [
+   "B: 476 Hz is 340 × 1.4: multiplying instead of dividing.",
+   "C: 486 Hz takes node to node as a whole wavelength: 340/0.7 = 486. (The examiners' report links this slip to B, the most common wrong answer, but the numbers show it gives C.)",
+   "D: 971 Hz treats node to node as a quarter wavelength: 340/0.35 = 971."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "15",
+  "asked": "Asked: how much the spring's stored energy changes when it's squashed by 0.50 m, and whether it goes up or down.",
+  "given": [
+   [
+    "Force constant, k",
+    "4900 N m⁻¹",
+    "How stiff the spring is: 4900 newtons to squash it by 1 metre"
+   ],
+   [
+    "Compression, x",
+    "0.50 m",
+    "How far it is squashed"
+   ]
+  ],
+  "words": [
+   [
+    "Compress",
+    "Squash, so it gets shorter."
+   ],
+   [
+    "Elastic potential energy",
+    "Energy stored in a stretched or squashed object. Unit: joule (J)."
+   ],
+   [
+    "Force constant (k)",
+    "Force needed per metre of squash. Unit: N m⁻¹. Lifting an apple takes about 1 N."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Up or down?",
+    "body": "To squash a spring you have to push it while it moves. That pushing puts energy into the spring, and the spring stores it, like winding up a toy. Let go and it springs back out using that stored energy. So squashing increases its stored energy; stretching does too."
+   },
+   {
+    "h": "How much?",
+    "body": "The booklet gives energy = ½kx². The ½ is there because the spring pushes back harder the more it's squashed, so on average you push with half the final force."
+   }
+  ],
+  "working": [
+   "½ × 4900 × 0.50² = ½ × 4900 × 0.25 = 612.5 J ≈ 610 J"
+  ],
+  "answer": "C: increases by 610 J",
+  "write": [],
+  "traps": [
+   "A: right number but 'decreases': the most common wrong answer that year. You do work on the spring, so its store goes up.",
+   "B: forgot the ½ (4900 × 0.25 = 1225 ≈ 1200 J) and the direction is wrong too.",
+   "D: right direction but forgot the ½: 1225 J ≈ 1200 J."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "16",
+  "asked": "Asked: which stress-strain graph belongs to a brittle material.",
+  "given": [
+   [
+    "A",
+    "steep straight line that just stops",
+    "Proportional, then breaks"
+   ],
+   [
+    "B",
+    "curve bending over from the origin",
+    "No straight part"
+   ],
+   [
+    "C",
+    "straight line, then levels off",
+    "Keeps stretching at nearly constant stress"
+   ],
+   [
+    "D",
+    "tiny steep rise, then long almost flat line",
+    "Stretches a long way"
+   ]
+  ],
+  "words": [
+   [
+    "Stress",
+    "Force per unit area on a material (N m⁻², or Pa)."
+   ],
+   [
+    "Strain",
+    "Extension divided by original length; how stretched it is. No unit."
+   ],
+   [
+    "Elastic",
+    "Goes back to its original shape when the force is removed."
+   ],
+   [
+    "Brittle",
+    "Breaks suddenly without stretching permanently first, like glass."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Snap, no stretch",
+    "body": "A brittle material stays elastic (stress proportional to strain, a straight line) right up until it breaks. There is no stretchy stage, so its graph is a straight line that just stops: A.\n\nA long flat section, as in C and D, means it keeps stretching permanently without needing more stress. That is the sign of a ductile material, such as copper, which can be drawn out into wire."
+   }
+  ],
+  "working": [],
+  "answer": "A",
+  "write": [],
+  "traps": [
+   "B: curved from the start, with no straight elastic part. A brittle material is straight until it snaps.",
+   "C: the levelled-off section is permanent stretching: a ductile metal.",
+   "D: an even longer flat section: very ductile, the opposite of brittle."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "17",
+  "asked": "Asked: which statement about a cell's e.m.f. is correct.",
+  "given": [],
+  "words": [
+   [
+    "Electromotive force (e.m.f.)",
+    "Energy turned into electrical energy per coulomb of charge passing through the cell. Unit: volt (V), 1 V = 1 J per coulomb."
+   ],
+   [
+    "Internal resistance (r)",
+    "Resistance inside the cell itself, which wastes some energy as heat."
+   ],
+   [
+    "Potential difference (p.d.)",
+    "Energy transferred out of electrical form per coulomb between two points. Unit: volt (V)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Measure with no current",
+    "body": "Some of the e.m.f. is used up inside the cell (the 'lost volts', Ir, where I is the current). The rest appears across the cell's terminals: terminal p.d. = ε − Ir.\n\nIf no current flows (I = 0), nothing is lost inside, so the terminal p.d. equals the e.m.f. That is D."
+   }
+  ],
+  "working": [],
+  "answer": "D: It is equal to the p.d. measured across the terminals of the cell when there is no current.",
+  "write": [],
+  "traps": [
+   "A: 'per volt' should be 'per coulomb'. The most common wrong answer; a volt already means joules per coulomb.",
+   "B: energy turned to heat in the outside circuit (the load) is only part of it, and is not per coulomb. Some is lost inside the cell too.",
+   "C: the p.d. across the internal resistance is the lost volts (Ir), not the e.m.f."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "18",
+  "asked": "Asked: which way the ray goes at P, where it meets the flat glass-air face at 50° to the normal (glass n = 1.5).",
+  "given": [
+   [
+    "n",
+    "1.5",
+    "Light is 1.5 times slower in this glass than in air"
+   ],
+   [
+    "Angle at P",
+    "50°",
+    "From the dashed normal at the centre of the flat face"
+   ],
+   [
+    "Paths",
+    "A, B, C, D",
+    "A: back up into the glass. B: along the flat face. C: out below, bent well away from the normal. D: out below, nearly straight down"
+   ]
+  ],
+  "words": [
+   [
+    "Normal",
+    "An imaginary line at 90° to a surface; angles are measured from it."
+   ],
+   [
+    "Critical angle (C)",
+    "The angle inside the glass above which light cannot get out, and all of it reflects back (total internal reflection)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Too slanted to escape?",
+    "body": "Light leaving glass bends away from the normal, more so the more slanted it hits. At the critical angle it skims along the surface; beyond that it reflects back, like a stone skimming off water.\n\nThe booklet gives sin C = 1/n, so C = 41.8°. The ray hits at 50°, which is bigger, so it reflects back up at 50°: path A."
+   }
+  ],
+  "working": [
+   "sin C = 1/1.5 = 0.667, so C = 41.8°",
+   "50° > 41.8°, so total internal reflection: path A"
+  ],
+  "answer": "A",
+  "write": [],
+  "traps": [
+   "B: skimming along the surface happens only at exactly 41.8°.",
+   "C: escaping needs an angle below 41.8°; here sin r = 1.5 × sin 50° = 1.15, impossible. One of the two most common wrong answers.",
+   "D: bending towards the normal happens going into glass, not out. Also common."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "19",
+  "asked": "Asked: the percentage uncertainty in the energy W = VIt from the given readings.",
+  "given": [
+   [
+    "p.d., V",
+    "12 ± 0.20 V",
+    "Anywhere from 11.8 to 12.2 V"
+   ],
+   [
+    "Current, I",
+    "80 ± 1.0 mA",
+    "79 to 81 mA"
+   ],
+   [
+    "Time, t",
+    "60 ± 0.01 s",
+    "Very precise"
+   ]
+  ],
+  "words": [
+   [
+    "Uncertainty",
+    "The range either side of a reading within which the true value probably lies."
+   ],
+   [
+    "Percentage uncertainty",
+    "Uncertainty ÷ value × 100%."
+   ],
+   [
+    "Energy transferred, W",
+    "W = VIt (p.d. × current × time), in joules (J)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Multiplying? Add percentages",
+    "body": "W comes from multiplying V, I and t. When you multiply quantities, their percentage uncertainties add. You cannot add the raw ± values, because they have different units."
+   }
+  ],
+  "working": [
+   "%V = 0.20/12 × 100 = 1.67%",
+   "%I = 1.0/80 × 100 = 1.25%",
+   "%t = 0.01/60 × 100 = 0.017%",
+   "Total = 1.67 + 1.25 + 0.017 = 2.93% ≈ 2.9%"
+  ],
+  "answer": "C: 2.9%",
+  "write": [],
+  "traps": [
+   "A: 0.2% matches multiplying the raw ± values (0.20 × 1.0 × 0.01 = 0.002) and calling it 0.2%. Not a real method.",
+   "B: 1.2% adds the raw ± values: 0.20 + 1.0 + 0.01 = 1.21. Different units, so meaningless.",
+   "D: 7.2%: no standard slip gives this. It is far too big: the largest single part is only 1.67%."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "20",
+  "asked": "Asked: which calculation gives the upthrust on an object fully under water.",
+  "given": [],
+  "words": [
+   [
+    "Upthrust",
+    "The upward push a liquid or gas gives to an object in it. It is why things feel lighter in a swimming pool. Unit: newton (N)."
+   ],
+   [
+    "Displaced",
+    "Pushed out of the way. A fully sunk object pushes away its own volume of water."
+   ],
+   [
+    "g",
+    "The gravitational field strength, 9.81 N kg⁻¹: each kilogram weighs 9.81 N."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Archimedes' bath",
+    "body": "Climb into a full bath and water spills over: you have displaced it. The water used to be held up by the water around it. Now you are in its place, so the surrounding water pushes up on you with exactly the same force it used to give that water: its weight.\n\nWeight = mass × g (memorise W = mg). So upthrust = mass of water displaced × g."
+   }
+  ],
+  "working": [],
+  "answer": "C: mass of water displaced × g",
+  "write": [],
+  "traps": [
+   "A: density × g has units of N m⁻³, not newtons, and the object's density is irrelevant: upthrust depends on the water.",
+   "B: density of water × g is still per cubic metre; you need to multiply by the volume displaced to get a force.",
+   "D: volume × g has the wrong units (m³ × N kg⁻¹); it is missing the density of water."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(a)",
+  "asked": "Asked: show that the power to the bulb is P = 3I(ε − Ir) for three identical cells in series.",
+  "given": [
+   [
+    "Cells",
+    "3 identical, in series",
+    "End to end in one loop with the bulb"
+   ],
+   [
+    "Each cell",
+    "e.m.f. ε, internal resistance r",
+    "Energy per coulomb, and resistance inside"
+   ],
+   [
+    "Current",
+    "I",
+    "The same all round the loop"
+   ]
+  ],
+  "words": [
+   [
+    "E.m.f. (ε)",
+    "Energy a cell gives each coulomb of charge. Unit: volt (V)."
+   ],
+   [
+    "Internal resistance (r)",
+    "Resistance inside the cell, which wastes energy as heat."
+   ],
+   [
+    "p.d. (V)",
+    "Potential difference: energy per coulomb delivered to the bulb. Unit: volt."
+   ],
+   [
+    "Power (P)",
+    "Energy transferred per second. Unit: watt (W)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Three cells in a row",
+    "body": "Cells in series add like stacked steps: total e.m.f. 3ε, total internal resistance 3r. The current is still I, so put the 3 on ε and r, never on I.\n\nThe booklet's ε = I(R + r) rearranges to V = ε − Ir: the bulb gets the e.m.f. minus the volts lost inside. Then P = IV (booklet)."
+   }
+  ],
+  "working": [
+   "ε = Ir + V, so V = ε − Ir for one cell (B1)",
+   "Three cells: total e.m.f. = 3ε, total internal resistance = 3r, so 3ε = 3Ir + V (M1)",
+   "V across bulb = 3ε − 3Ir = 3(ε − Ir); P = IV = I × 3(ε − Ir) = 3I(ε − Ir) (A1)"
+  ],
+  "answer": "P = 3I(ε − Ir), shown via V = 3ε − 3Ir and P = IV",
+  "write": [],
+  "traps": [
+   "Writing just P = 3 × I(ε − Ir): examiners said it was unclear whether the 3 belonged to I or to ε and r, so this scored 1. Show 3ε and 3r.",
+   "Tripling the current: the scheme says 'Not reference to 3I'. The current in a series loop is the same everywhere."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(b)",
+  "asked": "Asked: why a torch battery with a large internal resistance is a bad thing.",
+  "given": [],
+  "words": [
+   [
+    "Internal resistance (r)",
+    "Resistance inside the battery itself. Unit: ohm (Ω)."
+   ],
+   [
+    "Lost volts",
+    "The p.d. (voltage) used up inside the battery, equal to Ir, where I is the current."
+   ],
+   [
+    "Dissipated",
+    "Wasted, usually as heat."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Energy wasted before it gets out",
+    "body": "Each coulomb gets ε worth of energy from the battery. Some is spent pushing through the battery's own resistance, which just warms it. A bigger r wastes more inside, leaving less for the bulb.\n\nPick one way of saying it (energy, p.d. or power) and stick with it for both marks."
+   }
+  ],
+  "working": [],
+  "answer": "More energy is wasted as heat in the large internal resistance, so less energy is delivered to the bulb.",
+  "write": [
+   "More energy is dissipated as heat in the larger internal resistance (B1), so less energy is transferred to the bulb (B1).",
+   "Or: larger lost volts (Ir), so the p.d. across the bulb (ε − Ir) is smaller.",
+   "Or: more power wasted (I²r), so less power delivered to the bulb."
+  ],
+  "traps": [
+   "Mixing approaches, e.g. 'more lost volts so less energy to the bulb': examiners said many lost a mark this way.",
+   "'Less current', 'dimmer bulb', 'batteries need replacing more often': ignored by the scheme.",
+   "Talking about efficiency or current without linking to internal resistance scored nothing."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(a)",
+  "asked": "Asked: the technician's power when pulling a box 3.5 m in 6 s with a 32 N rope at 50° to the horizontal.",
+  "given": [
+   [
+    "Rope force",
+    "32 N",
+    "How hard the rope pulls"
+   ],
+   [
+    "Angle",
+    "50° to the horizontal",
+    "The rope slopes up and back from the box's top corner"
+   ],
+   [
+    "Distance",
+    "3.5 m",
+    "How far the box slides along the floor"
+   ],
+   [
+    "Time",
+    "6 s",
+    "How long it takes"
+   ]
+  ],
+  "words": [
+   [
+    "Component",
+    "The part of a force that acts in one particular direction."
+   ],
+   [
+    "Work done",
+    "Force × distance moved in the direction of the force. Unit: joule (J)."
+   ],
+   [
+    "Power",
+    "Work done per second. Unit: watt (W), 1 W = 1 J per second."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Only the forward part counts",
+    "body": "The rope pulls partly forwards and partly upwards. The box only moves forwards, so only the forward part does work: 32 cos 50° (cos picks the side next to the angle, and the angle is from the horizontal).\n\nWork = Fx cos θ (booklet), then power = work ÷ time. Or use P = Fv with v = 3.5/6 = 0.583 m s⁻¹; both are accepted."
+   }
+  ],
+  "working": [
+   "Horizontal component = 32 cos 50° = 20.6 N (C1)",
+   "P = (32 cos 50° × 3.5) / 6 = 72.0 / 6 (C1)",
+   "P = 12 W (A1)"
+  ],
+  "answer": "12 W",
+  "write": [],
+  "traps": [
+   "Using sin 50°: 24.5 N × 0.583 = 14.3 W. sin gives the upward part, which does no work here.",
+   "Using the full 32 N: 32 × 3.5 / 6 = 18.7 W.",
+   "Forgetting to divide by time: 72 J is the work, not the power."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(b)",
+  "asked": "Asked: the moment about the hip H from the 5 kg box when the back is horizontal (θ = 90°), with its unit.",
+  "given": [
+   [
+    "Mass of box",
+    "5 kg",
+    "Turn it into a weight in newtons"
+   ],
+   [
+    "d",
+    "0.6 m",
+    "Along the back, from hip H to the shoulder point the box hangs straight below"
+   ],
+   [
+    "θ",
+    "90°",
+    "Angle at H between the upright legs and the back: the back is horizontal, at right angles to the weight line"
+   ],
+   [
+    "Diagram",
+    "person bent at the waist",
+    "Straight legs, back leaning forward, box hanging from the hands, weight W pointing down"
+   ]
+  ],
+  "words": [
+   [
+    "Moment",
+    "The turning effect of a force about a pivot: force × perpendicular distance. Unit: newton metre (N m)."
+   ],
+   [
+    "Pivot",
+    "The point something turns about; here the hip, H."
+   ],
+   [
+    "Weight",
+    "The force of gravity on a mass: W = mg, in newtons (N)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Force × lever length",
+    "body": "A heavy bag held at arm's length feels much harder than one held close: the turning effect grows with distance. Moment = force × perpendicular distance from the pivot (booklet).\n\nThe force is the weight, not the mass. Memorise W = mg: each kilogram weighs 9.81 N."
+   }
+  ],
+  "working": [
+   "Weight = 5 × 9.81 = 49.05 N",
+   "Moment = 5 × 9.81 × 0.6 (C1)",
+   "= 29.4 N m (A1, unit required)"
+  ],
+  "answer": "29.4 N m (29 or 30 also allowed)",
+  "write": [],
+  "traps": [
+   "Using mass instead of weight: 5 × 0.6 = 3.",
+   "Wrong or missing unit: not N/m or J. A moment is in N m."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(c)",
+  "asked": "Asked: explain why lifting with bent knees and a straighter spine is less likely to hurt the spine.",
+  "given": [
+   [
+    "Diagrams",
+    "three figures",
+    "Crouching beside the box on the floor, rising with the box in front, then standing upright holding it close to the chest"
+   ]
+  ],
+  "words": [
+   [
+    "Moment",
+    "Turning effect of a force: force × perpendicular distance from the pivot. Unit: N m."
+   ],
+   [
+    "Pivot",
+    "The point something turns about; here the hips."
+   ],
+   [
+    "Perpendicular distance",
+    "The distance from the pivot to the force's line, measured at 90° to that line."
+   ],
+   [
+    "Line of action",
+    "The line along which a force acts; for the weight, straight down through the box."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Shorter lever, smaller turning effect",
+    "body": "Bend from the waist and the box hangs far out in front of your hips: a long lever, so a big moment. Your back must supply an equally big opposing moment, which means a large force on the spine.\n\nWith bent knees and an upright back, the box's weight line passes close to the hips. Small distance, small moment, smaller force. Same weight, shorter lever."
+   }
+  ],
+  "working": [],
+  "answer": "Perpendicular distance from the weight's line of action to the hips is reduced, so the moment is smaller, so the force on the spine is smaller.",
+  "write": [
+   "The perpendicular distance between the line of action of the weight and the hips (pivot) is reduced (B1).",
+   "So the moment about the hips is reduced (M1).",
+   "So the force on the spine is reduced (A1)."
+  ],
+  "traps": [
+   "'Changes the centre of mass' or 'spreads the weight': ignored. Examiners said most answers were this vague and scored 0.",
+   "Ending with 'less stress on the spine' instead of 'less force': examiners said many lost the last mark this way.",
+   "Using the knees as the pivot: ignored. The pivot is the hips."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(a)",
+  "asked": "Asked: describe how to get enough readings to plot the thermistor's resistance against temperature, with a circuit diagram.",
+  "given": [
+   [
+    "Temperatures",
+    "50 °C falling to about 20 °C",
+    "Thermistor in distilled water as it cools"
+   ],
+   [
+    "Meters",
+    "voltmeter and ammeter",
+    "Used to find resistance"
+   ]
+  ],
+  "words": [
+   [
+    "Thermistor",
+    "A resistor whose resistance changes with temperature; here it falls as temperature rises."
+   ],
+   [
+    "Ammeter",
+    "Measures current. Goes in series: in the same loop as the component."
+   ],
+   [
+    "Voltmeter",
+    "Measures p.d. (voltage). Goes in parallel: connected across the component."
+   ],
+   [
+    "Resistance",
+    "R = V/I, in ohms (Ω). Memorise it."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Circuit and method",
+    "body": "Draw a cell or battery, the thermistor (a resistor box crossed by a diagonal line with a short flat tail), an ammeter in the loop with it, and a voltmeter across the thermistor only.\n\nAs the water cools, read the thermometer, current and p.d. together. Take plenty of readings at regular intervals (say every 5 °C) and work out each resistance with R = V/I."
+   }
+  ],
+  "working": [],
+  "answer": "Circuit with supply, ammeter in series and voltmeter across the thermistor; record temperature with corresponding V and I as the water cools; at least 5 readings at regular intervals; R = V/I.",
+  "write": [
+   "Circuit: battery, ammeter in series with the thermistor, voltmeter in parallel with the thermistor, all correct symbols (B1).",
+   "Measure the temperature with a thermometer and record the corresponding current and p.d. as the water cools (B1).",
+   "Take at least 5 readings / readings at regular temperature intervals, e.g. every 5 °C (B1).",
+   "Calculate resistance using R = V/I (B1)."
+  ],
+  "traps": [
+   "'Read the ammeter and voltmeter' without naming current and p.d.: examiners said this was not enough.",
+   "Voltmeter in series, ammeter in parallel, or a wrong thermistor symbol loses the circuit mark.",
+   "R = I/V loses the last mark. Extra parts such as a variable resistor are ignored, so do no harm."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(b)",
+  "asked": "Asked: use the two graphs to explain why the LED switches on above 30 °C.",
+  "given": [
+   [
+    "Circuit",
+    "5 V across 55 Ω resistor and thermistor in series",
+    "LED connected across the 55 Ω resistor"
+   ],
+   [
+    "Graph 1: R against θ",
+    "falling curve",
+    "About 30 Ω at 30 °C"
+   ],
+   [
+    "Graph 2: LED current against p.d.",
+    "zero until 3.0 V",
+    "Then rises steeply: the LED turns on at 3.0 V"
+   ]
+  ],
+  "words": [
+   [
+    "Potential divider",
+    "Two resistors in series sharing the supply voltage in proportion to their resistances."
+   ],
+   [
+    "Thermistor",
+    "Resistance falls as it gets hotter."
+   ],
+   [
+    "LED",
+    "Light-emitting diode: lights once the p.d. across it reaches its switch-on value."
+   ],
+   [
+    "p.d.",
+    "Potential difference (voltage), in volts (V)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Sharing the 5 V",
+    "body": "The 55 Ω resistor and thermistor share 5 V like a bill split by how much each ate: bigger resistance, bigger share. Warmer means lower thermistor resistance, so the 55 Ω resistor (and the LED across it) gets more.\n\nYou must use numbers from both graphs, with the booklet's V_out = R₂/(R₁ + R₂) × V_in. The LED's large resistance does not upset the sharing."
+   }
+  ],
+  "working": [
+   "LED graph: switches on at 3.0 V (C1)",
+   "Thermistor graph: R = 30 Ω at 30 °C (C1)",
+   "V_LED = 55/(55 + 30) × 5 (C1)",
+   "= 3.2 V, more than 3.0 V, so the LED is on (A1)"
+  ],
+  "answer": "At 30 °C the thermistor is 30 Ω, so V_LED = 3.2 V, above the 3.0 V switch-on.",
+  "write": [
+   "LED switches on at 3.0 V; at 30 °C the thermistor is 30 Ω, so the LED gets 55/85 × 5 = 3.2 V, above 3.0 V. Hotter gives an even bigger p.d."
+  ],
+  "traps": [
+   "'Temperature up, resistance down, p.d. up' with no graph numbers: examiners said this typical answer scored 0.",
+   "Putting the LED across the thermistor: 30/85 × 5 = 1.8 V.",
+   "Also accepted: thermistor p.d. 2.0 V gives 55 × 2/3 = 37 Ω, about 26 °C on the graph. A misread value still earns later marks."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(a)",
+  "asked": "Asked: explain why a falling feather reaches terminal velocity.",
+  "given": [],
+  "words": [
+   [
+    "Terminal velocity",
+    "The steady top speed a falling object reaches when it stops speeding up."
+   ],
+   [
+    "Air resistance (drag)",
+    "The backwards push of air on a moving object. It grows with speed."
+   ],
+   [
+    "Weight",
+    "The pull of gravity, W = mg, in newtons (N)."
+   ],
+   [
+    "Resultant force",
+    "The overall force left after adding up all forces, taking direction into account."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The race between two forces",
+    "body": "Just after release the feather is slow, so drag is tiny and weight wins: it speeds up. Faster means more drag. Weight stays the same.\n\nEventually drag (plus a tiny upward push from the air, called upthrust) equals weight. The resultant force is zero. Memorise F = ma: zero force means zero acceleration, so the speed stays constant."
+   }
+  ],
+  "working": [],
+  "answer": "Air resistance increases until it equals the weight; resultant force is zero, so acceleration is zero and velocity is constant.",
+  "write": [
+   "Weight = air resistance (+ upthrust) (B1).",
+   "So the resultant force is zero (B1).",
+   "So acceleration is zero / velocity is constant (B1)."
+  ],
+  "traps": [
+   "'The forces are balanced' does not earn the resultant-force mark (ignored). Say 'resultant force is zero'.",
+   "Saying the weight decreases: weight stays the same; drag is what changes.",
+   "'Velocity decreases' is ignored, and is wrong anyway."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(b)",
+  "asked": "Asked: the speed a heavy ball should hit the ground with after falling 2.0 m, ignoring air resistance.",
+  "given": [
+   [
+    "Height",
+    "2.0 m",
+    "Distance fallen"
+   ],
+   [
+    "Air resistance",
+    "negligible",
+    "Small enough to ignore"
+   ],
+   [
+    "Starting speed",
+    "0",
+    "It is released, not thrown"
+   ]
+  ],
+  "words": [
+   [
+    "Gravitational potential energy",
+    "Energy stored by height: Ep = mgh (memorise). Unit: J."
+   ],
+   [
+    "Kinetic energy",
+    "Energy of movement: Ek = ½mv² (memorise). Unit: J."
+   ],
+   [
+    "g",
+    "Acceleration due to gravity, 9.81 m s⁻²."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Height turns into speed",
+    "body": "As the ball falls, the energy stored by its height turns into movement energy. With no air resistance, none is lost: mgh = ½mv².\n\nMass cancels on both sides, which is why a heavy and a light ball land at the same speed without air. So v = √(2gh). The equation of motion v² = u² + 2as (booklet) gives the same thing."
+   }
+  ],
+  "working": [
+   "mgh = ½mv² (or v² = u² + 2as) (C1)",
+   "9.81 × 2.0 = ½v², so v² = 39.24 (C1)",
+   "v = √39.24 = 6.26 ≈ 6.3 m s⁻¹ (A1)"
+  ],
+  "answer": "6.3 m s⁻¹",
+  "write": [],
+  "traps": [
+   "Forgetting the square root: 39.2 is v², not v.",
+   "Forgetting the 2 (v² = gh): v = 4.43 m s⁻¹.",
+   "Using v = s/t or similar constant-speed thinking: the ball accelerates, so this does not apply."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(c)",
+  "asked": "Asked: calculate g from three stopwatch times for the ball to fall 2.0 m.",
+  "given": [
+   [
+    "Height, s",
+    "2.0 m",
+    "Distance fallen"
+   ],
+   [
+    "Times",
+    "0.62 s, 0.68 s, 0.60 s",
+    "Three repeat readings from a stopwatch"
+   ],
+   [
+    "Starting speed, u",
+    "0",
+    "Released from rest"
+   ]
+  ],
+  "words": [
+   [
+    "Mean",
+    "Add the readings and divide by how many there are."
+   ],
+   [
+    "Anomalous result",
+    "A reading that doesn't fit the pattern of the others."
+   ],
+   [
+    "g",
+    "The acceleration of a falling object, in m s⁻²."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Average, then the equation",
+    "body": "Find the mean of the repeats to smooth out small timing differences.\n\nThe booklet gives s = ut + ½at². With u = 0 it becomes s = ½gt², so g = 2s/t². The t² is there because the ball keeps speeding up, so distance grows faster and faster with time."
+   }
+  ],
+  "working": [
+   "Mean t = (0.62 + 0.68 + 0.60)/3 = 0.633 ≈ 0.63 s (C1)",
+   "2.0 = ½ × g × 0.63² (C1)",
+   "g = 4.0 / 0.63² = 10.1 m s⁻² (A1). Keeping t = 0.6333 s gives 9.97, which is also allowed, as is 10."
+  ],
+  "answer": "10.1 m s⁻² (9.97 and 10 also accepted)",
+  "write": [],
+  "traps": [
+   "Using one reading only, e.g. 0.62 s gives 10.4 m s⁻²: not 'the student's results'.",
+   "Dropping 0.68 s without calling it anomalous scores 1 mark. If you clearly call it anomalous, t = 0.61 s and g = 10.75 m s⁻² gets full marks.",
+   "Forgetting the ½: g = 2/0.63² = 5.0 m s⁻²."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(d)",
+  "asked": "Asked: suggest one improvement to timing the ball's fall with a stopwatch.",
+  "given": [
+   [
+    "Current method",
+    "hand-held stopwatch, about 0.6 s",
+    "Start on release, stop on landing"
+   ]
+  ],
+  "words": [
+   [
+    "Reaction time",
+    "The delay between seeing something and your hand responding, about 0.2 s."
+   ],
+   [
+    "Light gate",
+    "A beam of light and a sensor; when an object breaks the beam, it sends a signal to a timer or data logger."
+   ],
+   [
+    "Percentage uncertainty",
+    "Uncertainty ÷ measured value × 100%."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The real problem is your thumb",
+    "body": "A 0.2 s reaction delay is a third of a 0.6 s fall. Fix the timing, not the number of repeats.\n\nEither let electronics start and stop the clock, or drop from higher so the same reaction error is a smaller percentage of a longer time."
+   }
+  ],
+  "working": [],
+  "answer": "Use an electronic timer (e.g. light gates connected to a timer or data logger) to remove reaction-time errors; or increase the height to reduce the percentage uncertainty in t.",
+  "write": [
+   "Use light gates connected to an electronic timer/data logger (or a trapdoor release linked to a timer, or a video with a time stamp) (M1)",
+   "to remove errors due to human reaction time (A1).",
+   "Or: increase the drop height (M1), so the time is longer and its percentage uncertainty is smaller (A1)."
+  ],
+  "traps": [
+   "'Use light gates' without saying they connect to a timer or data logger: examiners said this was too vague for M1, and without M1 there is no A1.",
+   "'Reduce human error' is ignored. Say 'reaction time'.",
+   "'Increase height' without linking it to a smaller percentage uncertainty in the time loses A1."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(e)",
+  "asked": "Asked: sketch height against time for the ball, from release at 2.0 m until the top of its first bounce.",
+  "given": [
+   [
+    "Axes",
+    "h/m up, t across",
+    "Dashed lines at h = 2.0 m and at t = tmax"
+   ],
+   [
+    "Start and end",
+    "h = 2.0 m at t = 0; top of first bounce at tmax",
+    "Released from rest, then one bounce"
+   ]
+  ],
+  "words": [
+   [
+    "Gradient",
+    "The steepness of a graph. On a height-time graph it shows the speed."
+   ],
+   [
+    "Inelastic collision",
+    "A collision where some movement energy is lost as heat and sound."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Down steeper, up flatter",
+    "body": "The ball starts still (flat at the top) and speeds up as it falls, so the curve gets steeper until it hits h = 0.\n\nAfter the bounce it rises fast, then slows, so the curve gets flatter until it is level at the top, at tmax. The bounce loses some energy, so that top is below 2.0 m."
+   }
+  ],
+  "working": [],
+  "answer": "Curve from 2.0 m getting steeper down to h = 0, then a curve up getting less steep, levelling off below 2.0 m at tmax.",
+  "write": [
+   "Line starts at 2.0 m on the h axis and curves down, getting steeper, to h = 0 (B1).",
+   "From h = 0, curves up, getting less steep, to a maximum below 2.0 m at tmax (B1)."
+  ],
+  "traps": [
+   "Straight lines (constant speed): 'Not lines drawn for constant velocity'. Examiners said many drew this.",
+   "Bouncing back to 2.0 m: implies no energy lost; examiners named this misconception. Loses the second mark.",
+   "Curves bending the wrong way show the ball slowing as it falls."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(a)",
+  "asked": "Asked: state what KEmax means in Einstein's equation hf = ϕ + KEmax.",
+  "given": [],
+  "words": [
+   [
+    "Kinetic energy (KE)",
+    "Energy of movement. Unit: joule (J)."
+   ],
+   [
+    "Photoelectron",
+    "An electron knocked out of a metal surface by light."
+   ],
+   [
+    "Work function (ϕ)",
+    "The minimum energy needed for an electron to escape from the metal's surface."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Why 'maximum'?",
+    "body": "Each photon gives its energy hf to one electron. Part pays the cost of escaping (at least ϕ) and the rest is left as movement energy.\n\nElectrons at the surface pay only the minimum, ϕ, so they leave with the most kinetic energy. Electrons from deeper inside lose more on the way out. KEmax is that top value."
+   }
+  ],
+  "working": [],
+  "answer": "Maximum kinetic energy of the emitted (photo)electrons.",
+  "write": [
+   "The maximum kinetic energy of the emitted (photo)electrons (B1)."
+  ],
+  "traps": [
+   "Leaving out 'maximum': the definition is incomplete.",
+   "Leaving out 'emitted' (or released, escaped): examiners said many lost the mark for vague language."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(b)",
+  "asked": "Asked: explain why the negatively charged electroscope's leaf falls when electromagnetic radiation shines on its metal plate.",
+  "given": [
+   [
+    "Diagram 1",
+    "leaf raised",
+    "Extra electrons (minus signs) on plate, rod and leaf; the leaf stands out from the rod"
+   ],
+   [
+    "Diagram 2",
+    "radiation on plate, leaf down",
+    "Wavy arrows hit the metal plate; no minus signs; the leaf hangs against the rod"
+   ]
+  ],
+  "words": [
+   [
+    "Gold leaf electroscope",
+    "A metal plate and rod with a thin gold leaf; like charges on rod and leaf repel, so the leaf lifts when charged."
+   ],
+   [
+    "Photon",
+    "A single packet of electromagnetic energy."
+   ],
+   [
+    "Photoelectric effect",
+    "Electrons emitted from a metal surface when it absorbs photons."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Up, then down",
+    "body": "The extra electrons spread over plate, rod and leaf. Like charges repel, so the leaf is pushed away from the rod.\n\nEach photon hitting the plate gives all its energy to one electron (one-to-one). If that is enough, the electron escapes. The electroscope gradually loses its extra negative charge, repulsion weakens, and the leaf falls."
+   }
+  ],
+  "working": [],
+  "answer": "Electrons absorb photons (one-to-one), are emitted from the metal plate, so the electroscope loses negative charge and the leaf falls.",
+  "write": [
+   "Electrons on the metal surface absorb photons (one photon to one electron) (B1).",
+   "Electrons are emitted from the metal plate (B1).",
+   "The electroscope loses negative charge, so there is less repulsion and the leaf falls (B1)."
+  ],
+  "traps": [
+   "Electrons emitted from the gold leaf: not accepted. The radiation hits the plate.",
+   "Saying it becomes positively charged: not accepted, and examiners said many wrote this. It only loses its extra electrons."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(c)",
+  "asked": "Asked: explain why the leaf doesn't fall when the radiation's frequency is below the threshold frequency.",
+  "given": [
+   [
+    "Frequency",
+    "below threshold",
+    "Lower than the minimum frequency needed for emission from this metal"
+   ]
+  ],
+  "words": [
+   [
+    "Threshold frequency",
+    "The lowest frequency of light that can release electrons from a particular metal."
+   ],
+   [
+    "Photon energy",
+    "E = hf (booklet): proportional to frequency. Unit: joule (J)."
+   ],
+   [
+    "Work function (ϕ)",
+    "The minimum energy needed for an electron to escape the metal's surface."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "One photon, one electron",
+    "body": "An electron can only take energy from one photon at a time; it cannot save up from several. Below the threshold frequency, each photon's energy hf is less than the work function.\n\nSo no electron ever gets enough energy to escape. No electrons leave, the charge stays, and the leaf stays up. Making the light brighter or waiting longer just sends more weak photons; it doesn't help."
+   }
+  ],
+  "working": [],
+  "answer": "Each photon's energy is less than the work function, so no electron gains enough energy to be emitted.",
+  "write": [
+   "The energy of each photon is less than the work function of the metal (B1).",
+   "So an electron does not receive enough energy to be emitted (B1)."
+  ],
+  "traps": [
+   "Only defining threshold frequency or saying 'no electrons are emitted': the examiners said this was the typical 0-mark answer. You must compare photon energy with the work function.",
+   "Suggesting that longer exposure or brighter light would eventually work: wrong, because energy cannot be built up from several photons."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "26(a)",
+  "asked": "Asked: how viewing the LED through a cardboard tube makes each reading more accurate.",
+  "given": [
+   [
+    "Diagram",
+    "LED circuit",
+    "A power supply feeds a potentiometer (variable p.d.); the LED is connected to it with a voltmeter across the LED"
+   ],
+   [
+    "Measurement",
+    "V when the LED just starts to glow",
+    "Judged by eye"
+   ]
+  ],
+  "words": [
+   [
+    "Ambient light",
+    "Light from the surroundings, like room lights or windows."
+   ],
+   [
+    "Accuracy",
+    "How close a measurement is to the true value."
+   ],
+   [
+    "LED",
+    "Light-emitting diode: it starts to give out light once the p.d. across it is big enough."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Spotting a faint glow",
+    "body": "The reading depends on the exact moment the LED first glows. That first glow is very faint. In a bright room, it's hard to see, so you'd probably record a p.d. that is too high.\n\nThe tube blocks the room light, so even a tiny glow is easy to spot, and you catch the true switch-on p.d."
+   }
+  ],
+  "working": [],
+  "answer": "The tube removes ambient light, so it is easier to judge when the LED just starts to emit light.",
+  "write": [
+   "The tube removes/blocks ambient light from the surroundings (B1).",
+   "So it is easier to judge exactly when the LED just starts to emit, as the faint light is more visible (B1)."
+  ],
+  "traps": [
+   "Saying it 'makes the LED brighter' or 'focuses the light': the tube does not change the LED; it blocks other light.",
+   "Only one of the two ideas (blocks light, or easier to see) gets just 1 mark: link them."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "26(b)",
+  "asked": "Asked: use the V against f graph to find the Planck constant.",
+  "given": [
+   [
+    "Graph",
+    "straight line through the origin",
+    "V/V (0 to 1.8) up, f/10¹⁴ Hz (0 to 7.0) across; ends at about 1.52 V at 7.0"
+   ],
+   [
+    "Reading",
+    "f = 6.0 × 10¹⁴ Hz, V = 1.30 V",
+    "A point far along the line"
+   ],
+   [
+    "e",
+    "1.60 × 10⁻¹⁹ C",
+    "Charge on an electron (data booklet)"
+   ]
+  ],
+  "words": [
+   [
+    "Planck constant (h)",
+    "The number linking a photon's energy to its frequency: E = hf. Unit: J s."
+   ],
+   [
+    "Gradient",
+    "Steepness of a straight line: change up ÷ change across."
+   ],
+   [
+    "eV",
+    "Energy given to an electron by a p.d. V: charge × voltage. Unit: J."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Why the graph works",
+    "body": "When the LED just glows, the energy each electron gets from the p.d. (eV) becomes one photon's energy (hf). So V = (h/e) × f: a straight line with gradient h/e, giving h = gradient × e.\n\nUse a big triangle covering at least half the line (at least 3.5 × 10¹⁴ Hz across), and remember the 10¹⁴."
+   }
+  ],
+  "working": [
+   "Gradient = 1.30 / (6.0 × 10¹⁴) = 2.17 × 10⁻¹⁵ V s, using at least half the line (B1)",
+   "eV = hf, so h = gradient × e (C1)",
+   "h = 2.17 × 10⁻¹⁵ × 1.6 × 10⁻¹⁹ = 3.47 × 10⁻³⁴ ≈ 3.5 × 10⁻³⁴ J s (A1)"
+  ],
+  "answer": "3.5 × 10⁻³⁴ J s (3.4 to 3.5 × 10⁻³⁴ accepted)",
+  "write": [],
+  "traps": [
+   "Small gradient triangle (less than half the line): loses B1. The examiners named this as a main reason for 0.",
+   "Ignoring the 10¹⁴: gradient 1.30/6.0 = 0.217 gives h = 3.5 × 10⁻²⁰, wildly wrong.",
+   "Forgetting to multiply by e: stopping at 2.17 × 10⁻¹⁵ gives the gradient, not h."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "26(c)",
+  "asked": "Asked: the percentage uncertainty in the student's h, compared with the accepted 6.63 × 10⁻³⁴ J s.",
+  "given": [
+   [
+    "Accepted value",
+    "6.63 × 10⁻³⁴ J s",
+    "The true value scientists agree on"
+   ],
+   [
+    "Student's value",
+    "3.5 × 10⁻³⁴ J s",
+    "From part (b)"
+   ]
+  ],
+  "words": [
+   [
+    "Accepted value",
+    "The value of a quantity generally agreed to be correct."
+   ],
+   [
+    "Percentage difference",
+    "How far off you are, as a percentage of the accepted value."
+   ],
+   [
+    "Planck constant (h)",
+    "Links photon energy to frequency, E = hf. Unit: J s."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "How far off, out of what?",
+    "body": "First find how far off the student is (the difference). Then compare that with the true value, because the true value is your yardstick.\n\nThink of it like a price cut: a £10 item sold for £5.30 is £4.70 off, which is 47% of the original price."
+   }
+  ],
+  "working": [
+   "(6.63 − 3.5) × 10⁻³⁴ / 6.63 × 10⁻³⁴ (C1)",
+   "= 3.13 / 6.63 × 100 = 47% (A1). With h = 3.4 × 10⁻³⁴ it is 49%; 47% to 49% allowed, error carried forward from (b)."
+  ],
+  "answer": "47% (47% to 49% accepted)",
+  "write": [],
+  "traps": [
+   "Doing student ÷ accepted × 100 = 52.8%, then giving 53% or 50%: specifically not accepted. The examiners said this was the most common mistake.",
+   "Dividing by the student's value: (6.63 − 3.5)/3.5 = 89%, wrong yardstick.",
+   "Forgetting × 100 gives 0.47, which is not a percentage."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "26(d)",
+  "asked": "Asked: is the student right that the blue LED (6.38 × 10¹⁴ Hz) emits more photons per second than the red one (3.3 × 10¹⁵ s⁻¹), if both are 1 mW?",
+  "given": [
+   [
+    "Red LED",
+    "3.3 × 10¹⁵ photons per second",
+    "Given"
+   ],
+   [
+    "Blue light",
+    "6.38 × 10¹⁴ Hz",
+    "Its frequency"
+   ],
+   [
+    "Power of each",
+    "1 mW = 1 × 10⁻³ W",
+    "0.001 J of light each second"
+   ]
+  ],
+  "words": [
+   [
+    "Photon",
+    "A single packet of light energy."
+   ],
+   [
+    "Power",
+    "Energy per second. Unit: watt (W); 1 mW is a thousandth of a watt."
+   ],
+   [
+    "Frequency",
+    "Waves per second. Unit: hertz (Hz)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Bigger packets, fewer of them",
+    "body": "Both LEDs give out the same energy each second. Blue has a higher frequency than red, so each blue photon carries more energy (E = hf, booklet, with h = 6.63 × 10⁻³⁴ J s given).\n\nSame total in bigger packets means fewer packets, like paying £10 in £2 coins rather than 50p coins. So photons per second = power ÷ energy of one photon."
+   }
+  ],
+  "working": [
+   "E = hf = 6.63 × 10⁻³⁴ × 6.38 × 10¹⁴ = 4.23 × 10⁻¹⁹ J (C1)",
+   "Number per second = 1 × 10⁻³ / 4.23 × 10⁻¹⁹ (C1)",
+   "= 2.4 × 10¹⁵ per second, which is less than the red LED's 3.3 × 10¹⁵, so the student is incorrect (A1)"
+  ],
+  "answer": "Blue: 2.4 × 10¹⁵ photons per second, fewer than red (3.3 × 10¹⁵), so the student is incorrect.",
+  "write": [],
+  "traps": [
+   "Not converting mW: 1/4.23 × 10⁻¹⁹ = 2.4 × 10¹⁸, which wrongly makes blue look like more.",
+   "Not comparing with 3.3 × 10¹⁵ and saying the student is wrong loses A1.",
+   "Not using number = power ÷ photon energy: examiners said this is where most lost marks."
+  ],
+  "flag": ""
+ }
+]

@@ -227,6 +227,19 @@ button { font: inherit; color: inherit; }
 .note .ans { font: 500 13px/1.4 var(--f-mono); overflow-wrap: anywhere; }
 .note details summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12px; }
 .note details.kn { display: grid; gap: 6px; }
+.xpb { display: grid; gap: 4px; font-size: 13.5px; line-height: 1.55; }
+.xpb p { margin: 0 0 6px; }
+.xpb .xasked { font-weight: 600; margin-bottom: 4px; }
+.xpb .xh { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-top: 8px; }
+.xtw { overflow-x: auto; }
+.xt { border-collapse: collapse; width: 100%; font-size: 13px; }
+.xt td { border-top: 1px solid var(--line); padding: 5px 8px 5px 0; vertical-align: top; }
+.xt td:first-child { font-weight: 600; white-space: nowrap; }
+.xw { margin: 0; display: grid; gap: 4px; }
+.xw div { display: grid; grid-template-columns: minmax(90px, max-content) minmax(0, 1fr); gap: 10px; }
+.xw dt { font-weight: 600; } .xw dd { margin: 0; }
+@media (max-width: 640px) { .xw div { grid-template-columns: minmax(0, 1fr); gap: 0; } .xt td:first-child { white-space: normal; } }
+.xwrite { margin: 0; padding-left: 18px; }
 .note details[open] summary { margin-bottom: 8px; }
 .note .blk + .blk { margin-top: 8px; }
 .shared { font-size: 12px; color: var(--ink-3); padding: 6px 0; }
@@ -1515,6 +1528,27 @@ function erFor(ex, p) {
 }
 let KNOW = {}; const KIND_NAME = { P: "Principle", E: "Equation", D: "Definition", F: "Fact to remember", K: "Practical know-how", M: "Maths skill" };
 const KIND_PLURAL = { P: "Principles", E: "Equations", D: "Definitions", F: "Facts to remember", K: "Practical know-how", M: "Maths skills" };
+const EXPL_AVAIL = new Set(["1:jun2024"]); const EXPL = {};
+function mdLite(t) { return String(t || "").split(/\*\*(.+?)\*\*/g).map((x, i) => i % 2 ? html`<b key=${i}>${x}</b>` : x); }
+function paras(t) { return String(t || "").split(/\n\n+/).map((x, i) => html`<p key=${i}>${mdLite(x)}</p>`); }
+function Explained({ p }) {
+  const key = p.paper + ":" + p.slug; const [d, setD] = useState(() => EXPL[key] && EXPL[key].data || null); const [open, setOpen] = useState(false);
+  useEffect(() => { if (!open || d) return; if (!EXPL[key]) EXPL[key] = { prom: fetch("data/explain/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (EXPL[key].data = j)) }; EXPL[key].prom.then(setD).catch(() => setD([])); }, [open]);
+  const e = d && d.find(x => String(x.q) === String(p.q));
+  return html`<details class="kn xp" onToggle=${ev => setOpen(ev.currentTarget.open)}><summary>Explained from scratch</summary>
+    ${!d ? html`<p class="shared">Loading…</p>` : !e ? html`<p class="shared">Not written for this part yet.</p>` : html`<div class="xpb">
+      ${e.asked ? html`<p class="xasked">${mdLite(e.asked)}</p>` : null}
+      ${e.given?.length ? html`<div class="xh">What the question gives you</div><div class="xtw"><table class="xt"><tbody>${e.given.map((r, i) => html`<tr key=${i}>${r.map((c, j) => html`<td key=${j}>${mdLite(c)}</td>`)}</tr>`)}</tbody></table></div>` : null}
+      ${e.words?.length ? html`<div class="xh">Key words</div><dl class="xw">${e.words.map((w, i) => html`<div key=${i}><dt>${w[0]}</dt><dd>${mdLite(w[1])}</dd></div>`)}</dl>` : null}
+      ${(e.sections || []).map((s, i) => html`<div key=${i}><div class="xh">${s.h}</div>${paras(s.body)}</div>`)}
+      ${e.working?.length ? html`<div class="xh">Working</div><ol class="steps">${e.working.map((x, i) => html`<li key=${i}>${mdLite(x)}</li>`)}</ol>` : null}
+      ${e.answer ? html`<div class="xh">Answer</div><div class="ans">${mdLite(e.answer)}</div>` : null}
+      ${e.write?.length ? html`<div class="xh">What to write</div><ul class="xwrite">${e.write.map((x, i) => html`<li key=${i}>${mdLite(x)}</li>`)}</ul>` : null}
+      ${e.traps?.length ? html`<div class="blk pen"><span class="h">${/^[A-D][:.)]/.test(e.traps[0]) ? "Why the other answers are wrong" : "Traps"}</span><ul>${e.traps.map((x, i) => html`<li key=${i}>${mdLite(x)}</li>`)}</ul></div>` : null}
+      ${e.flag ? html`<p class="shared">Check against the paper: ${e.flag}</p>` : null}
+    </div>`}
+  </details>`;
+}
 function PartNote({ p, showAnswer, nm, er, rc }) {
   const L = (arr) => arr && arr.length ? html`<ul>${arr.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul>` : null;
   return html`<div class="note">
@@ -1537,6 +1571,7 @@ function PartNote({ p, showAnswer, nm, er, rc }) {
       ${er.good_practice?.length ? html`<div class="blk"><span class="h">What strong answers did</span>${L(er.good_practice)}</div>` : null}
       ${rc ? html`<div class="blk pen"><span class="h">Why marks were lost · ${rc.causes.map(c => RC_LABEL[c] || c).join(", ")}</span><p style=${{ margin: 0 }}>${rc.what_went_wrong}</p><span class="h" style=${{ color: "var(--accent)", marginTop: "6px" }}>Fix</span><p style=${{ margin: 0 }}>${rc.fix}</p></div>` : null}
     </details>`}
+    ${showAnswer && EXPL_AVAIL.has(p.paper + ":" + p.slug) && !p.withdrawn ? html`<${Explained} p=${p} />` : null}
     ${showAnswer && p.decode ? html`<details class="kn decode" open><summary>Decode</summary><dl class="dec">
       <dt>What it really is</dt><dd>${p.decode.really}</dd>
       <dt>Cues in the question</dt><dd>${p.decode.cues}</dd>
