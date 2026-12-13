@@ -1,0 +1,3103 @@
+{
+ "paper": 1,
+ "series": "Claude Paper: definitions",
+ "slug": "defs",
+ "questions": [
+  {
+   "n": 1,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>A delivery drone hovers at a fixed height above a field. It releases a parcel fitted with a small parachute. The parcel falls vertically.</p>",
+   "parts": [
+    {
+     "q": "1(a)",
+     "text": "<p>The displacement and the acceleration of the parcel are both vector quantities.</p><p>State what is meant by a <b>vector</b> quantity. Name one other vector quantity that could be used to describe the motion of the falling parcel.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "has magnitude <b>and</b> direction<br><b>and</b> a correct example, e.g. velocity / momentum / weight / drag / force",
+       "mark": "B1",
+       "guidance": "Both the definition and a valid example are needed for the mark<br><b>Not</b> speed / distance / mass / energy as the example<br><b>Not</b> displacement or acceleration as the example (given in the question)<br>Allow ‘size’ for magnitude"
+      }
+     ],
+     "working": [
+      "Vector: magnitude and direction. Example: velocity (or momentum, weight, drag)."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of a vector quantity, with an example drawn from a falling parcel",
+     "answer": "A quantity with both magnitude and direction, e.g. velocity.",
+     "marking_points": [
+      "B1: has magnitude and directionand a correct example, e.g. velocity / momentum / weight / drag / force"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.3.1(a)",
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3",
+      "D6"
+     ],
+     "needs": [
+      "D-kinematics",
+      "P-vectors"
+     ],
+     "assumed": "Vectors have magnitude and direction; speed, distance and mass are scalars.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "1(b)"
+      }
+     ],
+     "trap": "Giving speed as the example, or repeating a vector already named in the question."
+    },
+    {
+     "q": "1(b)",
+     "text": "<p>Define <b>acceleration</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "rate of change of velocity",
+       "mark": "B1",
+       "guidance": "Allow change in velocity ÷ time (taken) / change of velocity per unit time<br>Allow <i>a</i> = Δ<i>v</i>/Δ<i>t</i> with symbols defined<br><b>Not</b> rate of change of speed<br><b>Not</b> ‘velocity per second’ / ‘change in velocity’ alone"
+      }
+     ],
+     "working": [
+      "a = Δv/Δt"
+     ],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "definition of acceleration",
+     "answer": "Rate of change of velocity.",
+     "marking_points": [
+      "B1: rate of change of velocity"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "D-kinematics"
+     ],
+     "assumed": "Acceleration is defined from velocity, a vector, not from speed.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "1(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(a)"
+      }
+     ],
+     "trap": "‘Rate of change of speed’ loses the mark."
+    },
+    {
+     "q": "1(c)",
+     "text": "<p>The parcel soon reaches its terminal velocity.</p><p>State what is meant by <b>terminal velocity</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the constant / maximum velocity of the parcel when the resultant force on it is zero",
+       "mark": "B1",
+       "guidance": "Allow when drag (+ upthrust) = weight / drag balances weight / acceleration is zero<br>Both ideas are needed: constant (or maximum) velocity <b>and</b> zero resultant force (or drag = weight)<br><b>Not</b> ‘forces are balanced’ without saying which forces or that the resultant is zero<br><b>Not</b> ‘the speed at which it hits the ground’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of terminal velocity for a parcel falling on a parachute",
+     "answer": "Constant (maximum) velocity reached when drag equals weight, so resultant force is zero.",
+     "marking_points": [
+      "B1: the constant / maximum velocity of the parcel when the resultant force on it is zero"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.2(d)(i)",
+      "3.2.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-terminal",
+      "D-forces"
+     ],
+     "assumed": "At terminal velocity the drag has grown to equal the weight, so acceleration is zero.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "24(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "1(d)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "3"
+      }
+     ],
+     "trap": "Saying only ‘maximum speed’ with no reference to zero resultant force."
+    },
+    {
+     "q": "1(d)",
+     "text": "<p>When the parcel falls at terminal velocity, the drag on the parcel is equal in magnitude and opposite in direction to its weight. A student states that this is an example of Newton’s third law.</p><p>Explain why the student is wrong.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Newton’s third law forces act on <b>different</b> objects but drag and weight both act on the parcel",
+       "mark": "B1",
+       "guidance": "Allow ‘a Newton’s third law pair acts on two objects that interact’<br><b>Not</b> ‘the forces are not equal’"
+      },
+      {
+       "answer": "they are different types of force (gravitational and contact / air resistance)<br><b>or</b> the third-law partner of the weight is the (gravitational) pull of the parcel on the Earth",
+       "mark": "B1",
+       "guidance": "Allow N3 forces must be of the same type<br>Allow the partner of the drag is the force of the parcel on the air<br>Ignore references to Newton’s first law / equilibrium"
+      }
+     ],
+     "working": [
+      "Third-law pair: same type, act on two different interacting bodies.",
+      "Weight (Earth on parcel) pairs with parcel pulling Earth; drag (air on parcel) pairs with parcel pushing air."
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "why equal drag and weight on a parcel at terminal velocity are not a Newton’s third law pair",
+     "answer": "N3 pairs act on different bodies and are the same type; drag and weight both act on the parcel and are different types.",
+     "marking_points": [
+      "B1: Newton’s third law forces act on different objects but drag and weight both act on the parcel",
+      "B1: they are different types of force (gravitational and contact / air resistance)or the third-law partner of the weight is the (gravitational) pull of the parcel on the Earth"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.5.1(a)",
+      "3.2.2(d)(i)"
+     ],
+     "moves": [
+      "explain-chain",
+      "definition"
+     ],
+     "sub": [
+      "P2",
+      "P4"
+     ],
+     "needs": [
+      "P-newton3",
+      "P-newton1",
+      "D-forces"
+     ],
+     "assumed": "A third-law pair: equal, opposite, same type, acting on the two different interacting bodies.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(b)(i)"
+      }
+     ],
+     "trap": "Equal and opposite forces on one object are balanced forces (N1), not a third-law pair."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>A small crane is bolted to the deck of a barge in a harbour. The crane has a horizontal jib. A load hangs from one end of the jib and a concrete counterweight is fixed to the other end.</p>",
+   "parts": [
+    {
+     "q": "2(a)",
+     "text": "<p>Define the <b>moment</b> of a force about a point.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "force × perpendicular distance from the point to the line of action of the force",
+       "mark": "B1",
+       "guidance": "Allow <i>Fx</i> with <i>x</i> defined as the perpendicular distance<br>Allow ‘perpendicular distance from the point / pivot to the force’<br><b>Not</b> force × distance (‘perpendicular’ needed)"
+      }
+     ],
+     "working": [
+      "moment = F × x (x perpendicular to line of action)"
+     ],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "definition of the moment of a force",
+     "answer": "Force × perpendicular distance from the point to the line of action of the force.",
+     "marking_points": [
+      "B1: force × perpendicular distance from the point to the line of action of the force"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.3(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "E-moment"
+     ],
+     "assumed": "Only the perpendicular distance to the line of action counts in a moment.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "10"
+      }
+     ],
+     "trap": "Leaving out ‘perpendicular’ (force × distance)."
+    },
+    {
+     "q": "2(b)",
+     "text": "<p>State the <b>principle of moments</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "for a body in equilibrium",
+       "mark": "B1",
+       "guidance": "Allow ‘for a balanced object’ / ‘for an object that is not rotating’"
+      },
+      {
+       "answer": "the sum of the clockwise moments about any point = the sum of the anticlockwise moments about the same point",
+       "mark": "B1",
+       "guidance": "Allow ‘(about) a point / a pivot’<br>Allow total / net clockwise moment = total anticlockwise moment<br>Allow ‘resultant moment (about any point) is zero’<br><b>Not</b> ‘clockwise moment = anticlockwise moment’ with no reference to sum / total"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of the principle of moments",
+     "answer": "For a body in equilibrium, total clockwise moment about any point = total anticlockwise moment about that point.",
+     "marking_points": [
+      "B1: for a body in equilibrium",
+      "B1: the sum of the clockwise moments about any point = the sum of the anticlockwise moments about the same point"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.3(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-moments"
+     ],
+     "assumed": "The principle applies only to a body in equilibrium; moments must be taken about the same point.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "24(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "22(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "1(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "3(b)(ii)"
+      }
+     ],
+     "trap": "Forgetting the equilibrium condition or that both sums are about the same point."
+    },
+    {
+     "q": "2(c)",
+     "text": "<p>State the <b>two</b> conditions that must be met for the jib to be in equilibrium.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "resultant force (on the jib) is zero (in any direction)",
+       "mark": "B1",
+       "guidance": "Allow net force = 0 / total upward force = total downward force (<b>and</b> total force left = total right)<br><b>Not</b> ‘forces are balanced’ alone"
+      },
+      {
+       "answer": "resultant moment (on the jib) about any point is zero",
+       "mark": "B1",
+       "guidance": "Allow sum of clockwise moments = sum of anticlockwise moments (about any point)<br>Allow torque for moment<br><b>Not</b> ‘moments are balanced’ alone"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "two conditions for the equilibrium of a crane jib",
+     "answer": "Zero resultant force in every direction and zero resultant moment about every point.",
+     "marking_points": [
+      "B1: resultant force (on the jib) is zero (in any direction)",
+      "B1: resultant moment (on the jib) about any point is zero"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.3(e)",
+      "3.2.3(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2",
+      "P5"
+     ],
+     "needs": [
+      "P-newton1",
+      "P-moments"
+     ],
+     "assumed": "Equilibrium needs no resultant force (no acceleration) and no resultant moment (no rotation).",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "4(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "3(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "16"
+      }
+     ],
+     "trap": "Writing ‘balanced’ instead of ‘resultant … is zero’."
+    },
+    {
+     "q": "2(d)",
+     "text": "<p>When the crane is installed, an engineer needs to know the position of its centre of gravity.</p><p>State what is meant by the <b>centre of gravity</b> of an object.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the point where the (entire) weight of the object appears to act",
+       "mark": "B1",
+       "guidance": "Allow ‘can be taken to act’ / ‘seems to act’<br>Allow gravitational force for weight<br><b>Not</b> ‘where gravity acts’ / ‘where the mass acts’ / ‘the centre of the object’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of centre of gravity",
+     "answer": "Point at which the whole weight of the object appears to act.",
+     "marking_points": [
+      "B1: the point where the (entire) weight of the object appears to act"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.3(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-centre-gravity"
+     ],
+     "assumed": "Weight acts on every part of the body; the centre of gravity is where it may be taken to act.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "4(b)(ii)"
+      }
+     ],
+     "trap": "‘Where gravity acts’ or ‘where the mass is concentrated’ are not credited."
+    },
+    {
+     "q": "2(e)",
+     "text": "<p>The barge floats with part of its hull below the surface of the sea water.</p><p>State <b>Archimedes’ principle</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the upthrust on an object in a fluid is equal to the weight of the fluid it displaces",
+       "mark": "B1",
+       "guidance": "Allow ‘the upward force’ for upthrust<br>Allow ‘liquid / water’ for fluid<br><b>Not</b> ‘mass of fluid displaced’ / ‘volume of fluid displaced’<br><b>Not</b> ‘upthrust = weight of the object’ (true only for a floating object)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of Archimedes’ principle for a floating barge",
+     "answer": "Upthrust equals the weight of fluid displaced.",
+     "marking_points": [
+      "B1: the upthrust on an object in a fluid is equal to the weight of the fluid it displaces"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.4(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "E-upthrust",
+      "D-forces"
+     ],
+     "assumed": "Upthrust equals the weight (not mass or volume) of the displaced fluid, floating or not.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "15"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20"
+      }
+     ],
+     "trap": "Writing mass or volume of fluid displaced instead of weight."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>On a building site, an electric winch lifts loads vertically using a steel cable.</p>",
+   "parts": [
+    {
+     "q": "3(a)",
+     "text": "<p>State <b>Hooke’s law</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the extension (of an object) is (directly) proportional to the force applied, provided the limit of proportionality is not exceeded",
+       "mark": "B1",
+       "guidance": "Allow load / tension for force<br>Allow <i>F</i> = <i>kx</i> with symbols defined<br>Allow ‘elastic limit’ for limit of proportionality<br><b>Not</b> ‘extension increases with force’ (no proportionality)<br><b>Not</b> stress / strain statements unless proportionality between them is stated"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of Hooke’s law for a steel cable",
+     "answer": "Extension is directly proportional to applied force, up to the limit of proportionality.",
+     "marking_points": [
+      "B1: the extension (of an object) is (directly) proportional to the force applied, provided the limit of proportionality is not exceeded"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.4.1(b)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "E-hooke",
+      "D-materials"
+     ],
+     "assumed": "Hooke’s law holds only up to the limit of proportionality.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "2(e)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "24(b)(i)"
+      }
+     ],
+     "trap": "Saying extension ‘increases with’ force rather than is proportional to it."
+    },
+    {
+     "q": "3(b)",
+     "text": "<p>The cable is designed so that it only ever undergoes elastic deformation.</p><p>State what is meant by <b>elastic deformation</b> and by <b>plastic deformation</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "elastic: the cable / material returns to its original shape / length when the force is removed",
+       "mark": "B1",
+       "guidance": "Allow ‘no permanent extension when the load is removed’<br><b>Not</b> ‘it obeys Hooke’s law’ / ‘it stretches’"
+      },
+      {
+       "answer": "plastic: the material does not return to its original shape / length when the force is removed (permanent deformation)",
+       "mark": "B1",
+       "guidance": "Allow ‘permanent extension / permanently deformed’<br><b>Not</b> ‘it does not obey Hooke’s law’ / ‘it breaks’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meanings of elastic and plastic deformation",
+     "answer": "Elastic: returns to original shape when force removed. Plastic: permanently deformed.",
+     "marking_points": [
+      "B1: elastic: the cable / material returns to its original shape / length when the force is removed",
+      "B1: plastic: the material does not return to its original shape / length when the force is removed (permanent deformation)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.4.2(f)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-materials"
+     ],
+     "assumed": "The test is what happens when the force is removed, not whether Hooke’s law is obeyed.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "2(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "6(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "16"
+      }
+     ],
+     "trap": "Defining elastic as ‘obeys Hooke’s law’ (a material can be elastic but non-linear)."
+    },
+    {
+     "q": "3(c)",
+     "text": "<p>State what is meant by the <b>ultimate tensile strength</b> of steel and define the <b>Young modulus</b> of steel.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "ultimate tensile strength: the maximum (tensile) stress the material can withstand (before breaking)",
+       "mark": "B1",
+       "guidance": "<b>Not</b> ‘maximum force’ / ‘maximum load’ / ‘breaking stress’<br><b>Not</b> ‘the stress at which it breaks’"
+      },
+      {
+       "answer": "Young modulus = tensile stress ÷ tensile strain",
+       "mark": "B1",
+       "guidance": "Allow <i>E</i> = σ/ε with symbols defined<br>Allow ‘(in the region where Hooke’s law applies)’ / ‘gradient of the linear part of the stress–strain graph’<br><b>Not</b> force ÷ extension"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of ultimate tensile strength and definition of Young modulus",
+     "answer": "UTS: maximum stress before breaking. Young modulus: tensile stress / tensile strain.",
+     "marking_points": [
+      "B1: ultimate tensile strength: the maximum (tensile) stress the material can withstand (before breaking)",
+      "B1: Young modulus = tensile stress ÷ tensile strain"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.4.2(c)",
+      "3.4.2(d)(i)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1",
+      "D3"
+     ],
+     "needs": [
+      "D-materials",
+      "E-stress-strain"
+     ],
+     "assumed": "Both are properties of the material, so they are given in terms of stress, not force.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "2(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "8"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(b)(ii)"
+      }
+     ],
+     "trap": "Using force (maximum force; force/extension) instead of stress."
+    },
+    {
+     "q": "3(d)",
+     "text": "<p>Define <b>power</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "rate of doing work / work done per unit time",
+       "mark": "B1",
+       "guidance": "Allow energy transferred per unit time / per second / rate of energy transfer<br>Allow <i>P</i> = <i>W</i>/<i>t</i> with symbols defined<br><b>Not</b> ‘a joule per second’ (this defines the unit, not the quantity)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "definition of power",
+     "answer": "Rate of doing work (energy transferred per unit time).",
+     "marking_points": [
+      "B1: rate of doing work / work done per unit time"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.3.3(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "E-power"
+     ],
+     "assumed": "A quantity is defined from other quantities (work, time), not from units.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "1"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "15"
+      }
+     ],
+     "trap": "Defining power with units (‘a joule per second’) instead of quantities."
+    },
+    {
+     "q": "3(e)",
+     "text": "<p>The winch lifts a load of mass 250 kg vertically at a constant speed of 1.2 m s<sup>−1</sup>. The electrical input power to the winch is 4.0 kW.</p><p>Calculate the efficiency of the winch.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": [
+       [
+        "efficiency = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "useful output power = <i>mgv</i> = 250 × 9.81 × 1.2 (= 2940 W)",
+       "mark": "C1",
+       "guidance": "Allow 2943 W<br>Allow use of <i>Fv</i> or <i>mgh</i>/<i>t</i>"
+      },
+      {
+       "answer": "efficiency = 2940 / 4000 = 0.74 <b>or</b> 74%",
+       "mark": "A1",
+       "guidance": "Allow 0.736 / 73.6%<br><b>Not</b> 0.74% / 74 with no %<br>Note: answer 1.4 or 136% (inverted) scores zero"
+      }
+     ],
+     "working": [
+      "useful power = mgv = 250 × 9.81 × 1.2 = 2943 W",
+      "efficiency = 2943 / 4000 = 0.736 ≈ 0.74 = 74%"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "efficiency of a winch lifting 250 kg at 1.2 m/s with 4.0 kW input",
+     "answer": "0.74 (74%)",
+     "marking_points": [
+      "C1: useful output power = mgv = 250 × 9.81 × 1.2 (= 2940 W)",
+      "A1: efficiency = 2940 / 4000 = 0.74 or 74%"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.3.3(c)",
+      "3.3.3(b)"
+     ],
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "sub": [
+      "E4",
+      "M12"
+     ],
+     "needs": [
+      "E-efficiency",
+      "E-power",
+      "E-W=mg"
+     ],
+     "assumed": "Useful output power when lifting at constant speed is weight × speed.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "8"
+      }
+     ],
+     "trap": "Inverting the ratio (input/useful) or using mass instead of weight."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>The driver of a freight train sees a red signal ahead and applies the brakes. The train stops before it reaches the signal.</p>",
+   "parts": [
+    {
+     "q": "4(a)",
+     "text": "<p>Define the <b>stopping distance</b> of a vehicle.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "thinking distance + braking distance",
+       "mark": "B1",
+       "guidance": "Allow ‘total distance travelled from the moment the driver sees a hazard until the vehicle stops’<br><b>Not</b> braking distance alone / ‘distance travelled while braking’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "definition of stopping distance of a vehicle",
+     "answer": "Thinking distance plus braking distance.",
+     "marking_points": [
+      "B1: thinking distance + braking distance"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "F-stopping"
+     ],
+     "assumed": "The vehicle travels at constant speed during the driver’s reaction time before braking begins.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "1(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "10"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "1(a)(iii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "1(b)"
+      }
+     ],
+     "trap": "Giving only the braking distance."
+    },
+    {
+     "q": "4(b)",
+     "text": "<p>State Newton’s second law of motion in terms of momentum.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the resultant force (on an object) is (directly) proportional to / equal to the rate of change of (its) momentum",
+       "mark": "B1",
+       "guidance": "Allow net force for resultant force<br>Allow <i>F</i> = Δ<i>p</i>/Δ<i>t</i> with all symbols defined<br>Ignore ‘and in the direction of the force’<br><b>Not</b> <i>F</i> = <i>ma</i> (special case)<br><b>Not</b> ‘force = change in momentum’ / ‘change in momentum over time’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "Newton’s second law stated in terms of momentum",
+     "answer": "Resultant force is proportional to (equal to) the rate of change of momentum.",
+     "marking_points": [
+      "B1: the resultant force (on an object) is (directly) proportional to / equal to the rate of change of (its) momentum"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.1(a)",
+      "3.5.1(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-newton2",
+      "E-F=dp/dt"
+     ],
+     "assumed": "F = ma is only a special case for constant mass; the law is about rate of change of momentum.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "24(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "5(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "2(a)"
+      }
+     ],
+     "trap": "Writing F = ma, or ‘change in momentum’ without ‘rate of’."
+    },
+    {
+     "q": "4(c)",
+     "text": "<p>State the principle of <b>conservation of momentum</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "the total momentum (of a system) remains constant / total momentum before = total momentum after (an interaction)",
+       "mark": "B1",
+       "guidance": "Allow ‘is conserved’<br><b>Not</b> ‘momentum before = momentum after’ without ‘total’ (or sum)"
+      },
+      {
+       "answer": "provided no external (resultant) force acts (on the system)",
+       "mark": "B1",
+       "guidance": "Allow ‘for a closed / isolated system’<br><b>Not</b> ‘no friction’ alone"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of the principle of conservation of momentum",
+     "answer": "Total momentum of a system stays constant provided no external force acts.",
+     "marking_points": [
+      "B1: the total momentum (of a system) remains constant / total momentum before = total momentum after (an interaction)",
+      "B1: provided no external (resultant) force acts (on the system)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.2(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-momentum"
+     ],
+     "assumed": "Momentum is conserved for the whole system only if no external force acts on it.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "6(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(b)"
+      }
+     ],
+     "trap": "Omitting the ‘no external force / closed system’ condition."
+    },
+    {
+     "q": "4(d)",
+     "text": "<p>Wagon A has mass 2.4 × 10<sup>4</sup> kg and moves at 1.0 m s<sup>−1</sup> along a straight track. It collides with a stationary wagon B of mass 1.6 × 10<sup>4</sup> kg. After the collision, A moves at 0.40 m s<sup>−1</sup> and B moves at 0.90 m s<sup>−1</sup>, both in the original direction of A.</p><p>State what is meant by a <b>perfectly elastic</b> collision. Show that this collision is <b>not</b> perfectly elastic.</p>",
+     "space": {
+      "kind": "lines-calc",
+      "n": 2,
+      "h": 120,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "(perfectly elastic:) the total kinetic energy (of the objects) is conserved / KE before = KE after",
+       "mark": "B1",
+       "guidance": "Allow ‘relative speed of approach = relative speed of separation’<br><b>Not</b> ‘energy is conserved’ (total energy is conserved in every collision)<br><b>Not</b> ‘momentum is conserved’"
+      },
+      {
+       "answer": "KE before = ½ × 2.4 × 10<sup>4</sup> × 1.0<sup>2</sup> = 1.2 × 10<sup>4</sup> J <b>and</b> KE after = ½ × 2.4 × 10<sup>4</sup> × 0.40<sup>2</sup> + ½ × 1.6 × 10<sup>4</sup> × 0.90<sup>2</sup> = 8.4 × 10<sup>3</sup> J, so KE is not conserved",
+       "mark": "B1",
+       "guidance": "Both values (or a correct comparison of 12 kJ with 8.4 kJ) needed<br>Allow 1920 J + 6480 J<br>Allow speed of approach (1.0 m s<sup>−1</sup>) ≠ speed of separation (0.50 m s<sup>−1</sup>)"
+      }
+     ],
+     "working": [
+      "Momentum check: before 2.4e4 × 1.0 = 2.4e4; after 2.4e4 × 0.40 + 1.6e4 × 0.90 = 9600 + 14400 = 2.4e4 kg m/s",
+      "KE before = 0.5 × 2.4e4 × 1.0² = 12 000 J",
+      "KE after = 0.5 × 2.4e4 × 0.16 + 0.5 × 1.6e4 × 0.81 = 1920 + 6480 = 8400 J",
+      "8400 J < 12 000 J so KE not conserved: not perfectly elastic"
+     ],
+     "type": "show-that",
+     "command_word": "Show",
+     "context": "meaning of perfectly elastic and showing a wagon collision loses kinetic energy",
+     "answer": "KE conserved in a perfectly elastic collision; here KE falls from 12 kJ to 8.4 kJ.",
+     "marking_points": [
+      "B1: (perfectly elastic:) the total kinetic energy (of the objects) is conserved / KE before = KE after",
+      "B1: KE before = ½ × 2.4 × 104 × 1.02 = 1.2 × 104 J and KE after = ½ × 2.4 × 104 × 0.402 + ½ × 1.6 × 104 × 0.902 = 8.4 × 103 J, so KE is not conserved"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.5.2(c)",
+      "3.3.2(a)",
+      "3.5.2(b)"
+     ],
+     "moves": [
+      "definition",
+      "show-that",
+      "energy"
+     ],
+     "sub": [
+      "D3",
+      "E1",
+      "P1"
+     ],
+     "needs": [
+      "D-collisions",
+      "E-Ek",
+      "E-p=mv"
+     ],
+     "assumed": "Every collision conserves momentum and total energy; only an elastic one also conserves kinetic energy.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "2(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "5(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "6(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "3(a)"
+      }
+     ],
+     "trap": "Saying ‘energy is conserved’ instead of ‘kinetic energy is conserved’."
+    },
+    {
+     "q": "4(e)",
+     "text": "<p>The collision in (d) is inelastic. Momentum is conserved in the collision.</p><p>State <b>one</b> other quantity that is conserved in this collision.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 1
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "total energy",
+       "mark": "B1",
+       "guidance": "Allow mass<br><b>Not</b> kinetic energy<br><b>Not</b> ‘energy’ qualified as kinetic / mechanical"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "quantity other than momentum conserved in an inelastic wagon collision",
+     "answer": "Total energy (or mass).",
+     "marking_points": [
+      "B1: total energy"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.2(c)",
+      "3.3.1(c)"
+     ],
+     "moves": [
+      "recall-fact",
+      "definition"
+     ],
+     "sub": [
+      "D3",
+      "P3"
+     ],
+     "needs": [
+      "D-collisions",
+      "P-energy"
+     ],
+     "assumed": "In an inelastic collision some kinetic energy becomes other forms, but total energy is conserved.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "24(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(a)"
+      }
+     ],
+     "trap": "Answering kinetic energy, which is exactly what an inelastic collision does not conserve."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>A bicycle has a front lamp and a rear lamp connected in parallel to a battery. Each lamp contains a metal filament. The lamps are connected to the battery by copper wires.</p>",
+   "parts": [
+    {
+     "q": "5(a)",
+     "text": "<p>State <b>Kirchhoff’s first law</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the sum of the currents entering a junction = the sum of the currents leaving the junction",
+       "mark": "B1",
+       "guidance": "Allow ‘(algebraic) sum of currents at a junction is zero’<br>Allow ‘current into a junction = current out of the junction’<br>Ignore ‘charge is conserved’ as an addition<br><b>Not</b> ‘current is the same everywhere’ / statements with no junction"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of Kirchhoff’s first law at the junction between two parallel lamps",
+     "answer": "Sum of currents into a junction equals sum of currents out.",
+     "marking_points": [
+      "B1: the sum of the currents entering a junction = the sum of the currents leaving the junction"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.1.1(g)",
+      "4.3.1(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-charge"
+     ],
+     "assumed": "Kirchhoff’s first law expresses conservation of charge at a junction.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "19"
+      }
+     ],
+     "trap": "A statement with no reference to a junction."
+    },
+    {
+     "q": "5(b)",
+     "text": "<p>The current <i>I</i> in a copper wire is given by the equation <i>I</i> = <i>Anev</i>, where <i>A</i> is the cross-sectional area of the wire and <i>e</i> is the elementary charge.</p><p>State what is meant by <i>n</i> and by <i>v</i>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>n</i>: number density of charge carriers / number of free electrons per unit volume (per m<sup>3</sup>)",
+       "mark": "B1",
+       "guidance": "Allow ‘number of charge carriers per unit volume’<br><b>Not</b> ‘number of electrons per unit volume’ (must be free / conduction electrons or charge carriers)<br><b>Not</b> ‘number of electrons’"
+      },
+      {
+       "answer": "<i>v</i>: mean drift velocity of the charge carriers / average velocity of the free electrons (along the wire)",
+       "mark": "B1",
+       "guidance": "Allow ‘drift velocity’ / ‘average speed of the electrons along the wire’<br><b>Not</b> ‘speed of the electrons’ / ‘speed of the current’ / ‘speed of electricity’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of n and v in I = Anev for a copper wire",
+     "answer": "n: free charge carriers per unit volume; v: mean drift velocity of the carriers.",
+     "marking_points": [
+      "B1: n: number density of charge carriers / number of free electrons per unit volume (per m3)",
+      "B1: v: mean drift velocity of the charge carriers / average velocity of the free electrons (along the wire)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.1.2(a)",
+      "4.1.2(b)",
+      "4.1.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "E-Anev",
+      "D-current"
+     ],
+     "assumed": "Only free charge carriers contribute; their average velocity along the wire is small.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "4(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "9"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "1"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7(a)(iii)"
+      }
+     ],
+     "trap": "‘Electrons per unit volume’ without ‘free’; ‘speed of the electrons’ for drift velocity."
+    },
+    {
+     "q": "5(c)",
+     "text": "<p>The battery has an electromotive force (e.m.f.). There is a potential difference (p.d.) across each lamp.</p><p>State <b>one</b> way in which e.m.f. and p.d. are similar and <b>one</b> way in which they differ.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "similarity: both are energy transferred per unit charge / both measured in volts (J C<sup>−1</sup>)",
+       "mark": "B1",
+       "guidance": "Allow work done per unit charge / per coulomb<br>Allow ‘both measured using a voltmeter’"
+      },
+      {
+       "answer": "difference: e.m.f. is energy transferred from other forms (chemical) <b>to</b> electrical energy (per unit charge) <b>and</b> p.d. is energy transferred from electrical energy <b>to</b> other forms (per unit charge)",
+       "mark": "B1",
+       "guidance": "Both halves of the difference are needed<br>Allow ‘work done on the charges’ (e.m.f.) and ‘work done by the charges’ (p.d.)<br>Allow ‘charges gain energy’ / ‘charges lose energy’<br><b>Not</b> ‘e.m.f. is the voltage of the battery’ / ‘p.d. is the voltage across a component’"
+      }
+     ],
+     "working": [],
+     "type": "compare-suggest",
+     "command_word": "State",
+     "context": "how the e.m.f. of a bicycle battery and the p.d. across a lamp are alike and how they differ",
+     "answer": "Both are energy transferred per unit charge (volt); e.m.f.: other forms into electrical; p.d.: electrical into other forms.",
+     "marking_points": [
+      "B1: similarity: both are energy transferred per unit charge / both measured in volts (J C−1)",
+      "B1: difference: e.m.f. is energy transferred from other forms (chemical) to electrical energy (per unit charge) and p.d. is energy transferred from electrical energy to other forms (per unit charge)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.2(a)",
+      "4.2.2(b)",
+      "4.2.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1",
+      "D3"
+     ],
+     "needs": [
+      "D-emf-pd",
+      "E-W=VQ"
+     ],
+     "assumed": "Both are energy per unit charge; the direction of the energy transfer distinguishes them.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "25(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "25(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "2"
+      }
+     ],
+     "trap": "Describing the difference by location (‘battery’ vs ‘component’) instead of energy transfer direction."
+    },
+    {
+     "q": "5(d)",
+     "text": "<p>State <b>Ohm’s law</b>. Explain why a lamp filament does not obey Ohm’s law.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "the current (in a conductor) is (directly) proportional to the p.d. (across it) provided the temperature / physical conditions remain constant",
+       "mark": "B1",
+       "guidance": "Allow <i>V</i> ∝ <i>I</i><br>The condition (constant temperature / physical conditions) is needed<br><b>Not</b> <i>V</i> = <i>IR</i> alone"
+      },
+      {
+       "answer": "the temperature of the filament increases (as the current increases), so its resistance increases / the condition is not met",
+       "mark": "B1",
+       "guidance": "Allow ‘<i>I</i>–<i>V</i> graph is not a straight line through the origin’ <b>with</b> a reason<br><b>Not</b> ‘its resistance changes’ with no reference to temperature"
+      }
+     ],
+     "working": [],
+     "type": "explain",
+     "command_word": "State and explain",
+     "context": "statement of Ohm’s law and why a filament lamp does not obey it",
+     "answer": "I ∝ V at constant temperature; filament heats up so its resistance rises.",
+     "marking_points": [
+      "B1: the current (in a conductor) is (directly) proportional to the p.d. (across it) provided the temperature / physical conditions remain constant",
+      "B1: the temperature of the filament increases (as the current increases), so its resistance increases / the condition is not met"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.3(b)",
+      "4.2.3(c)(i)"
+     ],
+     "moves": [
+      "definition",
+      "explain-chain"
+     ],
+     "sub": [
+      "D2",
+      "F1"
+     ],
+     "needs": [
+      "D-emf-pd",
+      "F-iv-curves",
+      "P-resistance"
+     ],
+     "assumed": "Ohm’s law needs constant temperature; a filament’s temperature rises with current.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "18"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "24(b)"
+      }
+     ],
+     "trap": "Writing V = IR as Ohm’s law (it defines resistance for any component)."
+    },
+    {
+     "q": "5(e)",
+     "text": "<p>State <b>Kirchhoff’s second law</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "in any closed loop (of a circuit), the sum of the e.m.f.s = the sum of the p.d.s",
+       "mark": "B1",
+       "guidance": "Allow ‘sum of e.m.f.s = sum of <i>IR</i> terms around a loop’<br>Ignore ‘energy is conserved’ as an addition<br><b>Not</b> ‘the voltages add up’ / statements with no reference to a (closed) loop"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of Kirchhoff’s second law",
+     "answer": "Around any closed loop, sum of e.m.f.s = sum of p.d.s.",
+     "marking_points": [
+      "B1: in any closed loop (of a circuit), the sum of the e.m.f.s = the sum of the p.d.s"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.3.1(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-kirchhoff2"
+     ],
+     "assumed": "Kirchhoff’s second law expresses conservation of energy around a loop.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "5(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "2"
+      }
+     ],
+     "trap": "Omitting ‘closed loop’ or mixing e.m.f.s and p.d.s on the same side."
+    },
+    {
+     "q": "5(f)",
+     "text": "<p>When the lamps are lit, the p.d. across the terminals of the battery is less than its e.m.f.</p><p>Explain why.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the battery has internal resistance, so energy is transferred (to heat) inside the battery / there are ‘lost volts’ <i>Ir</i> across the internal resistance",
+       "mark": "B1",
+       "guidance": "Allow <i>V</i> = <i>E</i> − <i>Ir</i> with terms defined<br>Allow ‘some of the e.m.f. is used / lost across the internal resistance’<br><b>Not</b> ‘energy is lost in the wires’ / ‘resistance of the wires’"
+      }
+     ],
+     "working": [],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "why terminal p.d. of a battery is less than its e.m.f.",
+     "answer": "Internal resistance: lost volts Ir, so terminal p.d. = E − Ir.",
+     "marking_points": [
+      "B1: the battery has internal resistance, so energy is transferred (to heat) inside the battery / there are ‘lost volts’ Ir across the internal resistance"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.3.2(a)",
+      "4.3.2(b)"
+     ],
+     "moves": [
+      "explain-chain",
+      "definition"
+     ],
+     "sub": [
+      "D3",
+      "P2"
+     ],
+     "needs": [
+      "D-internal",
+      "E-emf"
+     ],
+     "assumed": "The charge also does work against the battery’s own resistance.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "5(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "25(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "24(b)(ii)"
+      }
+     ],
+     "trap": "Blaming the resistance of the connecting wires."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>A mobile phone mast sends and receives signals as microwaves. Signals reach the mast from the telephone exchange as pulses of infrared light travelling along an optical fibre.</p>",
+   "parts": [
+    {
+     "q": "6(a)",
+     "text": "<p>Microwaves are transverse waves.</p><p>Describe the difference between a <b>transverse</b> wave and a <b>longitudinal</b> wave.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "transverse: oscillations are perpendicular / at right angles to the direction of energy transfer (wave travel)",
+       "mark": "B1",
+       "guidance": "Allow vibrations for oscillations<br>Allow ‘direction of propagation’<br><b>Not</b> ‘moves’ / ‘travels’ in place of oscillates"
+      },
+      {
+       "answer": "longitudinal: oscillations are parallel to the direction of energy transfer (wave travel)",
+       "mark": "B1",
+       "guidance": "Allow 1 mark for a single statement that one type oscillates at right angles and the other parallel<br>Allow 1 mark for ‘only transverse waves can be polarised’ (ORA) if no other mark scored"
+      }
+     ],
+     "working": [],
+     "type": "describe",
+     "command_word": "Describe",
+     "context": "difference between transverse and longitudinal waves (microwaves)",
+     "answer": "Transverse: oscillations perpendicular to energy transfer; longitudinal: parallel.",
+     "marking_points": [
+      "B1: transverse: oscillations are perpendicular / at right angles to the direction of energy transfer (wave travel)",
+      "B1: longitudinal: oscillations are parallel to the direction of energy transfer (wave travel)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.1(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-transverse"
+     ],
+     "assumed": "The direction of oscillation is compared with the direction of energy transfer.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "1(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "1(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "1"
+      }
+     ],
+     "trap": "Saying the particles ‘move’ along or across rather than oscillate."
+    },
+    {
+     "q": "6(b)",
+     "text": "<p>The microwaves from the mast are plane polarised.</p><p>State what is meant by a <b>plane polarised</b> wave.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "oscillations are perpendicular to the direction of energy transfer / propagation",
+       "mark": "B1",
+       "guidance": "Allow ‘it is a transverse wave’<br>Allow oscillations of the electric field"
+      },
+      {
+       "answer": "oscillations are in one plane only",
+       "mark": "B1",
+       "guidance": "Allow ‘in one direction only’ for this mark if a direction perpendicular to travel is clear (e.g. vertical)<br>Ignore ‘waves’ for oscillations"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of a plane polarised wave (microwaves from a mast)",
+     "answer": "Oscillations in a single plane only, that plane being perpendicular to the direction of energy transfer.",
+     "marking_points": [
+      "B1: oscillations are perpendicular to the direction of energy transfer / propagation",
+      "B1: oscillations are in one plane only"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.2(c)",
+      "4.4.1(f)(iii)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-polarisation"
+     ],
+     "assumed": "Polarisation restricts the oscillations of a transverse wave to a single plane.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "25(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "7(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "5(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "3"
+      }
+     ],
+     "trap": "Missing the second idea: the oscillations are confined to one plane."
+    },
+    {
+     "q": "6(c)",
+     "text": "<p>State why sound waves cannot be polarised.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 1
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "sound is a longitudinal wave (oscillations are parallel to the direction of travel)",
+       "mark": "B1",
+       "guidance": "<b>Not</b> ‘sound is not an electromagnetic wave’<br><b>Not</b> ‘sound needs a medium’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "why sound waves cannot be polarised",
+     "answer": "Sound is longitudinal.",
+     "marking_points": [
+      "B1: sound is a longitudinal wave (oscillations are parallel to the direction of travel)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.2(c)",
+      "4.4.1(a)"
+     ],
+     "moves": [
+      "recall-fact",
+      "definition"
+     ],
+     "sub": [
+      "F3",
+      "P3"
+     ],
+     "needs": [
+      "F-polarisation-waves",
+      "D-transverse"
+     ],
+     "assumed": "Only transverse waves can be polarised.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "25(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "19"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "3"
+      }
+     ],
+     "trap": "Saying sound is not electromagnetic, which is true but not the reason."
+    },
+    {
+     "q": "6(d)",
+     "text": "<p>Define the <b>refractive index</b> of the glass core of the optical fibre.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "refractive index = speed of light in a vacuum ÷ speed of light in the glass",
+       "mark": "B1",
+       "guidance": "Allow <i>n</i> = <i>c</i>/<i>v</i> if all terms are defined<br><b>Not</b> ‘speed of light in air’ for <i>c</i><br>Light must be mentioned at least once<br><b>Not</b> sin <i>i</i> / sin <i>r</i> (not a definition)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "definition of refractive index of a fibre core",
+     "answer": "n = speed of light in a vacuum ÷ speed of light in the glass.",
+     "marking_points": [
+      "B1: refractive index = speed of light in a vacuum ÷ speed of light in the glass"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.2(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "E-refraction",
+      "D-refraction"
+     ],
+     "assumed": "Refractive index compares the speed of light in a vacuum with its speed in the material.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "25(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "8(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "5(a)"
+      }
+     ],
+     "trap": "Using the speed of light in air, or quoting Snell’s law instead of a definition."
+    },
+    {
+     "q": "6(e)",
+     "text": "<p>State what is meant by the <b>critical angle</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the angle of incidence (in the denser medium) for which the angle of refraction is 90°",
+       "mark": "B1",
+       "guidance": "Allow ‘refracted ray travels along the boundary’<br>Ignore ‘minimum angle for total internal reflection’ (not sufficient on its own)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of critical angle",
+     "answer": "Angle of incidence for which the angle of refraction is 90°.",
+     "marking_points": [
+      "B1: the angle of incidence (in the denser medium) for which the angle of refraction is 90°"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.2(e)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-refraction"
+     ],
+     "assumed": "At the critical angle the refracted ray just grazes the boundary.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(c)(iii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "5(b)"
+      }
+     ],
+     "trap": "Answering only ‘the angle at which total internal reflection starts’."
+    },
+    {
+     "q": "6(f)",
+     "text": "<p>State the <b>two</b> conditions needed for the light to be totally internally reflected at the boundary between the core and the cladding.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "light travels from a medium of higher refractive index to one of lower refractive index (from core to cladding)",
+       "mark": "B1",
+       "guidance": "Allow ‘from a denser to a less dense medium’ / ‘core has a greater refractive index than the cladding’"
+      },
+      {
+       "answer": "angle of incidence is greater than the critical angle",
+       "mark": "B1",
+       "guidance": "<b>Not</b> ‘angle of incidence is large’ / ‘equal to the critical angle’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "two conditions for total internal reflection in an optical fibre",
+     "answer": "Light goes from higher to lower refractive index; angle of incidence > critical angle.",
+     "marking_points": [
+      "B1: light travels from a medium of higher refractive index to one of lower refractive index (from core to cladding)",
+      "B1: angle of incidence is greater than the critical angle"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.2(e)"
+     ],
+     "moves": [
+      "recall-fact",
+      "definition"
+     ],
+     "sub": [
+      "F3",
+      "D2"
+     ],
+     "needs": [
+      "D-refraction",
+      "E-refraction"
+     ],
+     "assumed": "TIR needs both the right direction of travel and an angle of incidence above C.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "25(b)(ii)3"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "5(b)(iv)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "5"
+      }
+     ],
+     "trap": "Forgetting the direction condition (higher to lower refractive index)."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>A guitar string is stretched between two fixed points. When the string is plucked, a stationary wave is set up on it.</p>",
+   "parts": [
+    {
+     "q": "7(a)",
+     "text": "<p>Explain how a stationary wave is formed on the string.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "waves are reflected at the (fixed) ends so (two) progressive waves travel along the string in opposite directions",
+       "mark": "B1",
+       "guidance": "Allow ‘incident and reflected waves’"
+      },
+      {
+       "answer": "the waves (have the same frequency and) superpose / interfere",
+       "mark": "B1",
+       "guidance": "Allow ‘combine by superposition’<br>Ignore ‘same speed / wavelength / similar amplitude’<br><b>Not</b> ‘the waves collide / cancel’ alone"
+      }
+     ],
+     "working": [],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "how a stationary wave forms on a plucked guitar string",
+     "answer": "Waves reflected at fixed ends travel in opposite directions and superpose (same frequency).",
+     "marking_points": [
+      "B1: waves are reflected at the (fixed) ends so (two) progressive waves travel along the string in opposite directions",
+      "B1: the waves (have the same frequency and) superpose / interfere"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.4.4(a)",
+      "4.4.3(a)(i)"
+     ],
+     "moves": [
+      "explain-chain",
+      "definition"
+     ],
+     "sub": [
+      "D3",
+      "P6"
+     ],
+     "needs": [
+      "D-stationary",
+      "P-superposition"
+     ],
+     "assumed": "A stationary wave is two progressive waves of the same frequency travelling in opposite directions and superposing.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "26(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "6(a)"
+      }
+     ],
+     "trap": "Missing ‘opposite directions’ or ‘superpose’."
+    },
+    {
+     "q": "7(b)",
+     "text": "<p>Explain the difference between a <b>node</b> and an <b>antinode</b> on the string.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "node: point of zero amplitude (no oscillation) <b>and</b> antinode: point of maximum amplitude",
+       "mark": "B1",
+       "guidance": "Both needed for the mark<br>Allow ‘zero displacement at all times’ for node<br><b>Not</b> ‘where the waves cancel / add’ alone"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "Explain",
+     "context": "difference between a node and an antinode on a string",
+     "answer": "Node: zero amplitude; antinode: maximum amplitude.",
+     "marking_points": [
+      "B1: node: point of zero amplitude (no oscillation) and antinode: point of maximum amplitude"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.4(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-stationary"
+     ],
+     "assumed": "Nodes and antinodes are fixed positions on a stationary wave.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "24(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "20"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "6(b)"
+      }
+     ],
+     "trap": "Describing a node as ‘where the string does not move at that instant’."
+    },
+    {
+     "q": "7(c)",
+     "text": "<p>State what is meant by the <b>phase difference</b> between two points on a wave.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the difference in phase / how far out of step the oscillations of the two points are, expressed as an angle (in degrees or radians)",
+       "mark": "B1",
+       "guidance": "Allow ‘fraction of a cycle (× 360° or 2π) between the two oscillations’<br><b>Not</b> ‘the distance between the points’ / ‘path difference’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of phase difference between two points",
+     "answer": "How far out of step the two oscillations are, as an angle (degrees/radians).",
+     "marking_points": [
+      "B1: the difference in phase / how far out of step the oscillations of the two points are, expressed as an angle (in degrees or radians)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.1(b)(i)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-wave-terms",
+      "E-phase"
+     ],
+     "assumed": "Phase difference is an angle; path difference is a distance.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "5(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "15"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "5(a)(iii)"
+      }
+     ],
+     "trap": "Giving a distance instead of an angle."
+    },
+    {
+     "q": "7(d)",
+     "text": "<p>Point X is at the centre of one loop of the stationary wave. Point Y is at the centre of the next loop.</p><p>State the phase difference between the oscillations of X and Y.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 40,
+      "answers": [
+       [
+        "phase difference = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "180° <b>or</b> π rad",
+       "mark": "B1",
+       "guidance": "Unit needed<br><b>Not</b> 90° / 360° / 0"
+      }
+     ],
+     "working": [
+      "Points in adjacent loops of a stationary wave are in antiphase: 180°."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "antiphase check: points at the centres of neighbouring loops of a stationary wave on a string",
+     "answer": "180° (π rad)",
+     "marking_points": [
+      "B1: 180° or π rad"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.4.4(c)",
+      "4.4.4(d)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F4",
+      "P6"
+     ],
+     "needs": [
+      "D-stationary",
+      "E-phase"
+     ],
+     "assumed": "All points between adjacent nodes oscillate in phase; adjacent loops are in antiphase.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "26(a)(i)"
+      }
+     ],
+     "trap": "Using the progressive-wave rule (phase from distance) instead of the loop rule."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>At an outdoor sound check, two loudspeakers are connected to the same signal generator. A technician walks along a line parallel to the line joining the loudspeakers and hears loud and quiet regions.</p>",
+   "parts": [
+    {
+     "q": "8(a)",
+     "text": "<p>State the <b>principle of superposition</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "when two (or more) waves meet (at a point), the resultant displacement is the (vector) sum of the individual displacements",
+       "mark": "B1",
+       "guidance": "Allow total / net for resultant<br><b>Not</b> ‘amplitude’ instead of displacement<br><b>Not</b> ‘the waves add together’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "statement of the principle of superposition",
+     "answer": "Resultant displacement = sum of the individual displacements where waves meet.",
+     "marking_points": [
+      "B1: when two (or more) waves meet (at a point), the resultant displacement is the (vector) sum of the individual displacements"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.3(a)(i)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-superposition"
+     ],
+     "assumed": "Superposition adds displacements at each instant, not amplitudes.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "2(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "27(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "25(b)"
+      }
+     ],
+     "trap": "Writing amplitude for displacement."
+    },
+    {
+     "q": "8(b)",
+     "text": "<p>The waves from the two loudspeakers are coherent.</p><p>State what is meant by <b>coherent</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "(the waves have a) constant phase difference",
+       "mark": "B1",
+       "guidance": "Allow ‘fixed phase difference / phase relationship’<br>Ignore ‘same frequency / wavelength’<br><b>Not</b> ‘same phase difference’ / ‘zero phase difference’ / ‘in phase’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of coherent waves from two loudspeakers",
+     "answer": "Constant phase difference.",
+     "marking_points": [
+      "B1: (the waves have a) constant phase difference"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.3(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-coherence"
+     ],
+     "assumed": "Coherent sources keep the same phase relationship; they need not be in phase.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "7(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "1(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "2(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "5(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "25(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "18"
+      }
+     ],
+     "trap": "‘In phase’ or ‘same phase difference’ are refused."
+    },
+    {
+     "q": "8(c)",
+     "text": "<p>State what is meant by <b>interference</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the superposition of (two or more) coherent waves",
+       "mark": "B1",
+       "guidance": "Allow ‘superposition of waves with a constant phase difference’<br><b>Not</b> ‘combine’ / ‘meet’ / ‘interact’ for superposition<br><b>Not</b> ‘waves overlapping’ without ‘coherent’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of interference",
+     "answer": "Superposition of coherent waves.",
+     "marking_points": [
+      "B1: the superposition of (two or more) coherent waves"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.3(c)",
+      "4.4.3(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-coherence",
+      "P-superposition"
+     ],
+     "assumed": "Interference is superposition that gives a stable pattern, which needs coherent sources.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "25(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "12"
+      }
+     ],
+     "trap": "‘Waves combine / meet’ without ‘superposition’ and ‘coherent’."
+    },
+    {
+     "q": "8(d)",
+     "text": "<p>The loudspeakers emit sound in phase. The wavelength of the sound is <i>λ</i>.</p><p>State, in terms of the path difference, the condition for a loud region and the condition for a quiet region.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "loud (constructive interference): path difference = <i>nλ</i> (a whole number of wavelengths)",
+       "mark": "B1",
+       "guidance": "Allow 0, <i>λ</i>, 2<i>λ</i>, …<br>Allow ‘waves arrive in phase’ <b>only</b> if path difference is also given"
+      },
+      {
+       "answer": "quiet (destructive interference): path difference = (<i>n</i> + ½)<i>λ</i> (an odd number of half wavelengths)",
+       "mark": "B1",
+       "guidance": "Allow <i>λ</i>/2, 3<i>λ</i>/2, …<br><b>Not</b> ‘<i>nλ</i>/2’"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "path difference conditions for constructive and destructive interference of sound",
+     "answer": "Loud: path difference nλ; quiet: (n + ½)λ.",
+     "marking_points": [
+      "B1: loud (constructive interference): path difference = nλ (a whole number of wavelengths)",
+      "B1: quiet (destructive interference): path difference = (n + ½)λ (an odd number of half wavelengths)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.3(d)",
+      "4.4.3(c)"
+     ],
+     "moves": [
+      "definition",
+      "recall-fact"
+     ],
+     "sub": [
+      "D2",
+      "P6"
+     ],
+     "needs": [
+      "E-pathdiff",
+      "D-coherence"
+     ],
+     "assumed": "For in-phase sources, whole wavelengths of path difference give in-phase arrival.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "2(b)1"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "2(b)2"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "1(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "2"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "5(c)(i)"
+      }
+     ],
+     "trap": "Writing nλ/2 for destructive, which includes the constructive values."
+    },
+    {
+     "q": "8(e)",
+     "text": "<p>People standing behind a wall at the side of the stage can still hear the loudspeakers.</p><p>State what is meant by <b>diffraction</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the spreading out of waves as they pass through a gap / around an obstacle (or edge)",
+       "mark": "B1",
+       "guidance": "<b>Not</b> ‘bending’ of waves without ‘spreading’<br><b>Not</b> answers that describe refraction (change of speed / direction at a boundary)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of diffraction (sound heard behind a wall)",
+     "answer": "Spreading out of waves through a gap or round an obstacle.",
+     "marking_points": [
+      "B1: the spreading out of waves as they pass through a gap / around an obstacle (or edge)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.1(f)(i)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-diffraction"
+     ],
+     "assumed": "Diffraction is most noticeable when the gap or obstacle is similar in size to the wavelength.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "25(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "26(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "8"
+      }
+     ],
+     "trap": "‘Bending’ alone, which could describe refraction."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "B",
+   "lor": false,
+   "figure": null,
+   "stem": "<p>Ultraviolet radiation falls on a clean zinc plate and electrons are emitted from its surface. Einstein’s photoelectric equation is</p><p style=\"text-align:center\"><i>hf</i> = <i>φ</i> + KE<sub>max</sub></p>",
+   "parts": [
+    {
+     "q": "9(a)(i)",
+     "text": "<p>State what is meant by each term in this equation.</p><p><i>hf</i></p>",
+     "space": {
+      "kind": "lines",
+      "n": 1
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the energy of a (single) photon (of the radiation)",
+       "mark": "B1",
+       "guidance": "Allow ‘energy of one quantum of the electromagnetic radiation’<br>Ignore ‘<i>h</i> is the Planck constant and <i>f</i> is the frequency’ (not sufficient)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of hf in Einstein’s photoelectric equation",
+     "answer": "Energy of one photon.",
+     "marking_points": [
+      "B1: the energy of a (single) photon (of the radiation)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.1(b)",
+      "4.5.1(c)",
+      "4.5.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-photon",
+      "E-photon"
+     ],
+     "assumed": "Light energy arrives in photons of energy hf.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "9(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "11"
+      }
+     ],
+     "trap": "Naming h and f instead of saying what hf represents."
+    },
+    {
+     "q": "9(a)(ii)",
+     "text": "<p><i>φ</i></p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "work function: the minimum energy needed to remove an electron from the surface of the metal",
+       "mark": "B1",
+       "guidance": "Allow ‘release / emit’ for remove<br>Ignore ‘it is the work function’ on its own<br><b>Not</b> ‘energy needed to remove an electron’ (minimum needed)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of φ (work function) in Einstein’s equation",
+     "answer": "Minimum energy to remove an electron from the metal surface.",
+     "marking_points": [
+      "B1: work function: the minimum energy needed to remove an electron from the surface of the metal"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.2(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-workfunction"
+     ],
+     "assumed": "Electrons deeper in the metal need more than φ to escape, so φ is a minimum.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "9(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "8(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "27(b)(i)"
+      }
+     ],
+     "trap": "Leaving out ‘minimum’ or ‘surface’."
+    },
+    {
+     "q": "9(a)(iii)",
+     "text": "<p>KE<sub>max</sub></p>",
+     "space": {
+      "kind": "lines",
+      "n": 1
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the maximum kinetic energy of the emitted electrons (photoelectrons)",
+       "mark": "B1",
+       "guidance": "Allow released / escaped<br>Ignore ‘kinetic energy’ alone (must be maximum and of emitted electrons)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of KEmax in Einstein’s equation",
+     "answer": "Maximum kinetic energy of the emitted photoelectrons.",
+     "marking_points": [
+      "B1: the maximum kinetic energy of the emitted electrons (photoelectrons)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.2(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "E-photoelectric"
+     ],
+     "assumed": "Electrons emitted from below the surface lose extra energy, so only surface electrons have KEmax.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "25(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "16"
+      }
+     ],
+     "trap": "Missing ‘maximum’ or ‘of the emitted electrons’."
+    },
+    {
+     "q": "9(b)",
+     "text": "<p>State what is meant by the <b>threshold frequency</b> for zinc.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the minimum frequency of the (electromagnetic) radiation that will release electrons from the surface (of the metal)",
+       "mark": "B1",
+       "guidance": "Allow photon / light for radiation<br>Allow ‘minimum frequency for photoelectric emission’<br><b>Not</b> ‘frequency of the wave’ alone (radiation / photon needed)<br><b>Not</b> answers in terms of energy rather than frequency"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "meaning of threshold frequency for zinc",
+     "answer": "Minimum frequency of incident EM radiation for electrons to be emitted from the surface.",
+     "marking_points": [
+      "B1: the minimum frequency of the (electromagnetic) radiation that will release electrons from the surface (of the metal)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.2(d)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-workfunction",
+      "F-photoelectric-obs"
+     ],
+     "assumed": "Below the threshold frequency no electrons are emitted whatever the intensity.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "27(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "6(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "8(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(b)"
+      }
+     ],
+     "trap": "Confusing threshold frequency with work function (a frequency, not an energy)."
+    },
+    {
+     "q": "9(c)",
+     "text": "<p>The intensity of the ultraviolet radiation is doubled. Its frequency is unchanged.</p><p>State the effect, if any, on</p><ul style=\"list-style:none;padding-left:0\"><li>• KE<sub>max</sub> of the emitted electrons</li><li>• the rate at which electrons are emitted.</li></ul>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "KE<sub>max</sub>: no change (energy of each photon is unchanged)",
+       "mark": "B1",
+       "guidance": "Ignore reasons<br><b>Not</b> ‘increases’"
+      },
+      {
+       "answer": "rate of emission doubles (twice as many photons per second)",
+       "mark": "B1",
+       "guidance": "Allow ‘increases’ for this mark<br><b>Not</b> ‘electrons gain more energy’"
+      }
+     ],
+     "working": [],
+     "type": "explain",
+     "command_word": "State",
+     "context": "effect of doubling UV intensity on KEmax and on photoelectron emission rate",
+     "answer": "KEmax unchanged; emission rate doubles.",
+     "marking_points": [
+      "B1: KEmax: no change (energy of each photon is unchanged)",
+      "B1: rate of emission doubles (twice as many photons per second)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.5.2(e)",
+      "4.5.2(f)",
+      "4.5.2(b)"
+     ],
+     "moves": [
+      "recall-fact",
+      "explain-chain"
+     ],
+     "sub": [
+      "F2",
+      "P7"
+     ],
+     "needs": [
+      "F-photoelectric-obs",
+      "P-photon"
+     ],
+     "assumed": "Intensity sets the number of photons per second; frequency sets the energy of each photon.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "8(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "8(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "7"
+      }
+     ],
+     "trap": "Thinking brighter radiation gives faster electrons."
+    },
+    {
+     "q": "9(d)",
+     "text": "<p>Electrons can also behave as waves. Each electron has a de Broglie wavelength.</p><p>State <b>one</b> observation that shows that electrons behave as waves.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "electron diffraction, e.g. a pattern of (concentric) rings when an electron beam passes through thin graphite",
+       "mark": "B1",
+       "guidance": "Allow ‘electrons are diffracted (by atoms in a crystal)’ / electron interference<br><b>Not</b> ‘photoelectric effect’ (particle behaviour of light)"
+      }
+     ],
+     "working": [],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "observation showing that electrons behave as waves",
+     "answer": "Electron diffraction (rings through graphite).",
+     "marking_points": [
+      "B1: electron diffraction, e.g. a pattern of (concentric) rings when an electron beam passes through thin graphite"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.5.3(a)",
+      "4.5.3(b)",
+      "4.5.3(c)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F2",
+      "P7"
+     ],
+     "needs": [
+      "F-electron-diffraction",
+      "P-duality",
+      "E-debroglie"
+     ],
+     "assumed": "Diffraction is a wave property; electrons diffract when λ is similar to the atomic spacing.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "25(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "19"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "26(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "6(b)"
+      }
+     ],
+     "trap": "Quoting the photoelectric effect, which shows light behaving as particles."
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "code": "Supplement",
+  "title": "Definitions",
+  "instr": "Answer all the questions.",
+  "time": "1 hour 20 minutes"
+ }
+}
