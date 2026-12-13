@@ -1,0 +1,2059 @@
+[
+ {
+  "q": "1",
+  "asked": "Asked: which of four units is derived (built from others) rather than a base unit.",
+  "given": [],
+  "words": [
+   [
+    "S.I. base unit",
+    "One of the seven units everything else is built from: metre, kilogram, second, ampere, kelvin, mole, candela."
+   ],
+   [
+    "Derived unit",
+    "A unit made by combining base units, like the newton (kg m s⁻²)."
+   ],
+   [
+    "Coulomb (C)",
+    "The unit of electric charge."
+   ],
+   [
+    "Ampere (A)",
+    "The unit of current: how much charge flows past a point each second."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Bricks and models",
+    "body": "Think of the seven base units as Lego bricks. Every other unit is a model built from them. You simply have to memorise the seven bricks.\n\nCharge feels like the basic thing in electricity, but in S.I. the brick is the ampere (current). Charge is built from it: charge = current × time, so 1 coulomb = 1 ampere × 1 second (A s). That makes the coulomb derived."
+   }
+  ],
+  "working": [],
+  "answer": "A: coulomb",
+  "write": [],
+  "traps": [
+   "B: the kilogram is a base unit (mass).",
+   "C: the metre is a base unit (length).",
+   "D: the second is a base unit (time). Three of the four options are on the list of seven, so the odd one out is the derived unit."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2",
+  "asked": "Asked: roughly how long the wavelength of X-rays is, with the options written in nanometres.",
+  "given": [
+   [
+    "Options",
+    "10⁰, 10³, 10⁶, 10⁹ nm",
+    "Each option is 1000 times bigger than the one before"
+   ]
+  ],
+  "words": [
+   [
+    "Wavelength",
+    "The length of one complete wave, crest to crest, in metres (m)."
+   ],
+   [
+    "Nanometre (nm)",
+    "One billionth of a metre: 1 nm = 10⁻⁹ m. A human hair is about 80 000 nm wide."
+   ],
+   [
+    "X-rays",
+    "Very short-wavelength electromagnetic waves, used to see bones."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Turn nanometres into metres",
+    "body": "You need to memorise rough wavelengths for each part of the electromagnetic spectrum. X-rays sit around 10⁻⁸ m to 10⁻¹³ m, much shorter than visible light (about 4 to 7 × 10⁻⁷ m).\n\nConvert each option: 10⁰ nm = 1 nm = 10⁻⁹ m, which is right in the X-ray range. Each step up multiplies by 1000, moving towards longer waves."
+   }
+  ],
+  "working": [
+   "10⁰ nm = 1 × 10⁻⁹ m: inside the X-ray range"
+  ],
+  "answer": "A: 10⁰ nm",
+  "write": [],
+  "traps": [
+   "B: 10³ nm = 10⁻⁶ m, a micrometre: that is infrared, just beyond red light.",
+   "C: 10⁶ nm = 10⁻³ m, a millimetre: that is microwaves.",
+   "D: 10⁹ nm = 1 m: that is radio waves. Picking B, C or D usually comes from forgetting that a nanometre is already tiny."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "3",
+  "asked": "Asked: which velocity-time graph matches the given displacement-time graph.",
+  "given": [
+   [
+    "Displacement-time graph",
+    "V shape",
+    "Starts positive, falls in a straight line below zero, then rises in a straight line at the same steepness"
+   ]
+  ],
+  "words": [
+   [
+    "Displacement",
+    "How far, and in which direction, the object is from its start point, in metres (m)."
+   ],
+   [
+    "Velocity",
+    "Speed in a given direction, in m s⁻¹. Negative means moving the opposite way."
+   ],
+   [
+    "Gradient",
+    "How steep a graph is: the rise divided by the run."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Slope tells you velocity",
+    "body": "On a displacement-time graph, the gradient is the velocity. A straight line means constant velocity. A line going down means negative velocity; a line going up means positive velocity.\n\nThe V has two straight pieces: first sloping down (constant negative velocity), then sloping up just as steeply (constant positive velocity of the same size). So the velocity-time graph is a flat line below the axis, then a flat line above it."
+   }
+  ],
+  "working": [],
+  "answer": "D",
+  "write": [],
+  "traps": [
+   "A: switches between positive and negative several times. That would need a zigzag with several Vs, and it starts positive.",
+   "B: also flips back and forth repeatedly, which would need a repeated zigzag.",
+   "C: positive first then negative. That is the slip of copying the sign of the displacement (which starts above zero) instead of the sign of the gradient."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4",
+  "asked": "Asked: after a heavy and a light particle meet head-on at the same speed and bounce elastically, which way does each move?",
+  "given": [
+   [
+    "Before",
+    "M moves right, m moves left, equal speeds",
+    "M is drawn much bigger than m"
+   ],
+   [
+    "Collision",
+    "elastic",
+    "No kinetic energy is lost"
+   ]
+  ],
+  "words": [
+   [
+    "Momentum",
+    "Mass × velocity, in kg m s⁻¹. It has a direction."
+   ],
+   [
+    "Conservation of momentum",
+    "In a collision the total momentum before equals the total after."
+   ],
+   [
+    "Elastic collision",
+    "A bounce where no kinetic energy is lost."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The heavy one wins",
+    "body": "Imagine a lorry and a tennis ball rolling at each other at the same speed. The lorry has far more momentum, so the total momentum points its way (to the right). After the collision that total must still point right.\n\nThe lorry is barely slowed and keeps rolling right. The ball bounces off it and flies back to the right, faster than before. So both move right."
+   },
+   {
+    "h": "A note on the symbol",
+    "body": "The paper prints the mass comparison oddly; it means M is much larger than m. Working it through, M keeps going forward whenever M is more than three times m."
+   }
+  ],
+  "working": [],
+  "answer": "C: both move to the right",
+  "write": [],
+  "traps": [
+   "A: M stops dead. That only happens if M is exactly three times m, not for a much heavier M.",
+   "B: M bounces back left. That happens when the masses are similar (equal masses just swap velocities), not when M is much bigger.",
+   "D: both move left. That would need total momentum to the left, which means m would have to be the heavier one."
+  ],
+  "flag": "Mass comparison symbol garbled in the extracted text (\"M&m\"); read as M much greater than m, consistent with the mark scheme answer C."
+ },
+ {
+  "q": "5",
+  "asked": "Asked: how far you must turn the second polarising filter to make the light after it as dim as possible.",
+  "given": [
+   [
+    "Start",
+    "Brightness after A equals brightness after B",
+    "So B lets through everything that A lets through"
+   ]
+  ],
+  "words": [
+   [
+    "Polarising filter",
+    "A filter that only lets through light vibrating in one direction, like a letterbox for waves."
+   ],
+   [
+    "Polarised light",
+    "Light whose vibrations are all in one plane."
+   ],
+   [
+    "Intensity",
+    "How bright the light is: power per square metre."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Letterboxes",
+    "body": "After filter A, all the light vibrates in one direction. If B is lined up the same way, everything passes, which is why X and Y start equally bright.\n\nTurn B a quarter turn (90°) and its letterbox is now crossways to the vibrations. Almost nothing gets through. That is the minimum. Keep turning to 180° and the slot lines up again, so it is bright again."
+   }
+  ],
+  "working": [],
+  "answer": "B: 90°",
+  "write": [],
+  "traps": [
+   "A: at 45° the filter is half-way between lined up and crossed, so some light still gets through (about half). It is dimmer but not the minimum.",
+   "C: at 180° the slot is lined up again (a slot upside down is the same slot), so the light is back to maximum.",
+   "D: 360° is a full turn back to the start, maximum brightness."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6",
+  "asked": "Asked: which statement about phase or amplitude is true for every stationary wave.",
+  "given": [],
+  "words": [
+   [
+    "Stationary wave",
+    "A wave pattern that stays in place, made when two identical waves travel in opposite directions and overlap."
+   ],
+   [
+    "Node",
+    "A point on a stationary wave that never moves."
+   ],
+   [
+    "Amplitude",
+    "The biggest displacement a point reaches from its rest position."
+   ],
+   [
+    "In phase",
+    "Moving in step: reaching the top at the same moment."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Skipping-rope loops",
+    "body": "Picture a skipping rope shaken so it forms loops. Between two nodes is one loop. The whole loop goes up together and down together, so every point in it is in phase. The next loop goes down while this one goes up: neighbouring loops are in antiphase.\n\nThe middle of a loop swings most and the ends (nodes) not at all, so amplitude changes along the loop."
+   }
+  ],
+  "working": [],
+  "answer": "A: all points between adjacent nodes oscillate in phase",
+  "write": [],
+  "traps": [
+   "B: amplitude is not the same between nodes: zero at the nodes, biggest at the antinode in the middle.",
+   "C: not all points are in phase: points in neighbouring loops move in opposite directions.",
+   "D: equal amplitude everywhere describes a progressive (travelling) wave, not a stationary one. Mixing the two kinds of wave produces both C and D."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7",
+  "asked": "Asked: the current from the cell when two 10 Ω resistors side by side are joined in a line with a 20 Ω resistor.",
+  "given": [
+   [
+    "Cell",
+    "6 V, no internal resistance",
+    "All 6 V goes to the resistors"
+   ],
+   [
+    "Circuit",
+    "two 10 Ω in parallel, then 20 Ω in series",
+    "I is measured in the main wire"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance (R)",
+    "How hard it is for current to flow, in ohms (Ω)."
+   ],
+   [
+    "Series",
+    "One after another in a single path: resistances add."
+   ],
+   [
+    "Parallel",
+    "Side by side, giving the current two routes."
+   ],
+   [
+    "Current (I)",
+    "Rate of flow of charge, in amperes (A)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Two lanes are easier than one",
+    "body": "Two equal resistors in parallel give the current two lanes, so the pair has half the resistance of one: 5 Ω. The booklet formula 1/R = 1/R₁ + 1/R₂ gives the same. Then add the 20 Ω in series, which just adds on.\n\nFinally use R = V/I (memorise), rearranged to I = V/R."
+   }
+  ],
+  "working": [
+   "1/R = 1/10 + 1/10, so R = 5 Ω",
+   "Total = 5 + 20 = 25 Ω",
+   "I = 6/25 = 0.24 A"
+  ],
+  "answer": "C: 0.24 A",
+  "write": [],
+  "traps": [
+   "A: 0.12 A is the current in just one of the 10 Ω resistors (half of 0.24 A).",
+   "B: 0.15 A comes from adding all three in series: 6/(10 + 10 + 20) = 6/40.",
+   "D: 0.60 A comes from using only one 10 Ω resistor: 6/10."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "8",
+  "asked": "Asked: while an air bubble speeds up rising through water, how do its acceleration and drag change?",
+  "given": [
+   [
+    "Bubble",
+    "rises and speeds up; volume stays the same",
+    "So the upward push from the water stays the same"
+   ]
+  ],
+  "words": [
+   [
+    "Drag",
+    "A resistive force from a fluid on a moving object, acting against its motion. It grows as speed grows."
+   ],
+   [
+    "Upthrust",
+    "The upward push of a fluid on an object in it."
+   ],
+   [
+    "Resultant force",
+    "The overall force left after adding all forces with their directions."
+   ],
+   [
+    "Acceleration",
+    "How quickly velocity changes, in m s⁻²."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Speed up, more drag",
+    "body": "Upthrust pushes up; weight and drag act down. Upthrust and weight do not change. As the bubble goes faster, drag gets bigger, like the push of air on your hand out of a car window.\n\nSo the resultant upward force (upthrust minus weight minus drag) shrinks. F = ma (memorise) says smaller resultant force means smaller acceleration. It still speeds up, just less and less quickly, heading for a steady terminal speed."
+   }
+  ],
+  "working": [],
+  "answer": "B: acceleration decreases, drag increases",
+  "write": [],
+  "traps": [
+   "A: drag cannot decrease while the bubble is speeding up; drag grows with speed.",
+   "C: increasing acceleration with falling drag gets both directions backwards.",
+   "D: drag does increase, but that makes acceleration fall, not rise. This is the slip of thinking \"faster means accelerating more\"."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "9",
+  "asked": "Asked: the pressure at the bottom of water twice as deep as some mercury, written as a fraction of the mercury pressure P.",
+  "given": [
+   [
+    "Mercury density",
+    "14 000 kg m⁻³",
+    "14 times denser than water"
+   ],
+   [
+    "Water density",
+    "1000 kg m⁻³",
+    "Mass of one cubic metre of water"
+   ],
+   [
+    "Depths",
+    "water twice the mercury depth",
+    "Call the mercury depth h, the water depth 2h"
+   ]
+  ],
+  "words": [
+   [
+    "Pressure",
+    "Force on each square metre, in pascals (Pa)."
+   ],
+   [
+    "Density (ρ)",
+    "Mass per cubic metre, in kg m⁻³."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Deeper and denser means more pressure",
+    "body": "Pressure at the bottom of a liquid comes from the weight of liquid above. The booklet gives p = hρg. Twice as deep doubles it; 14 times less dense divides it by 14.\n\nUse a ratio so you never need the actual depth or g: they cancel."
+   }
+  ],
+  "working": [
+   "p(water)/p(mercury) = (2h × 1000 × g)/(h × 14 000 × g)",
+   "= 2000/14 000 = 0.143, so 0.14 P"
+  ],
+  "answer": "B: 0.14 P",
+  "write": [],
+  "traps": [
+   "A: 0.036 P comes from halving the depth instead of doubling it: 0.5/14 = 0.036.",
+   "C: 7 P is the ratio upside down: 14/2. Water is less dense, so its pressure must be smaller than P.",
+   "D: 28 P comes from multiplying 14 by 2, again making water give more pressure than mercury."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "10",
+  "asked": "Asked: the biggest energy a photon of visible light can have, in electronvolts.",
+  "given": [
+   [
+    "Shortest wavelength",
+    "4.0 × 10⁻⁷ m",
+    "Violet end of the visible range"
+   ],
+   [
+    "Longest wavelength",
+    "7.0 × 10⁻⁷ m",
+    "Red end"
+   ]
+  ],
+  "words": [
+   [
+    "Photon",
+    "A single packet of light energy."
+   ],
+   [
+    "Electronvolt (eV)",
+    "A tiny energy unit: 1 eV = 1.60 × 10⁻¹⁹ J (in the booklet)."
+   ],
+   [
+    "Joule (J)",
+    "The S.I. unit of energy."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Shorter wave, more energy",
+    "body": "The booklet gives E = hc/λ. Wavelength is on the bottom, so the shortest wavelength gives the biggest energy. Violet photons carry more energy than red ones.\n\nThe answer comes out in joules, so divide by 1.60 × 10⁻¹⁹ to get eV."
+   }
+  ],
+  "working": [
+   "E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸)/(4.0 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J",
+   "4.97 × 10⁻¹⁹/1.60 × 10⁻¹⁹ = 3.1 eV"
+  ],
+  "answer": "C: 3.1 eV",
+  "write": [],
+  "traps": [
+   "A: 1.8 eV is the energy at 7.0 × 10⁻⁷ m, the minimum, not the maximum.",
+   "B: 2.8 eV does not come from any simple slip with these numbers; it matches a wavelength of about 4.4 × 10⁻⁷ m, which is not given.",
+   "D: 5.0 is the joule value (4.97 × 10⁻¹⁹ J) with the power of ten dropped and no conversion to eV."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "11",
+  "asked": "Asked: the size and direction of the impulse the ground receives when a falling ball bounces back up more slowly.",
+  "given": [
+   [
+    "Mass",
+    "0.70 kg",
+    "Mass of the ball"
+   ],
+   [
+    "Speed down",
+    "2.2 m s⁻¹",
+    "Just before hitting the ground"
+   ],
+   [
+    "Speed up",
+    "1.8 m s⁻¹",
+    "Just after bouncing"
+   ]
+  ],
+  "words": [
+   [
+    "Momentum",
+    "Mass × velocity, in kg m s⁻¹ (same as N s). It has a direction."
+   ],
+   [
+    "Impulse",
+    "Force × time; it equals the change in momentum, in N s."
+   ],
+   [
+    "Newton’s third law",
+    "If A pushes on B, B pushes back on A equally hard in the opposite direction."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Reversing direction counts double",
+    "body": "Take up as positive. Before: velocity −2.2 m s⁻¹. After: +1.8 m s⁻¹. The change is 1.8 − (−2.2) = 4.0 m s⁻¹, because stopping and then going back up both count. Change in momentum = mass × change in velocity (booklet: p = mv)."
+   },
+   {
+    "h": "Whose impulse?",
+    "body": "That 2.8 N s upwards is what the ground gives the ball. By Newton’s third law the ball gives the ground the same size, downwards."
+   }
+  ],
+  "working": [
+   "Δv = 1.8 − (−2.2) = 4.0 m s⁻¹",
+   "Impulse on ball = 0.70 × 4.0 = 2.8 N s upwards",
+   "So on the ground: 2.8 N s downwards"
+  ],
+  "answer": "C: 2.8 N s, downwards",
+  "write": [],
+  "traps": [
+   "A: 0.28 N s comes from subtracting the speeds: 0.70 × (2.2 − 1.8). Direction right, size wrong.",
+   "B: 0.28 N s upwards has the subtraction slip and the wrong body.",
+   "D: 2.8 N s upwards is the impulse on the ball, not on the ground."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "12",
+  "asked": "Asked: which material has the bigger refractive index, and whether light speeds up or slows as it goes from X into Y.",
+  "given": [
+   [
+    "Diagram",
+    "ray goes from X (top) into Y (bottom)",
+    "In Y the ray is much closer to the vertical (the normal) than in X"
+   ]
+  ],
+  "words": [
+   [
+    "Refraction",
+    "Light changing direction as it crosses into a different material, because its speed changes."
+   ],
+   [
+    "Normal",
+    "An imaginary line at right angles to the boundary."
+   ],
+   [
+    "Refractive index (n)",
+    "How much a material slows light: n = c/v, speed in vacuum ÷ speed in the material."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Slowing turns you towards the normal",
+    "body": "Picture a car driving at a slant from road onto sand. The wheel that hits the sand first slows first, so the car swings round to face more straight on. Light does the same: entering a slower material, it bends towards the normal.\n\nThe ray bends towards the normal in Y, so light is slower in Y. Slower light means a bigger refractive index (n = c/v, in the booklet)."
+   }
+  ],
+  "working": [],
+  "answer": "C: Y has the larger refractive index; the light slows down",
+  "write": [],
+  "traps": [
+   "A: if X had the larger index, the ray would bend away from the normal going into Y.",
+   "B: X larger and speeding up is a consistent pair, but it predicts bending away from the normal, the opposite of the diagram.",
+   "D: Y larger with speeding up contradicts n = c/v: a bigger index always means slower light."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "13",
+  "asked": "Asked: as the voltage across a filament lamp is turned up steadily, what happens to the current?",
+  "given": [],
+  "words": [
+   [
+    "Potential difference (p.d.)",
+    "The \"push\" on the charge, in volts (V). Same as voltage."
+   ],
+   [
+    "Filament lamp",
+    "An old-style bulb with a thin wire that glows when hot."
+   ],
+   [
+    "Resistance",
+    "R = V/I (memorise), in ohms: how hard it is for current to flow."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Hot wires resist more",
+    "body": "More p.d. pushes more current, so the current goes up. But more current makes the filament hotter, and a hotter metal has more resistance: its atoms jiggle more and get in the electrons’ way.\n\nSo each extra volt adds a bit less current than the one before. On a current-voltage graph the line curves over and gets flatter."
+   }
+  ],
+  "working": [],
+  "answer": "C: the current gets larger at a decreasing rate",
+  "write": [],
+  "traps": [
+   "A: the current does not get smaller; more p.d. always gives more current here.",
+   "B: same problem: the current rises, it does not fall.",
+   "D: increasing at an increasing rate is the shape for a component whose resistance falls, like a diode switching on or a heating thermistor. It is the lamp curve back to front."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "14",
+  "asked": "Asked: on a displacement graph for a sound-type (longitudinal) wave, which marked point is where particles are squashed together.",
+  "given": [
+   [
+    "Graph",
+    "up = moved left, down = moved right",
+    "A sine curve along the wave"
+   ],
+   [
+    "A",
+    "lowest point",
+    "Particle moved furthest right"
+   ],
+   [
+    "B",
+    "on the axis, curve rising",
+    "Just after A, before C"
+   ],
+   [
+    "C",
+    "highest point",
+    "Particle moved furthest left"
+   ],
+   [
+    "D",
+    "on the axis, curve falling",
+    "Just after C"
+   ]
+  ],
+  "words": [
+   [
+    "Longitudinal wave",
+    "A wave where particles wobble backwards and forwards along the direction the wave travels, like sound."
+   ],
+   [
+    "Displacement",
+    "How far a particle has moved from its normal position, and which way."
+   ],
+   [
+    "Compression",
+    "A place where particles are crowded together."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Who is moving towards whom?",
+    "body": "Look at the particles on each side of a point. At B, particles just to its left are on the bottom part of the curve, so they have moved right, towards B. Particles just to its right are on the top part, so they have moved left, also towards B. Both sides crowd in: compression.\n\nAt D it is the reverse: neighbours have moved away, leaving a gap (a rarefaction)."
+   }
+  ],
+  "working": [],
+  "answer": "B",
+  "write": [],
+  "traps": [
+   "A: maximum displacement to the right. Its neighbours have moved by nearly the same amount, so they are not crowded. Big displacement does not mean squashed.",
+   "C: the same reasoning: maximum displacement left, normal spacing.",
+   "D: neighbours have moved away from D, so it is a rarefaction, the opposite of a compression."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "15",
+  "asked": "Asked: how fast a ball dropped from 2.5 m is going when it lands.",
+  "given": [
+   [
+    "Height",
+    "2.5 m",
+    "Distance fallen"
+   ],
+   [
+    "g",
+    "9.81 m s⁻²",
+    "Acceleration of free fall"
+   ],
+   [
+    "Start",
+    "dropped",
+    "So starting speed is 0"
+   ]
+  ],
+  "words": [
+   [
+    "Acceleration of free fall (g)",
+    "How much a falling object’s speed grows each second, ignoring air: 9.81 m s⁻² near Earth."
+   ],
+   [
+    "Speed",
+    "Distance travelled per second, in m s⁻¹."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Two routes, same answer",
+    "body": "Use the booklet equation v² = u² + 2as with u = 0, a = g and s = 2.5 m. Or use energy: mgh becomes ½mv² (both memorise), the mass cancels, and you get v² = 2gh. Either way, remember to square-root at the end."
+   }
+  ],
+  "working": [
+   "v² = 2 × 9.81 × 2.5 = 49.05",
+   "v = √49.05 = 7.0 m s⁻¹"
+  ],
+  "answer": "C: 7.0 m s⁻¹",
+  "write": [],
+  "traps": [
+   "A: 2.2 m s⁻¹ comes from leaving out g: √(2 × 2.5) = 2.2.",
+   "B: 3.5 m s⁻¹ comes from putting the ½ on the wrong side, v² = ½gh: √(9.81 × 2.5/2) = 3.5.",
+   "D: 49 m s⁻¹ is v² (49.05) with the square root forgotten."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "16",
+  "asked": "Asked: the turning effect (torque) of two equal, opposite 15 N forces on opposite sides of a wheel.",
+  "given": [
+   [
+    "Each force",
+    "15 N",
+    "One on each side, in opposite directions"
+   ],
+   [
+    "Gap between them",
+    "0.80 m",
+    "Perpendicular distance between the two lines of force"
+   ]
+  ],
+  "words": [
+   [
+    "Couple",
+    "A pair of equal, opposite forces that do not line up, so they turn something without moving it along."
+   ],
+   [
+    "Torque",
+    "The turning effect of a couple, in newton metres (N m)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "One force, whole gap",
+    "body": "Think of turning a steering wheel with both hands. The booklet gives torque of a couple = one force × the perpendicular distance between the forces.\n\nYou might expect to add both forces, but that is already built in: using the full gap with just one force gives the same as taking each force about the centre (15 × 0.40 twice)."
+   }
+  ],
+  "working": [
+   "Torque = 15 × 0.80 = 12 N m"
+  ],
+  "answer": "C: 12 N m",
+  "write": [],
+  "traps": [
+   "A: 3 N m does not come from a natural slip; you would need to halve both the force and the distance (7.5 × 0.40).",
+   "B: 6 N m uses half the gap (the radius) with only one force: 15 × 0.40. That counts only one hand.",
+   "D: 24 N m counts both forces with the full gap: 2 × 15 × 0.80, double counting."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "17",
+  "asked": "Asked: when two identical waves of intensity I meet in step, how intense is the combined wave?",
+  "given": [
+   [
+    "Each wave",
+    "intensity I",
+    "Same size, same frequency"
+   ],
+   [
+    "Meeting",
+    "in phase",
+    "Crest meets crest"
+   ]
+  ],
+  "words": [
+   [
+    "Superposition",
+    "When waves meet, their displacements add together."
+   ],
+   [
+    "Amplitude",
+    "The biggest displacement of the wave from its middle position."
+   ],
+   [
+    "Intensity",
+    "Power per square metre, how strong or bright the wave is. It goes up with amplitude squared."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Add amplitudes, then square",
+    "body": "Waves add by displacement, not by intensity. In step, crest lands on crest, so the amplitude doubles from A to 2A.\n\nIntensity depends on amplitude squared (I ∝ A²). Doubling the amplitude gives 2² = 4 times the intensity. The extra energy is borrowed from places nearby where the waves cancel."
+   }
+  ],
+  "working": [
+   "New amplitude = 2A",
+   "New intensity ∝ (2A)² = 4A², so 4I"
+  ],
+  "answer": "D: 4I",
+  "write": [],
+  "traps": [
+   "A: I would mean nothing changed, as if the second wave had no effect.",
+   "B: √2 I does not come from any standard slip here; no sensible rule produces it.",
+   "C: 2I comes from adding intensities directly. That is the most tempting slip: you must add amplitudes first, then square."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "18",
+  "asked": "Asked: a possible angle at which red light partly escapes from diamond while violet light is totally reflected.",
+  "given": [
+   [
+    "Diagrams",
+    "red: reflected ray plus a ray escaping into the air; violet: reflected ray only",
+    "Same angle θ to the normal for both"
+   ],
+   [
+    "Red in diamond",
+    "n = 2.41",
+    ""
+   ],
+   [
+    "Violet in diamond",
+    "n = 2.46",
+    ""
+   ]
+  ],
+  "words": [
+   [
+    "Refractive index (n)",
+    "How much a material slows light; it is slightly different for each colour."
+   ],
+   [
+    "Critical angle",
+    "The angle inside the material above which no light escapes."
+   ],
+   [
+    "Total internal reflection",
+    "All the light bounces back inside, none gets out."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Squeezed between two critical angles",
+    "body": "The booklet gives sin C = 1/n. Red escapes, so θ must be below red’s critical angle. Violet is totally reflected, so θ must be above violet’s critical angle.\n\nWork out both and pick the option in the narrow window between them."
+   }
+  ],
+  "working": [
+   "Violet: C = sin⁻¹(1/2.46) = 23.99°",
+   "Red: C = sin⁻¹(1/2.41) = 24.52°",
+   "θ must be between 23.99° and 24.52°: only 24° fits"
+  ],
+  "answer": "C: 24°",
+  "write": [],
+  "traps": [
+   "A: 22° is below both critical angles, so violet would also escape, not be totally reflected.",
+   "B: 23° is also below violet’s 23.99°, so violet would escape too.",
+   "D: 25° is above both critical angles, so red would also be totally reflected and none would escape."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "19",
+  "asked": "Asked: read the peak of the power against resistance graph and use P = I²R to find the current at that peak.",
+  "given": [
+   [
+    "Graph",
+    "power rises steeply, peaks, then slowly falls",
+    "Peak about 52.5 W at about 0.8 Ω"
+   ],
+   [
+    "Equation given",
+    "P = I²R",
+    "Power = current squared × resistance"
+   ]
+  ],
+  "words": [
+   [
+    "Power (P)",
+    "Energy transferred per second, in watts (W)."
+   ],
+   [
+    "Resistance (R)",
+    "How hard it is for current to flow, in ohms (Ω)."
+   ],
+   [
+    "Current (I)",
+    "Rate of flow of charge, in amperes (A)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Read, rearrange, root",
+    "body": "Find the top of the curve and read both axes there: about 52.5 W and 0.8 Ω. Rearrange P = I²R to I² = P/R, then square-root. Do not forget that last step; I² is not I."
+   }
+  ],
+  "working": [
+   "I² = 52.5/0.8 = 65.6",
+   "I = √65.6 = 8.1 A"
+  ],
+  "answer": "B: 8.1 A",
+  "write": [],
+  "traps": [
+   "A: 6.5 A comes from multiplying instead of dividing before the root: √(52.5 × 0.8) = 6.5.",
+   "C: 42 comes from P × R = 52.5 × 0.8 = 42, wrong rearranging and no root.",
+   "D: 66 A is I² (65.6) with the square root forgotten."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "20",
+  "asked": "Asked: which of four wires, all 2.00 m long, has the most resistance.",
+  "given": [
+   [
+    "Resistivities",
+    "1.6 × 10⁻⁸ or 5.6 × 10⁻⁸ Ω m",
+    "How badly each metal conducts"
+   ],
+   [
+    "Areas",
+    "0.75 or 1.6 mm²",
+    "Thickness of the wire"
+   ],
+   [
+    "Length",
+    "2.00 m for all",
+    "So length does not decide it"
+   ]
+  ],
+  "words": [
+   [
+    "Resistivity (ρ)",
+    "A property of the material: how strongly it resists current, in ohm metres (Ω m)."
+   ],
+   [
+    "Cross-sectional area",
+    "The area of the cut end of the wire, in m² (or mm² here)."
+   ],
+   [
+    "Resistance",
+    "How hard it is for current to flow through this particular wire, in ohms (Ω)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Bad material, thin wire",
+    "body": "The booklet gives R = ρL/A. A worse conductor (bigger ρ) gives more resistance. A thinner wire (smaller A) is like a narrower pipe, so more resistance too. With equal lengths, pick the biggest ρ with the smallest A."
+   }
+  ],
+  "working": [
+   "A: 1.6 × 10⁻⁸ × 2.00/0.75 × 10⁻⁶ = 0.043 Ω",
+   "B: 0.020 Ω",
+   "C: 5.6 × 10⁻⁸ × 2.00/0.75 × 10⁻⁶ = 0.149 Ω",
+   "D: 0.070 Ω"
+  ],
+  "answer": "C",
+  "write": [],
+  "traps": [
+   "A: thin, but made of the better conductor, so only 0.043 Ω.",
+   "B: good conductor and thick: the lowest resistance, 0.020 Ω.",
+   "D: right metal but the thicker wire: 0.070 Ω. Choosing it comes from thinking a bigger area means more resistance."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(a)(i)",
+  "asked": "Asked: draw a single arrow for the total push of the ramp on the wheelchair, and label it N.",
+  "given": [
+   [
+    "Ramp",
+    "5.0° to the horizontal",
+    "A gentle slope rising to the left"
+   ],
+   [
+    "Force P",
+    "along the ramp, up the slope",
+    "Drawn from the chair towards the top left"
+   ],
+   [
+    "Weight",
+    "straight down",
+    "Drawn from below the seat"
+   ],
+   [
+    "State",
+    "equilibrium",
+    "Not accelerating: forces balance"
+   ]
+  ],
+  "words": [
+   [
+    "Normal contact force",
+    "The push of a surface on an object resting on it. It always acts at right angles to the surface."
+   ],
+   [
+    "Equilibrium",
+    "Balanced: zero resultant force and zero resultant turning effect."
+   ],
+   [
+    "Line of action",
+    "The straight line a force acts along, extended in both directions."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Which direction?",
+    "body": "A surface can only push straight out of itself, like a wall pushing back on your hand. So N is at right angles (90°) to the ramp, pointing up and away from it. Because the ramp is tilted, N tilts slightly too; it is not vertical."
+   },
+   {
+    "h": "Where to draw it?",
+    "body": "When three forces keep something balanced, their lines must all pass through one point. Otherwise they would make it spin. So extend the lines of P and the weight until they cross, and draw N so its line goes through that crossing point."
+   }
+  ],
+  "working": [],
+  "answer": "One arrow labelled N, at right angles to the ramp, pointing up and away from it, with its line passing through the point where the lines of P and the weight meet.",
+  "write": [
+   "Arrow perpendicular to the ramp, pointing away from it (B1).",
+   "Arrow upwards, and its line goes through where the lines of P and the weight cross (B1)."
+  ],
+  "traps": [
+   "Drawing N straight up (vertical): it must be perpendicular to the ramp.",
+   "Drawing one arrow on each wheel: the question asks for one arrow for the total force.",
+   "An arrow at the right angle but placed where its line misses the crossing point of P and W loses the second mark. Length does not matter."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(a)(ii)",
+  "asked": "Asked: how big the forward force along the ramp must be to hold the 95 kg wheelchair and person still, with sensible significant figures.",
+  "given": [
+   [
+    "Total mass",
+    "95 kg",
+    "Wheelchair plus person"
+   ],
+   [
+    "Ramp angle",
+    "5.0°",
+    "Slope above the horizontal"
+   ],
+   [
+    "g",
+    "9.81 m s⁻²",
+    "From the data booklet"
+   ],
+   [
+    "State",
+    "equilibrium",
+    "Forces along the slope balance"
+   ]
+  ],
+  "words": [
+   [
+    "Weight",
+    "The pull of gravity, W = mg (memorise), in newtons (N)."
+   ],
+   [
+    "Component",
+    "The part of a force that acts in one chosen direction."
+   ],
+   [
+    "Significant figures (s.f.)",
+    "The digits that carry meaning in a number; 81 has two."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Only part of the weight pulls down the slope",
+    "body": "On a flat floor, weight does not try to roll you anywhere. On a steep slope, most of it does. The part along the slope is mg sin θ: small for a small angle. The normal force is at right angles to the slope, so it does nothing along it.\n\nBalanced means P exactly cancels that part: P = mg sin θ."
+   },
+   {
+    "h": "How many figures?",
+    "body": "The mass (95) and the angle (5.0) are both given to 2 s.f., so give 2 s.f."
+   }
+  ],
+  "working": [
+   "P = mg sin θ = 95 × 9.81 × sin 5.0° (C1)",
+   "= 81.2 N (A1)",
+   "= 81 N to 2 s.f. (B1)"
+  ],
+  "answer": "81 N",
+  "write": [],
+  "traps": [
+   "Using cos 5.0° gives 928 N: that is the component pressing into the ramp, not along it.",
+   "Using tan 5.0° gives 81.5 N; the scheme specifically refuses this, even though it rounds close.",
+   "g = 10 earns only the first mark. A wrong answer correctly rounded to 2 s.f., with working, still gets the s.f. mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(b)(i)",
+  "asked": "Asked: the area of the piston, given the oil pressure and the force the oil makes on it.",
+  "given": [
+   [
+    "Pressure",
+    "1.2 × 10⁷ Pa",
+    "Force on each square metre of piston"
+   ],
+   [
+    "Force",
+    "500 N",
+    "Upward push of the oil on the piston"
+   ]
+  ],
+  "words": [
+   [
+    "Pressure (p)",
+    "Force divided by the area it acts on, in pascals (Pa); 1 Pa = 1 N m⁻²."
+   ],
+   [
+    "Cross-sectional area (A)",
+    "The area of the flat face of the piston, in m²."
+   ],
+   [
+    "Piston",
+    "A sliding plug in a cylinder that oil pushes on."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Small area, huge pressure",
+    "body": "The booklet gives p = F/A. A stiletto heel hurts more than a trainer for the same weight because the area is tiny. Here the pressure is enormous, so a modest 500 N force needs only a tiny area. Rearrange: A = F/p."
+   }
+  ],
+  "working": [
+   "A = 500/(1.2 × 10⁷) = 4.17 × 10⁻⁵ m² (A1)"
+  ],
+  "answer": "4.2 × 10⁻⁵ m²",
+  "write": [],
+  "traps": [
+   "Dividing the other way, p/F = 2.4 × 10⁴, gives a nonsense area of thousands of square metres.",
+   "Any number of significant figures is accepted here, so 4.17 × 10⁻⁵ is fine."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "21(b)(ii)",
+  "asked": "Asked: the power the oil supplies while pushing the platform up steadily.",
+  "given": [
+   [
+    "Force",
+    "500 N",
+    "Upward push of the oil"
+   ],
+   [
+    "Speed",
+    "420 cm min⁻¹",
+    "420 centimetres every minute, steady"
+   ]
+  ],
+  "words": [
+   [
+    "Power (P)",
+    "Energy transferred each second, in watts (W). 1 W = 1 J s⁻¹."
+   ],
+   [
+    "Work done",
+    "Force × distance moved in the direction of the force, in joules (J)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Fix the units first",
+    "body": "Power must use metres and seconds. 420 cm is 4.20 m, and a minute is 60 s, so the speed is 4.20/60 = 0.070 m s⁻¹."
+   },
+   {
+    "h": "Force times speed",
+    "body": "The booklet gives P = Fv. It makes sense: work is force × distance, and distance per second is speed, so force × speed is work per second. You could also find the work in one minute (500 × 4.20 = 2100 J) and divide by 60 s."
+   }
+  ],
+  "working": [
+   "420 cm min⁻¹ = 4.20 m/60 s = 0.070 m s⁻¹ (C1)",
+   "P = 500 × 0.070 = 35 W (A1)"
+  ],
+  "answer": "35 W",
+  "write": [],
+  "traps": [
+   "Not converting minutes to seconds: 500 × 4.20 = 2100 W.",
+   "Not converting centimetres to metres: 500 × 420/60 = 3500 W.",
+   "A wrong speed conversion loses C1 but you still get A1 if you multiply it by 500 correctly (error carried forward)."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(a)",
+  "asked": "Asked: why the gym springs must never be stretched past their elastic limit.",
+  "given": [],
+  "words": [
+   [
+    "Elastic limit",
+    "The biggest force you can apply and still have the spring go back to its original length when released."
+   ],
+   [
+    "Plastic deformation",
+    "A permanent change of shape: the object stays stretched after the force is removed."
+   ],
+   [
+    "Hooke’s law",
+    "Extension is proportional to force, up to a limit."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Like an overstretched Slinky",
+    "body": "Pull a Slinky gently and it springs back. Pull it too far and it stays long and floppy for ever. That point of no return is the elastic limit.\n\nGym equipment relies on the spring going back to the same length every time so it gives the same resistance. Past the elastic limit the spring is permanently deformed, so the equipment would be damaged and stop working properly."
+   }
+  ],
+  "working": [],
+  "answer": "Past the elastic limit the spring deforms plastically, so it would not return to its original length and the equipment would be damaged.",
+  "write": [
+   "The elastic limit is the largest force that does not cause plastic (permanent) deformation (B1).",
+   "If it is exceeded, the spring is permanently stretched: it will not return to its original length, so it is damaged or unusable (B1)."
+  ],
+  "traps": [
+   "\"It will snap\" or \"it breaks\" is ignored: snapping happens much later.",
+   "\"It stretches more\" is too vague and is ignored.",
+   "Anything about Hooke’s law no longer applying is ignored; the marks are for permanent deformation and the consequence."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(b)(i)",
+  "asked": "Asked: the force constant (stiffness) of a spring that stretches 110 cm under a 75 N pull.",
+  "given": [
+   [
+    "Force",
+    "75 N",
+    "Pull from the athlete"
+   ],
+   [
+    "Extension",
+    "110 cm = 1.10 m",
+    "How much longer the spring gets"
+   ]
+  ],
+  "words": [
+   [
+    "Force constant (k)",
+    "How stiff a spring is: newtons needed per metre of stretch, in N m⁻¹."
+   ],
+   [
+    "Extension (x)",
+    "Increase in length, in metres."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Newtons per metre",
+    "body": "Hooke’s law F = kx (booklet) says force is proportional to extension. So k = F/x. Convert 110 cm to 1.10 m first, because the unit is per metre.\n\nSense check: a stiff spring needs many newtons for each metre, a soft one only a few. Stretching more than a metre with 75 N (roughly the weight of a 7.5 kg bag) means this spring is fairly soft, so a value of tens of N m⁻¹ is sensible."
+   }
+  ],
+  "working": [
+   "k = 75/1.10 = 68.2 N m⁻¹ (A1)"
+  ],
+  "answer": "68 N m⁻¹",
+  "write": [],
+  "traps": [
+   "Leaving the extension in cm: 75/110 = 0.68 N m⁻¹, a power-of-ten error.",
+   "The scheme also accepts 70 N m⁻¹."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(b)(ii)",
+  "asked": "Asked: the athlete’s power if they stretch the spring by 110 cm and let go 22 times a minute.",
+  "given": [
+   [
+    "Force constant",
+    "68 N m⁻¹",
+    "From part (b)(i)"
+   ],
+   [
+    "Extension",
+    "1.10 m each time",
+    ""
+   ],
+   [
+    "Repeats",
+    "22 in 60 s",
+    "Twenty-two stretches per minute"
+   ]
+  ],
+  "words": [
+   [
+    "Elastic potential energy",
+    "Energy stored in a stretched spring, in joules (J)."
+   ],
+   [
+    "Power",
+    "Energy transferred per second, in watts (W)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Energy per stretch",
+    "body": "The booklet gives E = ½kx² (or ½Fx). The ½ appears because the force grows from zero to its maximum as you stretch, so on average you pull with half the final force. That is the work the athlete does each stretch."
+   },
+   {
+    "h": "Then per second",
+    "body": "Multiply by 22 for the minute, then divide by 60 s to get power (P = W/t, booklet)."
+   }
+  ],
+  "working": [
+   "E = ½ × 68.2 × 1.10² = 41.3 J (C1)",
+   "P = 22 × 41.3/60 (C1)",
+   "= 15.1 W ≈ 15 W (A1)"
+  ],
+  "answer": "15 W",
+  "write": [],
+  "traps": [
+   "Forgetting the ½: 75 × 1.10 × 22/60 = 30 W.",
+   "Leaving out the 22 stretches: 41.3/60 = 0.69 W.",
+   "Using k = 70 from part (i) gives about 16 W, which is accepted (error carried forward)."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "22(c)",
+  "asked": "Asked: the total pull needed to stretch two side-by-side springs by 0.55 m each.",
+  "given": [
+   [
+    "Each spring",
+    "k = 240 N m⁻¹",
+    "Stiffness of one spring"
+   ],
+   [
+    "Extension",
+    "0.55 m",
+    "Both springs stretch this much"
+   ],
+   [
+    "Diagram",
+    "both springs hang between a fixed bar and a movable bar",
+    "Side by side (in parallel)"
+   ]
+  ],
+  "words": [
+   [
+    "Force constant (k)",
+    "Newtons needed per metre of stretch, in N m⁻¹."
+   ],
+   [
+    "Parallel springs",
+    "Springs side by side sharing the load, each stretching the same amount."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Two springs, double the effort",
+    "body": "Each spring stretches 0.55 m, so each needs its own F = kx (booklet). The bar has to supply both, so the total force is twice one spring’s force. Equivalently, two parallel springs act like one spring twice as stiff: 480 N m⁻¹."
+   }
+  ],
+  "working": [
+   "Parallel: effective k = 2 × 240 = 480 N m⁻¹ (C1)",
+   "F = 480 × 0.55 = 264 N (A1)"
+  ],
+  "answer": "264 N",
+  "write": [],
+  "traps": [
+   "Giving one spring’s force only: 240 × 0.55 = 132 N.",
+   "Treating them as one after the other (series), with k halved: 120 × 0.55 = 66 N."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(a)(i)",
+  "asked": "Asked: show that the resistance across a square of copper track, from one edge to the opposite one, is resistivity divided by thickness.",
+  "given": [
+   [
+    "Square",
+    "side x",
+    "Current flows from face M to face N, a distance x"
+   ],
+   [
+    "Thickness",
+    "d",
+    "How thick the copper layer is"
+   ],
+   [
+    "Faces M and N",
+    "shaded ends",
+    "Each is x wide and d tall"
+   ]
+  ],
+  "words": [
+   [
+    "Resistivity (ρ)",
+    "A material property: how strongly it resists current, in Ω m."
+   ],
+   [
+    "Cross-sectional area (A)",
+    "The area of the face the current passes through, here x × d."
+   ],
+   [
+    "Length (l)",
+    "The distance the current travels, here x."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Spot the length and the area",
+    "body": "The booklet gives R = ρl/A. Current goes from M to N, so it travels a length x. It passes through the shaded face, which is x wide and d thick, so A = xd.\n\nSubstitute and the x on top cancels the x underneath. That is why a square of any size has the same resistance: bigger squares are longer but also wider."
+   }
+  ],
+  "working": [
+   "R = ρl/A, with l = x and A = xd (all three written out) (B1)",
+   "R = ρx/(xd) = ρ/d (A1)"
+  ],
+  "answer": "R = ρx/(xd) = ρ/d",
+  "write": [],
+  "traps": [
+   "Writing only the final substitution: all three expressions (R = ρl/A, A = xd, l = x) must be stated separately for the first mark.",
+   "Using the top surface x² as the area: that face is not the one the current crosses.",
+   "Jumping straight to ρ/d without showing ρx/(xd): the scheme expects the cancelling step."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(a)(ii)",
+  "asked": "Asked: the resistance of a strip of track 28 squares long and 35 μm thick.",
+  "given": [
+   [
+    "Length",
+    "28x",
+    "28 times the width"
+   ],
+   [
+    "Thickness d",
+    "35 μm = 3.5 × 10⁻⁵ m",
+    "μ means millionth"
+   ],
+   [
+    "Resistivity",
+    "1.68 × 10⁻⁸ Ω m",
+    "For copper"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance (R)",
+    "How hard it is for current to flow through this strip, in ohms (Ω)."
+   ],
+   [
+    "Micrometre (μm)",
+    "One millionth of a metre, 10⁻⁶ m."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Squares in a row",
+    "body": "Think of the strip as 28 identical squares lined up end to end. Each one has resistance ρ/d from part (i). Resistors in series add, so the total is 28 × ρ/d."
+   }
+  ],
+  "working": [
+   "R = 28 × 1.68 × 10⁻⁸/3.5 × 10⁻⁵ (C1)",
+   "= 1.344 × 10⁻² Ω (A1)"
+  ],
+  "answer": "1.3 × 10⁻² Ω",
+  "write": [],
+  "traps": [
+   "Leaving out the 28: 1.68 × 10⁻⁸/3.5 × 10⁻⁵ = 4.8 × 10⁻⁴ Ω, the resistance of just one square.",
+   "Dividing by 28 instead of multiplying: a longer track must have more resistance, not less.",
+   "Using 35 × 10⁻³ m (treating μ as milli) is a power-of-ten error."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(b)",
+  "asked": "Asked: how to change the copper tracks (not the supply or lamps) so the lamps glow brighter.",
+  "given": [
+   [
+    "Circuit",
+    "d.c. supply, two lamps, joined by copper tracks",
+    "Lamps are dim"
+   ],
+   [
+    "Rule",
+    "supply and lamps fixed",
+    "Only the track can change"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance",
+    "How hard it is for current to flow, in ohms (Ω)."
+   ],
+   [
+    "Potential difference (p.d.)",
+    "The energy given to each unit of charge, in volts; the supply’s p.d. is shared round the circuit."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The track is stealing voltage",
+    "body": "The track has some resistance, so some of the supply’s p.d. is used up in the track instead of the lamps. Less resistance in the track means more p.d. and current for the lamps, so they glow brighter.\n\nThe booklet’s R = ρL/A shows how: a shorter track (smaller L) or a wider or thicker one (bigger A) has less resistance."
+   }
+  ],
+  "working": [],
+  "answer": "Reduce the track resistance by making the track wider, thicker or shorter.",
+  "write": [
+   "Reduce the resistance of the track (B1)",
+   "by making it wider, thicker or shorter, i.e. bigger cross-sectional area (B1)."
+  ],
+  "traps": [
+   "Changing the supply, voltage or current: ignored, because the question rules it out.",
+   "Changing the metal: ignored.",
+   "Rewiring the lamps in series scores 0 for the whole part."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(c)(i)",
+  "asked": "Asked: what you would measure and calculate to estimate the average drift speed of electrons in the copper track.",
+  "given": [],
+  "words": [
+   [
+    "Mean drift velocity (v)",
+    "The average speed at which charge carriers creep along a wire, in m s⁻¹."
+   ],
+   [
+    "Number density (n)",
+    "Number of free charge carriers per cubic metre of the metal, in m⁻³."
+   ],
+   [
+    "Elementary charge (e)",
+    "The charge on one electron, 1.60 × 10⁻¹⁹ C."
+   ],
+   [
+    "Current (I)",
+    "Rate of flow of charge, in amperes (A)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Work backwards from the equation",
+    "body": "The booklet gives I = Anev. To get v you need everything else. e is a known constant and n for copper can be looked up. So you must measure A and I.\n\nThe track is a flat strip, so its cross-sectional area is width × thickness: measure both. Measure the current with an ammeter in series. Then rearrange: v = I/(nAe)."
+   }
+  ],
+  "working": [],
+  "answer": "Measure the track width and thickness, and the current in it; calculate v = I/(n × width × thickness × e), with n the number density of copper and e the electron charge.",
+  "write": [
+   "Measure the width and the thickness of the track (B1).",
+   "Measure the current in the track (B1).",
+   "Calculate v = I/(nAe) with A = width × thickness, n = number density of charge carriers, e = electron charge (B1)."
+  ],
+  "traps": [
+   "Measuring only the length of the track does not give the area: both width and thickness are needed.",
+   "Quoting I = Anev without saying what n and e are, or that they are known, does not earn the last mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(c)(ii)",
+  "asked": "Asked: why the drift velocity of charge carriers is described as an average (mean).",
+  "given": [],
+  "words": [
+   [
+    "Charge carriers",
+    "Particles that carry charge through a material; in copper, free electrons."
+   ],
+   [
+    "Random motion",
+    "Fast zig-zag movement in all directions, like gas molecules."
+   ],
+   [
+    "Drift velocity",
+    "The slow overall movement of carriers along the wire when a current flows."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "A crowd shuffling along",
+    "body": "Picture a huge crowd milling about randomly, with each person darting in different directions at different speeds. If everyone also slowly shuffles towards an exit, you cannot give one speed for every person. You can only give the average speed of the crowd towards the exit.\n\nElectrons are like that: each has its own fast random velocity, there are vast numbers of them, and the drift is a tiny overall average on top."
+   }
+  ],
+  "working": [],
+  "answer": "The carriers move randomly with different instantaneous velocities, and there are a huge number of them, so only an average drift velocity is meaningful.",
+  "write": [
+   "The charge carriers have different (instantaneous) velocities because of their fast random motion (B1).",
+   "There is a very large number of carriers, so no single velocity represents them all; an average is used (B1)."
+  ],
+  "traps": [
+   "Saying only that electrons collide with ions: collisions are ignored by the scheme.",
+   "\"Their velocity changes\" on its own is not enough: you must say the carriers have different velocities."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "23(d)",
+  "asked": "Asked: what happens to a semiconductor’s resistance when heating gives it more charge carriers per cubic metre.",
+  "given": [
+   [
+    "Fact given",
+    "number density of carriers rises with temperature",
+    "More free carriers in each cubic metre"
+   ]
+  ],
+  "words": [
+   [
+    "Semiconductor",
+    "A material, like silicon, whose number of free charge carriers changes a lot with conditions."
+   ],
+   [
+    "Number density",
+    "Number of free charge carriers per cubic metre."
+   ],
+   [
+    "Resistance",
+    "R = V/I (memorise), in ohms."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "More carriers, easier flow",
+    "body": "Current is charge flowing per second. The booklet’s I = Anev shows that more carriers (bigger n) with the same p.d. gives more current, like opening more checkout tills.\n\nThe same p.d. now drives a bigger current, so by R = V/I the resistance is smaller. This is the opposite of a metal, where heating raises the resistance."
+   }
+  ],
+  "working": [],
+  "answer": "More charge carriers, so a larger current for the same p.d., so the resistance decreases.",
+  "write": [
+   "For the same p.d., the current increases because there are more charge carriers (M1).",
+   "So the resistance decreases, since R = V/I (A1)."
+  ],
+  "traps": [
+   "Saying resistance goes up, the rule for metals.",
+   "\"It conducts better\" is not accepted for the first mark; mention the current.",
+   "The second mark depends on the first: \"resistance falls\" with no reason scores 0."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(a)(i)",
+  "asked": "Asked: use numbers to show why a wavelength of 0.80 m would give a quiet spot at X.",
+  "given": [
+   [
+    "Speaker 1 to X",
+    "21.0 m",
+    "Longer path"
+   ],
+   [
+    "Speaker 2 to X",
+    "7.00 m",
+    "Shorter path"
+   ],
+   [
+    "Speakers",
+    "coherent, sending waves out in phase",
+    "They start in step"
+   ],
+   [
+    "At X",
+    "minimum loudness",
+    "Waves largely cancel"
+   ]
+  ],
+  "words": [
+   [
+    "Path difference",
+    "How much further one wave travels than the other to reach the same point."
+   ],
+   [
+    "Destructive interference",
+    "Waves meeting out of step (crest on trough) so they cancel."
+   ],
+   [
+    "Coherent",
+    "Having a constant phase difference, here starting in step."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Count the extra wavelengths",
+    "body": "The far wave travels 21.0 − 7.00 = 14.0 m more. Divide by the wavelength to see how many extra waves fit in: 14.0/0.80 = 17.5.\n\nA whole number of extra waves would bring crest onto crest. Half a wave extra brings crest onto trough, so they cancel. 17.5 is a whole number plus a half (35 half-wavelengths, an odd number), so the waves arrive in antiphase and cancel."
+   }
+  ],
+  "working": [
+   "Path difference = 21.0 − 7.00 = 14.0 m",
+   "14.0/0.80 = 17.5 wavelengths, or 35 half-wavelengths (B1)"
+  ],
+  "answer": "Path difference 14.0 m = 17.5λ, an odd number of half wavelengths, so the waves meet in antiphase and interfere destructively.",
+  "write": [
+   "Path difference 14.0 m ÷ 0.80 m = 17.5 wavelengths (= 35 half wavelengths) (B1).",
+   "A half-integer number of wavelengths (odd number of half wavelengths) gives destructive interference, a minimum (B1)."
+  ],
+  "traps": [
+   "Dividing one path alone (21.0/0.80 or 7.00/0.80) misses the point: only the difference matters.",
+   "Talking about nodes and antinodes is not accepted; this is two-source interference, not a stationary wave.",
+   "Saying \"phase difference 180°\" is fine, but you still have to say destructive or minimum."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(a)(ii)",
+  "asked": "Asked: why the sound at X is quiet but not completely silent.",
+  "given": [
+   [
+    "Paths",
+    "21.0 m and 7.00 m",
+    "Very different distances from each speaker"
+   ]
+  ],
+  "words": [
+   [
+    "Amplitude",
+    "The size of the wave’s biggest displacement; bigger amplitude means louder."
+   ],
+   [
+    "Intensity",
+    "Power per square metre; it falls as a wave spreads out."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Unequal waves cannot cancel fully",
+    "body": "Sound spreads out as it travels, so it gets weaker with distance, like ripples on a pond getting smaller. The wave from speaker 1 has travelled three times as far as the wave from speaker 2, so it arrives with a smaller amplitude.\n\nCrest on trough only cancels completely when the two are the same size. A big crest minus a smaller trough leaves something, so the minimum is not zero."
+   }
+  ],
+  "working": [],
+  "answer": "The amplitude falls with distance from a source, so the waves from the two speakers have different amplitudes at X and cannot cancel completely.",
+  "write": [
+   "The amplitude (or intensity) of a wave decreases as the distance from its source increases (B1).",
+   "So the two waves have unequal amplitudes at X (B1)."
+  ],
+  "traps": [
+   "Explaining with phase (not exactly in antiphase) is not accepted.",
+   "\"The waves lose energy\" without linking it to distance travelled does not score.",
+   "You must say outright that the amplitudes are different at X."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(b)(i)",
+  "asked": "Asked: why the sand in the tube gathers into evenly spaced piles.",
+  "given": [
+   [
+    "Tube",
+    "open at the loudspeaker end, closed at the far end",
+    "Sand lines the bottom"
+   ],
+   [
+    "Picture",
+    "five sand piles, evenly spaced, one at the closed end",
+    "Bare floor between piles"
+   ]
+  ],
+  "words": [
+   [
+    "Stationary wave",
+    "A wave pattern that stays in place, made when a wave reflects back on itself."
+   ],
+   [
+    "Node",
+    "A place where the air does not move at all."
+   ],
+   [
+    "Antinode",
+    "A place where the air vibrates most strongly."
+   ],
+   [
+    "Displacement",
+    "How far the air has moved from its normal position."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Sand is shaken away from the busy spots",
+    "body": "In a stationary wave, at the antinodes the air shakes back and forth hard and kicks the sand away. At the nodes the air stays still, so the sand settles there.\n\nNodes in a stationary wave are always the same distance apart (half a wavelength), so the piles are evenly spaced. The closed end is a node because the air cannot move into the wall, which is why a pile sits right at the end."
+   }
+  ],
+  "working": [],
+  "answer": "The sand is moved away from places of maximum air displacement and collects where the displacement is zero; the piles are at the nodes, which are equally spaced.",
+  "write": [
+   "Sand collects where the air displacement is zero or smallest, or is moved away from maximum displacement (B1).",
+   "The piles are at the nodes (the gaps are at antinodes) (B1)."
+  ],
+  "traps": [
+   "Putting the piles at antinodes is the most likely slip: antinodes are where the air moves most, so the sand is blown away.",
+   "A clearly labelled sketch can earn the node mark if your words are unclear."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "24(b)(ii)",
+  "asked": "Asked: how to use the tube to find the speed of sound when the frequency is already known.",
+  "given": [
+   [
+    "Frequency",
+    "measured",
+    "You already have f"
+   ],
+   [
+    "Tube",
+    "sand piles at the nodes",
+    "From part (b)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Wavelength (λ)",
+    "The length of one complete wave, in metres."
+   ],
+   [
+    "Frequency (f)",
+    "Number of waves per second, in hertz (Hz)."
+   ],
+   [
+    "Node",
+    "A point of zero air movement, where the sand piles up."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Piles are half a wave apart",
+    "body": "Neighbouring nodes in a stationary wave are half a wavelength apart. So measure the gap between piles and double it to get λ.\n\nOne gap is short and hard to measure exactly, so lay a metre rule along the tube and measure across several gaps, then divide by the number of gaps. This cuts the percentage uncertainty."
+   },
+   {
+    "h": "Then the wave equation",
+    "body": "Use the booklet’s v = fλ with the measured f and your λ."
+   }
+  ],
+  "working": [
+   "Distance across several gaps ÷ number of gaps = node spacing",
+   "λ = 2 × node spacing",
+   "v = f × λ"
+  ],
+  "answer": "Measure across several pile spacings with a metre rule, find the spacing, double it to get λ, then v = fλ.",
+  "write": [
+   "Use a metre rule to measure the distance across several piles or gaps (B1).",
+   "Wavelength = 2 × the distance between adjacent nodes (B1).",
+   "Speed = measured frequency × this wavelength (B1).",
+   "Alternative for the first two marks: measure the tube length; it holds 9/4 wavelengths, so λ = length ÷ 9/4."
+  ],
+  "traps": [
+   "Taking the pile spacing as one whole wavelength halves your answer for v.",
+   "Writing just \"use v = fλ\" with no link to how λ comes from the tube does not earn the last mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(a)(i)",
+  "asked": "Asked: the wavelength of the laser light, in nanometres, from the student’s double-slit readings.",
+  "given": [
+   [
+    "Slit separation a",
+    "1.0 × 10⁻⁴ m",
+    "Gap between the centres of the two slits"
+   ],
+   [
+    "Slits to screen D",
+    "4.00 m",
+    ""
+   ],
+   [
+    "Fringe spacing x",
+    "19 mm = 0.019 m",
+    "Distance between neighbouring bright fringes"
+   ]
+  ],
+  "words": [
+   [
+    "Fringes",
+    "The bright and dark stripes on the screen from interference."
+   ],
+   [
+    "Wavelength (λ)",
+    "The length of one complete wave."
+   ],
+   [
+    "Nanometre (nm)",
+    "10⁻⁹ m."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The booklet does the work",
+    "body": "The booklet gives λ = ax/D. Wider fringes mean a longer wavelength, and a more distant screen spreads the fringes, so D goes underneath. Put everything in metres, then convert the answer to nm by dividing by 10⁻⁹."
+   }
+  ],
+  "working": [
+   "λ = (1.0 × 10⁻⁴ × 19 × 10⁻³)/4.00 = 4.75 × 10⁻⁷ m (C1)",
+   "= 475 nm (A1)"
+  ],
+  "answer": "475 nm",
+  "write": [],
+  "traps": [
+   "Leaving x in millimetres gives 4.75 × 10⁻⁴, a factor of 1000 out.",
+   "A wrong metre value that you convert to nm correctly, with working shown, still earns the second mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(a)(ii)",
+  "asked": "Asked: the plus-or-minus uncertainty in the wavelength you just found.",
+  "given": [
+   [
+    "D",
+    "4.00 ± 0.01 m",
+    "Small uncertainty"
+   ],
+   [
+    "x",
+    "19 ± 1 mm",
+    "Big uncertainty compared with its size"
+   ],
+   [
+    "a",
+    "negligible uncertainty",
+    "Ignore it"
+   ],
+   [
+    "λ",
+    "475 nm",
+    "From part (a)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Absolute uncertainty",
+    "The ± amount in the same units as the value."
+   ],
+   [
+    "Percentage uncertainty",
+    "Absolute uncertainty as a percentage of the value."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Multiply or divide: add percentages",
+    "body": "λ comes from multiplying and dividing measurements, so the percentage uncertainties add. Work out each one, add them, then turn the total back into nanometres.\n\nThe fringe spacing dominates: ±1 in 19 is over 5%, while ±0.01 in 4.00 is tiny."
+   }
+  ],
+  "working": [
+   "D: 0.01/4.00 = 0.25%; x: 1/19 = 5.26% (C1)",
+   "Total = 0.25% + 5.26% = 5.51% (C1)",
+   "0.0551 × 475 = ±26 nm (A1)"
+  ],
+  "answer": "±26 nm",
+  "write": [],
+  "traps": [
+   "Adding the absolute uncertainties (0.01 + 1) is meaningless: they are in different units.",
+   "Using only the fringe uncertainty gives 25 nm; you must include D.",
+   "A wrong (a)(i) answer is carried forward if the method is right."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(b)",
+  "asked": "Asked: does the student’s 495 nm ± 3% agree with the supplier’s 532 nm ± 3.5%? Show calculations.",
+  "given": [
+   [
+    "Student",
+    "495 nm ± 3%",
+    "The lower value"
+   ],
+   [
+    "Supplier",
+    "532 nm ± 3.5%",
+    "The higher value"
+   ]
+  ],
+  "words": [
+   [
+    "Consistent",
+    "Two values agree if their uncertainty ranges overlap."
+   ],
+   [
+    "Uncertainty range",
+    "From value minus uncertainty to value plus uncertainty."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Do the ranges touch?",
+    "body": "Each value is really a range. Push the lower value as high as it can go, and pull the higher value as low as it can go. If they still do not meet, the values disagree.\n\nStudent’s top: 495 × 1.03. Supplier’s bottom: 532 × (1 − 0.035)."
+   }
+  ],
+  "working": [
+   "Student maximum = 495 × 1.03 = 509.85 nm (A1)",
+   "Supplier minimum = 532 × 0.965 = 513.38 nm",
+   "509.85 < 513.38: the ranges do not overlap (B1)"
+  ],
+  "answer": "Not consistent: the student’s maximum (509.85 nm) is below the supplier’s minimum (513.38 nm), so the ranges do not overlap.",
+  "write": [
+   "Student’s range goes up to 495 × 1.03 = 509.85 nm; supplier’s goes down to 532 × 0.965 = 513.38 nm (A1).",
+   "The ranges do not overlap, so the values are not consistent (B1)."
+  ],
+  "traps": [
+   "Working out the wrong ends, e.g. 495 × 0.97 = 480.15 nm and 532 × 1.035 = 550.62 nm, compares nothing useful.",
+   "A conclusion with no calculation earns nothing; other valid calculation-based comparisons are accepted."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(c)(i)",
+  "asked": "Asked: the de Broglie wavelength of electrons moving at one tenth of the speed of light, to 2 significant figures.",
+  "given": [
+   [
+    "Speed",
+    "10% of c",
+    "c = 3.00 × 10⁸ m s⁻¹, so 3.0 × 10⁷ m s⁻¹"
+   ],
+   [
+    "Electron mass",
+    "9.11 × 10⁻³¹ kg",
+    "Data booklet"
+   ],
+   [
+    "Planck constant h",
+    "6.63 × 10⁻³⁴ J s",
+    "Data booklet"
+   ]
+  ],
+  "words": [
+   [
+    "de Broglie wavelength",
+    "The wavelength a moving particle behaves as if it has."
+   ],
+   [
+    "Momentum (p)",
+    "Mass × velocity, in kg m s⁻¹."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Particles as waves",
+    "body": "The booklet gives λ = h/p, with p = mv. Particles with more momentum have shorter wavelengths. Electrons are so light that their wavelength is measurable, but it is still tiny."
+   }
+  ],
+  "working": [
+   "v = 0.1 × 3.0 × 10⁸ = 3.0 × 10⁷ m s⁻¹ (C1)",
+   "λ = 6.63 × 10⁻³⁴/(9.11 × 10⁻³¹ × 3.0 × 10⁷) = 2.43 × 10⁻¹¹ m (A1)",
+   "= 2.4 × 10⁻¹¹ m to 2 s.f. (B1)"
+  ],
+  "answer": "2.4 × 10⁻¹¹ m",
+  "write": [],
+  "traps": [
+   "Using the full speed of light: 2.4 × 10⁻¹² m, ten times too small.",
+   "Leaving it as 2.43 × 10⁻¹¹ loses the s.f. mark: the question asks for 2 s.f.",
+   "A wrong value correctly rounded to 2 s.f., with working, still gets the s.f. mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "25(c)(ii)",
+  "asked": "Asked: why slits 1.0 × 10⁻⁴ m apart cannot show an interference pattern with these electrons.",
+  "given": [
+   [
+    "Electron wavelength",
+    "2.4 × 10⁻¹¹ m",
+    "From part (c)(i)"
+   ],
+   [
+    "Slit separation",
+    "1.0 × 10⁻⁴ m",
+    "Gap between the slits"
+   ]
+  ],
+  "words": [
+   [
+    "Diffraction",
+    "Waves spreading out after passing through a gap or round an edge."
+   ],
+   [
+    "Interference",
+    "Overlapping waves adding or cancelling to make a pattern."
+   ],
+   [
+    "Order of magnitude",
+    "The power of ten a number is closest to."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The gap is far too big",
+    "body": "Waves spread noticeably through a gap only when the gap is about the size of the wavelength, like sound bending round a doorway but light not. Without spreading, the waves from the two slits never overlap to make fringes.\n\nHere the slit spacing (10⁻⁴ m) is about four million times the electron wavelength (10⁻¹¹ m), so no visible pattern forms."
+   }
+  ],
+  "working": [
+   "1.0 × 10⁻⁴/2.4 × 10⁻¹¹ ≈ 4 × 10⁶"
+  ],
+  "answer": "The slit separation must be of the same order as the wavelength; the electron wavelength (2.4 × 10⁻¹¹ m) is far smaller than 1.0 × 10⁻⁴ m.",
+  "write": [
+   "The slit separation (or width) must be about the same order of magnitude as the wavelength for an interference pattern (B1).",
+   "The electron wavelength is much smaller than the slit separation, by many orders of magnitude (B1)."
+  ],
+  "traps": [
+   "Saying only \"the wavelength is smaller than the gap\" is not enough: you need \"much smaller\" or a numerical comparison.",
+   "Saying electrons are particles so cannot interfere contradicts the question: they do behave as waves."
+  ],
+  "flag": ""
+ }
+]
