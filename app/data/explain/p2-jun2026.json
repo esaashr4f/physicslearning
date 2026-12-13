@@ -1,0 +1,1681 @@
+[
+ {
+  "q": "1(a)",
+  "asked": "Asked: which instrument the student used to measure the length and width of one sheet.",
+  "given": [
+   [
+    "Length L",
+    "(29.7 ± 0.1) cm",
+    "About the length of a school ruler, read to the nearest millimetre"
+   ],
+   [
+    "Width W",
+    "(21.0 ± 0.1) cm",
+    "Also read to the nearest millimetre"
+   ]
+  ],
+  "words": [
+   [
+    "Resolution",
+    "The smallest change an instrument can show. A ruler shows 1 mm (0.1 cm)."
+   ],
+   [
+    "Uncertainty (±)",
+    "How far either side of the reading the true value could be."
+   ],
+   [
+    "Micrometer",
+    "A screw gauge that reads to 0.01 mm, but only opens a couple of centimetres."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Read the clues in the data",
+    "body": "Two things tell you the instrument. The lengths are about 30 cm, so the tool has to be long. The uncertainty is ±0.1 cm, which is 1 mm, the smallest marking on a normal ruler.\n\nA micrometer or callipers would give readings like 0.01 mm, and neither can stretch across 30 cm. So the answer is a ruler."
+   }
+  ],
+  "working": [],
+  "answer": "A ruler (a metre rule or tape measure is also accepted).",
+  "write": [
+   "Ruler (B1)."
+  ],
+  "traps": [
+   "Micrometer or callipers score zero: they cannot reach 30 cm, and the ±0.1 cm uncertainty matches a ruler, not them.",
+   "Do not add a second, wrong instrument as well: a wrong extra answer can cancel the mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "1(b)(i)",
+  "asked": "Asked: the area of one sheet, rounded to a sensible number of significant figures.",
+  "given": [
+   [
+    "Length L",
+    "29.7 cm",
+    "3 significant figures"
+   ],
+   [
+    "Width W",
+    "21.0 cm",
+    "3 significant figures (the zero counts)"
+   ]
+  ],
+  "words": [
+   [
+    "Area",
+    "How much flat surface something covers. For a rectangle, length × width, in cm² here."
+   ],
+   [
+    "Significant figures (s.f.)",
+    "The digits in a number that carry meaning, counted from the first non-zero digit. 623.7 has 4; 624 has 3."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Multiply, then round",
+    "body": "A sheet is a rectangle, so area = length × width. Your calculator gives 623.7.\n\nThe rule for significant figures is that your answer should not look more precise than the data. Both lengths are given to 3 s.f., so give the area to 3 s.f.: 624 cm²."
+   }
+  ],
+  "working": [
+   "A = 29.7 × 21.0 = 623.7 cm² (C1)",
+   "Round to 3 s.f.: 624 cm² (A1)"
+  ],
+  "answer": "624 cm²",
+  "write": [],
+  "traps": [
+   "Leaving 623.7 keeps 4 s.f., which is more than the data justifies, so it only earns the first mark.",
+   "Rounding to 620 (2 s.f.) is too far and also scores one mark.",
+   "Dividing by the 500 sheets gives 1.25, which is not the area of a sheet; it earns one mark at most."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "1(b)(ii)",
+  "asked": "Asked: the pressure the whole stack of 500 sheets puts on the bench, in N cm⁻².",
+  "given": [
+   [
+    "Mass M",
+    "2520 g",
+    "Mass of all 500 sheets = 2.52 kg"
+   ],
+   [
+    "Area",
+    "624 cm²",
+    "Your answer to (b)(i); the stack sits on one sheet’s area"
+   ],
+   [
+    "g",
+    "9.81 N kg⁻¹",
+    "Gravitational field strength, from the data booklet"
+   ]
+  ],
+  "words": [
+   [
+    "Weight (W)",
+    "The pull of gravity on a mass, in newtons (N). W = mg (memorise)."
+   ],
+   [
+    "Pressure (p)",
+    "Force divided by the area it pushes on. Here in N cm⁻², newtons per square centimetre."
+   ],
+   [
+    "Newton (N)",
+    "The unit of force. Holding an apple takes about 1 N."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Force first, not mass",
+    "body": "Pressure needs a force. The stack presses down with its weight, so turn the mass into a weight with W = mg. The mass must be in kilograms: 2520 g = 2.52 kg.\n\nThen use p = F/A (in the booklet). Think of it as the force shared out over each square centimetre. The question wants N cm⁻², so leave the area in cm²."
+   }
+  ],
+  "working": [
+   "F = 2.52 × 9.81 = 24.72 N (C1)",
+   "p = 24.72/624 = 0.0396 N cm⁻² (A1)"
+  ],
+  "answer": "0.0396 N cm⁻² (0.04 also accepted)",
+  "write": [],
+  "traps": [
+   "Dividing mass by area (2520/624 or 2.52/624) leaves out g. The scheme treats that as wrong physics and withholds the final mark.",
+   "A power-of-ten slip such as 39.6 still earns one mark.",
+   "Converting to N m⁻² is fine if you write the unit: 396 N m⁻².",
+   "Using g = 10 is accepted here, giving 0.0404."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "1(c)",
+  "asked": "Asked: how thick one sheet is, using the density and the formula thickness = volume ÷ area.",
+  "given": [
+   [
+    "Mass of 500 sheets",
+    "2520 g",
+    "From the table"
+   ],
+   [
+    "Density",
+    "1.2 g cm⁻³",
+    "Each cm³ of this paper has a mass of 1.2 g"
+   ],
+   [
+    "Area of a sheet",
+    "624 cm²",
+    "From (b)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Density (ρ)",
+    "Mass per unit volume, ρ = m/V (in the booklet). Here in g cm⁻³."
+   ],
+   [
+    "Volume",
+    "How much space something takes up, in cm³."
+   ],
+   [
+    "Thickness",
+    "How deep the sheet is from top to bottom."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Paper is a very flat box",
+    "body": "One sheet is a flat box: volume = area × thickness, so thickness = volume ÷ area, the formula you are given.\n\nFind the volume from density: V = m/ρ. All 500 sheets have volume 2520/1.2 = 2100 cm³, so one sheet has 4.2 cm³. Keeping grams and cm³ together means no unit changes are needed."
+   }
+  ],
+  "working": [
+   "V = 2520/1.2 = 2100 cm³, so one sheet = 2100/500 = 4.2 cm³ (C1)",
+   "t = 4.2/624 = 6.73 × 10⁻³ cm ≈ 6.7 × 10⁻³ cm (A1)"
+  ],
+  "answer": "6.7 × 10⁻³ cm",
+  "write": [],
+  "traps": [
+   "Forgetting to divide by 500 gives 2100/624 = 3.4 cm, a sheet thicker than a book. It scores one mark.",
+   "Getting 6.7 with the wrong power of ten still earns one mark.",
+   "Multiplying mass by density instead of dividing gives a volume that is far too big.",
+   "Using 620 cm² gives 6.8 × 10⁻³ cm, which is also accepted."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "1(d)",
+  "asked": "Asked: how the student could actually measure the thickness of one sheet.",
+  "given": [
+   [
+    "Expected size",
+    "about 0.07 mm",
+    "From (c): far too thin to see on a ruler"
+   ]
+  ],
+  "words": [
+   [
+    "Micrometer",
+    "A screw gauge that measures small lengths to 0.01 mm."
+   ],
+   [
+    "Callipers",
+    "A sliding gauge, often digital, reading to about 0.01 mm or 0.1 mm."
+   ],
+   [
+    "Percentage uncertainty",
+    "The uncertainty as a fraction of the reading, × 100. Smaller is better."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Too thin to measure alone",
+    "body": "One sheet is about 0.07 mm thick. A ruler only reads to 1 mm, so it is useless. You need a micrometer or callipers.\n\nEven a micrometer reading of one sheet would be only a few divisions, so the percentage uncertainty is large. Squeeze a stack, say 50 sheets, into the micrometer, then divide the reading by 50. This is like weighing a bag of rice grains to find the mass of one grain."
+   }
+  ],
+  "working": [],
+  "answer": "Use a micrometer (or callipers) to measure the thickness of a stack of n sheets, then divide by n.",
+  "write": [
+   "Use a micrometer or callipers to measure the thickness (B1).",
+   "Measure a stack of n sheets (at least 20) and divide the reading by n (B1)."
+  ],
+  "traps": [
+   "Saying \"use a ruler\" loses the instrument mark.",
+   "Measuring a single sheet only, or a stack of fewer than 20, does not earn the second mark.",
+   "Measuring in several places and averaging is good practice, but scores nothing on its own here."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2(a)(i)",
+  "asked": "Asked: why the wire PU, which holds up the rod carrying the dog and cat, has a tension of 1.4 N.",
+  "given": [
+   [
+    "Dog",
+    "0.80 N",
+    "Weight hanging from end R"
+   ],
+   [
+    "Cat",
+    "0.60 N",
+    "Weight hanging from end S"
+   ],
+   [
+    "Picture",
+    "rod RS hangs from P by one wire PU",
+    "The wires and rods themselves weigh nothing"
+   ]
+  ],
+  "words": [
+   [
+    "Tension",
+    "The pulling force in a stretched wire or string, in newtons."
+   ],
+   [
+    "Equilibrium",
+    "Balanced: the object stays still because the forces (and turning effects) cancel."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Up must equal down",
+    "body": "The dog-and-cat rod is hanging still, so it is in equilibrium. That means the total upward force equals the total downward force.\n\nThe only upward force on it is the tension in PU. The downward forces are the two weights, 0.80 N and 0.60 N. So the tension must be 0.80 + 0.60 = 1.4 N, the same as holding a bag with two items in it."
+   }
+  ],
+  "working": [
+   "0.80 + 0.60 = 1.40 N (B1)"
+  ],
+  "answer": "The rod is in equilibrium, so upward force = total downward force: tension = 0.80 + 0.60 = 1.4 N.",
+  "write": [
+   "Total upward force equals total downward force (resultant force is zero), so PU must pull up with 0.80 + 0.60 = 1.4 N (B1)."
+  ],
+  "traps": [
+   "Explaining with moments here misses the point: this part is about forces balancing, not turning effects.",
+   "Just writing \"1.4 N\" without the sum or reason does not explain why."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2(a)(ii)",
+  "asked": "Asked: show, with numbers, that the dog and cat rod does not tip.",
+  "given": [
+   [
+    "Dog",
+    "0.80 N at 12.0 cm left of U",
+    "From the diagram"
+   ],
+   [
+    "Cat",
+    "0.60 N at 16.0 cm right of U",
+    "From the diagram"
+   ],
+   [
+    "U",
+    "where the wire PU joins the rod",
+    "A handy pivot to take moments about"
+   ]
+  ],
+  "words": [
+   [
+    "Moment",
+    "The turning effect of a force: force × perpendicular distance to the pivot, in N cm here. In the booklet."
+   ],
+   [
+    "Principle of moments",
+    "For an object in equilibrium, total clockwise moment = total anticlockwise moment about any point."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "A see-saw with unequal children",
+    "body": "Balanced forces stop the rod moving up or down, but it could still tip. The turning effects must also balance, like a light child far out on a see-saw balancing a heavy child close in.\n\nTake moments about U. The dog turns the rod anticlockwise: 0.80 × 12.0 = 9.6 N cm. The cat turns it clockwise: 0.60 × 16.0 = 9.6 N cm. They are equal, so there is no resultant moment."
+   }
+  ],
+  "working": [
+   "Anticlockwise about U: 0.80 × 12.0 = 9.6 N cm",
+   "Clockwise about U: 0.60 × 16.0 = 9.6 N cm (B1)",
+   "Equal, so resultant moment is zero (B1)"
+  ],
+  "answer": "Clockwise moment = anticlockwise moment about U (9.6 N cm each), so the rod is in equilibrium.",
+  "write": [
+   "The resultant moment is zero: the clockwise moment equals the anticlockwise moment (B1).",
+   "About U: 0.80 × 12.0 = 9.6 and 0.60 × 16.0 = 9.6 (B1)."
+  ],
+  "traps": [
+   "Saying \"the forces are balanced\" when you mean moments does not earn the first mark.",
+   "Taking moments about R or S is fine (1.4 × 12.0 = 0.60 × 28 = 16.8, or 0.80 × 28 = 1.4 × 16.0 = 22.4), as long as the numbers match.",
+   "Units are ignored here, so N cm is fine."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2(b)(i)",
+  "asked": "Asked: the weight of the horse, given the newton-meter reads 3.3 N.",
+  "given": [
+   [
+    "Newton-meter reading",
+    "3.3 N",
+    "Holds up the whole toy"
+   ],
+   [
+    "Dog + cat",
+    "1.4 N",
+    "From (a)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Newton-meter",
+    "A spring balance that reads the force pulling on it, in newtons."
+   ],
+   [
+    "Weight",
+    "The pull of gravity on an object, in newtons."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "One hook holds everything",
+    "body": "The toy hangs still from the newton-meter, so the meter’s upward pull equals the total weight of everything below: dog, cat and horse.\n\nYou already know the dog and cat add up to 1.4 N, so the horse is whatever is left over.\n\nThis is the same idea as (a)(i), one level up: the upward pull of whatever holds a hanging object equals the total weight below it, because the toy is not accelerating."
+   }
+  ],
+  "working": [
+   "Horse = 3.3 − 1.4 = 1.9 N (A1)"
+  ],
+  "answer": "1.9 N",
+  "write": [],
+  "traps": [
+   "Subtracting only one animal (3.3 − 0.80 = 2.5 or 3.3 − 0.60 = 2.7) forgets that both hang from the same toy.",
+   "Adding instead (3.3 + 1.4 = 4.7 N) would make the horse heavier than the whole toy, which cannot be right.",
+   "Taking moments is not needed here; this is a simple force balance."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "2(b)(ii)",
+  "asked": "Asked: the horizontal distance d from the newton-meter point N to the horse.",
+  "given": [
+   [
+    "1.4 N",
+    "hangs from P, 19.0 cm left of N",
+    "The whole dog and cat rod acts at P"
+   ],
+   [
+    "Horse",
+    "1.9 N at d to the right of N",
+    "From (b)(i)"
+   ],
+   [
+    "N",
+    "where the newton-meter holds rod PQ",
+    "Use it as the pivot"
+   ]
+  ],
+  "words": [
+   [
+    "Moment",
+    "Force × perpendicular distance from the pivot (in the booklet)."
+   ],
+   [
+    "Principle of moments",
+    "In equilibrium, clockwise moments = anticlockwise moments about any point."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Balance the top rod about N",
+    "body": "The top rod PQ hangs from N. On the left, the whole lower rod pulls down 1.4 N at P. On the right, the horse pulls down 1.9 N at Q.\n\nChoosing N as the pivot is clever: the newton-meter’s own force passes through N, so it has no moment and drops out. Then 1.4 × 19.0 = 1.9 × d."
+   }
+  ],
+  "working": [
+   "Anticlockwise moment about N = 1.4 × 19.0 = 26.6 N cm (C1)",
+   "d = 26.6/1.9 = 14.0 cm (A1)"
+  ],
+  "answer": "14 cm",
+  "write": [],
+  "traps": [
+   "Using 3.3 N as the horse’s weight mixes up the meter reading with the horse.",
+   "Using the 12.0 cm or 16.0 cm distances from the lower rod uses the wrong rod.",
+   "Taking moments about P (3.3 × 19 = 1.9 × (19 + d)) also works and gives the same 14 cm.",
+   "A wrong horse weight from (b)(i) is carried forward."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "3",
+  "asked": "Asked: describe how to measure d, L and x, how to calculate stress and percentage strain, and find the Young modulus of copper from the graph.",
+  "given": [
+   [
+    "Set-up",
+    "wire clamped at one end, over a pulley to a mass holder; marker P a length L from the clamp",
+    "x is how far the marker moves"
+   ],
+   [
+    "Graph",
+    "stress (0 to 250 MPa) against percentage strain (0 to 0.200%)",
+    "Six crosses on a straight line through about the origin, top one near 0.170%, 208 MPa"
+   ]
+  ],
+  "words": [
+   [
+    "Stress (σ)",
+    "Force ÷ cross-sectional area, in pascals (Pa). In the booklet."
+   ],
+   [
+    "Strain (ε)",
+    "Extension ÷ original length, x/L. No unit. Percentage strain is this × 100."
+   ],
+   [
+    "Young modulus (E)",
+    "Stress ÷ strain: how stiff a material is, in Pa. In the booklet."
+   ],
+   [
+    "MPa",
+    "Megapascal: 10⁶ Pa."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Measuring and calculating",
+    "body": "The diameter is under a millimetre, so use a micrometer at several places along the wire and average. L is long, so use a metre rule or tape. x is the marker’s movement against a ruler fixed to the bench.\n\nForce = weight of the masses, mg. The wire’s cross-section is a circle, area πd²/4. Stress = mg ÷ (πd²/4). Percentage strain = (x/L) × 100."
+   },
+   {
+    "h": "Getting E from the graph",
+    "body": "Since E = stress/strain, E is the gradient of the straight line. Draw a best-fit line and use a big triangle. Two traps: stress is in MPa (× 10⁶) and the axis shows percentage strain (÷ 100 to get strain)."
+   }
+  ],
+  "working": [
+   "Gradient from a large triangle on the line: 180 MPa ÷ 0.150%",
+   "180 × 10⁶ Pa ÷ 0.0015 = 1.2 × 10¹¹ Pa"
+  ],
+  "answer": "E ≈ 1.2 × 10¹¹ Pa (120 GPa), from the gradient of the best-fit line.",
+  "write": [
+   "Level 3 (5 to 6): clear account of measuring d, L and x, clear stress and percentage strain calculations, and a correct E from the gradient with unit and power of ten.",
+   "Level 2 (3 to 4): good description with only a partial E, or a correct E with a thin description.",
+   "Level 1 (1 to 2): a few relevant points, or a rough attempt at E.",
+   "Model structure: micrometer at several points for d, averaged; metre rule for L; ruler by the marker for x once the wire settles. Stress = mg/(πd²/4); % strain = x/L × 100. Best-fit line, gradient over most of it, convert MPa and %, E ≈ 1.2 × 10¹¹ Pa."
+  ],
+  "traps": [
+   "Forgetting to divide the percentage strain by 100 gives 1.2 × 10⁹ Pa.",
+   "Leaving stress in MPa, or giving no unit, loses credit for the final value.",
+   "Using πd² (diameter as radius) makes the area four times too big.",
+   "Naming no instruments keeps you at a low level."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(a)(i)",
+  "asked": "Asked: one safety precaution for firing a steel ball from a spring launcher.",
+  "given": [
+   [
+    "Hazard",
+    "small steel ball fired at a few m s⁻¹",
+    "It could hit someone or bounce off the floor"
+   ]
+  ],
+  "words": [
+   [
+    "Precaution",
+    "An action that reduces the risk from a specific hazard."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Name the hazard, then block it",
+    "body": "The danger is a hard, fast ball flying or bouncing into someone, especially their eyes. A good precaution stops the ball or protects people: a safety net or screen, goggles, standing behind the launcher, clamping the stand so it cannot move, or sand on the floor so the ball does not bounce.\n\nVague answers like \"be careful\" do not describe anything you would actually do."
+   }
+  ],
+  "working": [],
+  "answer": "Use a safety net or screen to catch the ball (or wear goggles, or stand behind the launcher).",
+  "write": [
+   "Place a safety net or screen around the landing area to stop the ball (B1)."
+  ],
+  "traps": [
+   "\"Stand far away\" is ignored: someone has to be near to run the experiment.",
+   "A precaution that does not match this hazard, such as wearing gloves for heat, scores nothing."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(a)(ii)",
+  "asked": "Asked: how to make sure point S on the ground is exactly below the point where the ball leaves the launcher.",
+  "given": [
+   [
+    "Height",
+    "1.33 m",
+    "From launch point straight down to S"
+   ]
+  ],
+  "words": [
+   [
+    "Vertical",
+    "Straight up and down, the direction gravity pulls."
+   ],
+   [
+    "Plumb line",
+    "A small weight on a string. Gravity makes the string hang exactly vertical."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Let gravity find the vertical",
+    "body": "You need a line straight down from the launcher. The simplest tool is a plumb line: hang it from the launch point and mark S where the weight just touches the floor.\n\nThis matters because d must be measured from directly below the launch point. If S is off to one side, every distance is wrong by the same amount, a systematic error."
+   }
+  ],
+  "working": [],
+  "answer": "Hang a plumb line from the launch point and mark S where it meets the ground.",
+  "write": [
+   "Use a plumb line from the launch point (B1)."
+  ],
+  "traps": [
+   "Just measuring 1.33 m with a ruler does not show the line is vertical: it is ignored.",
+   "A set square or protractor only counts if used with a laser or a rod longer than 1.33 m."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(b)",
+  "asked": "Asked: the percentage uncertainty in the landing distance d, using the five repeat readings.",
+  "given": [
+   [
+    "Readings",
+    "1.84, 1.81, 1.80, 1.75, 1.80 m",
+    "Largest 1.84 m, smallest 1.75 m"
+   ],
+   [
+    "Mean",
+    "1.80 m",
+    "Given in the table"
+   ]
+  ],
+  "words": [
+   [
+    "Range",
+    "Largest reading minus smallest reading."
+   ],
+   [
+    "Absolute uncertainty",
+    "How far either side of the mean the true value could be, in metres. For repeats, use half the range."
+   ],
+   [
+    "Percentage uncertainty",
+    "Absolute uncertainty ÷ value × 100."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Half the spread",
+    "body": "Repeat readings scatter because of random effects. The spread tells you how sure you are. The mean sits in the middle, so the true value could be about half the range above or below it.\n\nThen compare that with the size of the value itself to get a percentage."
+   }
+  ],
+  "working": [
+   "Δd = (1.84 − 1.75)/2 = 0.045 m (C1)",
+   "0.045/1.80 × 100 = 2.5% (A1)"
+  ],
+  "answer": "2.5% (3% also accepted)",
+  "write": [],
+  "traps": [
+   "Using the full range (0.09/1.80 = 5%) is the classic slip; the scheme says this is ignored rather than credited.",
+   "Rounding Δd to 0.05 m (2.8%) or 0.04 m (2.2%) is accepted.",
+   "Using the ruler resolution 0.01 m, or 5 × 0.01, is not accepted.",
+   "Writing only 1.84 − 1.75 = 0.09 earns one mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(c)(i)",
+  "asked": "Asked: show that the ball takes about 0.521 s to reach the ground, ignoring air resistance.",
+  "given": [
+   [
+    "Height fallen s",
+    "1.33 m",
+    "Vertical drop"
+   ],
+   [
+    "Initial vertical velocity u",
+    "0",
+    "Fired horizontally, so no up or down speed at the start"
+   ],
+   [
+    "g",
+    "9.81 m s⁻²",
+    "Free-fall acceleration"
+   ]
+  ],
+  "words": [
+   [
+    "Projectile",
+    "An object moving freely through the air under gravity only."
+   ],
+   [
+    "Acceleration",
+    "Rate of change of velocity, in m s⁻²."
+   ],
+   [
+    "suvat",
+    "The equations of motion for constant acceleration, in the booklet: s distance, u start speed, v end speed, a acceleration, t time."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Sideways and downwards are separate",
+    "body": "The key idea: horizontal and vertical motions are independent. A ball fired sideways hits the floor at the same time as one simply dropped from the same height.\n\nSo look only at the vertical motion: start at 0, accelerate at 9.81 m s⁻², fall 1.33 m. Use s = ut + ½at² with u = 0, so s = ½gt²."
+   }
+  ],
+  "working": [
+   "1.33 = ½ × 9.81 × t² with u = 0 (C1)",
+   "t = √(2 × 1.33/9.81) = √0.2712 = 0.5207 s ≈ 0.521 s (M1)"
+  ],
+  "answer": "t = √(2 × 1.33/9.81) = 0.5207 s, about 0.521 s",
+  "write": [],
+  "traps": [
+   "In a \"show that\" you must show more than the target: write 0.5207, or the rearranged equation with numbers.",
+   "Using the horizontal distance 1.80 m in place of the height mixes up the two directions.",
+   "Using v² = u² + 2as to find v, then v = u + at, is a longer route that is also accepted."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(c)(ii)",
+  "asked": "Asked: the horizontal speed u of the ball as it leaves the launcher.",
+  "given": [
+   [
+    "Horizontal distance",
+    "1.80 m",
+    "Mean of d"
+   ],
+   [
+    "Flight time",
+    "0.521 s",
+    "From (c)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Horizontal velocity",
+    "The sideways part of the ball’s velocity, in m s⁻¹."
+   ],
+   [
+    "Speed",
+    "Distance ÷ time (memorise)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "No sideways force, so steady speed",
+    "body": "Ignoring air resistance, nothing pushes the ball sideways once it leaves the launcher. So its horizontal speed stays constant for the whole flight, just like a puck sliding on ice.\n\nIt covers 1.80 m horizontally in 0.521 s, so speed = distance ÷ time.\n\nThe flight time links the two directions: the ball is in the air for the same 0.521 s whether you think about its fall or its sideways travel."
+   }
+  ],
+  "working": [
+   "u = 1.80/0.521 = 3.45 m s⁻¹ (A1)"
+  ],
+  "answer": "3.45 m s⁻¹ (3.46 or 3.5 accepted)",
+  "write": [],
+  "traps": [
+   "Dividing the height by the time, 1.33/0.521 = 2.55 m s⁻¹, is specifically not accepted.",
+   "Using one single reading of d instead of the mean 1.80 m ignores the instruction for part (c).",
+   "Using your own value of t from (c)(i) is fine."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(c)(iii)",
+  "asked": "Asked: how fast the ball is going when it hits the ground, and at what angle below the horizontal, speed to 3 s.f.",
+  "given": [
+   [
+    "Horizontal speed",
+    "3.45 m s⁻¹",
+    "Constant, from (c)(ii)"
+   ],
+   [
+    "Time",
+    "0.521 s",
+    "From (c)(i)"
+   ],
+   [
+    "g",
+    "9.81 m s⁻²",
+    "Vertical acceleration"
+   ]
+  ],
+  "words": [
+   [
+    "Velocity",
+    "Speed in a given direction, in m s⁻¹."
+   ],
+   [
+    "Component",
+    "The part of a velocity in one direction, here horizontal or vertical."
+   ],
+   [
+    "Resultant",
+    "The single velocity that the two components add up to."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Build the vertical part",
+    "body": "At the ground the ball moves sideways at 3.45 m s⁻¹ and downwards at a speed it gained by falling: v = u + at = 0 + 9.81 × 0.521 = 5.11 m s⁻¹."
+   },
+   {
+    "h": "Combine at right angles",
+    "body": "The two parts are at right angles, so they make a right-angled triangle. The actual speed is the hypotenuse (Pythagoras), and the angle below the horizontal comes from tan θ = vertical/horizontal. You cannot just add 3.45 and 5.11; they point in different directions."
+   }
+  ],
+  "working": [
+   "Vertical velocity = 9.81 × 0.521 = 5.11 m s⁻¹ (C1)",
+   "v = √(3.45² + 5.11²) (C1)",
+   "v = 6.17 m s⁻¹ to 3 s.f. (A1)",
+   "θ = tan⁻¹(5.11/3.45) = 56.0° below the horizontal (A1)"
+  ],
+  "answer": "v = 6.17 m s⁻¹ at 56° below the horizontal",
+  "write": [],
+  "traps": [
+   "Adding the components (3.45 + 5.11 = 8.56) ignores the right angle.",
+   "tan⁻¹(3.45/5.11) gives 34°, the angle to the vertical, not the horizontal.",
+   "Squaring the distances 1.33 or 1.80 instead of the velocities is not accepted.",
+   "Rounding to 6.2 ignores the 3 s.f. instruction. 6.16 (from 5.108) is accepted.",
+   "A correct v alone earns three marks; a correct angle alone earns one."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "4(d)",
+  "asked": "Asked: what happens to the flight time t and launch speed u when a lighter, bigger table tennis ball is fired by the same spring compression, with air resistance now included.",
+  "given": [
+   [
+    "Steel ball",
+    "17 g, 16 mm across",
+    "Heavy and small"
+   ],
+   [
+    "Table tennis ball",
+    "2.7 g, 40 mm across",
+    "Much lighter, much bigger"
+   ],
+   [
+    "Spring",
+    "squashed by the same amount",
+    "Stores the same energy each time"
+   ]
+  ],
+  "words": [
+   [
+    "Elastic potential energy",
+    "Energy stored in a squashed or stretched spring, ½kx² (in the booklet)."
+   ],
+   [
+    "Kinetic energy (Ek)",
+    "Energy of movement, Ek = ½mv² (memorise)."
+   ],
+   [
+    "Air resistance (drag)",
+    "The force from air pushing back on a moving object. Bigger area and higher speed mean more drag."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Launch speed goes up",
+    "body": "Same compression means the spring stores, and hands over, the same energy. It becomes kinetic energy ½mv². With a much smaller mass, v must be bigger."
+   },
+   {
+    "h": "Flight time goes up too",
+    "body": "The table tennis ball is wider, so its cross-sectional area (the outline facing the air) is bigger and it feels more air resistance. Drag opposes its fall, so it takes longer to land."
+   }
+  ],
+  "working": [],
+  "answer": "u increases (same energy, smaller mass); t increases (larger area, more air resistance).",
+  "write": [
+   "Same compression stores the same elastic energy, so the same kinetic energy is given to the ball (B1).",
+   "The table tennis ball has a smaller mass, so u is greater, since Ek = ½mv² (B1).",
+   "It has a larger cross-sectional area, so more air resistance (B1).",
+   "Air resistance opposes the motion, so the time of flight increases (B1)."
+  ],
+  "traps": [
+   "Saying t is unchanged ignores drag, which the question tells you to include.",
+   "Saying u is the same because the spring is the same misses that the energy goes into a smaller mass.",
+   "Saying \"bigger diameter\" without linking it to area or drag does not earn the area mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(a)",
+  "asked": "Asked: the frequency of sound wave P, read from the oscilloscope screen.",
+  "given": [
+   [
+    "Trace P",
+    "starts at zero going up, peaks at 1 cm, crosses zero going up again at 4 cm",
+    "One full cycle is 4 cm across"
+   ],
+   [
+    "Time-base",
+    "1 ms cm⁻¹",
+    "Each centimetre across the screen is 1 millisecond"
+   ]
+  ],
+  "words": [
+   [
+    "Period (T)",
+    "The time for one complete wave cycle, in seconds."
+   ],
+   [
+    "Frequency (f)",
+    "Number of cycles each second, in hertz (Hz). f = 1/T (in the booklet)."
+   ],
+   [
+    "Time-base",
+    "The oscilloscope setting that says how much time each horizontal centimetre represents."
+   ],
+   [
+    "Millisecond (ms)",
+    "One thousandth of a second, 10⁻³ s."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Count one whole wave",
+    "body": "Pick a point on P (say where it crosses zero going upwards) and follow it until it next does the same thing. That is one cycle: 4 cm across.\n\nThe time-base turns centimetres into time: 4 cm × 1 ms per cm = 4 ms = 0.004 s. If one wave takes 0.004 s, then 250 fit into each second."
+   }
+  ],
+  "working": [
+   "T = 4 cm × 1 ms cm⁻¹ = 4 ms = 0.004 s (C1)",
+   "f = 1/0.004 = 250 Hz (A1)"
+  ],
+  "answer": "250 Hz",
+  "write": [],
+  "traps": [
+   "Leaving T in milliseconds gives 1/4 = 0.25, which earns one mark (2.5 to any power of ten).",
+   "Reading half a cycle (2 cm, peak to trough) as the period gives 500 Hz.",
+   "Just reading 4 cm, with no further progress, earns one mark."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(b)",
+  "asked": "Asked: the wavelength of wave P, using its frequency.",
+  "given": [
+   [
+    "Speed of sound",
+    "330 m s⁻¹",
+    "Given"
+   ],
+   [
+    "Frequency",
+    "250 Hz",
+    "From (a)"
+   ]
+  ],
+  "words": [
+   [
+    "Wavelength (λ)",
+    "The length of one complete wave in space, in metres."
+   ],
+   [
+    "Wave equation",
+    "v = fλ (in the booklet): speed = frequency × wavelength."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Waves per second times length of each",
+    "body": "In one second, 250 waves leave the speaker and the front one has travelled 330 m. So 250 wavelengths fit into 330 m, and each is 330 ÷ 250 long.\n\nA wavelength of about 1.3 m is typical for a mid-pitched sound, roughly the height of a child, so the answer looks sensible."
+   }
+  ],
+  "working": [
+   "λ = 330/250 = 1.32 m (A1)"
+  ],
+  "answer": "1.32 m (1.3 m accepted)",
+  "write": [],
+  "traps": [
+   "Using 0.25 Hz from a unit slip in (a) gives 1320 m; the slip is carried forward.",
+   "Using the time-base or the period in place of the frequency gives a meaningless answer.",
+   "Multiplying 330 × 250 gives a wavelength of tens of kilometres, which should look wrong."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(c)",
+  "asked": "Asked: the phase difference between P and Q, in radians.",
+  "given": [
+   [
+    "Trace P",
+    "zero at 0 cm, peak at 1 cm",
+    "A sine shape"
+   ],
+   [
+    "Trace Q",
+    "peak at 0 cm, zero at 1 cm",
+    "Same shape, shifted 1 cm earlier"
+   ],
+   [
+    "Period",
+    "4 cm",
+    "From (a)"
+   ]
+  ],
+  "words": [
+   [
+    "Phase difference",
+    "How far one wave is ahead of another, as a fraction of a cycle. One whole cycle is 360° or 2π radians."
+   ],
+   [
+    "Radian (rad)",
+    "An angle unit: 2π rad = 360°, so π/2 rad = 90°."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "A quarter of a lap",
+    "body": "Line up matching points. Q reaches its peak at 0 cm; P reaches its peak at 1 cm. So Q is 1 cm ahead, and one cycle is 4 cm, so the shift is 1/4 of a cycle.\n\nThink of two runners on a track: one a quarter of a lap ahead. A full lap is 2π, so a quarter lap is 2π/4 = π/2."
+   }
+  ],
+  "working": [
+   "Shift = 1 cm out of 4 cm = ¼ cycle (90°) (C1)",
+   "Phase difference = ¼ × 2π = π/2 rad = 1.57 rad (A1)"
+  ],
+  "answer": "π/2 rad (1.57 rad)",
+  "write": [],
+  "traps": [
+   "π/4 is not accepted: that comes from taking a full cycle as π instead of 2π.",
+   "\"2 rad\" is not accepted.",
+   "A minus sign is ignored, so −π/2 is fine.",
+   "Giving 90° without converting does not answer \"in radians\"."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(d)",
+  "asked": "Asked: the smallest difference in distance travelled by the two waves that would give this phase difference.",
+  "given": [
+   [
+    "Phase difference",
+    "¼ cycle (π/2)",
+    "From (c)"
+   ],
+   [
+    "Wavelength",
+    "1.32 m",
+    "From (b)"
+   ]
+  ],
+  "words": [
+   [
+    "Path difference",
+    "How much further one wave travels than the other to reach the same point, in metres."
+   ],
+   [
+    "Wavelength",
+    "The length of one complete wave."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "A quarter cycle is a quarter wavelength",
+    "body": "A wave moves forward one wavelength in one full cycle. So if one wave arrives a quarter of a cycle behind the other, it has travelled a quarter of a wavelength further.\n\n\"Minimum\" because adding whole wavelengths would give the same phase difference; the smallest is just ¼λ."
+   }
+  ],
+  "working": [
+   "Path difference = ¼ × 1.32 = 0.33 m (A1)"
+  ],
+  "answer": "0.33 m",
+  "write": [],
+  "traps": [
+   "Measuring distances on Figure 5.1 is not accepted: the diagram is not to scale.",
+   "Using half a wavelength (0.66 m) would be for waves in antiphase, not a quarter cycle apart.",
+   "A wrong λ from (b) is carried forward."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(e)",
+  "asked": "Asked: what must be true for the sound waves from P and Q to be coherent.",
+  "given": [],
+  "words": [
+   [
+    "Coherent",
+    "Two waves are coherent if they keep a constant phase difference."
+   ],
+   [
+    "Phase difference",
+    "How far one wave is ahead of the other in its cycle."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Locked in step",
+    "body": "Coherent waves stay locked together: whatever the gap between them now, it is the same a second later. Two marching drummers playing the same beat, one always half a beat behind, are coherent.\n\nThis needs the same frequency, but same frequency alone is not the definition. Without coherence, the interference pattern would keep shifting and you would not see a steady result."
+   }
+  ],
+  "working": [],
+  "answer": "The waves have a constant phase difference.",
+  "write": [
+   "Constant (fixed) phase difference between the waves (B1)."
+  ],
+  "traps": [
+   "\"Same frequency\" on its own is ignored: it is needed but not enough.",
+   "\"Same phase difference\" is ignored; the word that matters is constant.",
+   "\"In phase\" is wrong: coherent waves can have any phase difference as long as it stays the same."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "5(f)",
+  "asked": "Asked: draw on the screen the single wave the microphone receives when P and Q add together.",
+  "given": [
+   [
+    "P",
+    "2 cm high, zero at 0, peaks at 1 and 5 cm, trough at 3 cm",
+    "Read from the grid"
+   ],
+   [
+    "Q",
+    "2 cm high, peaks at 0 and 4 cm, trough at 2 cm, zeros at 1, 3, 5 cm",
+    "A quarter cycle ahead of P"
+   ]
+  ],
+  "words": [
+   [
+    "Superposition",
+    "Where two waves meet, the total displacement is the sum of their separate displacements (up counts positive, down negative)."
+   ],
+   [
+    "Displacement",
+    "How far the wave is above or below the centre line at that instant."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Add the heights point by point",
+    "body": "At each time, add the two heights. At 0 ms: 0 + 2 = +2. At 1 ms: 2 + 0 = +2. At 0.5 ms both are about +1.41, so the total peaks at about +2.83 cm. At 1.5 ms they are equal and opposite, so the total is zero.\n\nThe result is one smooth wave, period 4 ms, peaking between the two original peaks, with an amplitude between 2 and 4 cm because the peaks do not line up."
+   }
+  ],
+  "working": [
+   "2 sin + 2 cos peaks at 2√2 = 2.83 cm"
+  ],
+  "answer": "One wave of period 4 ms with maxima at 0.5 and 4.5 ms, minimum at 2.5 ms, zeros at 1.5, 3.5 and 5.5 ms; peak height 2√2 ≈ 2.8 cm (the scheme states 3.0 cm).",
+  "write": [
+   "A single smooth wave with peaks of about 2.8 cm (the scheme quotes ±3.0 cm, with half a small square tolerance) (B1).",
+   "Positive maximum at 0.5 and 4.5 ms only; negative maximum at 2.5 ms only (B1).",
+   "Zero displacement at 1.5, 3.5 and 5.5 ms only (B1)."
+  ],
+  "traps": [
+   "Making the peaks 4 cm high assumes the two peaks coincide; they are a quarter cycle apart.",
+   "Drawing two waves instead of one misses the single waveform mark.",
+   "Putting the peak at 0 or 1 ms copies one wave instead of adding them."
+  ],
+  "flag": "Scheme gives resultant peaks at ±3.0 cm; adding two 2.0 cm waves a quarter cycle apart gives 2√2 = 2.83 cm, about 0.17 cm (almost a small square) short of 3.0 cm. Timings in the scheme are correct."
+ },
+ {
+  "q": "6(a)",
+  "asked": "Asked: draw an arrow at P showing which way the charge carriers move in the copper wire.",
+  "given": [
+   [
+    "Cell",
+    "long thin plate on the left, short thick plate on the right",
+    "Long = positive terminal, short = negative"
+   ],
+   [
+    "P",
+    "on the right-hand vertical wire",
+    "Between the cell and the container"
+   ]
+  ],
+  "words": [
+   [
+    "Charge carrier",
+    "A charged particle that moves to make a current."
+   ],
+   [
+    "Conventional current",
+    "The direction positive charge would flow: out of the positive terminal, round to the negative."
+   ],
+   [
+    "Electron",
+    "A tiny negatively charged particle; the carrier in metal wires."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Electrons go the \"wrong\" way",
+    "body": "Current is drawn from + to −, but in a metal wire the things actually moving are electrons, which are negative, so they travel from − to +.\n\nThe short plate (negative) is on the right of the cell. Electrons leave it, go right along the top wire, then down the right-hand side, past P. So the arrow at P points down."
+   }
+  ],
+  "working": [],
+  "answer": "A downward arrow at P.",
+  "write": [
+   "Arrow pointing downwards beside the wire at P (B1)."
+  ],
+  "traps": [
+   "Drawing an upward arrow shows conventional current, not the movement of the charge carriers.",
+   "The arrow must be on the right-hand vertical wire near P.",
+   "Drawing more than one arrow breaks the \"one arrow\" instruction."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6(b)(i)",
+  "asked": "Asked: what kind of particle carries the current in the copper wire.",
+  "given": [],
+  "words": [
+   [
+    "Charge carrier",
+    "A charged particle that moves to make a current."
+   ],
+   [
+    "Free electron",
+    "An electron in a metal that is not tied to one atom and can drift through the metal."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Metals have a sea of electrons",
+    "body": "In a metal, each atom lets go of one or more outer electrons. These free electrons wander through the metal. When a cell is connected, they drift towards the positive terminal, and that drift is the current. The copper atoms themselves stay put, held in a fixed lattice as positive ions.\n\nThis is why metals are such good conductors: there are huge numbers of free electrons, about 10²⁹ in every cubic metre."
+   }
+  ],
+  "working": [],
+  "answer": "Electrons",
+  "write": [
+   "Electrons (B1)."
+  ],
+  "traps": [
+   "\"Ions\" or \"protons\" is wrong: the positive copper ions are fixed in place.",
+   "\"Negative charge\" or \"current\" names what flows, not the particle that carries it.",
+   "\"Charges\" or \"particles\" is too vague."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6(b)(ii)",
+  "asked": "Asked: what kind of particle carries the current in the salt solution.",
+  "given": [],
+  "words": [
+   [
+    "Ion",
+    "An atom or group of atoms that has gained or lost electrons, so it is charged."
+   ],
+   [
+    "Electrolyte",
+    "A liquid that conducts because it contains ions free to move, such as salt water."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Whole charged atoms move",
+    "body": "When salt dissolves it splits into positive ions and negative ions. These can swim through the water. In a circuit, positive ions drift towards the negative electrode and negative ions towards the positive one. There are no free electrons in the solution, so ions carry the current.\n\nThe circuit is still one loop: electrons carry the charge through the wires and ions carry it through the liquid, with the switch-over happening at the electrodes."
+   }
+  ],
+  "working": [],
+  "answer": "Ions",
+  "write": [
+   "Ions (B1)."
+  ],
+  "traps": [
+   "\"Electrons\" is wrong for an electrolyte: electrons do not travel freely through the water.",
+   "\"Atoms\" or \"molecules\" is wrong: they are uncharged, so they cannot carry a current.",
+   "Saying which kind of ion (positive, negative, metal) is fine but not needed."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6(c)",
+  "asked": "Asked: the charge that passes through the ammeter in 5.0 minutes.",
+  "given": [
+   [
+    "Current",
+    "1.1 A",
+    "Ammeter reading"
+   ],
+   [
+    "Time",
+    "5.0 min",
+    "= 5.0 × 60 = 300 s"
+   ]
+  ],
+  "words": [
+   [
+    "Charge (Q)",
+    "Amount of electricity, in coulombs (C)."
+   ],
+   [
+    "Current (I)",
+    "Charge passing per second, in amperes (A). 1 A = 1 C every second."
+   ],
+   [
+    "Q = It",
+    "Charge = current × time (in the booklet as ΔQ = IΔt)."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Coulombs per second, times seconds",
+    "body": "1.1 A means 1.1 coulombs pass every second. Over 300 seconds that adds up to 1.1 × 300. Time must be in seconds because the ampere is defined per second.\n\nThe current is the same all round a single loop, so the ammeter, the wire at P and the solution all pass the same 330 C in that time."
+   }
+  ],
+  "working": [
+   "Q = 1.1 × 5.0 × 60 = 330 C (A1)"
+  ],
+  "answer": "330 C",
+  "write": [],
+  "traps": [
+   "Using 5 instead of 300 s gives 5.5 C.",
+   "Dividing instead of multiplying (1.1/300) gives 3.7 × 10⁻³, which would mean charge shrinks with time.",
+   "Using 5 × 100 (treating minutes as decimals) is a calculator-style slip."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6(d)(i)",
+  "asked": "Asked: show that the average drift speed of electrons in the 1.6 mm copper wire is about 4.1 × 10⁻⁵ m s⁻¹.",
+  "given": [
+   [
+    "Current I",
+    "1.1 A",
+    "Same everywhere in a series circuit"
+   ],
+   [
+    "Diameter",
+    "1.6 mm",
+    "= 1.6 × 10⁻³ m"
+   ],
+   [
+    "n",
+    "8.4 × 10²⁸ m⁻³",
+    "Free electrons in each cubic metre of copper"
+   ],
+   [
+    "e",
+    "1.6 × 10⁻¹⁹ C",
+    "Charge on one electron, data booklet"
+   ]
+  ],
+  "words": [
+   [
+    "Mean drift velocity (v)",
+    "The average speed electrons creep along the wire, in m s⁻¹."
+   ],
+   [
+    "Number density (n)",
+    "Number of charge carriers per cubic metre."
+   ],
+   [
+    "Cross-sectional area (A)",
+    "Area of the circular end of the wire, πd²/4, in m²."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Huge crowd, slow walk",
+    "body": "The booklet gives I = Anev. The current depends on how many carriers there are (n), how wide the wire is (A), each carrier’s charge (e) and how fast they move (v). Copper has so many electrons that they only need to crawl to carry 1.1 A.\n\nFirst find the area from the diameter (halve it for the radius, convert mm to m). Then rearrange to v = I/(nAe)."
+   }
+  ],
+  "working": [
+   "A = π × (1.6 × 10⁻³)²/4 = 2.01 × 10⁻⁶ m² (M1)",
+   "v = 1.1/(8.4 × 10²⁸ × 2.01 × 10⁻⁶ × 1.6 × 10⁻¹⁹) = 4.07 × 10⁻⁵ m s⁻¹ (M1)"
+  ],
+  "answer": "4.07 × 10⁻⁵ m s⁻¹ (about 4.1 × 10⁻⁵)",
+  "write": [],
+  "traps": [
+   "Using the diameter as the radius makes A four times too big and v four times too small (1.02 × 10⁻⁵).",
+   "Leaving 1.6 in millimetres gives an area a million times too big.",
+   "In a \"show that\", writing only 4.1 × 10⁻⁵ is not enough: show the rearranged equation with numbers or the unrounded 4.07."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "6(d)(ii)",
+  "asked": "Asked: the ratio of the ions’ drift speed in the solution to the electrons’ drift speed in the wire.",
+  "given": [
+   [
+    "Solution volume",
+    "450 cm³",
+    "Fills the container"
+   ],
+   [
+    "Electrode gap",
+    "10.0 cm",
+    "Electrodes are on the two 5.0 cm wide ends"
+   ],
+   [
+    "Ion charge",
+    "2e = 3.2 × 10⁻¹⁹ C",
+    "Each ion carries two electron charges"
+   ],
+   [
+    "n in solution",
+    "6.0 × 10²⁶ m⁻³",
+    "Ions per cubic metre"
+   ],
+   [
+    "Current",
+    "1.1 A",
+    "Same as in the wire"
+   ],
+   [
+    "vw",
+    "4.1 × 10⁻⁵ m s⁻¹",
+    "From (d)(i)"
+   ]
+  ],
+  "words": [
+   [
+    "Mean drift velocity",
+    "Average speed of the carriers along the current direction."
+   ],
+   [
+    "Cross-sectional area",
+    "The area the current flows through, at right angles to its direction."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Which area?",
+    "body": "The current flows from one electrode to the other, across the 10.0 cm length. So the area it passes through is the face of the electrodes. Volume = area × length, so area = 450 ÷ 10.0 = 45 cm². Convert: 1 cm² = 10⁻⁴ m², so 4.5 × 10⁻³ m²."
+   },
+   {
+    "h": "Same current, I = Anqv again",
+    "body": "The same 1.1 A flows through the solution. Use v = I/(nAq) with q = 2e. The much bigger area more than makes up for fewer carriers, so the ions drift even more slowly."
+   }
+  ],
+  "working": [
+   "A = 450/10.0 = 45 cm² (C1)",
+   "= 4.5 × 10⁻³ m² (C1)",
+   "vs = 1.1/(6.0 × 10²⁶ × 4.5 × 10⁻³ × 2 × 1.6 × 10⁻¹⁹) = 1.27 × 10⁻⁶ m s⁻¹ (C1)",
+   "vs/vw = 1.27 × 10⁻⁶/4.1 × 10⁻⁵ = 0.031 (A1)"
+  ],
+  "answer": "0.031 (0.03 or 0.032 accepted)",
+  "write": [],
+  "traps": [
+   "Using the 10 cm × 5 cm face (50 cm²) gives 0.028: the current does not flow through that face.",
+   "Using 10 cm × 9 cm (90 cm²) gives 0.016.",
+   "Forgetting the 2e gives 0.062; the last mark can still follow through.",
+   "Leaving the area in cm² gives a wildly wrong power of ten."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7(a)(i)",
+  "asked": "Asked: two more properties shared by all electromagnetic waves, beyond reflection, refraction, diffraction and interference.",
+  "given": [],
+  "words": [
+   [
+    "Electromagnetic (EM) wave",
+    "A wave of electric and magnetic fields, like light, radio or X-rays."
+   ],
+   [
+    "Transverse",
+    "The vibrations are at right angles to the direction the wave travels."
+   ],
+   [
+    "Polarised",
+    "Vibrations confined to one plane. Only transverse waves can be polarised."
+   ],
+   [
+    "Vacuum",
+    "Empty space with no particles."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "The family traits",
+    "body": "All EM waves share a few properties you should memorise. They all travel at the same speed in a vacuum, 3.00 × 10⁸ m s⁻¹. They are all transverse, made of electric and magnetic fields vibrating at right angles to each other and to the direction of travel. Because they are transverse, they can all be polarised.\n\nThe question already names four wave behaviours, so repeating any of those scores nothing."
+   }
+  ],
+  "working": [],
+  "answer": "Any two: travel at 3.00 × 10⁸ m s⁻¹ in a vacuum; can be polarised; are transverse; electric and magnetic fields oscillate at right angles.",
+  "write": [
+   "They all travel at 3.00 × 10⁸ m s⁻¹ in a vacuum (B1).",
+   "They can be polarised (B1).",
+   "Also accepted: they are transverse; perpendicular electric and magnetic fields."
+  ],
+  "traps": [
+   "Repeating reflection, refraction, diffraction or interference earns nothing.",
+   "Saying they need a medium is wrong: EM waves travel through empty space.",
+   "\"Same speed in air\" is accepted in place of vacuum."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7(a)(ii)",
+  "asked": "Asked: name one part of the electromagnetic spectrum whose waves are shorter than ultraviolet.",
+  "given": [],
+  "words": [
+   [
+    "Wavelength",
+    "The length of one complete wave."
+   ],
+   [
+    "EM spectrum",
+    "The family of EM waves in order of wavelength."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Learn the order",
+    "body": "From longest to shortest wavelength: radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays. A handy check: shorter wavelength means more energy per photon, and X-rays and gamma rays are the most penetrating, so they sit beyond ultraviolet.\n\nRough sizes help: ultraviolet is around 10⁻⁸ m, X-rays around 10⁻¹⁰ m, gamma rays shorter still. Either X-rays or gamma rays scores the mark; you only need to name one."
+   }
+  ],
+  "working": [],
+  "answer": "X-rays (or gamma rays)",
+  "write": [
+   "X-rays or gamma rays (B1)."
+  ],
+  "traps": [
+   "Visible light, infrared, microwaves or radio all have longer wavelengths than ultraviolet.",
+   "Naming a non-EM wave, such as sound or ultrasound, is wrong: they are not part of the spectrum."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7(b)(i)",
+  "asked": "Asked: why the gold leaf on a negatively charged zinc electroscope drops when ultraviolet light shines on the zinc.",
+  "given": [
+   [
+    "Electroscope",
+    "zinc plate on top, gold leaf on the stem, all negatively charged",
+    "The leaf stands out from the stem at the start"
+   ]
+  ],
+  "words": [
+   [
+    "Electroscope",
+    "A device whose thin gold leaf sticks out when it is charged, because like charges push apart."
+   ],
+   [
+    "Photon",
+    "A single packet of electromagnetic energy, E = hf (in the booklet)."
+   ],
+   [
+    "Photoelectric effect",
+    "Light knocking electrons out of a metal surface."
+   ],
+   [
+    "Photoelectron",
+    "An electron released from a metal by light."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Why the leaf sticks out",
+    "body": "The leaf and the stem both carry extra electrons, so they are both negative and repel. That push holds the leaf out."
+   },
+   {
+    "h": "What the ultraviolet does",
+    "body": "UV light arrives as photons. Each photon gives all its energy to one electron at the zinc surface. UV photons carry enough energy for the electron to escape. As electrons leave, the electroscope loses negative charge, the repulsion weakens, and the leaf falls."
+   }
+  ],
+  "working": [],
+  "answer": "UV photons each give their energy to one surface electron, which escapes; the electroscope loses negative charge, so the repulsion falls and the leaf drops.",
+  "write": [
+   "Each UV photon transfers its energy to one electron at the zinc surface (B1).",
+   "Electrons are emitted, so the negative charge falls, the repulsion decreases and the leaf falls (B1)."
+  ],
+  "traps": [
+   "Saying the light \"adds positive charge\" or \"neutralises\" the plate without electrons leaving does not earn the second mark.",
+   "Saying the UV heats the plate is wrong physics.",
+   "Missing the repulsion link explains the charge loss but not why the leaf moves."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7(b)(ii)",
+  "asked": "Asked: what happens to the kinetic energy of the emitted electrons if the UV is brighter but the same frequency.",
+  "given": [
+   [
+    "Change",
+    "greater intensity, same frequency",
+    "More photons per second, each with the same energy"
+   ]
+  ],
+  "words": [
+   [
+    "Intensity",
+    "How much light energy arrives per second per square metre. Brighter light means more photons each second."
+   ],
+   [
+    "Kinetic energy",
+    "Energy of movement."
+   ],
+   [
+    "Frequency",
+    "For light, this sets the energy of each photon, E = hf."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "More photons, not stronger ones",
+    "body": "Each electron is hit by exactly one photon. The energy it can take away depends only on that photon’s energy, hf, minus what it needs to escape. Same frequency means the same photon energy, so the same maximum kinetic energy.\n\nBrighter light just means more photons per second, so more electrons come out each second, each no faster than before. Like more people throwing tennis balls at the same speed: more balls, not faster ones."
+   }
+  ],
+  "working": [],
+  "answer": "No change.",
+  "write": [
+   "No change (B1)."
+  ],
+  "traps": [
+   "Saying it increases is the common wave-model mistake: intensity changes the number of electrons, not their energy.",
+   "\"No\", \"none\" or \"stays the same\" all count."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "7(b)(iii)",
+  "asked": "Asked: the threshold frequency of zinc, given its work function of 4.1 eV.",
+  "given": [
+   [
+    "Work function",
+    "4.1 eV",
+    "Minimum energy an electron needs to escape zinc"
+   ],
+   [
+    "h",
+    "6.63 × 10⁻³⁴ J s",
+    "Planck constant, data booklet"
+   ],
+   [
+    "e",
+    "1.60 × 10⁻¹⁹ C",
+    "Used to turn eV into joules"
+   ]
+  ],
+  "words": [
+   [
+    "Work function (φ)",
+    "The minimum energy needed to free an electron from a metal surface."
+   ],
+   [
+    "Threshold frequency (f0)",
+    "The lowest light frequency that can release electrons: its photons have energy exactly equal to φ."
+   ],
+   [
+    "Electronvolt (eV)",
+    "A tiny energy unit: 1 eV = 1.60 × 10⁻¹⁹ J."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Just enough energy",
+    "body": "At the threshold, a photon has just enough energy to free an electron, with nothing left over. So hf0 = φ, giving f0 = φ/h. The photon energy equation E = hf is in the booklet.\n\nh is in joule seconds, so the work function must first be changed from eV into joules."
+   }
+  ],
+  "working": [
+   "φ = 4.1 × 1.60 × 10⁻¹⁹ = 6.56 × 10⁻¹⁹ J (C1)",
+   "f0 = 6.56 × 10⁻¹⁹/6.63 × 10⁻³⁴ = 9.89 × 10¹⁴ Hz ≈ 9.9 × 10¹⁴ Hz (A1)"
+  ],
+  "answer": "9.9 × 10¹⁴ Hz",
+  "write": [],
+  "traps": [
+   "Forgetting to convert eV to J gives 4.1/6.63 × 10⁻³⁴ = 6.2 × 10³³ Hz, absurdly large.",
+   "Multiplying by h instead of dividing gives about 4.3 × 10⁻⁵², absurdly small."
+  ],
+  "flag": ""
+ },
+ {
+  "q": "8",
+  "asked": "Asked: work out the resistances of R, the LDR and the battery’s internal resistance r from the meter readings, then explain how every meter reading changes when the light gets brighter.",
+  "given": [
+   [
+    "Battery e.m.f.",
+    "6.00 V",
+    "Energy given to each coulomb by the battery"
+   ],
+   [
+    "V",
+    "5.95 V",
+    "Across the battery terminals, so also across R and the LDR, which are in parallel"
+   ],
+   [
+    "AR",
+    "4.79 mA",
+    "Current through resistor R"
+   ],
+   [
+    "AL",
+    "7.21 mA",
+    "Current through the LDR"
+   ]
+  ],
+  "words": [
+   [
+    "Resistance",
+    "R = V/I (memorise), in ohms (Ω)."
+   ],
+   [
+    "Internal resistance (r)",
+    "Resistance inside the battery itself; it wastes some voltage as \"lost volts\"."
+   ],
+   [
+    "Terminal p.d.",
+    "The voltage left at the battery terminals: e.m.f. minus lost volts."
+   ],
+   [
+    "LDR",
+    "Light-dependent resistor: its resistance falls as light gets brighter."
+   ]
+  ],
+  "sections": [
+   {
+    "h": "Finding the three resistances",
+    "body": "Each branch has 5.95 V across it. Convert mA to A, then R = V/I for each. The branch currents add to the battery current, 12.0 mA. Of the 6.00 V e.m.f., only 5.95 V reaches the terminals, so 0.05 V is lost inside: E = V + Ir (booklet), so r = 0.05/0.012."
+   },
+   {
+    "h": "What brighter light does",
+    "body": "Follow the chain, one link at a time. LDR resistance falls, so total resistance falls and the battery current rises. More current means more lost volts across r, so V falls. R is fixed with less p.d., so AR falls. Total current rose while AR fell, so AL rises."
+   }
+  ],
+  "working": [
+   "R = 5.95/0.00479 = 1242 Ω ≈ 1240 Ω",
+   "RLDR = 5.95/0.00721 = 825 Ω",
+   "I = 4.79 + 7.21 = 12.0 mA (combined 496 Ω)",
+   "r = (6.00 − 5.95)/0.012 = 4.17 Ω ≈ 4.2 Ω"
+  ],
+  "answer": "R ≈ 1240 Ω, RLDR ≈ 825 Ω, r ≈ 4.2 Ω; brighter light: AL increases, AR decreases, V decreases.",
+  "write": [
+   "Level 3 (5 to 6): all three resistances found correctly from the data, and a full, reasoned explanation of how all three meters change.",
+   "Level 2 (3 to 4): some resistances and some explanation; or all three resistances with a thin explanation; or a thin calculation with a full explanation.",
+   "Level 1 (1 to 2): a limited calculation or a limited explanation.",
+   "Model structure: R = V/I per branch (1240 Ω, 825 Ω); I = 12.0 mA; r = 0.05/0.012 ≈ 4.2 Ω. Then RLDR falls → total R falls → I rises → Ir rises → V falls → AR falls → AL rises."
+  ],
+  "traps": [
+   "Not converting mA to A gives resistances 1000 times too small (1.24 Ω).",
+   "Using one branch current for r, such as 0.05/0.00721 = 6.9 Ω, forgets that r carries the total current.",
+   "Saying V stays at 6.00 V ignores the lost volts.",
+   "Saying both ammeter readings rise: AR must fall because R is fixed and its p.d. drops.",
+   "Leaving out either half entirely rules out Level 3 and can drop you lower."
+  ],
+  "flag": ""
+ }
+]
