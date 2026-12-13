@@ -1,0 +1,2358 @@
+{
+ "paper": 1,
+ "series": "Claude Paper: units",
+ "slug": "units",
+ "meta": {
+  "code": "Supplement",
+  "title": "Units",
+  "instr": "Answer all the questions.",
+  "time": "1 hour 15 minutes"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A school is equipping a new physics laboratory. The technician sorts the meters, power supplies and data sheets by the units they use.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "1(a)",
+     "text": "<p>Table 1.1 lists the six SI base quantities needed at this level.</p><p><b>Table 1.1</b></p><table><thead><tr><th>base quantity</th><th>SI base unit</th></tr></thead><tbody><tr><td>mass</td><td>kilogram (kg)</td></tr><tr><td>length</td><td>metre (m)</td></tr><tr><td>time</td><td>second (s)</td></tr><tr><td>electric current</td><td>……………………</td></tr><tr><td>temperature</td><td>……………………</td></tr><tr><td>amount of substance</td><td>……………………</td></tr></tbody></table><p>Complete Table 1.1.</p>",
+     "space": {
+      "kind": "table"
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "electric current: ampere (A)",
+       "mark": "B1",
+       "guidance": "Allow amp / A<br><b>Not</b> coulomb / C / ‘amps per second’"
+      },
+      {
+       "answer": "temperature: kelvin (K)",
+       "mark": "B1",
+       "guidance": "Allow K<br><b>Not</b> degree Celsius / °C / °K"
+      },
+      {
+       "answer": "amount of substance: mole (mol)",
+       "mark": "B1",
+       "guidance": "Allow mol<br><b>Not</b> gram / kg / ‘moles per kg’"
+      }
+     ],
+     "working": [
+      "current: ampere A",
+      "temperature: kelvin K",
+      "amount of substance: mole mol"
+     ],
+     "type": "define-state",
+     "command_word": "Complete",
+     "context": "naming the SI base units of current, temperature and amount of substance in a table",
+     "answer": "ampere (A); kelvin (K); mole (mol)",
+     "marking_points": [
+      "B1: electric current: ampere (A)",
+      "B1: temperature: kelvin (K)",
+      "B1: amount of substance: mole (mol)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(a)"
+     ],
+     "moves": [
+      "units",
+      "recall-fact"
+     ],
+     "sub": [
+      "D4"
+     ],
+     "needs": [
+      "D-si"
+     ],
+     "assumed": "The six base quantities at AS are mass, length, time, current, temperature and amount of substance.",
+     "scaffolded": true,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "20"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "1"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "16"
+      }
+     ],
+     "trap": "Writing coulomb for current or degree Celsius for temperature."
+    },
+    {
+     "q": "1(b)",
+     "text": "<p>A technician labels the stores cupboard with the following units.</p><p style=\"text-align:center\">gram &nbsp;&nbsp;&nbsp; hertz &nbsp;&nbsp;&nbsp; kilogram &nbsp;&nbsp;&nbsp; newton &nbsp;&nbsp;&nbsp; watt</p><p>State which <b>one</b> of these units is an SI base unit.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 1
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "kilogram",
+       "mark": "B1",
+       "guidance": "<b>Not</b> gram (the base unit of mass carries the prefix: kg)<br><b>Not</b> more than one unit given"
+      }
+     ],
+     "working": [
+      "kg is the base unit of mass; Hz = s⁻¹, N = kg m s⁻², W = kg m² s⁻³ are derived."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "picking the single SI base unit from a list containing gram, hertz, kilogram, newton and watt",
+     "answer": "kilogram",
+     "marking_points": [
+      "B1: kilogram"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(a)",
+      "2.1.2(b)"
+     ],
+     "moves": [
+      "units",
+      "recall-fact"
+     ],
+     "sub": [
+      "D4",
+      "D6"
+     ],
+     "needs": [
+      "D-si",
+      "F-prefixes"
+     ],
+     "assumed": "The base unit of mass is the kilogram, the only base unit that includes a prefix; hertz, newton and watt are derived.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "20"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "1"
+      }
+     ],
+     "trap": "Choosing gram, because it has no prefix."
+    },
+    {
+     "q": "1(c)",
+     "text": "<p>Explain why the coulomb is <b>not</b> an SI base unit.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "the coulomb is defined from (two) base units: charge = current × time so 1 C = 1 A s",
+       "mark": "B1",
+       "guidance": "Allow <i>Q</i> = <i>It</i> so C = A s<br>Allow ‘it is a derived unit made from the ampere and the second’<br><b>Not</b> ‘charge is not a base quantity’ with no reference to A and s<br><b>Not</b> C = A s<sup>−1</sup>"
+      }
+     ],
+     "working": [
+      "Q = It, so 1 C = 1 A × 1 s = 1 A s."
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "why the coulomb is a derived unit rather than a base unit",
+     "answer": "It is derived from base units: Q = It, so 1 C = 1 A s.",
+     "marking_points": [
+      "B1: the coulomb is defined from (two) base units: charge = current × time so 1 C = 1 A s"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(a)",
+      "2.1.2(b)",
+      "4.1.1(b)"
+     ],
+     "moves": [
+      "units",
+      "definition"
+     ],
+     "sub": [
+      "D4",
+      "D3"
+     ],
+     "needs": [
+      "D-si",
+      "E-Q=It"
+     ],
+     "assumed": "Charge is defined as current × time, so its unit follows from the ampere and the second.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "20"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "16"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "1"
+      }
+     ],
+     "trap": "Writing C = A s⁻¹ (confusing Q = It with I = Q/t)."
+    },
+    {
+     "q": "1(d)",
+     "text": "<p>The power supplies in the laboratory are labelled in volts.</p><p>Starting from the equation <i>W</i> = <i>VQ</i>, write the volt in terms of SI base units only.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 120,
+      "answers": [
+       [
+        "volt = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "J = N m = kg m s<sup>−2</sup> × m = kg m<sup>2</sup> s<sup>−2</sup>",
+       "mark": "C1",
+       "guidance": "Allow from <i>E</i><sub>k</sub> = ½<i>mv</i><sup>2</sup>: kg (m s<sup>−1</sup>)<sup>2</sup>"
+      },
+      {
+       "answer": "C = A s",
+       "mark": "C1",
+       "guidance": "Allow from <i>Q</i> = <i>It</i>"
+      },
+      {
+       "answer": "V = J C<sup>−1</sup> = kg m<sup>2</sup> s<sup>−2</sup> / A s = kg m<sup>2</sup> s<sup>−3</sup> A<sup>−1</sup>",
+       "mark": "A1",
+       "guidance": "Allow in any order, e.g. kg m<sup>2</sup> A<sup>−1</sup> s<sup>−3</sup><br><b>Not</b> answers containing J, C, N or W<br><b>Not</b> kg m<sup>2</sup> s<sup>−1</sup> A<sup>−1</sup> (A s inverted)"
+      }
+     ],
+     "working": [
+      "V = W/Q",
+      "J = N m = kg m s⁻² × m = kg m² s⁻²",
+      "C = A s",
+      "V = kg m² s⁻² / (A s) = kg m² s⁻³ A⁻¹"
+     ],
+     "type": "derivation",
+     "command_word": "Use",
+     "context": "expressing the volt in SI base units starting from energy transferred equals p.d. times charge",
+     "answer": "kg m² s⁻³ A⁻¹",
+     "marking_points": [
+      "C1: J = N m = kg m s−2 × m = kg m2 s−2",
+      "C1: C = A s",
+      "A1: V = J C−1 = kg m2 s−2 / A s = kg m2 s−3 A−1"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(b)",
+      "4.2.2(a)",
+      "4.2.2(d)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "D4",
+      "E4"
+     ],
+     "needs": [
+      "D-si",
+      "E-W=VQ",
+      "E-Q=It",
+      "E-work"
+     ],
+     "assumed": "V = W/Q; the joule comes from work = force × distance and the coulomb from Q = It.",
+     "scaffolded": true,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "20"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "17"
+      }
+     ],
+     "trap": "Dividing by A s⁻¹ instead of A s, giving s⁻¹ instead of s⁻³."
+    },
+    {
+     "q": "1(e)",
+     "text": "<p>Use your answer to <b>(d)</b> to express</p><ul><li>the ohm in SI base units</li><li>the unit of resistivity, Ω m, in SI base units.</li></ul>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "ohm = ",
+        ""
+       ],
+       [
+        "Ω m = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Ω = V A<sup>−1</sup> = kg m<sup>2</sup> s<sup>−3</sup> A<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "ecf (d)<br><b>Not</b> kg m<sup>2</sup> s<sup>−3</sup> A<sup>−1</sup> (not divided by A)"
+      },
+      {
+       "answer": "Ω m = kg m<sup>3</sup> s<sup>−3</sup> A<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "ecf their ohm × m<br><b>Not</b> kg m s<sup>−3</sup> A<sup>−2</sup> (Ω m<sup>−1</sup> used: divides by m)"
+      }
+     ],
+     "working": [
+      "Ω = V/A = kg m² s⁻³ A⁻¹ / A = kg m² s⁻³ A⁻²",
+      "ρ = RA/L: Ω × m² / m = Ω m",
+      "Ω m = kg m³ s⁻³ A⁻²"
+     ],
+     "type": "derivation",
+     "command_word": "Use",
+     "context": "base units of the ohm from R = V/I, then of the ohm metre for resistivity",
+     "answer": "Ω = kg m² s⁻³ A⁻²; Ω m = kg m³ s⁻³ A⁻²",
+     "marking_points": [
+      "B1: Ω = V A−1 = kg m2 s−3 A−2",
+      "B1: Ω m = kg m3 s−3 A−2"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(b)",
+      "4.2.3(a)",
+      "4.2.4(a)(i)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "D4",
+      "E4"
+     ],
+     "needs": [
+      "D-si",
+      "E-R=V/I",
+      "E-resistivity"
+     ],
+     "assumed": "R = V/I gives the ohm; resistivity ρ = RA/L has unit Ω m² / m = Ω m.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "12"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "5(e)"
+      }
+     ],
+     "trap": "Treating the unit of resistivity as Ω m⁻¹ or Ω / m."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>An engineer models the electrical power <i>P</i> generated by a wind turbine using the equation</p><p class=\"eq\" style=\"text-align:center\"><i>P</i> = <i>kρAv</i><sup>3</sup></p><p>where <i>ρ</i> is the density of the air, <i>A</i> is the area swept out by the blades, <i>v</i> is the wind speed and <i>k</i> is a constant.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "2(a)",
+     "text": "<p>State the SI base units of density.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 30,
+      "answers": [
+       [
+        "base units = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "kg m<sup>−3</sup>",
+       "mark": "B1",
+       "guidance": "Allow kg / m<sup>3</sup><br><b>Not</b> g cm<sup>−3</sup> (not SI base units)<br><b>Not</b> kg m<sup>3</sup> / kg m<sup>−2</sup>"
+      }
+     ],
+     "working": [
+      "ρ = m/V: kg / m³ = kg m⁻³"
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "SI base units of the density of air in a wind-turbine power formula",
+     "answer": "kg m⁻³",
+     "marking_points": [
+      "B1: kg m−3"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(b)",
+      "3.2.4(a)"
+     ],
+     "moves": [
+      "units",
+      "recall-fact"
+     ],
+     "sub": [
+      "D4"
+     ],
+     "needs": [
+      "D-si",
+      "E-density"
+     ],
+     "assumed": "Density is mass ÷ volume.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "1(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "20"
+      }
+     ],
+     "trap": "Giving g cm⁻³, which is a unit but not in SI base units."
+    },
+    {
+     "q": "2(b)",
+     "text": "<p>Show that <i>k</i> has no unit.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "units of <i>ρAv</i><sup>3</sup>: kg m<sup>−3</sup> × m<sup>2</sup> × m<sup>3</sup> s<sup>−3</sup> = kg m<sup>2</sup> s<sup>−3</sup>",
+       "mark": "M1",
+       "guidance": "Each quantity must be in base units; ecf (a)<br><b>Not</b> (m s<sup>−1</sup>)<sup>3</sup> written as m s<sup>−3</sup>"
+      },
+      {
+       "answer": "W = J s<sup>−1</sup> = kg m<sup>2</sup> s<sup>−2</sup> × s<sup>−1</sup> = kg m<sup>2</sup> s<sup>−3</sup> so units are the same on both sides and <i>k</i> has no unit",
+       "mark": "A1",
+       "guidance": "Both the base units of the watt <b>and</b> the conclusion are needed<br>Allow ‘<i>k</i> is dimensionless / a pure number’"
+      }
+     ],
+     "working": [
+      "ρAv³: kg m⁻³ × m² × m³ s⁻³ = kg m² s⁻³",
+      "P: W = J s⁻¹ = kg m² s⁻³",
+      "same, so k has no unit"
+     ],
+     "type": "show-that",
+     "command_word": "Show",
+     "context": "showing the constant in turbine power = k × density × area × speed cubed has no unit",
+     "answer": "ρAv³ and P both have base units kg m² s⁻³, so k is dimensionless.",
+     "marking_points": [
+      "M1: units of ρAv3: kg m−3 × m2 × m3 s−3 = kg m2 s−3",
+      "A1: W = J s−1 = kg m2 s−2 × s−1 = kg m2 s−3 so units are the same on both sides and k has no unit"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(d)",
+      "2.1.2(b)",
+      "3.3.3(a)"
+     ],
+     "moves": [
+      "units",
+      "show-that"
+     ],
+     "sub": [
+      "D4",
+      "E6"
+     ],
+     "needs": [
+      "D-si",
+      "E-power",
+      "M-units"
+     ],
+     "assumed": "The watt is a joule per second; a constant with no unit can make an equation homogeneous.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "26(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "1"
+      }
+     ],
+     "trap": "Cubing the number but not the unit: (m s⁻¹)³ = m³ s⁻³."
+    },
+    {
+     "q": "2(c)",
+     "text": "<p>A student says that, because <i>P</i> = <i>ρAv</i><sup>3</sup> is also homogeneous, it must be the correct equation.</p><p>Explain why the student is wrong.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "a homogeneous equation can still be wrong because pure numbers / numerical factors (such as <i>k</i> or ½) have no units so cannot be checked by units",
+       "mark": "B1",
+       "guidance": "Allow ‘homogeneity shows the equation <b>could</b> be correct, not that it <b>is</b> correct’ <b>with</b> a reason, e.g. a missing constant / factor<br>Allow ‘there could be other terms with the same units missing’<br><b>Not</b> ‘the units do not match’"
+      }
+     ],
+     "working": [
+      "P = ρAv³ and P = kρAv³ have identical units; units cannot fix k."
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "why a homogeneous equation is not proved correct: a missing numerical factor is invisible to units",
+     "answer": "Numerical factors have no units, so a homogeneous equation can still be missing a constant like k.",
+     "marking_points": [
+      "B1: a homogeneous equation can still be wrong because pure numbers / numerical factors (such as k or ½) have no units so cannot be checked by units"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(d)"
+     ],
+     "moves": [
+      "units",
+      "explain-chain"
+     ],
+     "sub": [
+      "D4",
+      "E7"
+     ],
+     "needs": [
+      "D-si"
+     ],
+     "assumed": "Unit checks cannot detect dimensionless constants.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "26(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)"
+      }
+     ],
+     "trap": "Saying the units do not balance, when they do."
+    },
+    {
+     "q": "2(d)",
+     "text": "<p>The tower of the turbine sways in strong winds. A damper fitted to the tower exerts a force <i>F</i> given by</p><p class=\"eq\" style=\"text-align:center\"><i>F</i> = <i>bv</i></p><p>where <i>v</i> is the speed of the top of the tower and <i>b</i> is a constant.</p><p>Determine the SI base units of <i>b</i>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "base units = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>b</i> = <i>F</i> / <i>v</i> = kg m s<sup>−2</sup> / m s<sup>−1</sup>",
+       "mark": "C1",
+       "guidance": "Allow N s m<sup>−1</sup> for this mark<br>Allow N = kg m s<sup>−2</sup> seen"
+      },
+      {
+       "answer": "kg s<sup>−1</sup>",
+       "mark": "A1",
+       "guidance": "<b>Not</b> N s m<sup>−1</sup> as the final answer (not base units)<br><b>Not</b> kg s / kg m<sup>2</sup> s<sup>−3</sup> (multiplied by <i>v</i>)"
+      }
+     ],
+     "working": [
+      "b = F/v",
+      "kg m s⁻² / (m s⁻¹) = kg s⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Determine",
+     "context": "base units of a damping constant b in force = b × speed",
+     "answer": "kg s⁻¹",
+     "marking_points": [
+      "C1: b = F / v = kg m s−2 / m s−1",
+      "A1: kg s−1"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(d)",
+      "2.1.2(b)",
+      "3.2.1(b)",
+      "3.2.2(a)"
+     ],
+     "moves": [
+      "units",
+      "rearrange"
+     ],
+     "sub": [
+      "D4",
+      "M7"
+     ],
+     "needs": [
+      "D-si",
+      "E-F=ma",
+      "M-rearrange"
+     ],
+     "assumed": "The newton is kg m s⁻²; rearrange the equation for b before substituting units.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "1(e)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "4"
+      }
+     ],
+     "trap": "Leaving the answer as N s m⁻¹, which is not in base units."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A gymnast trains on a trampoline. The trampoline bed is held by steel springs attached to a metal frame.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "3(a)",
+     "text": "<p>When the gymnast lands, the trampoline bed exerts an impulse on her. This impulse is equal to her change of momentum.</p><p>Express the newton in SI base units. Hence show that the unit of impulse, N s, is the same as the unit of momentum.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "N = kg m s<sup>−2</sup> (from <i>F</i> = <i>ma</i>)",
+       "mark": "B1",
+       "guidance": "<b>Not</b> kg m s<sup>−1</sup> for the newton"
+      },
+      {
+       "answer": "N s = kg m s<sup>−2</sup> × s = kg m s<sup>−1</sup> <b>and</b> momentum: kg × m s<sup>−1</sup> = kg m s<sup>−1</sup>",
+       "mark": "B1",
+       "guidance": "Both sides must be shown in base units<br><b>Not</b> N s<sup>−1</sup> as the unit of impulse"
+      }
+     ],
+     "working": [
+      "N = kg m s⁻²",
+      "N s = kg m s⁻¹",
+      "p = mv: kg m s⁻¹ — same"
+     ],
+     "type": "show-that",
+     "command_word": "Show",
+     "context": "newton in base units, then showing newton second equals the base unit of momentum",
+     "answer": "N = kg m s⁻²; N s = kg m s⁻¹ = unit of momentum.",
+     "marking_points": [
+      "B1: N = kg m s−2 (from F = ma)",
+      "B1: N s = kg m s−2 × s = kg m s−1 and momentum: kg × m s−1 = kg m s−1"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.1(b)",
+      "2.1.2(b)",
+      "3.5.1(b)",
+      "3.5.1(d)"
+     ],
+     "moves": [
+      "units",
+      "show-that"
+     ],
+     "sub": [
+      "D4",
+      "E6"
+     ],
+     "needs": [
+      "D-si",
+      "E-F=ma",
+      "E-p=mv",
+      "E-F=dp/dt",
+      "D-impulse"
+     ],
+     "assumed": "F = ma gives the newton; p = mv gives kg m s⁻¹; impulse = FΔt.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "2(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19"
+      }
+     ],
+     "trap": "Writing the impulse unit as N s⁻¹ (dividing by time instead of multiplying)."
+    },
+    {
+     "q": "3(b)",
+     "text": "<p>A coach notes that the work done on a spring of the trampoline and the moment of a force about the edge of the frame can both be written in N m.</p><p>Show that these two quantities have the same SI base units. Explain why a moment is <b>not</b> measured in joules.</p>",
+     "space": {
+      "kind": "lines-calc",
+      "n": 3,
+      "h": 60,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "both are force × distance so both are N m = kg m<sup>2</sup> s<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "Allow J = N m for work and N m for moment, with kg m<sup>2</sup> s<sup>−2</sup> seen"
+      },
+      {
+       "answer": "work done uses the distance moved in the direction of the force (energy transferred) but a moment uses the perpendicular distance from the pivot (no energy transferred), so a moment is not given in joules",
+       "mark": "B1",
+       "guidance": "Allow ‘work is energy / a scalar; a moment is a turning effect’ <b>with</b> the different distances<br><b>Not</b> ‘they have different units’"
+      }
+     ],
+     "working": [
+      "work: N × m = kg m² s⁻²; moment: N × m = kg m² s⁻²",
+      "distance along force vs perpendicular distance to pivot"
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "work done and moment of a force share N m base units but are different quantities",
+     "answer": "Both kg m² s⁻²; work uses distance moved along the force, moment uses perpendicular distance from a pivot.",
+     "marking_points": [
+      "B1: both are force × distance so both are N m = kg m2 s−2",
+      "B1: work done uses the distance moved in the direction of the force (energy transferred) but a moment uses the perpendicular distance from the pivot (no energy transferred), so a moment is not given in joules"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(b)",
+      "3.3.1(a)",
+      "3.2.3(a)",
+      "3.2.3(b)"
+     ],
+     "moves": [
+      "units",
+      "explain-chain"
+     ],
+     "sub": [
+      "D4",
+      "D3"
+     ],
+     "needs": [
+      "D-si",
+      "E-work",
+      "E-moment"
+     ],
+     "assumed": "Work = Fx cos θ; moment = F × perpendicular distance from the pivot.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(b)"
+      }
+     ],
+     "trap": "Concluding that equal base units mean the same physical quantity."
+    },
+    {
+     "q": "3(c)(i)",
+     "text": "<p>The pressure under the gymnast’s feet and the stress in a spring are both measured in pascals.</p><p>Deduce the pascal in SI base units.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "Pa = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "Pa = N m<sup>−2</sup> = kg m s<sup>−2</sup> / m<sup>2</sup> = kg m<sup>−1</sup> s<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "<b>Not</b> kg m s<sup>−2</sup> / kg m<sup>3</sup> s<sup>−2</sup> (multiplied by area)<br>Note: Young modulus also has these base units"
+      }
+     ],
+     "working": [
+      "Pa = N / m² = kg m s⁻² / m² = kg m⁻¹ s⁻²"
+     ],
+     "type": "derivation",
+     "command_word": "Deduce",
+     "context": "pascal in base units, shared by pressure and stress",
+     "answer": "kg m⁻¹ s⁻²",
+     "marking_points": [
+      "B1: Pa = N m−2 = kg m s−2 / m2 = kg m−1 s−2"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(b)",
+      "3.2.4(b)",
+      "3.4.2(c)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "D4"
+     ],
+     "needs": [
+      "D-si",
+      "E-pressure",
+      "E-stress-strain"
+     ],
+     "assumed": "Pressure and stress are both force ÷ area.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "8"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "9"
+      }
+     ],
+     "trap": "Multiplying by area instead of dividing."
+    },
+    {
+     "q": "3(c)(ii)",
+     "text": "<p>Each spring of the trampoline obeys Hooke’s law.</p><p>Deduce the SI base units of the force constant of a spring.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 50,
+      "answers": [
+       [
+        "base units = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "N m<sup>−1</sup> = kg m s<sup>−2</sup> / m = kg s<sup>−2</sup>",
+       "mark": "B1",
+       "guidance": "<b>Not</b> kg m<sup>2</sup> s<sup>−2</sup> (N m used)<br><b>Not</b> N m<sup>−1</sup> alone (not base units)"
+      }
+     ],
+     "working": [
+      "k = F/x: N / m = kg m s⁻² / m = kg s⁻²"
+     ],
+     "type": "derivation",
+     "command_word": "Deduce",
+     "context": "base units of a spring force constant from F = kx",
+     "answer": "kg s⁻²",
+     "marking_points": [
+      "B1: N m−1 = kg m s−2 / m = kg s−2"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(b)",
+      "3.4.1(c)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "D4"
+     ],
+     "needs": [
+      "D-si",
+      "E-hooke"
+     ],
+     "assumed": "k = F/x, so its unit is N m⁻¹.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "9"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "3(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(a)"
+      }
+     ],
+     "trap": "Confusing N m⁻¹ with N m."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A technician writes a data sheet for the laboratory. Some of the values are given with prefixes.</p><p><b>Table 4.1</b></p><table><thead><tr><th>quantity</th><th>value given</th><th>value in SI units, in standard form</th></tr></thead><tbody><tr><td style=\"text-align:left\">diameter of a human hair</td><td>75 µm</td><td style=\"text-align:right\">…………………… m</td></tr><tr><td style=\"text-align:left\">frequency of a radio station</td><td>98.5 MHz</td><td style=\"text-align:right\">…………………… Hz</td></tr><tr><td style=\"text-align:left\">frequency of a wireless router</td><td>5.0 GHz</td><td style=\"text-align:right\">…………………… Hz</td></tr><tr><td style=\"text-align:left\">resistance of a fixed resistor</td><td>4.7 kΩ</td><td style=\"text-align:right\">…………………… Ω</td></tr><tr><td style=\"text-align:left\">resistance of an LDR in the dark</td><td>2.2 MΩ</td><td style=\"text-align:right\">…………………… Ω</td></tr><tr><td style=\"text-align:left\">current in a smoke alarm</td><td>45 µA</td><td style=\"text-align:right\">…………………… A</td></tr></tbody></table>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "4(a)",
+     "text": "<p>Complete Table 4.1.</p>",
+     "space": {
+      "kind": "table"
+     },
+     "marks": 6,
+     "ms": [
+      {
+       "answer": "diameter of a human hair: 7.5 × 10<sup>−5</sup> m",
+       "mark": "B1",
+       "guidance": "75 µm: <b>Not</b> 7.5 × 10<sup>−6</sup> / 7.5 × 10<sup>−8</sup> (µ taken as 10<sup>−9</sup>)"
+      },
+      {
+       "answer": "frequency of a radio station: 9.85 × 10<sup>7</sup> Hz",
+       "mark": "B1",
+       "guidance": "98.5 MHz: Allow 98 500 000 Hz<br><b>Not</b> 9.85 × 10<sup>4</sup> (M taken as 10<sup>3</sup>)"
+      },
+      {
+       "answer": "frequency of a wireless router: 5.0 × 10<sup>9</sup> Hz",
+       "mark": "B1",
+       "guidance": "5.0 GHz: Allow 5 × 10<sup>9</sup><br><b>Not</b> 5.0 × 10<sup>6</sup> / 5.0 × 10<sup>12</sup>"
+      },
+      {
+       "answer": "resistance of a fixed resistor: 4.7 × 10<sup>3</sup> Ω",
+       "mark": "B1",
+       "guidance": "4.7 kΩ: Allow 4700 Ω"
+      },
+      {
+       "answer": "resistance of an LDR in the dark: 2.2 × 10<sup>6</sup> Ω",
+       "mark": "B1",
+       "guidance": "2.2 MΩ: Allow 2 200 000 Ω<br><b>Not</b> 2.2 × 10<sup>−6</sup> (M confused with µ)"
+      },
+      {
+       "answer": "current in a smoke alarm: 4.5 × 10<sup>−5</sup> A",
+       "mark": "B1",
+       "guidance": "45 µA: <b>Not</b> 4.5 × 10<sup>−2</sup> (µ taken as m)"
+      }
+     ],
+     "working": [
+      "75 × 10⁻⁶ = 7.5 × 10⁻⁵ m",
+      "98.5 × 10⁶ = 9.85 × 10⁷ Hz",
+      "5.0 × 10⁹ Hz",
+      "4.7 × 10³ Ω",
+      "2.2 × 10⁶ Ω",
+      "45 × 10⁻⁶ = 4.5 × 10⁻⁵ A"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Complete",
+     "context": "converting prefixed values µm, MHz, GHz, kΩ, MΩ and µA into SI units in standard form",
+     "answer": "7.5 × 10⁻⁵ m; 9.85 × 10⁷ Hz; 5.0 × 10⁹ Hz; 4.7 × 10³ Ω; 2.2 × 10⁶ Ω; 4.5 × 10⁻⁵ A",
+     "marking_points": [
+      "B1: diameter of a human hair: 7.5 × 10−5 m",
+      "B1: frequency of a radio station: 9.85 × 107 Hz",
+      "B1: frequency of a wireless router: 5.0 × 109 Hz",
+      "B1: resistance of a fixed resistor: 4.7 × 103 Ω",
+      "B1: resistance of an LDR in the dark: 2.2 × 106 Ω",
+      "B1: current in a smoke alarm: 4.5 × 10−5 A"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(e)",
+      "2.1.1(a)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M5"
+     ],
+     "needs": [
+      "F-prefixes",
+      "M-units"
+     ],
+     "assumed": "µ = 10⁻⁶, k = 10³, M = 10⁶, G = 10⁹.",
+     "scaffolded": true,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "5(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "26(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2016",
+       "q": "5"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "9"
+      }
+     ],
+     "trap": "Confusing M (10⁶) with m (10⁻³) or µ (10⁻⁶)."
+    },
+    {
+     "q": "4(b)",
+     "pre": "<p>The data sheet also contains some values with squared or cubed units.</p><p><b>Table 4.2</b></p><table><thead><tr><th>quantity</th><th>value given</th><th>value in SI units, in standard form</th></tr></thead><tbody><tr><td style=\"text-align:left\">cross-sectional area of a wire</td><td>0.50 mm<sup>2</sup></td><td style=\"text-align:right\">…………………… m<sup>2</sup></td></tr><tr><td style=\"text-align:left\">area of a glass cover slip</td><td>4.0 cm<sup>2</sup></td><td style=\"text-align:right\">…………………… m<sup>2</sup></td></tr><tr><td style=\"text-align:left\">volume of a pebble</td><td>35 cm<sup>3</sup></td><td style=\"text-align:right\">…………………… m<sup>3</sup></td></tr><tr><td style=\"text-align:left\">density of aluminium</td><td>2.70 g cm<sup>−3</sup></td><td style=\"text-align:right\">…………………… kg m<sup>−3</sup></td></tr><tr><td style=\"text-align:left\">breaking stress of a fishing line</td><td>450 N mm<sup>−2</sup></td><td style=\"text-align:right\">…………………… Pa</td></tr></tbody></table>",
+     "text": "<p>Complete Table 4.2.</p>",
+     "space": {
+      "kind": "table"
+     },
+     "marks": 5,
+     "ms": [
+      {
+       "answer": "cross-sectional area of a wire: 5.0 × 10<sup>−7</sup> m<sup>2</sup>",
+       "mark": "B1",
+       "guidance": "0.50 mm<sup>2</sup>: <b>Not</b> 5.0 × 10<sup>−4</sup> (mm → m used, not squared)"
+      },
+      {
+       "answer": "area of a glass cover slip: 4.0 × 10<sup>−4</sup> m<sup>2</sup>",
+       "mark": "B1",
+       "guidance": "4.0 cm<sup>2</sup>: <b>Not</b> 4.0 × 10<sup>−2</sup> (cm → m not squared)"
+      },
+      {
+       "answer": "volume of a pebble: 3.5 × 10<sup>−5</sup> m<sup>3</sup>",
+       "mark": "B1",
+       "guidance": "35 cm<sup>3</sup>: <b>Not</b> 3.5 × 10<sup>−1</sup> / 3.5 × 10<sup>−3</sup> (not cubed)"
+      },
+      {
+       "answer": "density of aluminium: 2.70 × 10<sup>3</sup> kg m<sup>−3</sup>",
+       "mark": "B1",
+       "guidance": "2.70 g cm<sup>−3</sup>: Allow 2700<br><b>Not</b> 2.70 × 10<sup>−3</sup> / 2.70 × 10<sup>6</sup> / 0.0027"
+      },
+      {
+       "answer": "breaking stress of a fishing line: 4.5 × 10<sup>8</sup> Pa (= 450 MPa)",
+       "mark": "B1",
+       "guidance": "450 N mm<sup>−2</sup>: Allow 450 MPa<br><b>Not</b> 4.5 × 10<sup>5</sup> (mm<sup>−2</sup> → m<sup>−2</sup> not squared)"
+      }
+     ],
+     "working": [
+      "0.50 × 10⁻⁶ = 5.0 × 10⁻⁷ m²",
+      "4.0 × 10⁻⁴ m²",
+      "35 × 10⁻⁶ = 3.5 × 10⁻⁵ m³",
+      "2.70 × 10⁻³ kg / 10⁻⁶ m³ = 2.70 × 10³ kg m⁻³",
+      "450 N / 10⁻⁶ m² = 4.5 × 10⁸ Pa = 450 MPa"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Complete",
+     "context": "converting squared and cubed units: mm², cm², cm³, g cm⁻³ and N mm⁻² into SI units",
+     "answer": "5.0 × 10⁻⁷ m²; 4.0 × 10⁻⁴ m²; 3.5 × 10⁻⁵ m³; 2.70 × 10³ kg m⁻³; 4.5 × 10⁸ Pa",
+     "marking_points": [
+      "B1: cross-sectional area of a wire: 5.0 × 10−7 m2",
+      "B1: area of a glass cover slip: 4.0 × 10−4 m2",
+      "B1: volume of a pebble: 3.5 × 10−5 m3",
+      "B1: density of aluminium: 2.70 × 103 kg m−3",
+      "B1: breaking stress of a fishing line: 4.5 × 108 Pa (= 450 MPa)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(e)",
+      "2.1.2(c)",
+      "3.2.4(a)",
+      "3.4.2(c)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "M2",
+      "M1",
+      "M5"
+     ],
+     "needs": [
+      "M-units",
+      "F-prefixes",
+      "E-density"
+     ],
+     "assumed": "The prefix is squared or cubed along with the unit: 1 mm² = 10⁻⁶ m², 1 cm³ = 10⁻⁶ m³.",
+     "scaffolded": true,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "16"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "25(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "1(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "12"
+      }
+     ],
+     "trap": "Converting the prefix once instead of squaring or cubing it."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A family uses an electric car for a long journey.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "5(a)",
+     "text": "<p>The car travels along a motorway at a constant speed of 110 km h<sup>−1</sup>.</p><p>Calculate this speed in m s<sup>−1</sup>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "speed = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "110 × 1000 / 3600 = 30.6 (m s<sup>−1</sup>)",
+       "mark": "B1",
+       "guidance": "Allow 31 / 30.56<br><b>Not</b> 1.83 (÷ 60 only) / 396 (× 3.6) / 0.0306 (km not converted)"
+      }
+     ],
+     "working": [
+      "110 000 m / 3600 s = 30.6 m s⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "converting a motorway speed of 110 km/h into metres per second",
+     "answer": "30.6 m s⁻¹",
+     "marking_points": [
+      "B1: 110 × 1000 / 3600 = 30.6 (m s−1)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(c)",
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M3"
+     ],
+     "needs": [
+      "M-units",
+      "E-speed"
+     ],
+     "assumed": "1 km = 1000 m and 1 h = 3600 s.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19"
+      }
+     ],
+     "trap": "Multiplying by 3.6 instead of dividing."
+    },
+    {
+     "q": "5(b)",
+     "text": "<p>Calculate the distance, in km, travelled by the car in 18 minutes at this speed.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 80,
+      "answers": [
+       [
+        "distance = ",
+        "km"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>t</i> = 18 × 60 = 1080 s",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 0.30 h used with m s<sup>−1</sup>"
+      },
+      {
+       "answer": "distance = 30.6 × 1080 = 3.3 × 10<sup>4</sup> m = 33 km",
+       "mark": "A1",
+       "guidance": "Allow 110 × 18/60 = 33 km (consistent units: km h<sup>−1</sup> × h) for both marks<br>ecf (a)<br><b>Not</b> 1980 / 550 (minutes used with km h<sup>−1</sup> or m s<sup>−1</sup>)"
+      }
+     ],
+     "working": [
+      "t = 1080 s",
+      "s = 30.56 × 1080 = 33 000 m = 33 km"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "distance in km covered in 18 minutes at the converted motorway speed",
+     "answer": "33 km",
+     "marking_points": [
+      "C1: t = 18 × 60 = 1080 s",
+      "A1: distance = 30.6 × 1080 = 3.3 × 104 m = 33 km"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(c)",
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M3",
+      "M1",
+      "E1"
+     ],
+     "needs": [
+      "M-units",
+      "E-speed"
+     ],
+     "assumed": "Distance = speed × time with the time and speed in matching units.",
+     "scaffolded": true,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "1(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19"
+      }
+     ],
+     "trap": "Multiplying a speed in m s⁻¹ by a time in minutes."
+    },
+    {
+     "q": "5(c)",
+     "text": "<p>At home, the car battery is charged at a constant power of 7.4 kW for 5 hours 30 minutes. Electricity costs 28p per kW h.</p><p>Calculate the cost of this charge.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "cost = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "energy = 7.4 × 5.5 = 40.7 (kW h)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 7.4 × 5.30 (5 h 30 min written as 5.30 h)<br><b>Not</b> 7400 × 5.5 (W used with kW h price)"
+      },
+      {
+       "answer": "cost = 40.7 × 28 = 1140p <b>or</b> £11.40",
+       "mark": "A1",
+       "guidance": "Allow 1139.6p / £11.40 / £11.4<br>Unit (p or £) needed<br><b>Not</b> £1140 / 1140 with no unit"
+      }
+     ],
+     "working": [
+      "E = 7.4 kW × 5.5 h = 40.7 kW h",
+      "cost = 40.7 × 28 = 1139.6p ≈ £11.40"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "cost of a home charge at 7.4 kW for 5 h 30 min at 28p per kilowatt-hour",
+     "answer": "£11.40 (1140p)",
+     "marking_points": [
+      "C1: energy = 7.4 × 5.5 = 40.7 (kW h)",
+      "A1: cost = 40.7 × 28 = 1140p or £11.40"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.5(c)",
+      "2.1.2(c)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M4",
+      "M3",
+      "E1"
+     ],
+     "needs": [
+      "E-kWh",
+      "M-units"
+     ],
+     "assumed": "Energy in kW h = power in kW × time in h; 30 minutes = 0.5 h.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "7(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "7"
+      }
+     ],
+     "trap": "Writing 5 h 30 min as 5.30 h, or using watts with a price per kW h."
+    },
+    {
+     "q": "5(d)",
+     "text": "<p>At a motorway service station, a rapid charger supplies the same energy at a constant power of 0.15 MW.</p><p>Calculate the time taken, in minutes.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "time = ",
+        "minutes"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "energy = 40.7 × 3.6 × 10<sup>6</sup> = 1.47 × 10<sup>8</sup> J <b>and</b> power = 1.5 × 10<sup>5</sup> W",
+       "mark": "C1",
+       "guidance": "Allow 1 kW h = 1000 W × 3600 s = 3.6 MJ used<br>Allow kW h route: 40.7 kW h / 150 kW = 0.271 h for this mark<br>ecf (c)"
+      },
+      {
+       "answer": "<i>t</i> = 1.47 × 10<sup>8</sup> / 1.5 × 10<sup>5</sup> = 977 s = 16 minutes",
+       "mark": "A1",
+       "guidance": "Allow 16.3 minutes<br><b>Not</b> 977 (seconds not converted) / 0.27 (hours)"
+      }
+     ],
+     "working": [
+      "E = 40.7 × 3.6 × 10⁶ = 1.465 × 10⁸ J",
+      "P = 0.15 × 10⁶ = 1.5 × 10⁵ W",
+      "t = 977 s = 16.3 min"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "charging time in minutes for the same energy from a 0.15 MW rapid charger, via 1 kW h = 3.6 MJ",
+     "answer": "16 minutes",
+     "marking_points": [
+      "C1: energy = 40.7 × 3.6 × 106 = 1.47 × 108 J and power = 1.5 × 105 W",
+      "A1: t = 1.47 × 108 / 1.5 × 105 = 977 s = 16 minutes"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.5(c)",
+      "3.3.3(a)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M4",
+      "M1",
+      "M3",
+      "E4"
+     ],
+     "needs": [
+      "E-kWh",
+      "E-power",
+      "F-prefixes"
+     ],
+     "assumed": "1 kW h = 3.6 × 10⁶ J; M = 10⁶; t = E/P.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "4(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "14"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7(b)"
+      }
+     ],
+     "trap": "Leaving the answer in seconds or hours, or treating MW as 10³ W."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A violet laser emits light of wavelength 405 nm.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "6(a)",
+     "text": "<p>Calculate the frequency, in THz, of the light from the laser.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "frequency = ",
+        "THz"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "<i>f</i> = 3.00 × 10<sup>8</sup> / 405 × 10<sup>−9</sup> = 7.41 × 10<sup>14</sup> Hz = 741 THz",
+       "mark": "B1",
+       "guidance": "Allow 740 THz<br><b>Not</b> 7.41 × 10<sup>14</sup> THz / 0.741 / 7.41 × 10<sup>5</sup> (POT)"
+      }
+     ],
+     "working": [
+      "f = 3.00e8 / 405e-9 = 7.41 × 10¹⁴ Hz = 741 THz"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "frequency in THz of 405 nm violet laser light",
+     "answer": "741 THz",
+     "marking_points": [
+      "B1: f = 3.00 × 108 / 405 × 10−9 = 7.41 × 1014 Hz = 741 THz"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "4.4.1(d)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "E1",
+      "M1"
+     ],
+     "needs": [
+      "E-v=fλ",
+      "F-prefixes"
+     ],
+     "assumed": "f = c/λ with λ in metres; T = 10¹².",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "5(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "26(a)(i)"
+      }
+     ],
+     "trap": "Leaving the answer in Hz on a THz answer line."
+    },
+    {
+     "q": "6(b)",
+     "text": "<p>Calculate the energy of a photon of this light, in eV.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "energy = ",
+        "eV"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>E</i> = <i>hc</i>/<i>λ</i> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / 405 × 10<sup>−9</sup> = 4.91 × 10<sup>−19</sup> (J)",
+       "mark": "C1",
+       "guidance": "Allow <i>hf</i> with ecf (a)<br><b>Not</b> λ = 405 (nm not converted)"
+      },
+      {
+       "answer": "4.91 × 10<sup>−19</sup> / 1.60 × 10<sup>−19</sup> = 3.07 (eV)",
+       "mark": "A1",
+       "guidance": "Allow 3.1<br><b>Not</b> 7.9 × 10<sup>−38</sup> (multiplied by <i>e</i> instead of dividing)"
+      }
+     ],
+     "working": [
+      "E = 6.63e-34 × 3.00e8 / 405e-9 = 4.91 × 10⁻¹⁹ J",
+      "4.91e-19 / 1.60e-19 = 3.07 eV"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "photon energy in electronvolts for 405 nm light",
+     "answer": "3.07 eV",
+     "marking_points": [
+      "C1: E = hc/λ = 6.63 × 10−34 × 3.00 × 108 / 405 × 10−9 = 4.91 × 10−19 (J)",
+      "A1: 4.91 × 10−19 / 1.60 × 10−19 = 3.07 (eV)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.5.1(c)",
+      "4.5.1(d)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "E1",
+      "M4",
+      "M1"
+     ],
+     "needs": [
+      "E-photon",
+      "E-eV-joule",
+      "D-electronvolt"
+     ],
+     "assumed": "E = hc/λ gives joules; divide by 1.60 × 10⁻¹⁹ to get eV.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "26(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "16"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "6(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "28(b)(i)"
+      }
+     ],
+     "trap": "Multiplying by e instead of dividing when converting J to eV."
+    },
+    {
+     "q": "6(c)",
+     "text": "<p>The laser light is shone onto a metal surface. The work function of the metal is 2.3 eV.</p><p>Calculate the maximum kinetic energy, in J, of the electrons emitted from the surface.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "maximum kinetic energy = ",
+        "J"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>φ</i> = 2.3 × 1.60 × 10<sup>−19</sup> = 3.68 × 10<sup>−19</sup> J",
+       "mark": "C1",
+       "guidance": "Allow KE<sub>max</sub> = 3.07 − 2.3 = 0.77 eV for this mark (ecf (b))"
+      },
+      {
+       "answer": "KE<sub>max</sub> = 4.91 × 10<sup>−19</sup> − 3.68 × 10<sup>−19</sup> = 1.2 × 10<sup>−19</sup> J",
+       "mark": "A1",
+       "guidance": "Allow 1.23 × 10<sup>−19</sup> J; ecf (b)<br><b>Not</b> 0.77 (answer left in eV) / 4.9 × 10<sup>−19</sup> − 2.3 (eV and J mixed)"
+      }
+     ],
+     "working": [
+      "φ = 2.3 × 1.60e-19 = 3.68 × 10⁻¹⁹ J",
+      "KE = 4.91e-19 − 3.68e-19 = 1.23 × 10⁻¹⁹ J"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "maximum kinetic energy in joules for 405 nm light on a metal of work function 2.3 eV",
+     "answer": "1.2 × 10⁻¹⁹ J",
+     "marking_points": [
+      "C1: φ = 2.3 × 1.60 × 10−19 = 3.68 × 10−19 J",
+      "A1: KEmax = 4.91 × 10−19 − 3.68 × 10−19 = 1.2 × 10−19 J"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.5.2(c)",
+      "4.5.1(d)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M4",
+      "E4"
+     ],
+     "needs": [
+      "E-photoelectric",
+      "E-eV-joule"
+     ],
+     "assumed": "hf = φ + KEmax with every energy in the same unit.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "7(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "7(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "6"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "8(b)(i)"
+      }
+     ],
+     "trap": "Subtracting a work function in eV from a photon energy in J."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A student investigates the stretching of a copper wire. She hangs masses from the wire and records her results in Table 7.1.</p><p><b>Table 7.1</b></p><table><thead><tr><th>mass / g</th><th>force / N</th><th>stress / 10<sup>6</sup> Pa</th><th>strain / 10<sup>−3</sup></th></tr></thead><tbody><tr><td>200</td><td>1.96</td><td>31.9</td><td>0.266</td></tr><tr><td>300</td><td>2.94</td><td>47.8</td><td>0.398</td></tr><tr><td>500</td><td></td><td></td><td>0.664</td></tr><tr><td>600</td><td>5.89</td><td>95.6</td><td>0.797</td></tr><tr><td>700</td><td>6.87</td><td>112</td><td>0.929</td></tr></tbody></table>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "7(a)",
+     "text": "<p>The diameter of the wire is 0.28 mm.</p><p>Calculate the cross-sectional area of the wire in m<sup>2</sup>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 80,
+      "answers": [
+       [
+        "area = ",
+        "m<sup>2</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>r</i> = 0.14 mm = 1.4 × 10<sup>−4</sup> m",
+       "mark": "C1",
+       "guidance": "Allow <i>A</i> = π<i>d</i><sup>2</sup>/4 with <i>d</i> = 2.8 × 10<sup>−4</sup> m"
+      },
+      {
+       "answer": "<i>A</i> = π × (1.4 × 10<sup>−4</sup>)<sup>2</sup> = 6.2 × 10<sup>−8</sup> m<sup>2</sup>",
+       "mark": "A1",
+       "guidance": "Allow 6.16 × 10<sup>−8</sup><br><b>Not</b> 2.5 × 10<sup>−7</sup> (diameter used as radius)<br><b>Not</b> 6.2 × 10<sup>−2</sup> (mm<sup>2</sup> not converted)"
+      }
+     ],
+     "working": [
+      "r = 1.4 × 10⁻⁴ m",
+      "A = π(1.4e-4)² = 6.16 × 10⁻⁸ m²"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "cross-sectional area in m² of a copper wire of diameter 0.28 mm",
+     "answer": "6.2 × 10⁻⁸ m²",
+     "marking_points": [
+      "C1: r = 0.14 mm = 1.4 × 10−4 m",
+      "A1: A = π × (1.4 × 10−4)2 = 6.2 × 10−8 m2"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(e)",
+      "3.4.2(c)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M17",
+      "M1",
+      "M2"
+     ],
+     "needs": [
+      "M-geometry",
+      "M-units"
+     ],
+     "assumed": "A = πr² with r = d/2, converted to metres before squaring.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "12"
+      }
+     ],
+     "trap": "Using the diameter as the radius, or squaring 0.14 in mm."
+    },
+    {
+     "q": "7(b)",
+     "text": "<p>Complete the row of Table 7.1 for a mass of 500 g.</p>",
+     "space": {
+      "kind": "table"
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "force = 4.91 (N)",
+       "mark": "B1",
+       "guidance": "Allow 4.9 / 4.905<br><b>Not</b> 4905 / 4.9 × 10<sup>3</sup> (g not converted to kg)"
+      },
+      {
+       "answer": "stress = 79.7 (in the 10<sup>6</sup> Pa column)",
+       "mark": "B1",
+       "guidance": "Allow 79.6 (from 6.16 × 10<sup>−8</sup>) / 80; ecf (a) and force<br><b>Not</b> 7.97 × 10<sup>7</sup> written in the column (the heading already contains the 10<sup>6</sup>)<br><b>Not</b> 0.0797 / 79 700 000"
+      }
+     ],
+     "working": [
+      "F = 0.500 × 9.81 = 4.905 N",
+      "σ = 4.905 / 6.16e-8 = 7.97e+07 Pa → enter 79.7"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Complete",
+     "context": "force from a mass in grams and stress entered under a heading of stress / 10⁶ Pa",
+     "answer": "force 4.91 N; stress 79.7 (× 10⁶ Pa)",
+     "marking_points": [
+      "B1: force = 4.91 (N)",
+      "B1: stress = 79.7 (in the 106 Pa column)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(f)",
+      "1.1.2(c)",
+      "3.4.2(c)",
+      "3.2.1(c)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M1",
+      "M6",
+      "E1"
+     ],
+     "needs": [
+      "K-graph",
+      "E-stress-strain",
+      "E-W=mg",
+      "M-units"
+     ],
+     "assumed": "A heading quantity / 10⁶ Pa means the number in the table is the stress divided by 10⁶ Pa.",
+     "scaffolded": true,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "3(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "21(a)"
+      }
+     ],
+     "trap": "Entering 7.97 × 10⁷ in a column already headed stress / 10⁶ Pa."
+    },
+    {
+     "q": "7(c)",
+     "text": "<p>State the stress, in Pa, in the wire when the mass is 700 g.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 30,
+      "answers": [
+       [
+        "stress = ",
+        "Pa"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "1.12 × 10<sup>8</sup> Pa",
+       "mark": "B1",
+       "guidance": "Allow 112 × 10<sup>6</sup> / 112 000 000<br><b>Not</b> 112 / 1.12 × 10<sup>−4</sup> (heading read the wrong way)"
+      }
+     ],
+     "working": [
+      "112 × 10⁶ Pa = 1.12 × 10⁸ Pa (= 112 MPa)"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "State",
+     "context": "reading a stress back from a table column headed stress / 10⁶ Pa",
+     "answer": "1.12 × 10⁸ Pa",
+     "marking_points": [
+      "B1: 1.12 × 108 Pa"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.1.2(f)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "units",
+      "graph-read"
+     ],
+     "sub": [
+      "M1",
+      "D5"
+     ],
+     "needs": [
+      "K-graph",
+      "F-prefixes"
+     ],
+     "assumed": "value = table entry × 10⁶ Pa.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "9"
+      }
+     ],
+     "trap": "Dividing the entry by 10⁶ instead of multiplying."
+    },
+    {
+     "q": "7(d)",
+     "text": "<p>The student plots a graph of stress / 10<sup>6</sup> Pa on the <i>y</i>-axis against strain / 10<sup>−3</sup> on the <i>x</i>-axis. Using the numbers on the axes, the gradient of the straight line is 120.</p><p>Determine the Young modulus of copper. Give your answer in GPa.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "Young modulus = ",
+        "GPa"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>E</i> = 120 × 10<sup>6</sup> / 10<sup>−3</sup> = 1.2 × 10<sup>11</sup> Pa",
+       "mark": "C1",
+       "guidance": "Allow any correct use of both powers of ten"
+      },
+      {
+       "answer": "120 GPa",
+       "mark": "A1",
+       "guidance": "<b>Not</b> 0.12 GPa / 1.2 × 10<sup>5</sup> GPa / 120 000 (10<sup>−3</sup> applied the wrong way)<br><b>Not</b> 1.2 × 10<sup>11</sup> GPa"
+      }
+     ],
+     "working": [
+      "stress = 120 × 10⁶ Pa per 10⁻³ of strain",
+      "E = 1.2 × 10¹¹ Pa = 120 GPa"
+     ],
+     "type": "graph-gradient",
+     "command_word": "Determine",
+     "context": "Young modulus in GPa from a gradient read on axes labelled stress / 10⁶ Pa and strain / 10⁻³",
+     "answer": "120 GPa",
+     "marking_points": [
+      "C1: E = 120 × 106 / 10−3 = 1.2 × 1011 Pa",
+      "A1: 120 GPa"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "2.1.2(f)",
+      "1.1.3(d)(i)",
+      "3.4.2(d)(i)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "units",
+      "graph-read"
+     ],
+     "sub": [
+      "K8",
+      "K10",
+      "M1"
+     ],
+     "needs": [
+      "K-graph",
+      "E-stress-strain",
+      "F-prefixes"
+     ],
+     "assumed": "Gradient of stress against strain is the Young modulus; strain has no unit.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17"
+      }
+     ],
+     "trap": "Applying the 10⁻³ on the strain axis the wrong way, giving 0.12 GPa."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>An outdoor activity centre tests some of its equipment.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "8(a)",
+     "text": "<p>A climbing rope is tested by applying a force and measuring its extension. The gradient of the force–extension graph is 2.4 N mm<sup>−1</sup>.</p><p>Determine the force constant of the rope in SI units. Give the unit.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "force constant = ",
+        ""
+       ],
+       [
+        "unit = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "2.4 × 1000 = 2.4 × 10<sup>3</sup>",
+       "mark": "B1",
+       "guidance": "<b>Not</b> 2.4 × 10<sup>−3</sup> (÷ 1000) / 2.4 × 10<sup>6</sup>"
+      },
+      {
+       "answer": "N m<sup>−1</sup>",
+       "mark": "B1",
+       "guidance": "Allow N/m / kg s<sup>−2</sup><br><b>Not</b> N m / N mm<sup>−1</sup> / N m<sup>−2</sup>"
+      }
+     ],
+     "working": [
+      "2.4 N per mm = 2.4 N per 10⁻³ m = 2400 N m⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Determine",
+     "context": "force constant in N/m from a force–extension gradient of 2.4 N per mm, with unit",
+     "answer": "2.4 × 10³ N m⁻¹",
+     "marking_points": [
+      "B1: 2.4 × 1000 = 2.4 × 103",
+      "B1: N m−1"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.4.1(c)",
+      "2.1.2(e)",
+      "1.1.2(b)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "D4"
+     ],
+     "needs": [
+      "E-hooke",
+      "M-units"
+     ],
+     "assumed": "1 N mm⁻¹ = 1000 N m⁻¹ because there are 1000 mm in a metre.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "2(d)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "3(a)(ii)"
+      }
+     ],
+     "trap": "Dividing by 1000 (mm⁻¹ → m⁻¹ goes up), or writing the unit as N m."
+    },
+    {
+     "q": "8(b)",
+     "text": "<p>A climbing helmet is tested by dropping a mass onto it. The average force on the helmet is 450&nbsp;N and the impact lasts 12 ms.</p><p>Calculate the impulse on the helmet. Give the unit.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "impulse = ",
+        ""
+       ],
+       [
+        "unit = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "450 × 12 × 10<sup>−3</sup> = 5.4",
+       "mark": "B1",
+       "guidance": "<b>Not</b> 5400 (ms not converted) / 3.75 × 10<sup>4</sup> (÷ <i>t</i>)"
+      },
+      {
+       "answer": "N s",
+       "mark": "B1",
+       "guidance": "Allow kg m s<sup>−1</sup><br><b>Not</b> N s<sup>−1</sup> / N / J s"
+      }
+     ],
+     "working": [
+      "450 × 0.012 = 5.4 N s"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "impulse from an average force of 450 N for 12 ms, with unit",
+     "answer": "5.4 N s",
+     "marking_points": [
+      "B1: 450 × 12 × 10−3 = 5.4",
+      "B1: N s"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.1(d)",
+      "2.1.2(e)",
+      "1.1.2(b)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "E1",
+      "M1",
+      "D4"
+     ],
+     "needs": [
+      "E-F=dp/dt",
+      "D-impulse",
+      "M-units"
+     ],
+     "assumed": "Impulse = F × Δt with Δt in seconds.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "2(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "17"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(c)(ii)"
+      }
+     ],
+     "trap": "Giving the unit as N s⁻¹ or leaving 12 ms unconverted."
+    },
+    {
+     "q": "8(c)",
+     "text": "<p>The centre’s drying room has a heater made from a wire of length 1.50 m and cross-sectional area 0.20 mm<sup>2</sup>. In a test, the p.d. across the wire is 1.10 V and the current in it is 300 mA.</p><p>Calculate the resistivity of the material of the wire. Give the unit.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": [
+       [
+        "resistivity = ",
+        ""
+       ],
+       [
+        "unit = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 4,
+     "ms": [
+      {
+       "answer": "<i>R</i> = 1.10 / 0.300 = 3.67 (Ω)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 1.10 / 300 = 3.67 × 10<sup>−3</sup> (mA not converted)"
+      },
+      {
+       "answer": "<i>A</i> = 0.20 × 10<sup>−6</sup> = 2.0 × 10<sup>−7</sup> (m<sup>2</sup>)",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 2.0 × 10<sup>−4</sup> (mm<sup>2</sup> → m<sup>2</sup> not squared)"
+      },
+      {
+       "answer": "<i>ρ</i> = 3.67 × 2.0 × 10<sup>−7</sup> / 1.50 = 4.9 × 10<sup>−7</sup>",
+       "mark": "A1",
+       "guidance": "Allow 4.89 × 10<sup>−7</sup><br>ecf <i>R</i> and <i>A</i> for this mark"
+      },
+      {
+       "answer": "Ω m",
+       "mark": "B1",
+       "guidance": "Independent mark<br>Allow kg m<sup>3</sup> s<sup>−3</sup> A<sup>−2</sup><br><b>Not</b> Ω m<sup>−1</sup> / Ω / m / Ω m<sup>2</sup>"
+      }
+     ],
+     "working": [
+      "R = 1.10 / 0.300 = 3.67 Ω",
+      "A = 2.0 × 10⁻⁷ m²",
+      "ρ = 3.67 × 2.0e-7 / 1.50 = 4.89 × 10⁻⁷ Ω m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "resistivity with unit from length, area in mm², p.d. and a current in mA",
+     "answer": "4.9 × 10⁻⁷ Ω m",
+     "marking_points": [
+      "C1: R = 1.10 / 0.300 = 3.67 (Ω)",
+      "C1: A = 0.20 × 10−6 = 2.0 × 10−7 (m2)",
+      "A1: ρ = 3.67 × 2.0 × 10−7 / 1.50 = 4.9 × 10−7",
+      "B1: Ω m"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "4.2.4(a)(i)",
+      "4.2.3(a)",
+      "2.1.2(e)",
+      "1.1.2(b)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "E4",
+      "M1",
+      "M2",
+      "D4"
+     ],
+     "needs": [
+      "E-resistivity",
+      "E-R=V/I",
+      "M-units",
+      "D-resistivity"
+     ],
+     "assumed": "R = V/I and ρ = RA/L with all values in SI units.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2016",
+       "q": "5(e)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "25(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "24(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(b)(ii)"
+      }
+     ],
+     "trap": "mm² converted with 10⁻³, current left in mA, and unit written Ω m⁻¹."
+    }
+   ]
+  }
+ ]
+}
