@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <meta charset="utf-8">
 <title>Physics</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -227,6 +228,13 @@ button { font: inherit; color: inherit; }
 .note .ans { font: 500 13px/1.4 var(--f-mono); overflow-wrap: anywhere; }
 .note details summary { cursor: pointer; color: var(--accent); font-weight: 600; font-size: 12px; }
 .note details.kn { display: grid; gap: 6px; }
+.ideal .idb { margin-top: 8px; }
+.ideal .idl { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.ideal .idl li { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; padding: 8px 12px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.45; }
+.ideal .idl li:first-child { border-top: 0; }
+.ideal .idt { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ideal .idm { flex: none; font-family: var(--f-mono); font-size: 12px; font-weight: 700; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 2px 7px; white-space: nowrap; }
+.ideal .idlev { font-size: 13px; margin: 8px 0 0; }
 .xpb { display: grid; gap: 4px; font-size: 13.5px; line-height: 1.55; }
 .xpb p { margin: 0 0 6px; }
 .xpb .xasked { font-weight: 600; margin-bottom: 4px; }
@@ -1149,7 +1157,7 @@ const DEFS = { slug: "defs", y: "Claude", m: "Definitions", label: "Claude Paper
 const UNITS = { slug: "units", y: "Claude", m: "Units", label: "Claude Paper: units", only: 1 };
 const GRAPHS = { slug: "graphs", y: "Claude", m: "Graphs", label: "Claude Paper: graphs", only: 1 };
 const COMBOS = [{ slug: "combo1", y: "Combo", m: "A", label: "Combination Paper A" }, { slug: "combo2", y: "Combo", m: "B", label: "Combination Paper B" }];
-const EXT = [{ slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 1, ext: { qp: "https://www.exampaperspractice.co.uk/wp-content/uploads/Question-paper_-June-2026-H156_01.pdf.pdf", ms: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mark-scheme_-June-2026-H156_01.pdf.pdf", site: "Exam Papers Practice" } }, { slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 2, ext: { own: true, pdf: true } }];
+const EXT = [{ slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 1, ext: { own: true, pdf: true, noms: true, ms: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mark-scheme_-June-2026-H156_01.pdf.pdf", site: "Exam Papers Practice" } }, { slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 2, ext: { own: true, pdf: true } }];
 const EXTMAP = Object.fromEntries(EXT.map(s => [s.only + ":" + s.slug, s])); const extOf = sel => EXTMAP[sel.paper + ":" + sel.slug];
 const RAIL = [...SESSIONS, ...EXT, COVER, SUPP, DEFS, UNITS, GRAPHS, ...COMBOS]; EXT.forEach(s => SLABEL[s.slug] = s.label); SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; SLABEL.defs = DEFS.label; SLABEL.units = UNITS.label; SLABEL.graphs = GRAPHS.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
 const REAL = new Set(SESSIONS.map(s => s.slug)); const isReal = slug => REAL.has(slug); const isCombo = slug => /^combo/.test(slug);
@@ -1374,7 +1382,8 @@ function Bench({ data, sel, setSel }) {
   };
   const qpUrl = `pdf/p${paper}-${slug}-qp.pdf`;
   useEffect(() => { if (right === "er" && !ER_AVAIL.has(slug)) setRight("ms"); }, [slug]);
-  const msUrl = right === "ms" ? `pdf/p${paper}-${slug}-ms.pdf` : right === "er" ? `pdf/p${paper}-${slug}-er.pdf` : "pdf/booklet.pdf";
+  const X = extOf(sel), noMs = !!(X && X.ext.noms);
+  const msUrl = right === "ms" && noMs ? "pdf/booklet.pdf" : right === "ms" ? `pdf/p${paper}-${slug}-ms.pdf` : right === "er" ? `pdf/p${paper}-${slug}-er.pdf` : "pdf/booklet.pdf";
   const sess = SLABEL[slug];
 
   const onDown = (e) => {
@@ -1390,7 +1399,7 @@ function Bench({ data, sel, setSel }) {
     panesRef.current.style.setProperty("--split", pct + "%"); store.set("split", pct);
   };
 
-  const coverOn = hidden && !revealed && right === "ms";
+  const coverOn = hidden && !revealed && right === "ms" && !noMs;
   const coverEl = coverOn && html`
     <div class="cover"><div class="cover-card">
       <div class="stamp">EXAMINER ONLY</div>
@@ -1398,6 +1407,7 @@ function Bench({ data, sel, setSel }) {
       <button class="btn pen" onClick=${() => { setRevealed(true); }}>Reveal mark scheme</button>
     </div></div>`;
   const msExtra = html`
+    ${noMs && html`<a class="ib" href=${X.ext.ms} target="_blank" rel="noopener noreferrer" title="This paper's mark scheme isn't stored here yet; open the copy on ${X.ext.site}">Mark scheme ↗</a>`}
     <button class="ib" aria-pressed=${right === "booklet"} onClick=${() => setRight(r => r === "booklet" ? "ms" : "booklet")} title="Swap the right pane to the data, formulae and relationships booklet">Formulae</button>
     ${ER_AVAIL.has(slug) && html`<button class="ib" aria-pressed=${right === "er"} onClick=${() => setRight(r => r === "er" ? "ms" : "er")} title="Swap the right pane to OCR's examiners' report for this paper">Examiners' report</button>`}
     <button class="ib" aria-pressed=${hidden} onClick=${() => { setHidden(h => !h); setRevealed(false); }} title="Cover the mark scheme until you choose to reveal it">Practice mode</button>`;
@@ -1426,7 +1436,7 @@ function Bench({ data, sel, setSel }) {
         </div>
         <div class="divider" role="separator" aria-orientation="vertical" aria-label="Resize panes" tabIndex="0" onPointerDown=${onDown} onKeyDown=${onKey}><i></i></div>
         <div class=${"pane-wrap" + (mob === "qp" ? " hide-mob" : "")}>
-          <${Pane} kind="ms" title=${right === "ms" ? "Mark scheme" : right === "er" ? "Examiners' report" : "Formulae booklet"} subtitle=${right === "booklet" ? "Data, formulae and relationships" : `${PAPERS[paper].name} · ${sess}`} url=${msUrl} jump=${right === "ms" ? jumpR : null} extra=${msExtra} cover=${coverEl} />
+          <${Pane} kind="ms" title=${right === "ms" && !noMs ? "Mark scheme" : right === "er" ? "Examiners' report" : "Formulae booklet"} subtitle=${right === "booklet" || noMs ? "Data, formulae and relationships" : `${PAPERS[paper].name} · ${sess}`} url=${msUrl} jump=${right === "ms" && !noMs ? jumpR : null} extra=${msExtra} cover=${coverEl} />
         </div>
       </div>
       ${pop && html`<div class="qpop" style=${{ left: Math.max(8, pop.x) + "px", top: pop.y + "px" }}>
@@ -1566,6 +1576,19 @@ function Explained({ p }) {
     </div>`}
   </details>`;
 }
+const IDEAL_AVAIL = new Set(["1:jun2026", "2:jun2026"]); const IDEAL = {};
+function Ideal({ p }) {
+  const key = p.paper + ":" + p.slug; const [d, setD] = useState(() => IDEAL[key] && IDEAL[key].data || null); const [open, setOpen] = useState(false);
+  useEffect(() => { if (!open || d) return; if (!IDEAL[key]) IDEAL[key] = { prom: fetch("data/ideal/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (IDEAL[key].data = j)) }; IDEAL[key].prom.then(setD).catch(() => setD([])); }, [open]);
+  const e = d && d.find(x => String(x.q) === String(p.q));
+  return html`<details class="kn ideal" onToggle=${ev => setOpen(ev.currentTarget.open)}><summary>Ideal answer</summary>
+    ${!d ? html`<p class="shared">Loading…</p>` : !e ? html`<p class="shared">Not written for this part yet.</p>` : html`<div class="idb">
+      <ol class="idl">${e.lines.map((l, i) => html`<li key=${i}><span class="idt">${mdLite(l.t)}</span>${l.m ? html`<span class="idm">${l.m}</span>` : null}</li>`)}</ol>
+      ${e.level ? html`<p class="idlev"><b>Level:</b> ${mdLite(e.level)}</p>` : null}
+      ${e.note ? html`<p class="shared">${mdLite(e.note)}</p>` : null}
+    </div>`}
+  </details>`;
+}
 function PartNote({ p, showAnswer, nm, er, rc }) {
   const L = (arr) => arr && arr.length ? html`<ul>${arr.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul>` : null;
   return html`<div class="note">
@@ -1588,6 +1611,7 @@ function PartNote({ p, showAnswer, nm, er, rc }) {
       ${er.good_practice?.length ? html`<div class="blk"><span class="h">What strong answers did</span>${L(er.good_practice)}</div>` : null}
       ${rc ? html`<div class="blk pen"><span class="h">Why marks were lost · ${rc.causes.map(c => RC_LABEL[c] || c).join(", ")}</span><p style=${{ margin: 0 }}>${rc.what_went_wrong}</p><span class="h" style=${{ color: "var(--accent)", marginTop: "6px" }}>Fix</span><p style=${{ margin: 0 }}>${rc.fix}</p></div>` : null}
     </details>`}
+    ${showAnswer && IDEAL_AVAIL.has(p.paper + ":" + p.slug) && !p.withdrawn ? html`<${Ideal} p=${p} />` : null}
     ${showAnswer && EXPL_AVAIL.has(p.paper + ":" + p.slug) && !p.withdrawn ? html`<${Explained} p=${p} />` : null}
     ${showAnswer && p.decode ? html`<details class="kn decode" open><summary>Decode</summary><dl class="dec">
       <dt>What it really is</dt><dd>${p.decode.really}</dd>
@@ -1605,7 +1629,7 @@ function ExtBench({ data, sel }) {
   const S = extOf(sel); const parts = useMemo(() => (data.byPaper[`${sel.paper}:${sel.slug}`] || []).slice().sort(cmpQ), [data, sel.paper, sel.slug]);
   const groups = useMemo(() => { const g = []; for (const p of parts) { const n = qnum(p.q); let G = g.find(x => x.n === n); if (!G) g.push(G = { n, parts: [] }); G.parts.push(p); } return g; }, [parts]);
   const [shown, setShown] = useState({}); const ref = useRef(null);
-  useEffect(() => { setShown({}); }, [sel.slug]);
+  useEffect(() => { setShown({}); }, [sel.paper, sel.slug]);
   useEffect(() => { if (!sel.q) return; const n = qnum(sel.q.q); setTimeout(() => { const el = ref.current?.querySelector(`[data-xq="${n}"]`); if (el) el.scrollIntoView({ block: "start" }); }, 200); }, [sel.nonce]);
   const total = parts.reduce((t, p) => t + (+p.marks || 0), 0);
   return html`<div class="ext-bench" ref=${ref}>
@@ -1626,7 +1650,8 @@ function ExtBench({ data, sel }) {
   </div>`;
 }
 function QBench({ data, sel }) {
-  if (extOf(sel)) return html`<${ExtBench} data=${data} sel=${sel} />`;
+  if (extOf(sel) && !extOf(sel).ext.pdf) return html`<${ExtBench} data=${data} sel=${sel} />`;
+  const QX = extOf(sel), qNoMs = !!(QX && QX.ext.noms);
   const { paper, slug } = sel; const key = `p${paper}-${slug}`;
   const reg = data.regions[key];
   const parts = data.byPaper[`${paper}:${slug}`] || [];
@@ -1697,6 +1722,7 @@ function QBench({ data, sel }) {
           </div>
         </div>
         <div class="colhead"><span>Question</span><span>Mark scheme</span></div>
+        ${qNoMs && html`<div class="shared">This paper's mark scheme isn't stored here yet, so each part shows the answer and marking points from the analysis. <a href=${QX.ext.ms} target="_blank" rel="noopener noreferrer">Open the full mark scheme ↗</a></div>`}
         ${q.rows.map(r => {
           const open = !practice || shown[key + r.label];
           const hasMs = r.ms.length || r.msPage || r.shared || r.sharedPage;
@@ -1710,9 +1736,9 @@ function QBench({ data, sel }) {
                   Reveal mark scheme for ${r.label}<small>${r.parts.reduce((s, p) => s + (+p.marks || 0), 0)} marks · have a go first</small></button>` : html`
                 ${q.mcq && r.parts[0]?.answer ? html`<div class="mcq-ans"><span>Answer</span><b>${(r.parts[0].answer.match(/^[A-D]\b/) || [r.parts[0].answer])[0]}</b><p>${r.parts[0].marking_points?.join(" ") || ""}</p></div>` : null}
                 ${r.ms.filter(u => !(q.mcq && u.segs.every(s => s[2] - s[1] < 34))).map((u, i) => html`<div class="side" key=${u.label + i}>${r.ms.length > 1 || u.label !== r.label ? html`<div class="ptag"><b>${u.label}</b></div>` : null}${u.segs.map((s, j) => html`<${Crop} key=${j} url=${msUrl} seg=${s} box=${reg.ms} side="ms" />`)}</div>`)}
-                ${r.msPage && html`<div class="ptag"><b>Mark scheme page ${r.msPage}</b></div><${Crop} url=${msUrl} seg=${[r.msPage, 0, 0]} box=${reg.ms} full=${true} side="ms" />`}
+                ${!qNoMs && r.msPage && html`<div class="ptag"><b>Mark scheme page ${r.msPage}</b></div><${Crop} url=${msUrl} seg=${[r.msPage, 0, 0]} box=${reg.ms} full=${true} side="ms" />`}
                 ${r.shared && html`<div class="shared">Marked together with ${r.shared}, shown above.</div>`}
-                ${r.sharedPage && html`<div class="shared">On mark scheme page ${r.sharedPage}, shown above.</div>`}`}
+                ${!qNoMs && r.sharedPage && html`<div class="shared">On mark scheme page ${r.sharedPage}, shown above.</div>`}`}
               ${r.parts.map(p => html`<${PartNote} key=${p.q} p=${p} showAnswer=${open} nm=${data.nmIndex?.[`${p.paper}:${p.slug}:${p.q}`]} er=${erFor(data.examiners, p)} rc=${data.rcIndex?.[`${p.paper}:${p.slug}:${p.q}`]} />`)}
             </div>
           </div>`;
@@ -3842,3 +3868,5 @@ function App() {
 ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
 })();
 </script>
+
+</body></html>
