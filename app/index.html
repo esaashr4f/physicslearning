@@ -1325,7 +1325,7 @@ const COURSE = (() => { try { const v = JSON.parse(localStorage.getItem("physics
 const AL = COURSE === "al";
 const setCourse = c => { try { if (c) localStorage.setItem("physics:course", JSON.stringify(c)); else localStorage.removeItem("physics:course"); } catch {} try { history.replaceState(null, "", location.pathname + location.search); } catch {} location.reload(); };
 const DATA = AL ? "data/al/" : "data/", PDF = AL ? "pdf/al/" : "pdf/";
-const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills", "insights", "nearmiss", "rootcause", "concepts", "definitions", "techniques", "practice"]);
+const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills", "insights", "nearmiss", "rootcause", "concepts", "definitions", "techniques", "practice", "coverage"]);
 
 const SESSIONS = AL ? [
   { slug: "specimen", y: "SAM", m: "Specimen", label: "Specimen" },
@@ -1360,7 +1360,7 @@ const GRAPHS = { slug: "graphs", y: "Claude", m: "Graphs", label: "Claude Paper:
 const COMBOS = [{ slug: "combo1", y: "Combo", m: "A", label: "Combination Paper A" }, { slug: "combo2", y: "Combo", m: "B", label: "Combination Paper B" }];
 const EXT = [{ slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 1, ext: { own: true, pdf: true, noms: true, ms: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mark-scheme_-June-2026-H156_01.pdf.pdf", site: "Exam Papers Practice" } }, { slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 2, ext: { own: true, pdf: true } }];
 const EXTMAP = Object.fromEntries(EXT.map(s => [s.only + ":" + s.slug, s])); const extOf = sel => EXTMAP[sel.paper + ":" + sel.slug];
-const RAIL = AL ? [...SESSIONS] : [...SESSIONS, ...EXT, COVER, SUPP, DEFS, UNITS, GRAPHS, ...COMBOS]; EXT.forEach(s => SLABEL[s.slug] = s.label); SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; SLABEL.defs = DEFS.label; SLABEL.units = UNITS.label; SLABEL.graphs = GRAPHS.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
+const RAIL = AL ? [...SESSIONS, COVER] : [...SESSIONS, ...EXT, COVER, SUPP, DEFS, UNITS, GRAPHS, ...COMBOS]; EXT.forEach(s => SLABEL[s.slug] = s.label); SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; SLABEL.defs = DEFS.label; SLABEL.units = UNITS.label; SLABEL.graphs = GRAPHS.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
 const REAL = new Set(SESSIONS.map(s => s.slug)); const isReal = slug => REAL.has(slug); const isCombo = slug => /^combo/.test(slug);
 const railFor = paper => RAIL.filter(s => !s.only || s.only === paper);
 const goQuestion = (paper, slug, q) => dispatchEvent(new CustomEvent("h156-open", { detail: { paper, slug, q } }));

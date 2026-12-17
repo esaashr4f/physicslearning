@@ -1,0 +1,4841 @@
+{
+ "paper": 1,
+ "questions": [
+  {
+   "n": 1,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "1",
+     "text": "<p>The luminosity <i>L</i> of a star is given by <i>L</i> = 4π<i>r</i><sup>2</sup>σ<i>T</i><sup>4</sup>, where σ is the Stefan constant.</p><p>What are the S.I. base units of σ?</p>",
+     "options": [
+      [
+       "A",
+       "kg m<sup>2</sup> s<sup>−3</sup> K<sup>−4</sup>"
+      ],
+      [
+       "B",
+       "kg s<sup>−3</sup> K<sup>−4</sup>"
+      ],
+      [
+       "C",
+       "kg s<sup>−2</sup> K<sup>−4</sup>"
+      ],
+      [
+       "D",
+       "kg m<sup>−2</sup> s<sup>−3</sup> K<sup>−4</sup>"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "B",
+       "mark": "B1",
+       "guidance": "W = kg m<sup>2</sup> s<sup>−3</sup>; σ = W m<sup>−2</sup> K<sup>−4</sup>"
+      }
+     ],
+     "working": [
+      "σ = L/(4πr²T⁴): W m⁻² K⁻⁴",
+      "W = J s⁻¹ = kg m² s⁻³",
+      "σ: kg m² s⁻³ m⁻² K⁻⁴ = kg s⁻³ K⁻⁴"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Base units of the Stefan constant from L = 4πr²σT⁴.",
+     "answer": "B",
+     "marking_points": [
+      "B1: B"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.1.2(b)",
+      "2.1.2(d)",
+      "5.5.2(j)",
+      "2.1.2(a)"
+     ],
+     "moves": [
+      "units",
+      "rearrange"
+     ],
+     "sub": [
+      "D4",
+      "M7"
+     ],
+     "needs": [
+      "D-si",
+      "M-units",
+      "E-stefan"
+     ],
+     "assumed": "The watt in base units is kg m² s⁻³.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "1"
+      }
+     ],
+     "trap": "Option A forgets to divide by the m² from r²."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "2",
+     "text": "<p>A student determines the density of a metal sphere by measuring its mass <i>m</i> and its diameter <i>d</i>.</p><p>The percentage uncertainty in <i>m</i> is 1.0% and the percentage uncertainty in <i>d</i> is 2.0%.</p><p>What is the percentage uncertainty in the density?</p>",
+     "options": [
+      [
+       "A",
+       "3.0%"
+      ],
+      [
+       "B",
+       "5.0%"
+      ],
+      [
+       "C",
+       "7.0%"
+      ],
+      [
+       "D",
+       "9.0%"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "C",
+       "mark": "B1",
+       "guidance": "ρ ∝ <i>m</i>/<i>d</i><sup>3</sup>: 1.0 + 3 × 2.0"
+      }
+     ],
+     "working": [
+      "ρ = 6m/(πd³)",
+      "%ρ = %m + 3 × %d = 1.0 + 6.0 = 7.0%"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Percentage uncertainty in density from mass and diameter uncertainties.",
+     "answer": "C",
+     "marking_points": [
+      "B1: C"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.2.1(c)",
+      "3.2.4(a)",
+      "1.1.4(d)"
+     ],
+     "moves": [
+      "uncertainty"
+     ],
+     "sub": [
+      "K12",
+      "M18"
+     ],
+     "needs": [
+      "K-uncertainty",
+      "E-density"
+     ],
+     "assumed": "Percentage uncertainties add, multiplied by the power for a cubed quantity.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "22(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "18"
+      }
+     ],
+     "trap": "Adding 1.0% and 2.0% without the power of 3."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "3",
+     "text": "<p>What is the stopping distance of the car?</p>",
+     "options": [
+      [
+       "A",
+       "40 m"
+      ],
+      [
+       "B",
+       "47 m"
+      ],
+      [
+       "C",
+       "54 m"
+      ],
+      [
+       "D",
+       "94 m"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "C",
+       "mark": "B1",
+       "guidance": "Area under graph: 14 + 40"
+      }
+     ],
+     "working": [
+      "thinking distance = 20 × 0.70 = 14 m",
+      "braking distance = ½ × 20 × 4.0 = 40 m",
+      "stopping distance = 54 m"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Stopping distance as area under a v–t graph with a reaction time.",
+     "answer": "C",
+     "marking_points": [
+      "B1: C"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.1(d)",
+      "3.1.2(c)",
+      "3.1.1(b)"
+     ],
+     "moves": [
+      "graph-read"
+     ],
+     "sub": [
+      "M21",
+      "D5"
+     ],
+     "needs": [
+      "D-graph-meaning",
+      "F-stopping"
+     ],
+     "assumed": "Displacement is the area under a velocity–time graph.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "16(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "16(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "12"
+      }
+     ],
+     "trap": "Option A leaves out the thinking distance; D forgets the ½ for the triangle.",
+     "pre": "<p>The graph shows how the velocity <i>v</i> of a car changes with time <i>t</i> from the moment the driver sees a hazard until the car stops.</p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"490\" height=\"275\" viewBox=\"0 0 490 275\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"104.4\" y1=\"30\" x2=\"104.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"118.8\" y1=\"30\" x2=\"118.8\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"133.2\" y1=\"30\" x2=\"133.2\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"147.6\" y1=\"30\" x2=\"147.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"162\" y1=\"30\" x2=\"162\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"176.4\" y1=\"30\" x2=\"176.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"190.8\" y1=\"30\" x2=\"190.8\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"205.2\" y1=\"30\" x2=\"205.2\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"219.6\" y1=\"30\" x2=\"219.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"234\" y1=\"30\" x2=\"234\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"248.4\" y1=\"30\" x2=\"248.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"262.8\" y1=\"30\" x2=\"262.8\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"277.2\" y1=\"30\" x2=\"277.2\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"291.6\" y1=\"30\" x2=\"291.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"306\" y1=\"30\" x2=\"306\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"320.4\" y1=\"30\" x2=\"320.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"334.8\" y1=\"30\" x2=\"334.8\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"349.2\" y1=\"30\" x2=\"349.2\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"363.6\" y1=\"30\" x2=\"363.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"378\" y1=\"30\" x2=\"378\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"392.4\" y1=\"30\" x2=\"392.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"406.8\" y1=\"30\" x2=\"406.8\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"421.2\" y1=\"30\" x2=\"421.2\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"435.6\" y1=\"30\" x2=\"435.6\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"450\" y1=\"30\" x2=\"450\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"30\" x2=\"450\" y2=\"30\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"38\" x2=\"450\" y2=\"38\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"46\" x2=\"450\" y2=\"46\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"54\" x2=\"450\" y2=\"54\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"62\" x2=\"450\" y2=\"62\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"70\" x2=\"450\" y2=\"70\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"78\" x2=\"450\" y2=\"78\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"86\" x2=\"450\" y2=\"86\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"94\" x2=\"450\" y2=\"94\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"102\" x2=\"450\" y2=\"102\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"110\" x2=\"450\" y2=\"110\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"118\" x2=\"450\" y2=\"118\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"126\" x2=\"450\" y2=\"126\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"134\" x2=\"450\" y2=\"134\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"142\" x2=\"450\" y2=\"142\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"150\" x2=\"450\" y2=\"150\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"158\" x2=\"450\" y2=\"158\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"166\" x2=\"450\" y2=\"166\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"174\" x2=\"450\" y2=\"174\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"182\" x2=\"450\" y2=\"182\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"190\" x2=\"450\" y2=\"190\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"198\" x2=\"450\" y2=\"198\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"206\" x2=\"450\" y2=\"206\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"214\" x2=\"450\" y2=\"214\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"222\" x2=\"450\" y2=\"222\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"230\" x2=\"450\" y2=\"230\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"230\" x2=\"450\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"230\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"230\" x2=\"90\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"90\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"162\" y1=\"230\" x2=\"162\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"162\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1</text><line x1=\"234\" y1=\"230\" x2=\"234\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"234\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2</text><line x1=\"306\" y1=\"230\" x2=\"306\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"306\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">3</text><line x1=\"378\" y1=\"230\" x2=\"378\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"378\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">4</text><line x1=\"450\" y1=\"230\" x2=\"450\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"450\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">5</text><line x1=\"85\" y1=\"230\" x2=\"90\" y2=\"230\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"234.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"85\" y1=\"190\" x2=\"90\" y2=\"190\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"194.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">5</text><line x1=\"85\" y1=\"150\" x2=\"90\" y2=\"150\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"154.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10</text><line x1=\"85\" y1=\"110\" x2=\"90\" y2=\"110\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"114.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">15</text><line x1=\"85\" y1=\"70\" x2=\"90\" y2=\"70\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"74.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">20</text><line x1=\"85\" y1=\"30\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"34.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">25</text><text x=\"450\" y=\"270\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">t</tspan> / s</text><text x=\"78\" y=\"20\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">v</tspan> / m s<tspan baseline-shift=\"super\" font-size=\"10\">−1</tspan></text><line x1=\"90\" y1=\"70\" x2=\"140.4\" y2=\"70\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"140.4\" y1=\"70\" x2=\"428.4\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.8\"/></svg>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "4",
+     "text": "<p>What is the upward force on the beam from support <b>P</b>?</p>",
+     "options": [
+      [
+       "A",
+       "275 N"
+      ],
+      [
+       "B",
+       "525 N"
+      ],
+      [
+       "C",
+       "650 N"
+      ],
+      [
+       "D",
+       "800 N"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "B",
+       "mark": "B1",
+       "guidance": "Moments about Q: 4.0<i>F</i> = 300 × 2.0 + 500 × 3.0"
+      }
+     ],
+     "working": [
+      "Moments about Q: F_P × 4.0 = 300 × 2.0 + 500 × 3.0 = 2100",
+      "F_P = 525 N"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Support force on a uniform beam using the principle of moments.",
+     "answer": "B",
+     "marking_points": [
+      "B1: B"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.2.3(c)",
+      "3.2.3(a)",
+      "3.2.3(e)",
+      "3.2.3(d)"
+     ],
+     "moves": [
+      "chain"
+     ],
+     "sub": [
+      "P5"
+     ],
+     "needs": [
+      "P-moments",
+      "E-moment"
+     ],
+     "assumed": "A uniform beam's weight acts at its midpoint.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "5"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "22(b)"
+      }
+     ],
+     "trap": "Option A is the force at Q; leaving out the beam weight also misleads.",
+     "pre": "<p>A uniform beam of length 4.0 m and weight 300 N rests on two supports <b>P</b> and <b>Q</b> at its ends. A load of 500 N is placed 1.0 m from <b>P</b>.</p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"175\" viewBox=\"0 0 520 175\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"60\" y=\"80\" width=\"400\" height=\"14\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><polygon points=\"60,94 50,116 70,116\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"460,94 450,116 470,116\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"30\" y1=\"116\" x2=\"100\" y2=\"116\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"30\" y1=\"123\" x2=\"37\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"38\" y1=\"123\" x2=\"45\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"46\" y1=\"123\" x2=\"53\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"54\" y1=\"123\" x2=\"61\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"62\" y1=\"123\" x2=\"69\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"123\" x2=\"77\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"78\" y1=\"123\" x2=\"85\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"86\" y1=\"123\" x2=\"93\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"94\" y1=\"123\" x2=\"101\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"420\" y1=\"116\" x2=\"490\" y2=\"116\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"420\" y1=\"123\" x2=\"427\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"428\" y1=\"123\" x2=\"435\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"436\" y1=\"123\" x2=\"443\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"444\" y1=\"123\" x2=\"451\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"452\" y1=\"123\" x2=\"459\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"460\" y1=\"123\" x2=\"467\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"468\" y1=\"123\" x2=\"475\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"476\" y1=\"123\" x2=\"483\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"484\" y1=\"123\" x2=\"491\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"79\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"160,79 156.2,70.84 163.8,70.84\" fill=\"#000\" stroke-width=\"1\"/><text x=\"160\" y=\"22\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">500 N</text><line x1=\"60\" y1=\"60\" x2=\"160\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"160,60 153.66,62.96 153.66,57.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,60 66.34,57.04 66.34,62.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"110\" y=\"51\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">1.0 m</text><line x1=\"60\" y1=\"140\" x2=\"460\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"460,140 453.66,142.96 453.66,137.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,140 66.34,137.04 66.34,142.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"260\" y=\"159\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">4.0 m</text><text x=\"40\" y=\"108\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">P</text><text x=\"480\" y=\"108\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">Q</text></svg>"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "5",
+     "text": "<p>Which statement about a brittle material, such as glass, is correct?</p>",
+     "options": [
+      [
+       "A",
+       "It obeys Hooke’s law up to its breaking point and shows no plastic deformation."
+      ],
+      [
+       "B",
+       "It shows a large plastic region before it breaks."
+      ],
+      [
+       "C",
+       "Its loading and unloading curves form a large hysteresis loop."
+      ],
+      [
+       "D",
+       "Its ultimate tensile strength is always smaller than that of a polymer."
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "A",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "Brittle: elastic until fracture, no plastic region."
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Identify the behaviour of a brittle material.",
+     "answer": "A",
+     "marking_points": [
+      "B1: A"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.4.2(e)",
+      "3.4.2(f)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F1"
+     ],
+     "needs": [
+      "F-material-graphs",
+      "D-materials"
+     ],
+     "assumed": "Stress–strain graphs for ductile, brittle and polymeric materials.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "4"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "18(b)(i)"
+      }
+     ],
+     "trap": "B describes a ductile metal; C describes rubber."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "6",
+     "text": "<p>An electric motor lifts a load of mass 12 kg through a vertical height of 3.0 m in 4.0 s at constant speed. The input power to the motor is 150 W.</p><p>What is the efficiency of the motor?</p>",
+     "options": [
+      [
+       "A",
+       "6.0%"
+      ],
+      [
+       "B",
+       "15%"
+      ],
+      [
+       "C",
+       "24%"
+      ],
+      [
+       "D",
+       "59%"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "D",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "useful energy = 12 × 9.81 × 3.0 = 353 J",
+      "input energy = 150 × 4.0 = 600 J",
+      "efficiency = 353/600 = 0.59 = 59%"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Efficiency of a motor lifting a load.",
+     "answer": "D",
+     "marking_points": [
+      "B1: D"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.3.3(c)",
+      "3.3.3(a)",
+      "3.3.2(b)",
+      "3.3.1(e)"
+     ],
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "sub": [
+      "E4",
+      "M12"
+     ],
+     "needs": [
+      "E-efficiency",
+      "E-Ep",
+      "E-power"
+     ],
+     "assumed": "Efficiency is useful output energy over total input energy.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "16(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "17(a)(i)"
+      }
+     ],
+     "trap": "Option A leaves out g; compare energies over the same time."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "7",
+     "text": "<p>A steel ball falls through oil and has reached its terminal velocity. The weight of the ball is <i>W</i>, the upthrust on it is <i>U</i> and the drag on it is <i>D</i>.</p><p>Which equation is correct?</p>",
+     "options": [
+      [
+       "A",
+       "<i>D</i> = <i>W</i>"
+      ],
+      [
+       "B",
+       "<i>D</i> = <i>W</i> + <i>U</i>"
+      ],
+      [
+       "C",
+       "<i>D</i> = <i>U</i> − <i>W</i>"
+      ],
+      [
+       "D",
+       "<i>D</i> = <i>W</i> − <i>U</i>"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "D",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "At terminal velocity resultant force = 0: W = U + D",
+      "D = W − U"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Force balance for a ball at terminal velocity in a fluid.",
+     "answer": "D",
+     "marking_points": [
+      "B1: D"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.2(d)(i)",
+      "3.2.4(c)",
+      "3.2.1(e)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "P4"
+     ],
+     "needs": [
+      "D-terminal",
+      "E-upthrust"
+     ],
+     "assumed": "Resultant force is zero at terminal velocity.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "16(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "8"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "2"
+      }
+     ],
+     "trap": "Option A forgets the upthrust in a liquid."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "8",
+     "text": "<p>An electron in a hydrogen atom moves from the energy level at −1.51 eV to the level at −3.40 eV.</p><p>What is the wavelength of the photon emitted?</p>",
+     "options": [
+      [
+       "A",
+       "2.53 × 10<sup>−7</sup> m"
+      ],
+      [
+       "B",
+       "3.66 × 10<sup>−7</sup> m"
+      ],
+      [
+       "C",
+       "6.58 × 10<sup>−7</sup> m"
+      ],
+      [
+       "D",
+       "8.23 × 10<sup>−7</sup> m"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "C",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "ΔE = 3.40 − 1.51 = 1.89 eV = 3.02 × 10⁻¹⁹ J",
+      "λ = hc/ΔE = 6.58 × 10⁻⁷ m"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Wavelength of a photon from a transition between two negative energy levels.",
+     "answer": "C",
+     "marking_points": [
+      "B1: C"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.5.2(d)",
+      "5.5.2(b)",
+      "5.5.2(a)",
+      "5.5.2(c)",
+      "4.5.1(c)",
+      "4.5.1(d)"
+     ],
+     "moves": [
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "M4",
+      "E4"
+     ],
+     "needs": [
+      "E-hf=dE",
+      "E-eV-joule",
+      "P-energy-levels"
+     ],
+     "assumed": "Photon energy equals the difference between the two levels.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "21(a)(ii)2"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "1(b)"
+      }
+     ],
+     "trap": "Adding the level energies (A) or using one level only (B, D)."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "9",
+     "text": "<p>The temperature of an ideal gas is increased from 27 °C to 327 °C.</p><p>What is the ratio <span class=\"frac\"><span>r.m.s. speed at 327 °C</span><span>r.m.s. speed at 27 °C</span></span>?</p>",
+     "options": [
+      [
+       "A",
+       "1.41"
+      ],
+      [
+       "B",
+       "2.00"
+      ],
+      [
+       "C",
+       "3.48"
+      ],
+      [
+       "D",
+       "12.1"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "A",
+       "mark": "B1",
+       "guidance": "Must use kelvin: √(600/300)"
+      }
+     ],
+     "working": [
+      "c_rms ∝ √T",
+      "T: 300 K → 600 K",
+      "ratio = √2 = 1.41"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Ratio of r.m.s. speeds when the temperature of a gas changes.",
+     "answer": "A",
+     "marking_points": [
+      "B1: A"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.1.4(h)",
+      "5.1.4(f)",
+      "5.1.1(d)"
+     ],
+     "moves": [
+      "ratio"
+     ],
+     "sub": [
+      "M11",
+      "M3"
+     ],
+     "needs": [
+      "E-mean-ke",
+      "E-kelvin",
+      "D-rms"
+     ],
+     "assumed": "Mean kinetic energy of a particle is proportional to absolute temperature.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(d)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "5(a)(ii)2"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "4(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(iii)"
+      }
+     ],
+     "trap": "Using Celsius (C, D) or forgetting the square root (B)."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "10",
+     "text": "<p>A drill bit rotates at 1200 revolutions per minute.</p><p>What is its angular velocity?</p>",
+     "options": [
+      [
+       "A",
+       "20 rad s<sup>−1</sup>"
+      ],
+      [
+       "B",
+       "126 rad s<sup>−1</sup>"
+      ],
+      [
+       "C",
+       "754 rad s<sup>−1</sup>"
+      ],
+      [
+       "D",
+       "7540 rad s<sup>−1</sup>"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "B",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "f = 1200/60 = 20 Hz",
+      "ω = 2πf = 126 rad s⁻¹"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Angular velocity from revolutions per minute.",
+     "answer": "B",
+     "marking_points": [
+      "B1: B"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.2.1(c)",
+      "5.2.1(b)"
+     ],
+     "moves": [
+      "units"
+     ],
+     "sub": [
+      "M3",
+      "M26"
+     ],
+     "needs": [
+      "E-omega",
+      "D-angular-velocity"
+     ],
+     "assumed": "ω = 2πf with f in revolutions per second.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "3"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "21(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(b)(iii)"
+      }
+     ],
+     "trap": "Option D uses revolutions per minute as the frequency."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "11",
+     "text": "<p>An object moves with simple harmonic motion of amplitude 5.0 cm and frequency 2.0 Hz.</p><p>What is the speed of the object when its displacement is 3.0 cm?</p>",
+     "options": [
+      [
+       "A",
+       "0.50 m s<sup>−1</sup>"
+      ],
+      [
+       "B",
+       "0.63 m s<sup>−1</sup>"
+      ],
+      [
+       "C",
+       "1.6 m s<sup>−1</sup>"
+      ],
+      [
+       "D",
+       "50 m s<sup>−1</sup>"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "A",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "ω = 2π × 2.0 = 12.6 rad s⁻¹",
+      "v = ω√(A² − x²) = 12.6 × 0.040 = 0.50 m s⁻¹"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Speed in SHM at a given displacement.",
+     "answer": "A",
+     "marking_points": [
+      "B1: A"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.3.1(e)",
+      "5.3.1(b)"
+     ],
+     "moves": [
+      "given-formula",
+      "units"
+     ],
+     "sub": [
+      "E1",
+      "M1"
+     ],
+     "needs": [
+      "E-shm-v",
+      "E-omega"
+     ],
+     "assumed": "v = ±ω√(A² − x²).",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "6"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "5(a)(ii)1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "4"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "5(a)(ii)"
+      }
+     ],
+     "trap": "B is the maximum speed; D keeps the amplitude in cm."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "12",
+     "text": "<p>The damping of a forced oscillator is increased.</p><p>Which row correctly describes the effect on the maximum amplitude and on the driving frequency at which the maximum amplitude occurs?</p>",
+     "options_table": {
+      "head": [
+       "",
+       "maximum amplitude",
+       "frequency at maximum amplitude"
+      ],
+      "rows": [
+       [
+        "A",
+        "increases",
+        "unchanged"
+       ],
+       [
+        "B",
+        "decreases",
+        "decreases slightly"
+       ],
+       [
+        "C",
+        "decreases",
+        "increases slightly"
+       ],
+       [
+        "D",
+        "unchanged",
+        "decreases slightly"
+       ]
+      ]
+     },
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "B",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "More damping: lower, broader peak; peak moves to slightly lower frequency."
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Effect of increased damping on a resonance curve.",
+     "answer": "B",
+     "marking_points": [
+      "B1: B"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.3.3(b)(i)",
+      "5.3.3(d)",
+      "5.3.3(c)",
+      "5.3.3(a)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F2"
+     ],
+     "needs": [
+      "F-resonance-curves",
+      "D-damping"
+     ],
+     "assumed": "Amplitude–driving frequency graphs for different damping.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "4"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(c)(ii)"
+      }
+     ],
+     "trap": "Thinking the peak frequency rises, or that damping leaves the peak height unchanged."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "13",
+     "text": "<p>Planet <b>Y</b> has the same mean density as the Earth but twice the radius of the Earth.</p><p>What is <span class=\"frac\"><span>gravitational field strength at the surface of <b>Y</b></span><span>gravitational field strength at the surface of the Earth</span></span>?</p>",
+     "options": [
+      [
+       "A",
+       "2"
+      ],
+      [
+       "B",
+       "4"
+      ],
+      [
+       "C",
+       "8"
+      ],
+      [
+       "D",
+       "16"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "A",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "M = ρ(4/3)πR³",
+      "g = GM/R² = (4/3)πGρR",
+      "g ∝ R for the same density, so ratio = 2"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Surface field strength of a planet with the same density but twice the radius.",
+     "answer": "A",
+     "marking_points": [
+      "B1: A"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.4.2(b)",
+      "5.4.1(b)",
+      "3.2.4(a)"
+     ],
+     "moves": [
+      "ratio",
+      "chain"
+     ],
+     "sub": [
+      "M11",
+      "M9"
+     ],
+     "needs": [
+      "E-g-point",
+      "E-density"
+     ],
+     "assumed": "The mass of a uniform sphere is density × (4/3)πR³.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "17(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "14"
+      }
+     ],
+     "trap": "Option C forgets to divide the 8× mass by R² = 4."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "14",
+     "text": "<p>Two moons orbit the same planet in circular orbits. Moon <b>A</b> has orbital radius <i>r</i> and period <i>T</i>. Moon <b>B</b> has orbital radius 4<i>r</i>.</p><p>What is the orbital period of moon <b>B</b>?</p>",
+     "options": [
+      [
+       "A",
+       "2<i>T</i>"
+      ],
+      [
+       "B",
+       "4<i>T</i>"
+      ],
+      [
+       "C",
+       "8<i>T</i>"
+      ],
+      [
+       "D",
+       "64<i>T</i>"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "C",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "T² ∝ r³",
+      "T_B = T × 4^(3/2) = 8T"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Kepler's third law ratio for two moons.",
+     "answer": "C",
+     "marking_points": [
+      "B1: C"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.4.3(a)",
+      "5.4.3(d)"
+     ],
+     "moves": [
+      "ratio"
+     ],
+     "sub": [
+      "M11"
+     ],
+     "needs": [
+      "E-kepler3",
+      "P-kepler"
+     ],
+     "assumed": "Kepler's third law: T² ∝ r³ for the same central mass.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "11"
+      }
+     ],
+     "trap": "D forgets the square root of 4³."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "section": "A",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "15",
+     "text": "<p>The parallax angle of a star is 0.25 seconds of arc.</p><p>What is the distance to the star in light-years?</p>",
+     "options": [
+      [
+       "A",
+       "0.82 ly"
+      ],
+      [
+       "B",
+       "4.0 ly"
+      ],
+      [
+       "C",
+       "6.5 ly"
+      ],
+      [
+       "D",
+       "13 ly"
+      ]
+     ],
+     "space": {
+      "kind": "mcq"
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "D",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "d = 1/p = 4.0 pc",
+      "4.0 × 3.09 × 10¹⁶ / 9.46 × 10¹⁵ = 13 ly"
+     ],
+     "type": "mcq",
+     "command_word": "Which/What",
+     "context": "Distance in light-years from a parallax angle.",
+     "answer": "D",
+     "marking_points": [
+      "B1: D"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.5.3(c)",
+      "5.5.3(a)",
+      "5.5.3(b)"
+     ],
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "sub": [
+      "M4",
+      "E4"
+     ],
+     "needs": [
+      "E-parallax",
+      "E-ly-pc"
+     ],
+     "assumed": "d in pc = 1/p in seconds of arc.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "24(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "24(a)(i)"
+      }
+     ],
+     "trap": "B stops at parsecs; C halves the angle as if it were the whole shift."
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A rescue line launcher on the deck of a boat fires a small weighted projectile. The projectile leaves the launcher with a velocity of 18.0 m s<sup>−1</sup> at 35° to the horizontal. The point of launch is 2.4 m above sea level, as shown in Fig. 16.</p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"165\" viewBox=\"0 120 560 165\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"30,215 190,215 170,250 50,250\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><path d=\"M0,252 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0\" fill=\"none\" stroke-width=\"1.1\"/><rect x=\"140\" y=\"205\" width=\"18\" height=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"150\" y1=\"205\" x2=\"177.85\" y2=\"185.5\" stroke=\"#000\" stroke-width=\"4\"/><polyline points=\"150,205 152.95,202.95 155.9,200.95 158.85,198.98 161.8,197.05 164.75,195.17 167.69,193.32 170.64,191.51 173.59,189.74 176.54,188.01 179.49,186.31 182.44,184.66 185.39,183.05 188.34,181.47 191.29,179.94 194.24,178.44 197.18,176.99 200.13,175.57 203.08,174.19 206.03,172.85 208.98,171.55 211.93,170.29 214.88,169.07 217.83,167.89 220.78,166.75 223.73,165.64 226.67,164.58 229.62,163.55 232.57,162.57 235.52,161.62 238.47,160.71 241.42,159.85 244.37,159.02 247.32,158.23 250.27,157.48 253.22,156.77 256.16,156.09 259.11,155.46 262.06,154.87 265.01,154.31 267.96,153.8 270.91,153.32 273.86,152.89 276.81,152.49 279.76,152.13 282.71,151.81 285.65,151.54 288.6,151.29 291.55,151.09 294.5,150.93 297.45,150.81 300.4,150.73 303.35,150.68 306.3,150.68 309.25,150.71 312.2,150.79 315.14,150.9 318.09,151.05 321.04,151.24 323.99,151.47 326.94,151.74 329.89,152.05 332.84,152.4 335.79,152.79 338.74,153.22 341.69,153.68 344.63,154.19 347.58,154.73 350.53,155.32 353.48,155.94 356.43,156.6 359.38,157.3 362.33,158.04 365.28,158.82 368.23,159.64 371.18,160.5 374.12,161.4 377.07,162.34 380.02,163.31 382.97,164.33 385.92,165.38 388.87,166.48 391.82,167.61 394.77,168.78 397.72,170 400.67,171.25 403.61,172.54 406.56,173.87 409.51,175.23 412.46,176.64 415.41,178.09 418.36,179.58 421.31,181.1 424.26,182.67 427.21,184.27 430.16,185.91 433.1,187.6 436.05,189.32 439,191.08 441.95,192.88 444.9,194.72 447.85,196.6 450.8,198.52 453.75,200.47 456.7,202.47 459.65,204.51 462.59,206.58 465.54,208.7 468.49,210.85 471.44,213.04 474.39,215.27 477.34,217.55 480.29,219.86 483.24,222.21 486.19,224.59 489.14,227.02 492.08,229.49 495.03,232 497.98,234.54 500.93,237.13 503.88,239.75 506.83,242.42 509.78,245.12 512.73,247.86 515.68,250.64 518.63,253.46\" fill=\"none\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"205\" x2=\"207.34\" y2=\"164.85\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"207.34,164.85 202.84,172.64 198.48,166.41\" fill=\"#000\" stroke-width=\"1\"/><text x=\"190\" y=\"143\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">18.0 m s<tspan baseline-shift=\"super\" font-size=\"10\">−1</tspan></text><line x1=\"150\" y1=\"205\" x2=\"210\" y2=\"205\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/><path d=\"M184,205 A34,34 0 0 0 177.85,185.5\" fill=\"none\" stroke-width=\"1\"/><text x=\"195.78\" y=\"195.57\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">35°</text><line x1=\"215\" y1=\"205\" x2=\"215\" y2=\"252\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"215,252 212.04,245.66 217.96,245.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"215,205 217.96,211.34 212.04,211.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"222\" y=\"236\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">2.4 m</text><line x1=\"158\" y1=\"205\" x2=\"222\" y2=\"205\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"470\" y=\"275\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">sea level</text><text x=\"70\" y=\"238\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">boat</text></svg><p style=\"text-align:center\"><b>Fig. 16</b></p>",
+   "parts": [
+    {
+     "q": "16(a)",
+     "text": "<p>In parts <b>(a)</b> and <b>(b)</b>, assume that air resistance is negligible.</p><p>Calculate the horizontal and vertical components of the initial velocity of the projectile.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "horizontal component = ",
+        "m s<sup>−1</sup>"
+       ],
+       [
+        "vertical component = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "18.0 cos 35° = 14.7 (m s<sup>−1</sup>)",
+       "mark": "B1",
+       "guidance": "Allow 15"
+      },
+      {
+       "answer": "18.0 sin 35° = 10.3 (m s<sup>−1</sup>)",
+       "mark": "B1",
+       "guidance": "Allow 10<br><b>Note</b>: values swapped scores 1 mark only (B0 B1 max). Not radian mode answers (−16.4, −7.7)"
+      }
+     ],
+     "working": [
+      "ux = 18.0 cos 35° = 14.74 m s⁻¹",
+      "uy = 18.0 sin 35° = 10.32 m s⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Resolve a launch velocity of 18.0 m/s at 35° into horizontal and vertical components.",
+     "answer": "14.7 m s⁻¹ and 10.3 m s⁻¹",
+     "marking_points": [
+      "B1: 18.0 cos 35° = 14.7 (m s−1)",
+      "B1: 18.0 sin 35° = 10.3 (m s−1)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "2.3.1(d)",
+      "3.1.3(b)"
+     ],
+     "moves": [
+      "vectors"
+     ],
+     "sub": [
+      "M14"
+     ],
+     "needs": [
+      "P-vectors",
+      "M-trig"
+     ],
+     "assumed": "Components are v cos θ and v sin θ for the angle to the horizontal.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "16(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "18(b)"
+      }
+     ],
+     "trap": "Swapping sin and cos, or calculator in radians."
+    },
+    {
+     "q": "16(b)(i)",
+     "text": "<p>Calculate the maximum height of the projectile above sea level.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "maximum height = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "0 = 10.3<sup>2</sup> − 2 × 9.81 × <i>s</i> or <i>s</i> = 5.4 (m)",
+       "mark": "C1",
+       "guidance": "Allow ecf from (a)<br>Allow energy method ½<i>mu</i><sub>y</sub><sup>2</sup> = <i>mgs</i>"
+      },
+      {
+       "answer": "height = 5.4 + 2.4 = 7.8 (m)",
+       "mark": "A1",
+       "guidance": "Not 5.4 m (height above launcher) for the A1"
+      }
+     ],
+     "working": [
+      "v² = u² + 2as with v = 0 at the top",
+      "s = 10.32²/(2 × 9.81) = 5.43 m",
+      "height above sea = 5.43 + 2.4 = 7.8 m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Maximum height above sea level of a projectile launched from 2.4 m.",
+     "answer": "7.8 m",
+     "marking_points": [
+      "C1: 0 = 10.32 − 2 × 9.81 × s or s = 5.4 (m)",
+      "A1: height = 5.4 + 2.4 = 7.8 (m)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.2(a)(i)",
+      "3.1.3(a)",
+      "3.1.3(b)"
+     ],
+     "moves": [
+      "chain"
+     ],
+     "sub": [
+      "E3",
+      "M8"
+     ],
+     "needs": [
+      "E-suvat"
+     ],
+     "assumed": "At the top the vertical velocity is zero; vertical motion is independent of horizontal.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "16(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "17(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "16(a)(ii)"
+      }
+     ],
+     "trap": "Giving the height above the launcher and forgetting the 2.4 m."
+    },
+    {
+     "q": "16(b)(ii)",
+     "text": "<p>Show that the projectile is in the air for about 2.3 s before it reaches sea level.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": []
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "−2.4 = 10.3<i>t</i> − ½ × 9.81 × <i>t</i><sup>2</sup>",
+       "mark": "C1",
+       "guidance": "Correct signs needed; allow +2.4 = −10.3<i>t</i> + 4.905<i>t</i><sup>2</sup><br>Allow two-stage method: time to top 1.05 s, then fall of 7.8 m"
+      },
+      {
+       "answer": "4.905<i>t</i><sup>2</sup> − 10.3<i>t</i> − 2.4 = 0 (or fall from top: 7.83 = ½ × 9.81 × <i>t</i><sub>2</sub><sup>2</sup>, <i>t</i><sub>2</sub> = 1.26 s)",
+       "mark": "M1",
+       "guidance": "Quadratic set up correctly or both stage times found"
+      },
+      {
+       "answer": "<i>t</i> = 2.32 (s)",
+       "mark": "A1",
+       "guidance": "Answer must be to more than 2 s.f. as this is a show that: 2.31 or 2.32<br>Not 2.1 s (2 × time to top, ignoring the 2.4 m)"
+      }
+     ],
+     "working": [
+      "Taking up as positive: −2.4 = 10.32t − 4.905t²",
+      "4.905t² − 10.32t − 2.4 = 0",
+      "t = [10.32 + √(10.32² + 4 × 4.905 × 2.4)]/(2 × 4.905) = 2.32 s"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Time of flight of a projectile launched upwards from 2.4 m above sea level.",
+     "answer": "2.32 s",
+     "marking_points": [
+      "C1: −2.4 = 10.3t − ½ × 9.81 × t2",
+      "M1: 4.905t2 − 10.3t − 2.4 = 0 (or fall from top: 7.83 = ½ × 9.81 × t22, t2 = 1.26 s)",
+      "A1: t = 2.32 (s)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.1.2(a)(i)",
+      "3.1.3(b)",
+      "3.1.3(a)",
+      "1.1.3(c)"
+     ],
+     "moves": [
+      "show-that",
+      "chain"
+     ],
+     "sub": [
+      "E3",
+      "M25",
+      "M8"
+     ],
+     "needs": [
+      "E-suvat",
+      "M-rearrange"
+     ],
+     "assumed": "Use the vertical motion only; displacement is −2.4 m if up is positive.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "16(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "16(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "18(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "17(a)(ii)"
+      }
+     ],
+     "trap": "Doubling the time to the top (2.1 s) and ignoring the launch height."
+    },
+    {
+     "q": "16(b)(iii)",
+     "text": "<p>Calculate the horizontal distance travelled by the projectile before it reaches sea level.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 50,
+      "answers": [
+       [
+        "distance = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "14.7 × 2.32 = 34 (m)",
+       "mark": "B1",
+       "guidance": "Allow 33–35 m; allow ecf from (a) and (b)(ii); allow 2.3 s giving 34 m"
+      }
+     ],
+     "working": [
+      "x = 14.74 × 2.32 = 34.2 m"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Horizontal range from horizontal velocity and time of flight.",
+     "answer": "34 m",
+     "marking_points": [
+      "B1: 14.7 × 2.32 = 34 (m)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.1.3(b)",
+      "3.1.1(a)"
+     ],
+     "moves": [
+      "chain"
+     ],
+     "sub": [
+      "E1"
+     ],
+     "needs": [
+      "E-speed"
+     ],
+     "assumed": "Horizontal velocity is constant without air resistance.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "16(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "17(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "16(a)(iv)"
+      }
+     ],
+     "trap": "Using the launch speed 18.0 m s⁻¹ instead of the horizontal component."
+    },
+    {
+     "q": "16(c)",
+     "text": "<p>In practice, air resistance acts on the projectile. At the top of its path the drag force on the projectile is 0.85 N. The mass of the projectile is 0.40 kg.</p><p>Calculate the magnitude of the acceleration of the projectile at the top of its path.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "acceleration = ",
+        "m s<sup>−2</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "drag is horizontal and weight is vertical: resultant force = √(0.85<sup>2</sup> + 3.92<sup>2</sup>) = 4.0 (N) or horizontal <i>a</i> = 2.1 m s<sup>−2</sup>",
+       "mark": "C1",
+       "guidance": "Weight = 0.40 × 9.81 = 3.92 N<br>Allow scale drawing"
+      },
+      {
+       "answer": "<i>a</i> = 10 (m s<sup>−2</sup>)",
+       "mark": "A1",
+       "guidance": "Allow 10.0; Not 2.1 m s<sup>−2</sup> alone (drag only), Not 7.7 or 12 (forces subtracted or added as scalars)"
+      }
+     ],
+     "working": [
+      "At the top the velocity is horizontal, so drag is horizontal.",
+      "W = 0.40 × 9.81 = 3.92 N",
+      "resultant = √(3.92² + 0.85²) = 4.01 N",
+      "a = 4.01/0.40 = 10.0 m s⁻²"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Acceleration at the top of a projectile path with horizontal drag and vertical weight.",
+     "answer": "10 m s⁻²",
+     "marking_points": [
+      "C1: drag is horizontal and weight is vertical: resultant force = √(0.852 + 3.922) = 4.0 (N) or horizontal a = 2.1 ",
+      "A1: a = 10 (m s−2)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "3.2.1(a)",
+      "3.2.1(e)",
+      "2.3.1(c)",
+      "3.2.2(a)",
+      "3.2.2(c)",
+      "2.3.1(a)"
+     ],
+     "moves": [
+      "vectors",
+      "chain"
+     ],
+     "sub": [
+      "P4",
+      "M16"
+     ],
+     "needs": [
+      "E-F=ma",
+      "P-vectors",
+      "D-forces"
+     ],
+     "assumed": "Drag acts opposite to velocity, which is horizontal at the top.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "17(a)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "1(c)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(c)(ii)"
+      }
+     ],
+     "trap": "Using the drag alone, or adding drag and weight as scalars."
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A sealed hollow sphere is used to support underwater equipment. The sphere has an external diameter of 0.60 m and a mass of 25 kg. It is held fully submerged in sea water by a vertical cable fixed to the sea bed, as shown in Fig. 17. The density of sea water is 1030 kg m<sup>−3</sup>.</p>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"310\" viewBox=\"0 0 520 310\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20,30 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0 q6,-5 12,0 q6,5 12,0\" fill=\"none\" stroke-width=\"1.1\"/><text x=\"430\" y=\"35\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">sea surface</text><line x1=\"20\" y1=\"290\" x2=\"420\" y2=\"290\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"20\" y1=\"297\" x2=\"27\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"28\" y1=\"297\" x2=\"35\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"36\" y1=\"297\" x2=\"43\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"44\" y1=\"297\" x2=\"51\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"52\" y1=\"297\" x2=\"59\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"60\" y1=\"297\" x2=\"67\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"68\" y1=\"297\" x2=\"75\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"76\" y1=\"297\" x2=\"83\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"84\" y1=\"297\" x2=\"91\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"92\" y1=\"297\" x2=\"99\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"297\" x2=\"107\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"108\" y1=\"297\" x2=\"115\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"116\" y1=\"297\" x2=\"123\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"124\" y1=\"297\" x2=\"131\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"132\" y1=\"297\" x2=\"139\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"140\" y1=\"297\" x2=\"147\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"148\" y1=\"297\" x2=\"155\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"156\" y1=\"297\" x2=\"163\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"164\" y1=\"297\" x2=\"171\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"172\" y1=\"297\" x2=\"179\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"180\" y1=\"297\" x2=\"187\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"188\" y1=\"297\" x2=\"195\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"196\" y1=\"297\" x2=\"203\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"204\" y1=\"297\" x2=\"211\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"212\" y1=\"297\" x2=\"219\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"220\" y1=\"297\" x2=\"227\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"228\" y1=\"297\" x2=\"235\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"236\" y1=\"297\" x2=\"243\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"244\" y1=\"297\" x2=\"251\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"252\" y1=\"297\" x2=\"259\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"260\" y1=\"297\" x2=\"267\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"268\" y1=\"297\" x2=\"275\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"276\" y1=\"297\" x2=\"283\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"284\" y1=\"297\" x2=\"291\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"292\" y1=\"297\" x2=\"299\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"300\" y1=\"297\" x2=\"307\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"308\" y1=\"297\" x2=\"315\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"316\" y1=\"297\" x2=\"323\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"324\" y1=\"297\" x2=\"331\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"332\" y1=\"297\" x2=\"339\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"340\" y1=\"297\" x2=\"347\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"348\" y1=\"297\" x2=\"355\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"356\" y1=\"297\" x2=\"363\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"364\" y1=\"297\" x2=\"371\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"372\" y1=\"297\" x2=\"379\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"380\" y1=\"297\" x2=\"387\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"388\" y1=\"297\" x2=\"395\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"396\" y1=\"297\" x2=\"403\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"404\" y1=\"297\" x2=\"411\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"412\" y1=\"297\" x2=\"419\" y2=\"290\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"430\" y=\"295\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">sea bed</text><circle cx=\"220\" cy=\"140\" r=\"45\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><line x1=\"220\" y1=\"185\" x2=\"220\" y2=\"290\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"228\" y=\"245\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">cable</text><line x1=\"175\" y1=\"140\" x2=\"265\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"265,140 258.66,142.96 258.66,137.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"175,140 181.34,137.04 181.34,142.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"220\" y=\"131\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0.60 m</text><line x1=\"330\" y1=\"30\" x2=\"330\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"330,140 327.04,133.66 332.96,133.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"330,30 332.96,36.34 327.04,36.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"338\" y=\"90\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">12 m</text><line x1=\"265\" y1=\"140\" x2=\"336\" y2=\"140\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><circle cx=\"220\" cy=\"140\" r=\"2.5\" fill=\"#000\" stroke-width=\"0\"/></svg><p style=\"text-align:center\"><b>Fig. 17</b></p>",
+   "parts": [
+    {
+     "q": "17(a)",
+     "text": "<p>State Archimedes’ principle.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "The upthrust (on an object in a fluid) is equal to the <b>weight</b> of the fluid displaced",
+       "mark": "B1",
+       "guidance": "Not ‘equal to the fluid displaced’ or ‘volume of fluid displaced’<br>Not just ‘upthrust = ρ<i>Vg</i>’ without the meaning"
+      }
+     ],
+     "working": [
+      "Upthrust = weight of fluid displaced."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "State Archimedes' principle.",
+     "answer": "upthrust = weight of fluid displaced",
+     "marking_points": [
+      "B1: The upthrust (on an object in a fluid) is equal to the weight of the fluid displaced"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.4(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "E-upthrust"
+     ],
+     "assumed": "Upthrust equals weight of displaced fluid.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)(ii)"
+      }
+     ],
+     "trap": "Saying 'equal to the volume of fluid displaced'."
+    },
+    {
+     "q": "17(b)(i)",
+     "text": "<p>Show that the upthrust on the sphere is about 1100 N.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>V</i> = 4/3 × π × 0.30<sup>3</sup> (= 0.113 m<sup>3</sup>)",
+       "mark": "C1",
+       "guidance": "Not use of 0.60 m as the radius (gives 9100 N): XP"
+      },
+      {
+       "answer": "upthrust = 0.113 × 1030 × 9.81 = 1140 (N)",
+       "mark": "A1",
+       "guidance": "Answer to at least 3 s.f.: 1140 or 1143"
+      }
+     ],
+     "working": [
+      "V = (4/3)π(0.30)³ = 0.1131 m³",
+      "U = Vρg = 0.1131 × 1030 × 9.81 = 1143 N"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Upthrust on a fully submerged sphere of diameter 0.60 m in sea water.",
+     "answer": "1140 N",
+     "marking_points": [
+      "C1: V = 4/3 × π × 0.303 (= 0.113 m3)",
+      "A1: upthrust = 0.113 × 1030 × 9.81 = 1140 (N)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.4(c)",
+      "3.2.4(a)"
+     ],
+     "moves": [
+      "show-that",
+      "chain"
+     ],
+     "sub": [
+      "M17",
+      "M18"
+     ],
+     "needs": [
+      "E-upthrust",
+      "E-density"
+     ],
+     "assumed": "Volume of a sphere is (4/3)πr³.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "5"
+      }
+     ],
+     "trap": "Using the diameter as the radius."
+    },
+    {
+     "q": "17(b)(ii)",
+     "text": "<p>Calculate the tension in the cable.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "tension = ",
+        "N"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "1143 − 25 × 9.81 = 900 (N)",
+       "mark": "B1",
+       "guidance": "Allow 890–900 N; allow ecf from (b)(i); allow 850 N from using 1100 N"
+      }
+     ],
+     "working": [
+      "T = U − W = 1143 − 245 = 898 N"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Cable tension on a submerged buoyant sphere in equilibrium.",
+     "answer": "898 N",
+     "marking_points": [
+      "B1: 1143 − 25 × 9.81 = 900 (N)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.3(e)",
+      "3.2.1(d)",
+      "3.2.1(c)"
+     ],
+     "moves": [
+      "chain"
+     ],
+     "sub": [
+      "P4"
+     ],
+     "needs": [
+      "P-newton1",
+      "E-W=mg"
+     ],
+     "assumed": "Upthrust = weight + tension in equilibrium.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "17(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "17(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "16(c)"
+      }
+     ],
+     "trap": "Adding the weight to the upthrust."
+    },
+    {
+     "q": "17(c)",
+     "text": "<p>The centre of the sphere is 12 m below the sea surface.</p><p>Calculate the pressure due to the sea water at this depth.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 50,
+      "answers": [
+       [
+        "pressure = ",
+        "Pa"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "12 × 1030 × 9.81 = 1.2 × 10<sup>5</sup> (Pa)",
+       "mark": "B1",
+       "guidance": "Ignore any attempt to add atmospheric pressure"
+      }
+     ],
+     "working": [
+      "p = hρg = 12 × 1030 × 9.81 = 1.21 × 10⁵ Pa"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Pressure due to sea water 12 m below the surface.",
+     "answer": "1.2 × 10⁵ Pa",
+     "marking_points": [
+      "B1: 12 × 1030 × 9.81 = 1.2 × 105 (Pa)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.2.4(c)",
+      "3.2.4(b)"
+     ],
+     "moves": [
+      "given-formula"
+     ],
+     "sub": [
+      "E1"
+     ],
+     "needs": [
+      "E-pressure"
+     ],
+     "assumed": "p = hρg.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "20(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "18(c)(ii)"
+      }
+     ],
+     "trap": ""
+    },
+    {
+     "q": "17(d)",
+     "text": "<p>A horizontal current now exerts a horizontal drag force of 300 N on the sphere. The sphere moves sideways and comes to rest with the cable at an angle θ to the vertical. Assume the upthrust on the sphere and its weight do not change.</p><p>Calculate θ and the new tension in the cable.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": [
+       [
+        "θ = ",
+        "°"
+       ],
+       [
+        "tension = ",
+        "N"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "tan θ = 300/898",
+       "mark": "C1",
+       "guidance": "Allow ecf from (b)(ii); allow scale drawing of a triangle of forces"
+      },
+      {
+       "answer": "θ = 18° (18.5°)",
+       "mark": "A1",
+       "guidance": "Allow 18–19°"
+      },
+      {
+       "answer": "tension = √(898<sup>2</sup> + 300<sup>2</sup>) = 950 (N)",
+       "mark": "A1",
+       "guidance": "Allow 940–950 N; Not 1200 N (898 + 300)"
+      }
+     ],
+     "working": [
+      "Vertical: T cos θ = U − W = 898 N",
+      "Horizontal: T sin θ = 300 N",
+      "tan θ = 300/898 → θ = 18.5°",
+      "T = √(898² + 300²) = 946 N"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Angle and tension of a tether when a horizontal current pushes a submerged sphere.",
+     "answer": "θ = 18.5°, T = 950 N",
+     "marking_points": [
+      "C1: tan θ = 300/898",
+      "A1: θ = 18° (18.5°)",
+      "A1: tension = √(8982 + 3002) = 950 (N)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "3.2.3(f)",
+      "2.3.1(c)",
+      "2.3.1(d)",
+      "3.2.3(e)"
+     ],
+     "moves": [
+      "vectors",
+      "chain"
+     ],
+     "sub": [
+      "M15",
+      "M16",
+      "P5"
+     ],
+     "needs": [
+      "P-newton1",
+      "P-vectors",
+      "M-trig"
+     ],
+     "assumed": "Three forces in equilibrium form a closed triangle.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "20(c)(ii)1"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "8"
+      }
+     ],
+     "trap": "Adding 300 N to the vertical tension as scalars."
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "section": "B",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "18(a)",
+     "text": "<p>State Newton’s second law of motion.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "The <b>resultant</b> (net) force is (directly) proportional to / equal to the <b>rate of change of momentum</b>",
+       "mark": "B1",
+       "guidance": "Not <i>F</i> = <i>ma</i> or ‘force = mass × acceleration’<br>Allow ‘in the direction of the resultant force’ not needed for the mark"
+      }
+     ],
+     "working": [
+      "F = Δp/Δt: resultant force ∝ rate of change of momentum."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "State Newton's second law.",
+     "answer": "resultant force ∝ rate of change of momentum",
+     "marking_points": [
+      "B1: The resultant (net) force is (directly) proportional to / equal to the rate of change of momentum"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.1(a)",
+      "3.5.1(c)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D2"
+     ],
+     "needs": [
+      "P-newton2"
+     ],
+     "assumed": "Newton's second law in momentum form.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "17(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "19(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "17(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "1(d)"
+      }
+     ],
+     "trap": "Writing F = ma, or leaving out the word resultant."
+    },
+    {
+     "q": "18(b)",
+     "text": "<p>A railway wagon <b>A</b> of mass 12 000 kg moves at 2.5 m s<sup>−1</sup> along a straight horizontal track towards a stationary wagon <b>B</b> of mass 8000 kg. The wagons collide and couple together.</p><p>Calculate the speed of the coupled wagons immediately after the collision.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 80,
+      "answers": [
+       [
+        "speed = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "12 000 × 2.5 = 20 000 × <i>v</i>",
+       "mark": "C1",
+       "guidance": "Conservation of momentum"
+      },
+      {
+       "answer": "<i>v</i> = 1.5 (m s<sup>−1</sup>)",
+       "mark": "A1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "momentum before = 12 000 × 2.5 = 30 000 kg m s⁻¹",
+      "v = 30 000/20 000 = 1.5 m s⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Common speed after two railway wagons couple together.",
+     "answer": "1.5 m s⁻¹",
+     "marking_points": [
+      "C1: 12 000 × 2.5 = 20 000 × v",
+      "A1: v = 1.5 (m s−1)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.2(a)",
+      "3.5.2(b)",
+      "3.5.1(b)"
+     ],
+     "moves": [
+      "chain"
+     ],
+     "sub": [
+      "P1"
+     ],
+     "needs": [
+      "P-momentum",
+      "E-p=mv"
+     ],
+     "assumed": "Total momentum is conserved in the collision.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "16(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "19(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "22(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "18(d)(ii)"
+      }
+     ],
+     "trap": ""
+    },
+    {
+     "q": "18(c)",
+     "text": "<p>Show that the collision is inelastic.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": []
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "KE before = ½ × 12 000 × 2.5<sup>2</sup> = 37 500 (J) and KE after = ½ × 20 000 × 1.5<sup>2</sup> = 22 500 (J)",
+       "mark": "M1",
+       "guidance": "Both values needed; allow ecf from (b)"
+      },
+      {
+       "answer": "Kinetic energy is not conserved / 15 000 J of kinetic energy is lost, so inelastic",
+       "mark": "A1",
+       "guidance": "Not ‘momentum is lost’ / ‘energy is lost’ without kinetic"
+      }
+     ],
+     "working": [
+      "KE before = 37 500 J",
+      "KE after = 22 500 J",
+      "KE lost = 15 000 J, so the collision is inelastic"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Use kinetic energies before and after to show a coupling collision is inelastic.",
+     "answer": "KE falls from 37.5 kJ to 22.5 kJ",
+     "marking_points": [
+      "M1: KE before = ½ × 12 000 × 2.52 = 37 500 (J) and KE after = ½ × 20 000 × 1.52 = 22 500 (J)",
+      "A1: Kinetic energy is not conserved / 15 000 J of kinetic energy is lost, so inelastic"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.5.2(c)",
+      "3.3.2(a)",
+      "3.3.1(c)",
+      "3.3.1(d)"
+     ],
+     "moves": [
+      "show-that",
+      "energy"
+     ],
+     "sub": [
+      "E1",
+      "D3"
+     ],
+     "needs": [
+      "D-collisions",
+      "E-Ek"
+     ],
+     "assumed": "In an inelastic collision total kinetic energy is not conserved.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "3"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "19(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "16(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "8"
+      }
+     ],
+     "trap": "Saying momentum or 'energy' is lost instead of kinetic energy."
+    },
+    {
+     "q": "18(d)",
+     "text": "<p>Fig. 18 shows how the force <i>F</i> exerted on wagon <b>B</b> by wagon <b>A</b> varies with time <i>t</i> during the collision.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"280\" viewBox=\"0 0 500 280\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"230\" x2=\"464\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"230\" x2=\"90\" y2=\"16\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"464,230 456.75,233.38 456.75,226.62\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"90,16 93.38,23.25 86.62,23.25\" fill=\"#000\" stroke-width=\"1\"/><text x=\"450\" y=\"270\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">t</tspan> / s</text><text x=\"78\" y=\"20\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan> / N</text><line x1=\"90\" y1=\"230\" x2=\"234\" y2=\"60\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"234\" y1=\"60\" x2=\"378\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"234\" y1=\"60\" x2=\"90\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><text x=\"82\" y=\"65\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan><tspan baseline-shift=\"sub\" font-size=\"10\">max</tspan></text><line x1=\"90\" y1=\"230\" x2=\"90\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"90\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"234\" y1=\"230\" x2=\"234\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"234\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.40</text><line x1=\"378\" y1=\"230\" x2=\"378\" y2=\"235\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"378\" y=\"250\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.80</text></svg></div><p style=\"text-align:center\"><b>Fig. 18</b></p><p>Determine the maximum force <i>F</i><sub>max</sub>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "<i>F</i><sub>max</sub> = ",
+        "N"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "impulse = change in momentum of <b>B</b> = 8000 × 1.5 = 12 000 (N s) = area under graph",
+       "mark": "C1",
+       "guidance": "Allow ecf from (b)"
+      },
+      {
+       "answer": "½ × 0.80 × <i>F</i><sub>max</sub> = 12 000, <i>F</i><sub>max</sub> = 3.0 × 10<sup>4</sup> (N)",
+       "mark": "A1",
+       "guidance": "Not 1.5 × 10<sup>4</sup> N (area taken as <i>F</i><sub>max</sub> × 0.80)"
+      }
+     ],
+     "working": [
+      "Δp of B = 8000 × 1.5 = 12 000 N s",
+      "area = ½ × 0.80 × F_max = 12 000",
+      "F_max = 30 000 N"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Determine",
+     "context": "Peak force from a triangular force–time graph using impulse = change in momentum.",
+     "answer": "3.0 × 10⁴ N",
+     "marking_points": [
+      "C1: impulse = change in momentum of B = 8000 × 1.5 = 12 000 (N s) = area under graph",
+      "A1: ½ × 0.80 × Fmax = 12 000, Fmax = 3.0 × 104 (N)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.5.1(e)",
+      "3.5.1(d)",
+      "3.5.1(c)"
+     ],
+     "moves": [
+      "graph-read",
+      "chain"
+     ],
+     "sub": [
+      "M21",
+      "E4"
+     ],
+     "needs": [
+      "D-impulse",
+      "E-F=dp/dt"
+     ],
+     "assumed": "Impulse is the area under a force–time graph.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "19(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "16(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "20(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "6"
+      }
+     ],
+     "trap": "Using F_max × t for the area of a triangle."
+    },
+    {
+     "q": "18(e)",
+     "text": "<p>Later, a locomotive pulls the coupled wagons at a constant speed of 15 m s<sup>−1</sup>. The total resistive force on the wagons is 24 kN.</p><p>Calculate the useful output power of the locomotive needed to pull the wagons.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "power = ",
+        "kW"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "driving force = resistive force = 24 000 N (constant speed)",
+       "mark": "C1",
+       "guidance": "Allow <i>P</i> = <i>Fv</i> seen with 24 × 10<sup>3</sup>"
+      },
+      {
+       "answer": "<i>P</i> = 24 000 × 15 = 360 (kW)",
+       "mark": "A1",
+       "guidance": "Not 360 000 on a kW answer line: POT"
+      }
+     ],
+     "working": [
+      "constant speed: driving force = 24 kN",
+      "P = Fv = 24 000 × 15 = 3.6 × 10⁵ W = 360 kW"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Power to pull wagons at constant speed against 24 kN of resistance.",
+     "answer": "360 kW",
+     "marking_points": [
+      "C1: driving force = resistive force = 24 000 N (constant speed)",
+      "A1: P = 24 000 × 15 = 360 (kW)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.3.3(b)",
+      "3.5.1(a)"
+     ],
+     "moves": [
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "E1",
+      "M1"
+     ],
+     "needs": [
+      "E-power",
+      "P-newton1"
+     ],
+     "assumed": "At constant speed the driving force equals the resistive force.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "17(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "16(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "17(b)(ii)"
+      }
+     ],
+     "trap": "Writing 360 000 on a kW answer line."
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>A student determines the Young modulus <i>E</i> of a metal. A long wire is clamped at one end and passes over a pulley. Masses are added to a hanger on the other end. The length of the wire between the clamp and a marker is 2.50 m. The extension <i>x</i> is measured for different loads <i>F</i>.</p><p>The results are shown below.</p><table><thead><tr><th><i>F</i> / N</th><td>0</td><td>4.0</td><td>8.0</td><td>12.0</td><td>16.0</td><td>20.0</td></tr></thead><tbody><tr><th><i>x</i> / mm</th><td>0</td><td>0.72</td><td>1.49</td><td>2.20</td><td>2.96</td><td>3.66</td></tr></tbody></table>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "19(a)",
+     "text": "<p>The diameter of the wire is about 0.4 mm.</p><p>Describe how the student should measure the diameter to obtain an accurate value.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Use a micrometer (screw gauge) and check for / correct a zero error",
+       "mark": "B1",
+       "guidance": "Allow digital calipers (resolution 0.01 mm); Not ruler or vernier calipers reading to 0.1 mm"
+      },
+      {
+       "answer": "Measure at several points along the wire and in different orientations and calculate the mean",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "working": [
+      "Micrometer, zero error checked; repeat at different places and orientations; average."
+     ],
+     "type": "practical-method",
+     "command_word": "Describe",
+     "context": "Measuring the diameter of a thin wire accurately.",
+     "answer": "micrometer, check zero error, repeat along wire, mean",
+     "marking_points": [
+      "B1: Use a micrometer (screw gauge) and check for / correct a zero error",
+      "B1: Measure at several points along the wire and in different orientations and calculate the mean"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "1.1.2(a)",
+      "2.2.1(a)",
+      "3.4.2(d)(ii)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "K1",
+      "K2",
+      "K16"
+     ],
+     "needs": [
+      "K-instruments",
+      "K-method"
+     ],
+     "assumed": "A micrometer reads to 0.01 mm.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "16(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "5"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "17(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "16(a)(ii)"
+      }
+     ],
+     "trap": "Vague 'repeat and average' without saying where, or choosing a ruler."
+    },
+    {
+     "q": "19(b)",
+     "text": "<p>Fig. 19 is a graph of <i>F</i> against <i>x</i>. Four of the points have been plotted.</p><p>Plot the remaining two points and draw the straight line of best fit.</p>",
+     "space": {
+      "kind": "graph",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"440\" viewBox=\"0 0 520 440\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"210\" y1=\"30\" x2=\"210\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"220\" y1=\"30\" x2=\"220\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"280\" y1=\"30\" x2=\"280\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"290\" y1=\"30\" x2=\"290\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"300\" y1=\"30\" x2=\"300\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"310\" y1=\"30\" x2=\"310\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"330\" y1=\"30\" x2=\"330\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"340\" y1=\"30\" x2=\"340\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"370\" y1=\"30\" x2=\"370\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"390\" y1=\"30\" x2=\"390\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"410\" y1=\"30\" x2=\"410\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"450\" y1=\"30\" x2=\"450\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"460\" y1=\"30\" x2=\"460\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"470\" y1=\"30\" x2=\"470\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"480\" y1=\"30\" x2=\"480\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"490\" y1=\"30\" x2=\"490\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"30\" x2=\"490\" y2=\"30\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"42\" x2=\"490\" y2=\"42\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"54\" x2=\"490\" y2=\"54\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"66\" x2=\"490\" y2=\"66\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"78\" x2=\"490\" y2=\"78\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"90\" x2=\"490\" y2=\"90\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"102\" x2=\"490\" y2=\"102\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"114\" x2=\"490\" y2=\"114\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"126\" x2=\"490\" y2=\"126\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"138\" x2=\"490\" y2=\"138\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"150\" x2=\"490\" y2=\"150\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"162\" x2=\"490\" y2=\"162\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"174\" x2=\"490\" y2=\"174\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"186\" x2=\"490\" y2=\"186\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"198\" x2=\"490\" y2=\"198\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"210\" x2=\"490\" y2=\"210\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"222\" x2=\"490\" y2=\"222\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"234\" x2=\"490\" y2=\"234\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"246\" x2=\"490\" y2=\"246\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"258\" x2=\"490\" y2=\"258\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"270\" x2=\"490\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"282\" x2=\"490\" y2=\"282\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"294\" x2=\"490\" y2=\"294\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"306\" x2=\"490\" y2=\"306\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"318\" x2=\"490\" y2=\"318\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"330\" x2=\"490\" y2=\"330\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"342\" x2=\"490\" y2=\"342\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"354\" x2=\"490\" y2=\"354\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"366\" x2=\"490\" y2=\"366\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"378\" x2=\"490\" y2=\"378\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"390\" x2=\"490\" y2=\"390\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"390\" x2=\"490\" y2=\"390\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"390\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"390\" x2=\"90\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"90\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"140\" y1=\"390\" x2=\"140\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.5</text><line x1=\"190\" y1=\"390\" x2=\"190\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"190\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1</text><line x1=\"240\" y1=\"390\" x2=\"240\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"240\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1.5</text><line x1=\"290\" y1=\"390\" x2=\"290\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"290\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2</text><line x1=\"340\" y1=\"390\" x2=\"340\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"340\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2.5</text><line x1=\"390\" y1=\"390\" x2=\"390\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"390\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">3</text><line x1=\"440\" y1=\"390\" x2=\"440\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"440\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">3.5</text><line x1=\"490\" y1=\"390\" x2=\"490\" y2=\"395\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"490\" y=\"410\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">4</text><line x1=\"85\" y1=\"390\" x2=\"90\" y2=\"390\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"394.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"85\" y1=\"330\" x2=\"90\" y2=\"330\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"334.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">4</text><line x1=\"85\" y1=\"270\" x2=\"90\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"274.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">8</text><line x1=\"85\" y1=\"210\" x2=\"90\" y2=\"210\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"214.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">12</text><line x1=\"85\" y1=\"150\" x2=\"90\" y2=\"150\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"154.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">16</text><line x1=\"85\" y1=\"90\" x2=\"90\" y2=\"90\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"94.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">20</text><line x1=\"85\" y1=\"30\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"34.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">24</text><text x=\"490\" y=\"430\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">x</tspan> / mm</text><text x=\"78\" y=\"20\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan> / N</text><line x1=\"85.5\" y1=\"385.5\" x2=\"94.5\" y2=\"394.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"85.5\" y1=\"394.5\" x2=\"94.5\" y2=\"385.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"157.5\" y1=\"325.5\" x2=\"166.5\" y2=\"334.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"157.5\" y1=\"334.5\" x2=\"166.5\" y2=\"325.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"234.5\" y1=\"265.5\" x2=\"243.5\" y2=\"274.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"234.5\" y1=\"274.5\" x2=\"243.5\" y2=\"265.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"305.5\" y1=\"205.5\" x2=\"314.5\" y2=\"214.5\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"305.5\" y1=\"214.5\" x2=\"314.5\" y2=\"205.5\" stroke=\"#000\" stroke-width=\"1.1\"/></svg><p style=\"text-align:center\"><b>Fig. 19</b></p>"
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Points (2.96, 16.0) and (3.66, 20.0) plotted correctly to within half a small square",
+       "mark": "B1",
+       "guidance": "Both points needed"
+      },
+      {
+       "answer": "Straight best-fit line through the origin with points evenly spread",
+       "mark": "B1",
+       "guidance": "Line must be thin and extend across the data"
+      }
+     ],
+     "working": [
+      "Plot (2.96, 16.0) and (3.66, 20.0); line through origin with gradient about 5.4 N mm⁻¹."
+     ],
+     "type": "graph-plot",
+     "command_word": "Plot",
+     "context": "Plot two points and draw best-fit line on a force–extension graph.",
+     "answer": "points plotted; straight line through origin",
+     "marking_points": [
+      "B1: Points (2.96, 16.0) and (3.66, 20.0) plotted correctly to within half a small square",
+      "B1: Straight best-fit line through the origin with points evenly spread"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "1.1.3(d)",
+      "1.1.2(c)",
+      "3.4.1(d)(i)"
+     ],
+     "moves": [
+      "graph-draw"
+     ],
+     "sub": [
+      "K7"
+     ],
+     "needs": [
+      "K-graph"
+     ],
+     "assumed": "Best-fit lines should balance points above and below.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "20(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "23(a)(ii)"
+      }
+     ],
+     "trap": "Joining dots or missing the origin point."
+    },
+    {
+     "q": "19(c)",
+     "text": "<p>Use your graph to determine the Young modulus <i>E</i> of the metal. The diameter of the wire is 0.38 mm.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 150,
+      "answers": [
+       [
+        "<i>E</i> = ",
+        "Pa"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "gradient = 5.4 × 10<sup>3</sup> (N m<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": "Allow 5.3–5.6 N mm<sup>−1</sup>; large triangle needed; Not from two rows of the table"
+      },
+      {
+       "answer": "<i>A</i> = π × (0.19 × 10<sup>−3</sup>)<sup>2</sup> (= 1.13 × 10<sup>−7</sup> m<sup>2</sup>)",
+       "mark": "C1",
+       "guidance": "Not π × (0.38 × 10<sup>−3</sup>)<sup>2</sup> (diameter as radius)"
+      },
+      {
+       "answer": "<i>E</i> = gradient × <i>L</i>/<i>A</i> = 1.2 × 10<sup>11</sup> (Pa)",
+       "mark": "A1",
+       "guidance": "Allow 1.17–1.24 × 10<sup>11</sup> Pa; allow ecf for a POT error in the gradient once"
+      }
+     ],
+     "working": [
+      "gradient = 20.0/3.68 ≈ 5.44 N mm⁻¹ = 5.44 × 10³ N m⁻¹",
+      "A = π(0.19 × 10⁻³)² = 1.134 × 10⁻⁷ m²",
+      "E = (F/x)(L/A) = 5.44 × 10³ × 2.50 / 1.134 × 10⁻⁷ = 1.20 × 10¹¹ Pa"
+     ],
+     "type": "graph-gradient",
+     "command_word": "Determine",
+     "context": "Young modulus of a wire from the gradient of a force–extension graph.",
+     "answer": "1.2 × 10¹¹ Pa",
+     "marking_points": [
+      "C1: gradient = 5.4 × 103 (N m−1)",
+      "C1: A = π × (0.19 × 10−3)2 (= 1.13 × 10−7 m2)",
+      "A1: E = gradient × L/A = 1.2 × 1011 (Pa)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "3.4.2(d)(i)",
+      "1.1.3(d)(ii)",
+      "3.4.1(c)",
+      "3.4.2(c)",
+      "1.1.3(a)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "graph-read",
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "K8",
+      "K10",
+      "M17",
+      "M1"
+     ],
+     "needs": [
+      "E-young",
+      "E-stress-strain",
+      "K-graph"
+     ],
+     "assumed": "E = stress/strain, so E = (gradient of F–x) × L/A.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "5"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "18(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "16(e)"
+      }
+     ],
+     "trap": "Using the diameter as the radius; extension left in mm."
+    },
+    {
+     "q": "19(d)",
+     "text": "<p>The diameter is measured as 0.38 ± 0.01 mm.</p><p>Calculate the percentage uncertainty in <i>E</i> caused by the uncertainty in the diameter.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 80,
+      "answers": [
+       [
+        "percentage uncertainty = ",
+        "%"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "percentage uncertainty in <i>d</i> = 0.01/0.38 × 100 = 2.6%",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>E</i> ∝ 1/<i>d</i><sup>2</sup> so 2 × 2.6 = 5.3%",
+       "mark": "A1",
+       "guidance": "Allow 5%; Not 2.6% (power of 2 ignored)"
+      }
+     ],
+     "working": [
+      "%d = 0.01/0.38 = 2.6%",
+      "A ∝ d² → %A = 5.3%",
+      "%E = 5.3%"
+     ],
+     "type": "uncertainty-error",
+     "command_word": "Calculate",
+     "context": "Percentage uncertainty in E from the uncertainty in wire diameter.",
+     "answer": "5.3%",
+     "marking_points": [
+      "C1: percentage uncertainty in d = 0.01/0.38 × 100 = 2.6%",
+      "A1: E ∝ 1/d2 so 2 × 2.6 = 5.3%"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "2.2.1(c)",
+      "1.1.4(d)"
+     ],
+     "moves": [
+      "uncertainty"
+     ],
+     "sub": [
+      "K11",
+      "K12",
+      "M12"
+     ],
+     "needs": [
+      "K-uncertainty"
+     ],
+     "assumed": "A squared quantity doubles the percentage uncertainty.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "2(b)(ii)2"
+      }
+     ],
+     "trap": "Forgetting to double for d²."
+    },
+    {
+     "q": "19(e)",
+     "text": "<p>Calculate the elastic potential energy stored in the wire when the load is 20.0 N.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "energy = ",
+        "J"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "½ × 20.0 × 3.66 × 10<sup>−3</sup> = 0.037 (J)",
+       "mark": "B1",
+       "guidance": "Allow 0.036–0.037 J; allow line value of <i>x</i>; Not 0.073 J (½ missing) or 37 J (mm)"
+      }
+     ],
+     "working": [
+      "E = ½Fx = ½ × 20.0 × 3.66 × 10⁻³ = 0.0366 J"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Elastic potential energy stored in a stretched wire from force and extension.",
+     "answer": "0.037 J",
+     "marking_points": [
+      "B1: ½ × 20.0 × 3.66 × 10−3 = 0.037 (J)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "3.4.2(b)",
+      "3.4.2(a)"
+     ],
+     "moves": [
+      "energy",
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M21"
+     ],
+     "needs": [
+      "E-elastic"
+     ],
+     "assumed": "Below the limit of proportionality the energy is the area under the F–x line, ½Fx.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "13"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "2(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(b)(i)"
+      }
+     ],
+     "trap": "Leaving the extension in mm, or missing the ½."
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "section": "B",
+   "lor": true,
+   "stem": "<p>A student has a spring, a clamp stand and a set of 100 g slotted masses on a hanger.</p><p>The period <i>T</i> of a mass <i>m</i> oscillating vertically on a spring of force constant <i>k</i> is predicted to be</p><p class=\"eq\" style=\"text-align:center\"><i>T</i> = 2π<span style=\"white-space:nowrap\">√(<i>m</i>/<i>k</i>)</span></p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "20",
+     "text": "<p>Describe how the student can carry out an experiment to test this prediction and determine an accurate value for <i>k</i>. Include how the data should be analysed.</p>",
+     "space": {
+      "kind": "lor",
+      "n": 20
+     },
+     "marks": 6,
+     "ms": [
+      {
+       "answer": "Use level of response criteria to award a mark",
+       "mark": "B1",
+       "guidance": "Indicative points are shown below; credit other valid methods"
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "ms_levels": {
+      "L3": "<b>Level 3 (5–6 marks)</b><br>Clear method with good timing technique <b>and</b> graphical analysis that tests the relationship and gives <i>k</i> from the gradient, <b>and</b> some comment on accuracy or safety.<br><i>There is a well-developed line of reasoning which is clear and logically structured. The information presented is relevant and substantiated.</i>",
+      "L2": "<b>Level 2 (3–4 marks)</b><br>Method with some timing detail <b>and</b> some analysis (e.g. plots <i>T</i><sup>2</sup> against <i>m</i>, or calculates <i>k</i>) <b>or</b> full analysis with a limited method.<br><i>There is a line of reasoning presented with some structure. The information presented is in the most part relevant and supported by some evidence.</i>",
+      "L1": "<b>Level 1 (1–2 marks)</b><br>Limited method (e.g. vary <i>m</i> and measure <i>T</i>) <b>or</b> limited analysis.<br><i>There is an attempt at a logical structure with a line of reasoning. The information is in the most part relevant.</i>",
+      "L0": "<b>0 marks</b><br>No response or no response worthy of credit."
+     },
+     "ms_indicative": {
+      "Measurements": [
+       "Clamp stand secured / G-clamped to bench; hang spring with hanger",
+       "Add slotted masses to change <i>m</i> (at least 5 values, e.g. 100–600 g)",
+       "Displace the mass a small distance vertically and release",
+       "Time 10 (or more) oscillations with a stopwatch; <i>T</i> = time / number of oscillations",
+       "Repeat timings and find the mean; use a fiducial marker at the equilibrium position",
+       "Safety: keep feet clear / use a tray in case masses fall"
+      ],
+      "Analysis": [
+       "Plot <i>T</i><sup>2</sup> against <i>m</i>",
+       "Prediction correct if a straight line through the origin",
+       "Gradient = 4π<sup>2</sup>/<i>k</i>, so <i>k</i> = 4π<sup>2</sup>/gradient",
+       "Alternative: lg <i>T</i> against lg <i>m</i> with gradient 0.5",
+       "A small positive intercept on the <i>m</i> axis may be due to the mass of the spring"
+      ],
+      "Accuracy": [
+       "Timing many oscillations reduces the percentage uncertainty in <i>T</i>",
+       "Motion sensor / data logger to measure <i>T</i>",
+       "Small amplitude so the spring stays within its limit of proportionality and does not go slack",
+       "Use worst-fit line to find uncertainty in <i>k</i>"
+      ]
+     },
+     "working": [
+      "Vary m (100 g to 600 g); time 10 or 20 oscillations, repeat, find T.",
+      "Plot T² against m: straight line through origin if prediction is correct.",
+      "gradient = 4π²/k → k = 4π²/gradient.",
+      "Non-zero intercept suggests the mass of the spring matters."
+     ],
+     "type": "level-of-response",
+     "command_word": "Describe",
+     "context": "Plan an experiment to test T = 2π√(m/k) for a mass–spring oscillator and find k from a graph.",
+     "answer": "T² vs m straight line through origin; k = 4π²/gradient",
+     "marking_points": [
+      "Method: vary m with slotted masses; time many oscillations; repeat",
+      "Analysis: T² against m is a straight line through origin",
+      "k = 4π²/gradient",
+      "Accuracy: fiducial marker, small amplitude, motion sensor, safety"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.3.1(c)(ii)",
+      "1.1.1(a)",
+      "1.1.3(d)(ii)",
+      "5.3.1(f)",
+      "1.1.4(e)",
+      "1.1.4(a)",
+      "1.1.1(b)",
+      "1.1.2(a)",
+      "3.4.1(c)",
+      "2.2.1(d)"
+     ],
+     "moves": [
+      "plan",
+      "linearise",
+      "graph-read"
+     ],
+     "sub": [
+      "K2",
+      "K9",
+      "K10",
+      "K19",
+      "K4"
+     ],
+     "needs": [
+      "K-shm-timing",
+      "K-linearise",
+      "K-method",
+      "P-shm"
+     ],
+     "assumed": "The student knows how to time oscillations and that T² ∝ m gives a straight line.",
+     "scaffolded": false,
+     "steps": 4,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "17(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(d)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19(b)"
+      }
+     ],
+     "trap": "Calculating k from a single reading instead of a graph; plotting T against m and expecting a straight line."
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "section": "B",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "21(a)(i)",
+     "text": "<p>A plastic tray contains 0.25 kg of water at 18 °C. It is placed in a freezer. The water cools to 0 °C, freezes, and the ice then cools to −12 °C.</p><p>While the water is freezing its temperature stays at 0 °C.</p><p>Explain, in terms of particles, what happens to the internal energy of the water while it freezes.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 4
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Internal energy decreases (as energy is removed) / the (electrostatic) <b>potential energy</b> of the molecules decreases",
+       "mark": "B1",
+       "guidance": "Allow ‘molecules form bonds / get closer together’ with energy released"
+      },
+      {
+       "answer": "The (mean random) <b>kinetic energy</b> of the molecules stays the same because the temperature is constant",
+       "mark": "B1",
+       "guidance": "Not ‘energy is used to break bonds’ (wrong direction)"
+      }
+     ],
+     "working": [
+      "Energy removed lowers the PE of the molecules as bonds form; the KE is constant because temperature is constant; internal energy falls."
+     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "Internal energy of water during freezing at constant temperature, in terms of particle energies.",
+     "answer": "internal energy falls; PE decreases; KE constant",
+     "marking_points": [
+      "B1: Internal energy decreases (as energy is removed) / the (electrostatic) potential energy of the molecules decre",
+      "B1: The (mean random) kinetic energy of the molecules stays the same because the temperature is constant"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.1.2(g)",
+      "5.1.2(d)",
+      "5.1.2(b)",
+      "5.1.2(a)"
+     ],
+     "moves": [
+      "explain-chain"
+     ],
+     "sub": [
+      "P2",
+      "D3"
+     ],
+     "needs": [
+      "D-internal-energy",
+      "F-phase-change",
+      "P-kinetic-model"
+     ],
+     "assumed": "Internal energy is the sum of the random kinetic and potential energies of the particles.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "19(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "3(b)"
+      }
+     ],
+     "trap": "Saying 'no energy changes because the temperature is constant'."
+    },
+    {
+     "q": "21(a)(ii)",
+     "text": "<p>Specific heat capacity of water = 4200 J kg<sup>−1</sup> K<sup>−1</sup><br>Specific heat capacity of ice = 2100 J kg<sup>−1</sup> K<sup>−1</sup><br>Specific latent heat of fusion of ice = 3.34 × 10<sup>5</sup> J kg<sup>−1</sup></p><p>Calculate the total energy removed from the water as it changes from water at 18 °C to ice at −12 °C.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 140,
+      "answers": [
+       [
+        "energy = ",
+        "J"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "water cooling: 0.25 × 4200 × 18 (= 18 900 J) <b>and</b> ice cooling: 0.25 × 2100 × 12 (= 6300 J)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "freezing: 0.25 × 3.34 × 10<sup>5</sup> (= 83 500 J)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "total = 1.1 × 10<sup>5</sup> (J)",
+       "mark": "A1",
+       "guidance": "Allow 1.09 × 10<sup>5</sup> J<br>Not 1.15 × 10<sup>5</sup> J (<i>c</i> of water used for the whole 30 K)"
+      }
+     ],
+     "working": [
+      "0.25 × 4200 × 18 = 18 900 J",
+      "0.25 × 3.34 × 10⁵ = 83 500 J",
+      "0.25 × 2100 × 12 = 6300 J",
+      "total = 108 700 J ≈ 1.09 × 10⁵ J"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Energy removed to cool water, freeze it and cool the ice.",
+     "answer": "1.09 × 10⁵ J",
+     "marking_points": [
+      "C1: water cooling: 0.25 × 4200 × 18 (= 18 900 J) and ice cooling: 0.25 × 2100 × 12 (= 6300 J)",
+      "C1: freezing: 0.25 × 3.34 × 105 (= 83 500 J)",
+      "A1: total = 1.1 × 105 (J)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.1.3(a)",
+      "5.1.3(c)",
+      "5.1.1(d)",
+      "5.1.2(f)"
+     ],
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "sub": [
+      "E4",
+      "M5"
+     ],
+     "needs": [
+      "E-shc",
+      "E-latent"
+     ],
+     "assumed": "E = mcΔθ for each temperature change; E = mL for the phase change.",
+     "scaffolded": false,
+     "steps": 4,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "20(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17(a)(ii)"
+      }
+     ],
+     "trap": "Leaving out one stage, or using the water value of c for the ice."
+    },
+    {
+     "q": "21(b)(i)",
+     "text": "<p>A steel cylinder of internal volume 0.050 m<sup>3</sup> contains helium gas at a pressure of 2.0 × 10<sup>7</sup> Pa and a temperature of 15 °C. Assume that helium behaves as an ideal gas.</p><p>Calculate the number of moles of helium in the cylinder.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "number of moles = ",
+        "mol"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "<i>T</i> = 288 K",
+       "mark": "C1",
+       "guidance": "Not 15 in <i>pV</i> = <i>nRT</i> (gives 8000 mol): XP"
+      },
+      {
+       "answer": "<i>n</i> = 2.0 × 10<sup>7</sup> × 0.050 / (8.31 × 288) = 420 (mol)",
+       "mark": "A1",
+       "guidance": "Allow 418"
+      }
+     ],
+     "working": [
+      "T = 15 + 273 = 288 K",
+      "n = pV/RT = 1.0 × 10⁶ / (8.31 × 288) = 418 mol"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Moles of helium in a high-pressure cylinder at 15 °C.",
+     "answer": "418 mol",
+     "marking_points": [
+      "C1: T = 288 K",
+      "A1: n = 2.0 × 107 × 0.050 / (8.31 × 288) = 420 (mol)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.1.4(d)(i)",
+      "5.1.4(a)",
+      "5.1.1(d)"
+     ],
+     "moves": [
+      "rearrange",
+      "units"
+     ],
+     "sub": [
+      "M7",
+      "M5"
+     ],
+     "needs": [
+      "E-ideal-gas",
+      "E-kelvin"
+     ],
+     "assumed": "Temperature must be in kelvin in pV = nRT.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(a)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "1(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "19(b)(i)"
+      }
+     ],
+     "trap": "Using 15 °C instead of 288 K."
+    },
+    {
+     "q": "21(b)(ii)",
+     "text": "<p>The mass of a helium atom is 6.64 × 10<sup>−27</sup> kg.</p><p>Calculate the root mean square (r.m.s.) speed of the helium atoms in the cylinder.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "r.m.s. speed = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "½ × 6.64 × 10<sup>−27</sup> × <i>c</i><sup>2</sup> = 3/2 × 1.38 × 10<sup>−23</sup> × 288",
+       "mark": "C1",
+       "guidance": "Allow ecf for <i>T</i> from (b)(i)"
+      },
+      {
+       "answer": "<i>c</i><sub>r.m.s.</sub> = 1300 (m s<sup>−1</sup>)",
+       "mark": "A1",
+       "guidance": "Allow 1340; Not 1.8 × 10<sup>6</sup> (mean square speed)"
+      }
+     ],
+     "working": [
+      "½m<c²> = (3/2)kT",
+      "<c²> = 3 × 1.38 × 10⁻²³ × 288 / 6.64 × 10⁻²⁷ = 1.80 × 10⁶ m² s⁻²",
+      "c_rms = 1340 m s⁻¹"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "R.m.s. speed of helium atoms at 15 °C from the mean kinetic energy.",
+     "answer": "1340 m s⁻¹",
+     "marking_points": [
+      "C1: ½ × 6.64 × 10−27 × c2 = 3/2 × 1.38 × 10−23 × 288",
+      "A1: cr.m.s. = 1300 (m s−1)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.1.4(h)",
+      "5.1.4(f)"
+     ],
+     "moves": [
+      "rearrange",
+      "chain"
+     ],
+     "sub": [
+      "M8",
+      "E3"
+     ],
+     "needs": [
+      "E-mean-ke",
+      "D-rms",
+      "E-boltzmann"
+     ],
+     "assumed": "Mean KE of an atom is (3/2)kT.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(d)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(iii)"
+      }
+     ],
+     "trap": "Stopping at the mean square speed."
+    },
+    {
+     "q": "21(b)(iii)",
+     "text": "<p>The cylinder is used to fill party balloons. Each balloon holds 0.0080 m<sup>3</sup> of helium at a pressure of 1.0 × 10<sup>5</sup> Pa. The temperature remains at 15 °C.</p><p>Calculate the maximum number of balloons that can be filled.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 110,
+      "answers": [
+       [
+        "number of balloons = ",
+        ""
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "volume of helium at 1.0 × 10<sup>5</sup> Pa = 2.0 × 10<sup>7</sup> × 0.050 / 1.0 × 10<sup>5</sup> = 10 (m<sup>3</sup>)",
+       "mark": "C1",
+       "guidance": "Boyle’s law or <i>n</i> from (b)(i)"
+      },
+      {
+       "answer": "(10 − 0.050)/0.0080 = 1243 (balloons)",
+       "mark": "A1",
+       "guidance": "Allow 1250 if the 0.050 m<sup>3</sup> left in the cylinder is ignored<br>Not 1243.75 or 1244: must be a whole number not rounded up"
+      }
+     ],
+     "working": [
+      "pV constant: V = 2.0 × 10⁷ × 0.050 / 1.0 × 10⁵ = 10.0 m³",
+      "0.050 m³ stays in the cylinder at 1.0 × 10⁵ Pa",
+      "number = 9.95/0.0080 = 1243.75 → 1243 balloons"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Number of balloons filled from a helium cylinder using Boyle’s law.",
+     "answer": "1243",
+     "marking_points": [
+      "C1: volume of helium at 1.0 × 105 Pa = 2.0 × 107 × 0.050 / 1.0 × 105 = 10 (m3)",
+      "A1: (10 − 0.050)/0.0080 = 1243 (balloons)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.1.4(d)(i)",
+      "5.1.4(d)(ii)"
+     ],
+     "moves": [
+      "chain",
+      "evaluate"
+     ],
+     "sub": [
+      "M7",
+      "M6"
+     ],
+     "needs": [
+      "E-ideal-gas"
+     ],
+     "assumed": "At constant temperature pV is constant.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "1(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(d)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "20(b)(ii)1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "17(c)(ii)"
+      }
+     ],
+     "trap": "Rounding a count up, or forgetting the gas left in the cylinder."
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "section": "B",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "22(a)(i)",
+     "text": "<p>An astronaut of mass 75 kg trains in a centrifuge. The astronaut sits in a seat at the end of a rotating arm and moves in a horizontal circle of radius 8.0 m. The centripetal acceleration of the astronaut is 4.0<i>g</i>, where <i>g</i> = 9.81 m s<sup>−2</sup>.</p><p>Calculate the period of rotation of the arm.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 90,
+      "answers": [
+       [
+        "period = ",
+        "s"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "ω = √(4.0 × 9.81/8.0) = 2.2 (rad s<sup>−1</sup>) <b>or</b> <i>v</i> = √(39.2 × 8.0) = 17.7 (m s<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>T</i> = 2π/ω = 2.8 (s)",
+       "mark": "A1",
+       "guidance": "Allow 2.84 s"
+      }
+     ],
+     "working": [
+      "a = ω²r → ω = √(39.24/8.0) = 2.21 rad s⁻¹",
+      "T = 2π/2.21 = 2.84 s"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Period of a centrifuge arm from radius and centripetal acceleration of 4g.",
+     "answer": "2.8 s",
+     "marking_points": [
+      "C1: ω = √(4.0 × 9.81/8.0) = 2.2 (rad s−1) or v = √(39.2 × 8.0) = 17.7 (m s−1)",
+      "A1: T = 2π/ω = 2.8 (s)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.2.2(c)",
+      "5.2.1(c)",
+      "5.2.2(b)"
+     ],
+     "moves": [
+      "rearrange",
+      "chain"
+     ],
+     "sub": [
+      "M8",
+      "E4"
+     ],
+     "needs": [
+      "E-centripetal",
+      "E-omega"
+     ],
+     "assumed": "a = ω²r and T = 2π/ω.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "21(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "11"
+      }
+     ],
+     "trap": ""
+    },
+    {
+     "q": "22(a)(ii)",
+     "text": "<p>The seat exerts a horizontal force and a vertical force on the astronaut.</p><p>Calculate the magnitude of the total force exerted by the seat on the astronaut.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "force = ",
+        "N"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "horizontal force = 75 × 4.0 × 9.81 = 2940 (N) <b>and</b> vertical force = 75 × 9.81 = 736 (N)",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "total = √(2943<sup>2</sup> + 736<sup>2</sup>) = 3.0 × 10<sup>3</sup> (N)",
+       "mark": "A1",
+       "guidance": "Allow 3030 N; Not 2940 N (centripetal force only) or 3680 N (scalar sum)"
+      }
+     ],
+     "working": [
+      "centripetal force = 75 × 39.24 = 2943 N",
+      "vertical force = weight = 736 N",
+      "total = √(2943² + 736²) = 3030 N"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Total seat force on a centrifuge astronaut, combining centripetal force and weight support.",
+     "answer": "3.0 × 10³ N",
+     "marking_points": [
+      "C1: horizontal force = 75 × 4.0 × 9.81 = 2940 (N) and vertical force = 75 × 9.81 = 736 (N)",
+      "A1: total = √(29432 + 7362) = 3.0 × 103 (N)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.2.2(d)(i)",
+      "5.2.2(a)",
+      "2.3.1(c)"
+     ],
+     "moves": [
+      "vectors",
+      "chain"
+     ],
+     "sub": [
+      "P4",
+      "M16"
+     ],
+     "needs": [
+      "E-centripetal",
+      "P-centripetal",
+      "P-vectors"
+     ],
+     "assumed": "The seat supplies the centripetal force and balances the weight.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "17(a)(iv)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "4(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "1(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "6(b)(ii)"
+      }
+     ],
+     "trap": "Giving the centripetal force only."
+    },
+    {
+     "q": "22(b)(i)",
+     "text": "<p>A test platform vibrates with simple harmonic motion. Fig. 22 shows how the displacement <i>x</i> of the platform varies with time <i>t</i>.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"320\" viewBox=\"0 0 520 320\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"30\" x2=\"100\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"130\" y1=\"30\" x2=\"130\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"140\" y1=\"30\" x2=\"140\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"160\" y1=\"30\" x2=\"160\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"210\" y1=\"30\" x2=\"210\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"220\" y1=\"30\" x2=\"220\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"240\" y1=\"30\" x2=\"240\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"260\" y1=\"30\" x2=\"260\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"280\" y1=\"30\" x2=\"280\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"290\" y1=\"30\" x2=\"290\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"300\" y1=\"30\" x2=\"300\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"310\" y1=\"30\" x2=\"310\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"330\" y1=\"30\" x2=\"330\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"340\" y1=\"30\" x2=\"340\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"350\" y1=\"30\" x2=\"350\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"360\" y1=\"30\" x2=\"360\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"370\" y1=\"30\" x2=\"370\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"380\" y1=\"30\" x2=\"380\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"390\" y1=\"30\" x2=\"390\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"400\" y1=\"30\" x2=\"400\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"410\" y1=\"30\" x2=\"410\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"420\" y1=\"30\" x2=\"420\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"440\" y1=\"30\" x2=\"440\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"450\" y1=\"30\" x2=\"450\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"460\" y1=\"30\" x2=\"460\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"470\" y1=\"30\" x2=\"470\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"480\" y1=\"30\" x2=\"480\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"490\" y1=\"30\" x2=\"490\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"30\" x2=\"490\" y2=\"30\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"36\" x2=\"490\" y2=\"36\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"42\" x2=\"490\" y2=\"42\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"48\" x2=\"490\" y2=\"48\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"54\" x2=\"490\" y2=\"54\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"60\" x2=\"490\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"66\" x2=\"490\" y2=\"66\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"72\" x2=\"490\" y2=\"72\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"78\" x2=\"490\" y2=\"78\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"84\" x2=\"490\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"90\" x2=\"490\" y2=\"90\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"96\" x2=\"490\" y2=\"96\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"102\" x2=\"490\" y2=\"102\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"108\" x2=\"490\" y2=\"108\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"114\" x2=\"490\" y2=\"114\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"120\" x2=\"490\" y2=\"120\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"126\" x2=\"490\" y2=\"126\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"132\" x2=\"490\" y2=\"132\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"138\" x2=\"490\" y2=\"138\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"144\" x2=\"490\" y2=\"144\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"150\" x2=\"490\" y2=\"150\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"156\" x2=\"490\" y2=\"156\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"162\" x2=\"490\" y2=\"162\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"168\" x2=\"490\" y2=\"168\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"174\" x2=\"490\" y2=\"174\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"180\" x2=\"490\" y2=\"180\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"186\" x2=\"490\" y2=\"186\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"192\" x2=\"490\" y2=\"192\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"198\" x2=\"490\" y2=\"198\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"204\" x2=\"490\" y2=\"204\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"210\" x2=\"490\" y2=\"210\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"216\" x2=\"490\" y2=\"216\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"222\" x2=\"490\" y2=\"222\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"228\" x2=\"490\" y2=\"228\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"234\" x2=\"490\" y2=\"234\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"240\" x2=\"490\" y2=\"240\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"246\" x2=\"490\" y2=\"246\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"252\" x2=\"490\" y2=\"252\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"258\" x2=\"490\" y2=\"258\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"264\" x2=\"490\" y2=\"264\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"90\" y1=\"270\" x2=\"490\" y2=\"270\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"90\" y1=\"270\" x2=\"490\" y2=\"270\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"270\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"90\" y1=\"270\" x2=\"90\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"90\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"140\" y1=\"270\" x2=\"140\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.1</text><line x1=\"190\" y1=\"270\" x2=\"190\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"190\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.2</text><line x1=\"240\" y1=\"270\" x2=\"240\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"240\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.3</text><line x1=\"290\" y1=\"270\" x2=\"290\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"290\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.4</text><line x1=\"340\" y1=\"270\" x2=\"340\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"340\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.5</text><line x1=\"390\" y1=\"270\" x2=\"390\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"390\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.6</text><line x1=\"440\" y1=\"270\" x2=\"440\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"440\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.7</text><line x1=\"490\" y1=\"270\" x2=\"490\" y2=\"275\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"490\" y=\"290\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.8</text><line x1=\"85\" y1=\"270\" x2=\"90\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"274.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">−4</text><line x1=\"85\" y1=\"240\" x2=\"90\" y2=\"240\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"244.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">−3</text><line x1=\"85\" y1=\"210\" x2=\"90\" y2=\"210\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"214.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">−2</text><line x1=\"85\" y1=\"180\" x2=\"90\" y2=\"180\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"184.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">−1</text><line x1=\"85\" y1=\"150\" x2=\"90\" y2=\"150\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"154.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"85\" y1=\"120\" x2=\"90\" y2=\"120\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"124.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1</text><line x1=\"85\" y1=\"90\" x2=\"90\" y2=\"90\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"94.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2</text><line x1=\"85\" y1=\"60\" x2=\"90\" y2=\"60\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"64.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">3</text><line x1=\"85\" y1=\"30\" x2=\"90\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81\" y=\"34.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">4</text><text x=\"490\" y=\"310\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">t</tspan> / s</text><text x=\"78\" y=\"20\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">x</tspan> / cm</text><polyline points=\"90,150 92,144.35 94,138.72 96,133.14 98,127.62 100,122.19 102,116.87 104,111.68 106,106.64 108,101.78 110,97.1 112,92.63 114,88.39 116,84.39 118,80.65 120,77.19 122,74.01 124,71.13 126,68.57 128,66.32 130,64.4 132,62.83 134,61.59 136,60.71 138,60.18 140,60 142,60.18 144,60.71 146,61.59 148,62.83 150,64.4 152,66.32 154,68.57 156,71.13 158,74.01 160,77.19 162,80.65 164,84.39 166,88.39 168,92.63 170,97.1 172,101.78 174,106.64 176,111.68 178,116.87 180,122.19 182,127.62 184,133.14 186,138.72 188,144.35 190,150 192,155.65 194,161.28 196,166.86 198,172.38 200,177.81 202,183.13 204,188.32 206,193.36 208,198.22 210,202.9 212,207.37 214,211.61 216,215.61 218,219.35 220,222.81 222,225.99 224,228.87 226,231.43 228,233.68 230,235.6 232,237.17 234,238.41 236,239.29 238,239.82 240,240 242,239.82 244,239.29 246,238.41 248,237.17 250,235.6 252,233.68 254,231.43 256,228.87 258,225.99 260,222.81 262,219.35 264,215.61 266,211.61 268,207.37 270,202.9 272,198.22 274,193.36 276,188.32 278,183.13 280,177.81 282,172.38 284,166.86 286,161.28 288,155.65 290,150 292,144.35 294,138.72 296,133.14 298,127.62 300,122.19 302,116.87 304,111.68 306,106.64 308,101.78 310,97.1 312,92.63 314,88.39 316,84.39 318,80.65 320,77.19 322,74.01 324,71.13 326,68.57 328,66.32 330,64.4 332,62.83 334,61.59 336,60.71 338,60.18 340,60 342,60.18 344,60.71 346,61.59 348,62.83 350,64.4 352,66.32 354,68.57 356,71.13 358,74.01 360,77.19 362,80.65 364,84.39 366,88.39 368,92.63 370,97.1 372,101.78 374,106.64 376,111.68 378,116.87 380,122.19 382,127.62 384,133.14 386,138.72 388,144.35 390,150 392,155.65 394,161.28 396,166.86 398,172.38 400,177.81 402,183.13 404,188.32 406,193.36 408,198.22 410,202.9 412,207.37 414,211.61 416,215.61 418,219.35 420,222.81 422,225.99 424,228.87 426,231.43 428,233.68 430,235.6 432,237.17 434,238.41 436,239.29 438,239.82 440,240 442,239.82 444,239.29 446,238.41 448,237.17 450,235.6 452,233.68 454,231.43 456,228.87 458,225.99 460,222.81 462,219.35 464,215.61 466,211.61 468,207.37 470,202.9 472,198.22 474,193.36 476,188.32 478,183.13 480,177.81 482,172.38 484,166.86 486,161.28 488,155.65 490,150\" fill=\"none\" stroke-width=\"1.8\"/><line x1=\"90\" y1=\"150\" x2=\"490\" y2=\"150\" stroke=\"#000\" stroke-width=\"1.6\"/></svg></div><p style=\"text-align:center\"><b>Fig. 22</b></p><p>State the conditions for an object to move with simple harmonic motion.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 3
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "acceleration (or resultant force) is (directly) proportional to displacement (from equilibrium)",
+       "mark": "B1",
+       "guidance": "Allow <i>a</i> ∝ −<i>x</i> with symbols defined for both marks"
+      },
+      {
+       "answer": "and is (always) directed towards the equilibrium position / in the opposite direction to the displacement",
+       "mark": "B1",
+       "guidance": "Not ‘opposite to the motion / velocity’"
+      }
+     ],
+     "working": [
+      "a = −ω²x: a ∝ x and directed towards the equilibrium position."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "State the conditions for simple harmonic motion.",
+     "answer": "a ∝ x and directed towards equilibrium",
+     "marking_points": [
+      "B1: acceleration (or resultant force) is (directly) proportional to displacement (from equilibrium)",
+      "B1: and is (always) directed towards the equilibrium position / in the opposite direction to the displacement"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.3.1(c)(i)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D3"
+     ],
+     "needs": [
+      "D-shm",
+      "E-shm-a"
+     ],
+     "assumed": "SHM is defined by a = −ω²x.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19(a)(i)"
+      }
+     ],
+     "trap": "Saying the acceleration is opposite to the direction of motion."
+    },
+    {
+     "q": "22(b)(ii)",
+     "text": "<p>Use Fig. 22 to calculate the maximum acceleration of the platform.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "maximum acceleration = ",
+        "m s<sup>−2</sup>"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "ω = 2π/0.40 = 15.7 (rad s<sup>−1</sup>)",
+       "mark": "C1",
+       "guidance": "Period read as 0.40 s; Not 0.20 s"
+      },
+      {
+       "answer": "<i>a</i><sub>max</sub> = 15.7<sup>2</sup> × 0.030 = 7.4 (m s<sup>−2</sup>)",
+       "mark": "A1",
+       "guidance": "Not 740 (amplitude in cm): POT"
+      }
+     ],
+     "working": [
+      "T = 0.40 s, A = 3.0 cm = 0.030 m",
+      "ω = 2π/0.40 = 15.7 rad s⁻¹",
+      "a_max = ω²A = 246.7 × 0.030 = 7.4 m s⁻²"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Maximum acceleration of a vibrating platform from a displacement–time graph.",
+     "answer": "7.4 m s⁻²",
+     "marking_points": [
+      "C1: ω = 2π/0.40 = 15.7 (rad s−1)",
+      "A1: amax = 15.72 × 0.030 = 7.4 (m s−2)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.3.1(c)(i)",
+      "5.3.1(b)",
+      "5.3.1(g)",
+      "5.3.1(a)"
+     ],
+     "moves": [
+      "graph-read",
+      "chain",
+      "units"
+     ],
+     "sub": [
+      "M23",
+      "M1",
+      "E4"
+     ],
+     "needs": [
+      "E-shm-a",
+      "E-omega",
+      "F-shm-graphs"
+     ],
+     "assumed": "a_max = ω²A with A in metres.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "4(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "2(a)"
+      }
+     ],
+     "trap": "Leaving the amplitude in cm."
+    },
+    {
+     "q": "22(b)(iii)",
+     "text": "<p>The platform now vibrates vertically at the same frequency. A small coin rests on the platform.</p><p>Calculate the largest amplitude for which the coin stays in contact with the platform at all times. Explain your reasoning.</p>",
+     "space": {
+      "kind": "lines-calc",
+      "n": 2,
+      "h": 80,
+      "answers": [
+       [
+        "amplitude = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "At the top, the coin loses contact if the downward acceleration needed is greater than <i>g</i> / contact force becomes zero when ω<sup>2</sup><i>A</i> = <i>g</i>",
+       "mark": "M1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>A</i> = 9.81/15.7<sup>2</sup> = 0.040 (m)",
+       "mark": "A1",
+       "guidance": "Allow ecf from (b)(ii) for ω"
+      }
+     ],
+     "working": [
+      "At the top the acceleration is ω²A downwards.",
+      "Contact is lost if ω²A > g.",
+      "A = g/ω² = 9.81/246.7 = 0.040 m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Largest amplitude of a vertically vibrating platform before a coin loses contact.",
+     "answer": "0.040 m",
+     "marking_points": [
+      "M1: At the top, the coin loses contact if the downward acceleration needed is greater than g / contact force becom",
+      "A1: A = 9.81/15.72 = 0.040 (m)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.3.1(c)(i)",
+      "3.2.1(a)",
+      "3.2.1(d)"
+     ],
+     "moves": [
+      "explain-chain",
+      "rearrange"
+     ],
+     "sub": [
+      "P3",
+      "M7"
+     ],
+     "needs": [
+      "E-shm-a",
+      "P-newton2",
+      "P-shm"
+     ],
+     "assumed": "Gravity alone can give the coin a downward acceleration of at most g.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "2(a)"
+      }
+     ],
+     "trap": "Setting the maximum acceleration equal to 4g or ignoring the direction."
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "section": "B",
+   "lor": false,
+   "stem": "",
+   "figure": null,
+   "parts": [
+    {
+     "q": "23(a)",
+     "text": "<p>Define <i>gravitational potential</i> at a point.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "Work done per unit mass to bring a (small test) mass from infinity to the point",
+       "mark": "B1",
+       "guidance": "Not ‘work done to bring 1 kg from infinity’ without ‘per unit mass’ / ‘per kilogram’"
+      }
+     ],
+     "working": [
+      "V = work done per unit mass bringing a mass from infinity to the point."
+     ],
+     "type": "define-state",
+     "command_word": "Define",
+     "context": "Define gravitational potential.",
+     "answer": "work done per unit mass from infinity",
+     "marking_points": [
+      "B1: Work done per unit mass to bring a (small test) mass from infinity to the point"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.4.4(a)"
+     ],
+     "moves": [
+      "definition"
+     ],
+     "sub": [
+      "D1"
+     ],
+     "needs": [
+      "D-grav-potential"
+     ],
+     "assumed": "Potential is energy per unit mass.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "3(a)"
+      }
+     ],
+     "trap": "'Work done on 1 kg' with no 'per unit mass'."
+    },
+    {
+     "q": "23(b)",
+     "text": "<p>Phobos is a moon of Mars. It moves in a circular orbit of radius 9.38 × 10<sup>6</sup> m with a period of 7.66 hours.</p><p>Show that the mass of Mars is about 6.4 × 10<sup>23</sup> kg.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": []
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>GMm</i>/<i>r</i><sup>2</sup> = <i>m</i>ω<sup>2</sup><i>r</i> or <i>T</i><sup>2</sup> = (4π<sup>2</sup>/<i>GM</i>)<i>r</i><sup>3</sup>",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>T</i> = 7.66 × 3600 = 2.76 × 10<sup>4</sup> (s)",
+       "mark": "C1",
+       "guidance": "Not 7.66 hours used directly"
+      },
+      {
+       "answer": "<i>M</i> = 4π<sup>2</sup> × (9.38 × 10<sup>6</sup>)<sup>3</sup> / (6.67 × 10<sup>−11</sup> × (2.76 × 10<sup>4</sup>)<sup>2</sup>) = 6.42 × 10<sup>23</sup> (kg)",
+       "mark": "A1",
+       "guidance": "Answer to at least 3 s.f."
+      }
+     ],
+     "working": [
+      "T = 7.66 × 3600 = 27 576 s",
+      "M = 4π²r³/(GT²)",
+      "M = 4π² × 8.253 × 10²⁰ / (6.67 × 10⁻¹¹ × 7.604 × 10⁸) = 6.42 × 10²³ kg"
+     ],
+     "type": "show-that",
+     "command_word": "Show that",
+     "context": "Mass of Mars from the orbital radius and period of Phobos.",
+     "answer": "6.42 × 10²³ kg",
+     "marking_points": [
+      "C1: GMm/r2 = mω2r or T2 = (4π2/GM)r3",
+      "C1: T = 7.66 × 3600 = 2.76 × 104 (s)",
+      "A1: M = 4π2 × (9.38 × 106)3 / (6.67 × 10−11 × (2.76 × 104)2) = 6.42 × 1023 (kg)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.4.3(c)",
+      "5.4.3(b)",
+      "5.2.1(c)",
+      "5.4.2(a)"
+     ],
+     "moves": [
+      "show-that",
+      "rearrange",
+      "units"
+     ],
+     "sub": [
+      "M8",
+      "M3",
+      "E6"
+     ],
+     "needs": [
+      "E-kepler3",
+      "P-centripetal",
+      "E-newton-grav"
+     ],
+     "assumed": "Gravitational force provides the centripetal force.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "9"
+      }
+     ],
+     "trap": "Leaving the period in hours."
+    },
+    {
+     "q": "23(c)",
+     "text": "<p>Radius of Mars = 3.39 × 10<sup>6</sup> m</p><p>A spacecraft of mass 1200 kg moves from a circular orbit 400 km above the surface of Mars to a point on the orbit of Phobos.</p><p>Calculate the change in the gravitational potential energy of the spacecraft.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 130,
+      "answers": [
+       [
+        "change in gravitational potential energy = ",
+        "J"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>r</i><sub>1</sub> = 3.39 × 10<sup>6</sup> + 0.40 × 10<sup>6</sup> = 3.79 × 10<sup>6</sup> (m)",
+       "mark": "C1",
+       "guidance": "Not 4.0 × 10<sup>5</sup> m as the distance from the centre"
+      },
+      {
+       "answer": "Δ<i>E</i> = <i>GMm</i>(1/<i>r</i><sub>1</sub> − 1/<i>r</i><sub>2</sub>) = 6.67 × 10<sup>−11</sup> × 6.42 × 10<sup>23</sup> × 1200 × (1/3.79 × 10<sup>6</sup> − 1/9.38 × 10<sup>6</sup>)",
+       "mark": "C1",
+       "guidance": "Allow 6.4 × 10<sup>23</sup> kg"
+      },
+      {
+       "answer": "Δ<i>E</i> = (+)8.1 × 10<sup>9</sup> (J)",
+       "mark": "A1",
+       "guidance": "Allow 8.0–8.1 × 10<sup>9</sup> J; Not a negative value for the change (energy increases)<br>Not <i>mg</i>Δ<i>h</i> with any value of <i>g</i>: XP"
+      }
+     ],
+     "working": [
+      "r1 = 3.79 × 10⁶ m, r2 = 9.38 × 10⁶ m",
+      "Ep = −GMm/r",
+      "ΔEp = GMm(1/r1 − 1/r2) = 5.14 × 10¹⁶ × (2.639 × 10⁻⁷ − 1.066 × 10⁻⁷) = 8.08 × 10⁹ J"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Change in gravitational potential energy of a spacecraft moving from low Mars orbit to Phobos orbit.",
+     "answer": "8.1 × 10⁹ J",
+     "marking_points": [
+      "C1: r1 = 3.39 × 106 + 0.40 × 106 = 3.79 × 106 (m)",
+      "C1: ΔE = GMm(1/r1 − 1/r2) = 6.67 × 10−11 × 6.42 × 1023 × 1200 × (1/3.79 × 106 − 1/9.38 × 106)",
+      "A1: ΔE = (+)8.1 × 109 (J)"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.4.4(d)",
+      "5.4.4(b)",
+      "5.4.2(c)"
+     ],
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "sub": [
+      "M5",
+      "M25",
+      "E7"
+     ],
+     "needs": [
+      "E-E=mVg",
+      "E-Vg"
+     ],
+     "assumed": "Ep = −GMm/r with r measured from the centre of Mars.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "15"
+      }
+     ],
+     "trap": "Using altitude instead of distance from the centre; using mgh far from the surface."
+    },
+    {
+     "q": "23(d)",
+     "text": "<p>Calculate the escape velocity from the surface of Mars.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 70,
+      "answers": [
+       [
+        "escape velocity = ",
+        "m s<sup>−1</sup>"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "<i>v</i> = √(2 × 6.67 × 10<sup>−11</sup> × 6.42 × 10<sup>23</sup> / 3.39 × 10<sup>6</sup>) = 5.0 × 10<sup>3</sup> (m s<sup>−1</sup>)",
+       "mark": "B1",
+       "guidance": "Allow 5.0 km s<sup>−1</sup>; Not 3.6 × 10<sup>3</sup> (factor of 2 missing)"
+      }
+     ],
+     "working": [
+      "½mv² = GMm/R",
+      "v = √(2GM/R) = 5.0 × 10³ m s⁻¹"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Escape velocity from the surface of Mars.",
+     "answer": "5.0 × 10³ m s⁻¹",
+     "marking_points": [
+      "B1: v = √(2 × 6.67 × 10−11 × 6.42 × 1023 / 3.39 × 106) = 5.0 × 103 (m s−1)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.4.4(e)",
+      "3.3.1(c)"
+     ],
+     "moves": [
+      "energy"
+     ],
+     "sub": [
+      "E1"
+     ],
+     "needs": [
+      "E-escape"
+     ],
+     "assumed": "Kinetic energy at launch equals GMm/R.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "22(b)"
+      }
+     ],
+     "trap": "Leaving out the 2 (orbital speed formula)."
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "section": "B",
+   "lor": false,
+   "stem": "<p>Star <b>X</b> is a main sequence star. Its luminosity is 1.6 × 10<sup>27</sup> W.</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "24(a)(i)",
+     "text": "<p>The intensity of the radiation from star <b>X</b> is greatest at a wavelength of 420 nm. Use Wien’s displacement law, λ<sub>max</sub><i>T</i> = 2.9 × 10<sup>−3</sup> m K, to calculate the surface temperature of star <b>X</b>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 60,
+      "answers": [
+       [
+        "temperature = ",
+        "K"
+       ]
+      ]
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "<i>T</i> = 2.9 × 10<sup>−3</sup>/420 × 10<sup>−9</sup> = 6900 (K)",
+       "mark": "B1",
+       "guidance": "Allow 6.9 × 10<sup>3</sup> K"
+      }
+     ],
+     "working": [
+      "T = 2.9 × 10⁻³ / 4.20 × 10⁻⁷ = 6900 K"
+     ],
+     "type": "calculation-single-step",
+     "command_word": "Calculate",
+     "context": "Surface temperature of a star from Wien's law.",
+     "answer": "6900 K",
+     "marking_points": [
+      "B1: T = 2.9 × 10−3/420 × 10−9 = 6900 (K)"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.5.2(i)",
+      "2.1.2(e)"
+     ],
+     "moves": [
+      "rearrange",
+      "units"
+     ],
+     "sub": [
+      "M1",
+      "M7"
+     ],
+     "needs": [
+      "E-wien"
+     ],
+     "assumed": "λmax T = constant.",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "19(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(b)(i)"
+      }
+     ],
+     "trap": "Not converting nm to m."
+    },
+    {
+     "q": "24(a)(ii)",
+     "text": "<p>Calculate the radius of star <b>X</b>.</p>",
+     "space": {
+      "kind": "calc",
+      "h": 120,
+      "answers": [
+       [
+        "radius = ",
+        "m"
+       ]
+      ]
+     },
+     "marks": 3,
+     "ms": [
+      {
+       "answer": "<i>L</i> = 4π<i>r</i><sup>2</sup>σ<i>T</i><sup>4</sup>",
+       "mark": "C1",
+       "guidance": ""
+      },
+      {
+       "answer": "<i>r</i><sup>2</sup> = 1.6 × 10<sup>27</sup> / (4π × 5.67 × 10<sup>−8</sup> × 6900<sup>4</sup>)",
+       "mark": "C1",
+       "guidance": "Allow ecf from (a)(i)"
+      },
+      {
+       "answer": "<i>r</i> = 9.9 × 10<sup>8</sup> (m)",
+       "mark": "A1",
+       "guidance": "Allow 9.9–10 × 10<sup>8</sup> m; Not 9.9 × 10<sup>17</sup> (square root not taken)"
+      }
+     ],
+     "working": [
+      "r = √(L/(4πσT⁴))",
+      "T⁴ = 6900⁴ = 2.27 × 10¹⁵ K⁴",
+      "r = √(1.6 × 10²⁷/(4π × 5.67 × 10⁻⁸ × 2.27 × 10¹⁵)) = 9.9 × 10⁸ m"
+     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Radius of a star from luminosity and Wien temperature using Stefan's law.",
+     "answer": "9.9 × 10⁸ m",
+     "marking_points": [
+      "C1: L = 4πr2σT4",
+      "C1: r2 = 1.6 × 1027 / (4π × 5.67 × 10−8 × 69004)",
+      "A1: r = 9.9 × 108 (m)"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.5.2(j)",
+      "5.5.2(k)"
+     ],
+     "moves": [
+      "rearrange",
+      "chain"
+     ],
+     "sub": [
+      "M8",
+      "M5"
+     ],
+     "needs": [
+      "E-stefan"
+     ],
+     "assumed": "Stefan's law L = 4πr²σT⁴.",
+     "scaffolded": false,
+     "steps": 3,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(a)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "3(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "23(a)"
+      }
+     ],
+     "trap": "Forgetting the square root or the fourth power."
+    },
+    {
+     "q": "24(b)(i)",
+     "text": "<p>Fig. 24 is a Hertzsprung–Russell (HR) diagram. The position of star <b>X</b> is shown. Star <b>X</b> has a mass of about 1.3 solar masses.</p><div class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"380\" viewBox=\"0 0 520 380\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"110\" y1=\"330\" x2=\"490\" y2=\"330\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"110\" y1=\"330\" x2=\"110\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"105\" y1=\"330\" x2=\"110\" y2=\"330\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"335\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">−4</tspan></text><line x1=\"105\" y1=\"270\" x2=\"110\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"275\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">−2</tspan></text><line x1=\"105\" y1=\"210\" x2=\"110\" y2=\"210\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"215\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">0</tspan></text><line x1=\"105\" y1=\"150\" x2=\"110\" y2=\"150\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"155\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">2</tspan></text><line x1=\"105\" y1=\"90\" x2=\"110\" y2=\"90\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"95\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">4</tspan></text><line x1=\"105\" y1=\"30\" x2=\"110\" y2=\"30\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"101\" y=\"35\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10<tspan baseline-shift=\"super\" font-size=\"10\">6</tspan></text><line x1=\"110\" y1=\"330\" x2=\"110\" y2=\"335\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"110\" y=\"350\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">40 000</text><line x1=\"205\" y1=\"330\" x2=\"205\" y2=\"335\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"205\" y=\"350\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">20 000</text><line x1=\"300\" y1=\"330\" x2=\"300\" y2=\"335\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"300\" y=\"350\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">10 000</text><line x1=\"395\" y1=\"330\" x2=\"395\" y2=\"335\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"395\" y=\"350\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">5000</text><line x1=\"490\" y1=\"330\" x2=\"490\" y2=\"335\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"490\" y=\"350\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2500</text><text x=\"490\" y=\"372\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">surface temperature / K</text><text x=\"50\" y=\"180\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" transform=\"rotate(-90 50 180)\">luminosity / <tspan font-style=\"italic\">L</tspan><tspan baseline-shift=\"sub\" font-size=\"10\">☉</tspan></text><polygon points=\"128.3,37.5 205,76.5 300,136.5 348.88,169.5 374.66,196.5 409.44,220.5 443.88,247.5 474.47,280.5 474.47,307.5 443.88,274.5 409.44,247.5 374.66,223.5 348.88,196.5 300,163.5 205,103.5 128.3,64.5\" fill=\"#d9d9d9\" stroke-width=\"0.8\"/><text x=\"314.44\" y=\"198\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">main sequence</text><circle cx=\"350.86\" cy=\"191.4\" r=\"4\" fill=\"#000\" stroke-width=\"0\"/><text x=\"358.86\" y=\"183.4\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-weight=\"bold\">X</text></svg></div><p style=\"text-align:center\"><b>Fig. 24</b></p><p>On Fig. 24, draw the path that star <b>X</b> will follow after it leaves the main sequence. Label the final stage.</p>",
+     "space": {
+      "kind": "figure"
+     },
+     "marks": 2,
+     "ms": [
+      {
+       "answer": "Line from <b>X</b> up and to the right to the red giant region (high luminosity, low temperature)",
+       "mark": "B1",
+       "guidance": "Region labelled red giant"
+      },
+      {
+       "answer": "Line then to the left and down to the white dwarf region (low luminosity, high temperature, below main sequence)",
+       "mark": "B1",
+       "guidance": "Region labelled white dwarf; Not path to supergiant / neutron star / black hole"
+      }
+     ],
+     "working": [
+      "Red giant (upper right) → planetary nebula → white dwarf (lower left)."
+     ],
+     "type": "sketch-draw",
+     "command_word": "Draw",
+     "context": "Draw the evolutionary path of a 1.3 solar-mass star on an HR diagram.",
+     "answer": "X → red giant → white dwarf",
+     "marking_points": [
+      "B1: Line from X up and to the right to the red giant region (high luminosity, low temperature)",
+      "B1: Line then to the left and down to the white dwarf region (low luminosity, high temperature, below main sequenc"
+     ],
+     "difficulty": 2,
+     "spec_points": [
+      "5.5.1(g)",
+      "5.5.1(c)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F4"
+     ],
+     "needs": [
+      "F-hr-diagram",
+      "F-low-mass-star"
+     ],
+     "assumed": "A low-mass star becomes a red giant then a white dwarf.",
+     "scaffolded": false,
+     "steps": 2,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "19(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "19(a)"
+      }
+     ],
+     "trap": "Drawing a path to a red supergiant or supernova."
+    },
+    {
+     "q": "24(b)(ii)",
+     "text": "<p>State what prevents the gravitational collapse of the final stage of star <b>X</b>.</p>",
+     "space": {
+      "kind": "lines",
+      "n": 2
+     },
+     "marks": 1,
+     "ms": [
+      {
+       "answer": "electron degeneracy pressure",
+       "mark": "B1",
+       "guidance": "Allow ‘electrons cannot occupy the same quantum state (Pauli)’; Not ‘radiation pressure’ / ‘fusion’"
+      }
+     ],
+     "working": [
+      "Electron degeneracy pressure."
+     ],
+     "type": "define-state",
+     "command_word": "State",
+     "context": "What prevents a white dwarf collapsing.",
+     "answer": "electron degeneracy pressure",
+     "marking_points": [
+      "B1: electron degeneracy pressure"
+     ],
+     "difficulty": 1,
+     "spec_points": [
+      "5.5.1(d)"
+     ],
+     "moves": [
+      "recall-fact"
+     ],
+     "sub": [
+      "F5"
+     ],
+     "needs": [
+      "D-white-dwarf-terms"
+     ],
+     "assumed": "White dwarfs are supported by electron degeneracy pressure (below the Chandrasekhar limit).",
+     "scaffolded": false,
+     "steps": 1,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "14"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "21(c)(ii)"
+      }
+     ],
+     "trap": "Radiation pressure from fusion, which has stopped."
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "section": "B",
+   "lor": true,
+   "stem": "<p>A dark line in the spectrum of calcium has a wavelength of 393.4 nm when measured in a laboratory. The table shows the wavelength of the same line in the spectra of four distant galaxies, and the distance of each galaxy from the Earth.</p><table><thead><tr><th>galaxy</th><th>distance / Mpc</th><th>observed wavelength / nm</th></tr></thead><tbody><tr><td>P</td><td>40</td><td>397.2</td></tr><tr><td>Q</td><td>95</td><td>401.9</td></tr><tr><td>R</td><td>150</td><td>407.3</td></tr><tr><td>S</td><td>220</td><td>413.5</td></tr></tbody></table><p>1 Mpc = 3.09 × 10<sup>22</sup> m</p>",
+   "figure": null,
+   "parts": [
+    {
+     "q": "25",
+     "text": "<p>Use the data to determine a value for the Hubble constant <i>H</i><sub>0</sub> and estimate the age of the universe.</p><p>Explain how this, and other evidence, supports the Big Bang theory. Discuss the limitations of your estimate.</p>",
+     "space": {
+      "kind": "lor",
+      "n": 18
+     },
+     "marks": 6,
+     "ms": [
+      {
+       "answer": "Use level of response criteria to award a mark",
+       "mark": "B1",
+       "guidance": "Δλ/λ is the laboratory wavelength in the denominator; dividing by observed λ is a minor error<br>Ignore the final unit of age if correct in s or years"
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      },
+      {
+       "answer": "",
+       "mark": "B1",
+       "guidance": ""
+      }
+     ],
+     "ms_levels": {
+      "L3": "<b>Level 3 (5–6 marks)</b><br>Correct <i>H</i><sub>0</sub> <b>and</b> age in s or years, <b>and</b> explains how the data and CMB support the Big Bang, <b>and</b> discusses at least one limitation.<br><i>There is a well-developed line of reasoning which is clear and logically structured. The information presented is relevant and substantiated.</i>",
+      "L2": "<b>Level 2 (3–4 marks)</b><br>Correct <i>H</i><sub>0</sub> or age (allow one error), <b>and</b> some explanation of evidence <b>or</b> limitations.<br><i>There is a line of reasoning presented with some structure. The information presented is in the most part relevant and supported by some evidence.</i>",
+      "L1": "<b>Level 1 (1–2 marks)</b><br>Some calculation (e.g. one recession speed) <b>or</b> a simple statement of evidence.<br><i>There is an attempt at a logical structure with a line of reasoning. The information is in the most part relevant.</i>",
+      "L0": "<b>0 marks</b><br>No response or no response worthy of credit."
+     },
+     "ms_indicative": {
+      "Analysis": [
+       "Δλ for each galaxy: 3.8, 8.5, 13.9, 20.1 nm",
+       "<i>v</i> = <i>c</i>Δλ/λ: 2.9 × 10<sup>3</sup>, 6.5 × 10<sup>3</sup>, 1.06 × 10<sup>4</sup>, 1.53 × 10<sup>4</sup> km s<sup>−1</sup>",
+       "<i>H</i><sub>0</sub> = <i>v</i>/<i>d</i> ≈ 70 km s<sup>−1</sup> Mpc<sup>−1</sup> (mean, or gradient of <i>v</i> against <i>d</i>); allow 68–72",
+       "<i>H</i><sub>0</sub> = 70 × 10<sup>3</sup>/3.09 × 10<sup>22</sup> = 2.3 × 10<sup>−18</sup> s<sup>−1</sup>",
+       "age ≈ 1/<i>H</i><sub>0</sub> = 4.4 × 10<sup>17</sup> s ≈ 1.4 × 10<sup>10</sup> years"
+      ],
+      "Evidence": [
+       "All galaxies are red shifted, so they are receding",
+       "Recession speed ∝ distance (Hubble’s law): the universe is expanding (space itself expands)",
+       "Running the expansion backwards suggests the universe began from a single point / very hot, dense state",
+       "Microwave background radiation (CMB) at about 2.7 K is the stretched (red-shifted) radiation from the early universe",
+       "CMB is almost isotropic, consistent with the cosmological principle"
+      ],
+      "Limitations": [
+       "Only four galaxies / small sample; scatter in <i>v</i>/<i>d</i>",
+       "Distances to galaxies are uncertain",
+       "Galaxies have peculiar (local) velocities",
+       "Age assumes the expansion rate has been constant; dark energy means the expansion is accelerating",
+       "Doppler equation only valid for <i>v</i> ≪ <i>c</i>"
+      ]
+     },
+     "working": [
+      "Δλ = 3.8, 8.5, 13.9, 20.1 nm",
+      "v = cΔλ/λ = 2900, 6480, 10 600, 15 300 km s⁻¹",
+      "v/d = 72, 68, 71, 70 → H0 ≈ 70 km s⁻¹ Mpc⁻¹",
+      "H0 = 70 × 10³ / 3.09 × 10²² = 2.3 × 10⁻¹⁸ s⁻¹",
+      "t ≈ 1/H0 = 4.4 × 10¹⁷ s ≈ 1.4 × 10¹⁰ years"
+     ],
+     "type": "level-of-response",
+     "command_word": "Explain",
+     "context": "Find H0 from galaxy redshifts and distances, estimate the age of the universe, link to Big Bang evidence and limitations.",
+     "answer": "H0 ≈ 70 km s⁻¹ Mpc⁻¹; age ≈ 1.4 × 10¹⁰ years",
+     "marking_points": [
+      "Analysis: v = cΔλ/λ for each galaxy; H0 = v/d ≈ 70 km s⁻¹ Mpc⁻¹",
+      "Converts H0 to s⁻¹ and age ≈ 1/H0 ≈ 1.4 × 10¹⁰ years",
+      "Evidence: red shift ∝ distance shows expansion; CMB at about 2.7 K",
+      "Limitations: only four galaxies, distance uncertainty, peculiar velocities, expansion rate not constant"
+     ],
+     "difficulty": 3,
+     "spec_points": [
+      "5.5.3(f)",
+      "5.5.3(e)",
+      "5.5.3(g)",
+      "5.5.3(i)",
+      "5.5.3(m)",
+      "5.5.3(k)",
+      "5.5.3(h)",
+      "5.5.3(j)",
+      "5.5.3(d)",
+      "5.5.3(n)",
+      "5.5.3(o)",
+      "5.5.2(f)",
+      "1.1.3(a)",
+      "1.1.4(a)"
+     ],
+     "moves": [
+      "chain",
+      "evaluate",
+      "units",
+      "estimate"
+     ],
+     "sub": [
+      "E4",
+      "M4",
+      "M13"
+     ],
+     "needs": [
+      "E-doppler-em",
+      "E-hubble",
+      "F-big-bang-evidence",
+      "D-hubble-constant",
+      "P-big-bang"
+     ],
+     "assumed": "Doppler shift gives recession speed; Hubble’s law v = H0d; age ≈ 1/H0.",
+     "scaffolded": false,
+     "steps": 5,
+     "transfers": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "14"
+      }
+     ],
+     "trap": "Dividing Δλ by the observed wavelength; leaving H0 in km s⁻¹ Mpc⁻¹ when finding the age."
+    }
+   ]
+  }
+ ]
+}

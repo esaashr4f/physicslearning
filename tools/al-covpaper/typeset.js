@@ -216,7 +216,7 @@ async function main() {
       <div class="info"><h4>INSTRUCTIONS</h4><ul><li>Use black ink. You can use an HB pencil, but only for graphs and diagrams.</li><li>Write your answer to each question in the space provided.</li><li>${meta.instr}</li><li>Where appropriate, your answer should be supported with working. Marks might be given for using a correct method, even if your answer is wrong.</li></ul>
       <h4>INFORMATION</h4><ul><li>The total mark for this paper is <b>${data.questions.reduce((t, q) => t + q.parts.reduce((u, p) => u + (+p.marks || 0), 0), 0)}</b>.</li><li>The marks for each question are shown in brackets <b>[ ]</b>.</li><li>Quality of extended response will be assessed in questions marked with an asterisk (*).</li><li>This document has <b>${N}</b> pages.</li></ul>
       <h4>ADVICE</h4><ul><li>Read each question carefully before you start your answer.</li></ul></div>
-      <div class="note">Written for private revision. Not an OCR publication.</div></div>`;
+      <div class="note">Written for private revision. Not an official exam board publication.</div></div>`;
     root.appendChild(cover);
     pages.forEach((pg, k) => {
       const pn = k + 2; const d = document.createElement('div'); d.className = 'page';
