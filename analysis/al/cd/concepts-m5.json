@@ -1,0 +1,2495 @@
+{
+ "concepts": [
+  {
+   "id": "c5-temperature",
+   "title": "Temperature, internal energy and the kinetic model",
+   "module": 5,
+   "principle": "Temperature measures the average random kinetic energy of the particles, and it decides which way energy flows. Internal energy is the total random kinetic plus potential energy of all the particles, so it can rise while the temperature stays still.",
+   "spec": [
+    "5.1.1(a)",
+    "5.1.1(b)",
+    "5.1.1(c)",
+    "5.1.1(d)",
+    "5.1.2(a)",
+    "5.1.2(b)",
+    "5.1.2(c)",
+    "5.1.2(d)",
+    "5.1.2(e)",
+    "5.1.2(f)",
+    "5.1.2(g)"
+   ],
+   "idea": [
+    "Put a hot spoon in cold water and energy flows from the spoon to the water until both reach the same temperature. Then nothing more changes overall: the two are in thermal equilibrium. Notice what decides the direction: not which object holds more energy (a bath of lukewarm water holds far more than a red hot nail) but which is at the higher temperature. Energy always flows from higher temperature to lower temperature, and thermal equilibrium means no net flow because the temperatures are equal.",
+    "Why does temperature behave like this? Zoom in. Every substance is made of particles that are always moving randomly. In a solid they sit close together in a fixed, ordered lattice and vibrate about fixed positions. In a liquid they are still close together but disordered, sliding past one another. In a gas they are far apart, moving fast and randomly in straight lines between collisions. Temperature is a measure of the average random kinetic energy of those particles. Two objects at the same temperature have particles with the same mean kinetic energy, whatever the material.",
+    "Internal energy is the grand total: the sum of the randomly distributed kinetic energies and potential energies of all the particles. Kinetic energy comes from the motion; potential energy comes from the forces between particles, which depend on how far apart they are. Heat a solid and its particles vibrate with bigger amplitude, so kinetic energy and temperature rise. But during melting or boiling the temperature stays constant: the energy goes into pulling the particles apart against their attractions, which raises their potential energy. Mean kinetic energy is constant, potential energy rises, so internal energy still increases.",
+    "The Celsius scale is built on the properties of water. Physics needs a scale that does not depend on any particular substance: the absolute (thermodynamic) scale, measured in kelvin. Its zero, absolute zero, is the lowest possible temperature, where a substance has its minimum internal energy. A temperature difference is the same size in kelvin and in °C, so to convert you just add 273: T(K) ≈ θ(°C) + 273.",
+    "Brownian motion is the visible evidence. Smoke particles in air, seen under a microscope, jiggle about randomly. They are being hit unevenly by air molecules far too small to see, which tells you the air molecules are moving fast and randomly."
+   ],
+   "buildup": [
+    "1. Two objects in thermal contact exchange energy; the net flow is from higher to lower temperature.",
+    "2. Thermal equilibrium is reached when they are at the same temperature: no net energy transfer.",
+    "3. The absolute scale starts at absolute zero (0 K), where internal energy is a minimum. T(K) ≈ θ(°C) + 273, and a change of 1 K equals a change of 1 °C.",
+    "4. Internal energy U = Σ(random kinetic energy) + Σ(potential energy) over all particles.",
+    "5. Heating a single phase: particles move faster (or vibrate with larger amplitude), mean kinetic energy rises, temperature rises, U rises.",
+    "6. Changing phase at constant temperature: mean kinetic energy is constant; separation and potential energy increase as bonds are broken or weakened, so U still rises.",
+    "7. Cooling reverses each step: during freezing or condensing, U falls at constant temperature as potential energy decreases."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Energy flows from the object with more energy to the object with less.",
+     "right": "Energy flows because of a temperature difference, from higher to lower temperature, whatever the total energies are."
+    },
+    {
+     "wrong": "During melting the temperature is constant, so the internal energy is constant.",
+     "right": "Internal energy increases during melting: the potential energy of the particles rises while their mean kinetic energy stays constant."
+    },
+    {
+     "wrong": "Particles in a solid are stationary.",
+     "right": "They vibrate about fixed positions in a lattice; the amplitude of vibration increases as temperature rises."
+    },
+    {
+     "wrong": "Absolute zero is 0 °C.",
+     "right": "Absolute zero is 0 K, about −273 °C: the temperature at which internal energy is a minimum."
+    },
+    {
+     "wrong": "At the same temperature, water molecules have more kinetic energy than metal atoms because they can move about.",
+     "right": "At the same temperature the mean kinetic energy of the particles is the same in both; what differs is the arrangement and the potential energy."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Describe the arrangement and motion of particles in a solid and a liquid",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "5"
+      }
+     ]
+    },
+    {
+     "shape": "Define internal energy",
+     "moves": [
+      "definition"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "22(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(a)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Explain what happens to kinetic, potential and internal energy during melting or boiling",
+     "moves": [
+      "explain-chain"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "19(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "3(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Multiple choice on energy changes during a change of state",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "9"
+      }
+     ]
+    },
+    {
+     "shape": "Thermal equilibrium, direction of energy flow, absolute zero and kelvin conversion",
+     "moves": [
+      "recall-fact",
+      "units",
+      "explain-chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "4"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(c)(i)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Energy goes from hot to cold.",
+     "write": "Energy is transferred from the region at higher temperature to the region at lower temperature. Say 'temperature', never 'more energy'."
+    },
+    {
+     "understand": "Equilibrium is a balance of flows.",
+     "write": "Thermal equilibrium: no net transfer of energy between the objects because they are at the same temperature. For a lamp or heater, the temperature is steady when the rate of energy input equals the rate of energy loss."
+    },
+    {
+     "understand": "Internal energy belongs to the particles.",
+     "write": "Internal energy is the sum of the randomly distributed kinetic and potential energies of the particles (atoms or molecules). Name the particles and both energies."
+    },
+    {
+     "understand": "Temperature fixed means kinetic energy fixed.",
+     "write": "During melting: temperature constant so mean kinetic energy of the particles is constant; separation increases so potential energy increases; therefore internal energy increases."
+    },
+    {
+     "understand": "Solids vibrate, liquids slide.",
+     "write": "Solid: close together, regular lattice, vibrate about fixed positions, amplitude increases with temperature. Liquid: close together, disordered, move randomly past each other."
+    },
+    {
+     "understand": "Zero kelvin is the floor.",
+     "write": "Absolute zero is 0 K (−273 °C), the temperature at which a substance has minimum internal energy."
+    }
+   ],
+   "traps": [
+    "Writing that kinetic energy 'does not increase' during melting is not the same as saying it is constant, and examiners refused it (jun2025 Paper 1 Q19(b)).",
+    "Defining internal energy without mentioning particles, or as 'total heat', scores nothing (jun2019 Paper 1 Q21(c)).",
+    "Saying the solid particles 'vibrate more' is too vague; the scheme wants vibration with a larger amplitude, and describing only one phase caps the answer (jun2019 Paper 1 Q21(a)).",
+    "Claiming internal energy is constant because the temperature is constant is the classic wrong answer in boiling and melting questions (jun2022 Paper 1 Q19(a), jun2017 Paper 1 Q22(b)).",
+    "Giving 0 °C as absolute zero loses the mark outright (nov2021 Paper 1 Q18(b)(iii)).",
+    "In energy balance questions, talking about resistance or gas laws instead of rates of energy gain and loss scored little (jun2024 Paper 1 Q20(c)(i))."
+   ],
+   "stats": {
+    "parts": 14,
+    "marks": 26,
+    "sessions": 8
+   }
+  },
+  {
+   "id": "c5-heat",
+   "title": "Specific heat capacity and specific latent heat",
+   "module": 5,
+   "principle": "Energy supplied to a substance either raises its temperature (E = mcΔθ) or changes its phase at constant temperature (E = mL). Each is a property per kilogram, so mass, temperature change and phase change can be tracked step by step.",
+   "spec": [
+    "5.1.3(a)",
+    "5.1.3(b)(i)",
+    "5.1.3(b)(ii)",
+    "5.1.3(c)",
+    "5.1.3(d)(i)",
+    "5.1.3(d)(ii)"
+   ],
+   "idea": [
+    "Put the same heater in a kilogram of water and a kilogram of copper. The copper heats up about ten times faster. Specific heat capacity c tells you how stubborn a substance is: it is the energy needed to raise the temperature of 1 kg by 1 K. Water has a very large value, about 4200 J kg⁻¹ K⁻¹, copper about 390 J kg⁻¹ K⁻¹. So E = mcΔθ, where Δθ is a temperature change (the same number in °C or K).",
+    "At the melting point something different happens. Energy keeps going in but the temperature stops rising until all the solid has melted. That energy is breaking the structure, not speeding particles up. Specific latent heat L is the energy needed to change the phase of 1 kg of substance without any change in temperature: fusion for solid to liquid, vaporisation for liquid to gas. So E = mL. Vaporisation needs far more energy than fusion (for water about 2.26 MJ kg⁻¹ against 0.33 MJ kg⁻¹) because the particles must be separated completely.",
+    "Real problems chain these stages together. Ice at −10 °C turned into steam needs: warm the ice, melt it, warm the water to 100 °C, boil it. A temperature–time graph for a steady heater shows sloping sections (single phase, E = mcΔθ) and flat plateaus (phase change, E = mL). Since the energy per second is fixed, a steeper slope means a smaller c, and a longer plateau means more energy in that phase change.",
+    "The required practicals use an electrical heater, so the energy supplied is E = VIt (or Pt). For c you measure the temperature rise of a metal block or a liquid; for L you measure the mass that melts or boils away. Some energy always escapes to the surroundings, so the measured energy supplied is more than the energy that went into the sample, making c or L come out too big. A control experiment (an identical funnel of ice with the heater off) measures how much ice the surroundings melt, which you subtract."
+   ],
+   "buildup": [
+    "1. Specific heat capacity: c = E/(mΔθ), energy per unit mass per unit temperature change. Unit J kg⁻¹ K⁻¹.",
+    "2. Specific latent heat: L = E/m, energy per unit mass to change phase at constant temperature. Unit J kg⁻¹.",
+    "3. Electrical energy supplied: E = VIt = Pt, with t in seconds.",
+    "4. For a heating graph at constant power P: P = mc × (Δθ/Δt), so c = P/(m × gradient). Steeper gradient means smaller c.",
+    "5. For a plateau of duration t: L = Pt/m.",
+    "6. Energy balance: energy supplied = energy gained by sample + energy lost to surroundings. If losses are ignored, c and L are overestimated.",
+    "7. Control method: Δm(sample) = m(heated funnel) − m(control funnel); L = Pt/Δm.",
+    "8. Multi-stage: E(total) = m c(solid) Δθ₁ + m L(f) + m c(liquid) Δθ₂ + m L(v) + ..., one term per stage."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Specific heat capacity is equal to 1 / gradient of the temperature–time graph.",
+     "right": "c is inversely proportional to the gradient for the same power and mass: c = P/(m × gradient). It is not just the reciprocal."
+    },
+    {
+     "wrong": "Steam turning into ice releases only the latent heat of vaporisation.",
+     "right": "It condenses and then freezes, so it releases m(L(vaporisation) + L(fusion)), plus any energy from temperature changes."
+    },
+    {
+     "wrong": "Δθ in E = mcΔθ is the final temperature.",
+     "right": "Δθ is the change in temperature, e.g. 100 − 20 = 80 K, not 100 K."
+    },
+    {
+     "wrong": "Energy losses make the measured c smaller.",
+     "right": "Losses mean more energy is supplied than the sample absorbs, so the calculated c (or L) comes out larger than the true value."
+    },
+    {
+     "wrong": "The definition of latent heat is the energy to melt a substance.",
+     "right": "It must be per unit mass and at constant temperature: energy per kilogram to change phase without a change in temperature."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Multi-stage energy calculation: heat to a temperature then change phase",
+     "moves": [
+      "chain",
+      "energy"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "20(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "19(b)(iv)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "6(b)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Find c or L from a temperature–time heating graph",
+     "moves": [
+      "graph-read",
+      "chain",
+      "explain-chain"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "18(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Electrical method with energy losses or a control experiment (often level of response)",
+     "moves": [
+      "energy",
+      "explain-chain",
+      "evaluate"
+     ],
+     "marks_typical": "3–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "17(a)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "3(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "6(b)(iii)"
+      }
+     ]
+    },
+    {
+     "shape": "Quick multiple choice: power, time, units or efficiency with E = mcΔθ or E = mL",
+     "moves": [
+      "chain",
+      "units",
+      "rearrange"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "3"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "6"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "7"
+      }
+     ]
+    },
+    {
+     "shape": "Define specific latent heat, explain it at particle level, or sketch a heating and cooling curve",
+     "moves": [
+      "definition",
+      "explain-chain",
+      "graph-draw"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "6(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "6(b)(iv)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "c is how much energy a kilogram needs per degree.",
+     "write": "Specific heat capacity: the energy required per unit mass to raise the temperature by 1 K (or 1 °C)."
+    },
+    {
+     "understand": "L is the energy per kilogram for a phase change.",
+     "write": "Specific latent heat of fusion: the energy required per unit mass to change a substance from solid to liquid without any change in temperature."
+    },
+    {
+     "understand": "Each stage gets its own term.",
+     "write": "Write a separate line for each stage: 'heating water: 0.50 × 4200 × 80 = 1.68 × 10⁵ J; boiling: m × 2.26 × 10⁶ J', then add or subtract."
+    },
+    {
+     "understand": "Steeper slope, smaller c.",
+     "write": "Same power and mass, so from E = mcΔθ, a larger gradient means a larger Δθ per joule, so a smaller c. Quote both gradients from the graph."
+    },
+    {
+     "understand": "Heaters supply Pt.",
+     "write": "Energy supplied = Pt = VIt, with t in seconds (convert minutes and hours first)."
+    },
+    {
+     "understand": "Losses inflate the answer.",
+     "write": "Energy is lost to the surroundings, so the energy supplied is greater than the energy absorbed and the value of c or L is too large. Improve by insulating or using a control."
+    }
+   ],
+   "traps": [
+    "Using the final temperature instead of the change (100 K instead of 80 K) throws the whole chain out (jun2017 Paper 1 Q20(b)).",
+    "For steam that condenses and then freezes, using only one latent heat earned just 1 mark of 4 (jun2022 Paper 1 Q19(b)(iv)).",
+    "Ignoring the control funnel attributes all the melting to the heater and gives the wrong L (nov2020 Paper 1 Q17(b)).",
+    "Reading the wrong time interval for a plateau (63 s instead of 56 s) or forgetting to convert grams to kilograms are the reported slips on heating graphs (nov2021 Paper 1 Q18(a)).",
+    "A heating and cooling sketch with no flat section at the melting temperature scored zero (jun2023 Paper 3 Q6(b)(iv)).",
+    "Leaving latent heat in kJ, or minutes unconverted, gives a power of ten error in quick multiple choice items (jun2018 Paper 1 Q3 and Q6).",
+    "Efficiency: the useful energy is the supplied energy multiplied by the efficiency, not divided by it (jun2025 Paper 1 Q2)."
+   ],
+   "stats": {
+    "parts": 25,
+    "marks": 66,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c5-gas",
+   "title": "Ideal gases and kinetic theory",
+   "module": 5,
+   "principle": "Gas pressure is the result of countless molecular collisions with the walls. Modelling those collisions with Newton's laws gives pV = ⅓Nm⟨c²⟩, and matching it to the experimental law pV = NkT shows that the mean kinetic energy of a molecule is (3/2)kT, with T in kelvin.",
+   "spec": [
+    "5.1.4(a)",
+    "5.1.4(b)",
+    "5.1.4(c)",
+    "5.1.4(d)(i)",
+    "5.1.4(d)(ii)",
+    "5.1.4(d)(iii)",
+    "5.1.4(e)",
+    "5.1.4(f)",
+    "5.1.4(g)",
+    "5.1.4(h)",
+    "5.1.4(i)"
+   ],
+   "idea": [
+    "A gas in a box is mostly empty space with molecules flying about at hundreds of metres per second. Every time one hits a wall and bounces back, its momentum reverses and it pushes on the wall. Billions of these pushes per second, spread over the wall area, are what you feel as pressure. Heat the gas and the molecules move faster: they hit harder and more often, so pressure rises. Squash the box and each molecule reaches a wall more often, so pressure rises again.",
+    "Experiments sum this up. At constant temperature pV is constant (Boyle's law). At constant volume p/T is constant (the pressure law), and plotting p against θ in °C gives a straight line that, extended back, reaches zero pressure at about −273 °C. That is absolute zero, and it is why every gas calculation must use kelvin. Combine them and count the gas in moles (one mole is 6.02 × 10²³ particles, the Avogadro constant N_A) and you get the equation of state of an ideal gas: pV = nRT, where R = 8.31 J mol⁻¹ K⁻¹. Counting individual particles instead, pV = NkT, where k = R/N_A = 1.38 × 10⁻²³ J K⁻¹ is the Boltzmann constant.",
+    "Kinetic theory explains this from the inside. Assume a large number of identical molecules in random motion, with collisions that are elastic, negligible volume of molecules compared with the container, no forces between molecules except during collisions, and collisions that last a negligible time compared with the time between them. Then Newton's second law applied to wall collisions gives pV = ⅓Nm⟨c²⟩, where ⟨c²⟩ is the mean square speed: square every speed, then average.",
+    "Put the two equations side by side: ⅓Nm⟨c²⟩ = NkT, so ½m⟨c²⟩ = (3/2)kT. The average kinetic energy of a gas molecule depends only on the absolute temperature, not on what the gas is. That is the deep meaning of temperature. The root mean square speed c(r.m.s.) = √⟨c²⟩ = √(3kT/m) is a typical molecular speed: about 500 m s⁻¹ for nitrogen at room temperature. Lighter molecules move faster at the same temperature, and the speeds are spread over a distribution, so some move much faster than average.",
+    "In an ideal gas there are no forces between molecules, so there is no potential energy. The internal energy is then purely the random kinetic energy: U = N × (3/2)kT = (3/2)nRT for a monatomic gas. Double the kelvin temperature and you double the internal energy."
+   ],
+   "buildup": [
+    "1. A molecule of mass m moving with velocity component u towards a wall rebounds elastically: change in momentum = −mu − mu = −2mu, so the wall receives 2mu.",
+    "2. In a cube of side L it returns to the same wall after travelling 2L, so time between hits = 2L/u.",
+    "3. Average force on the wall from one molecule = 2mu ÷ (2L/u) = mu²/L.",
+    "4. Pressure from one molecule = (mu²/L)/L² = mu²/V.",
+    "5. For N molecules, sum the u² values: p = Nm⟨u²⟩/V. Motion is random, so ⟨u²⟩ = ⟨v²⟩ = ⟨w²⟩ and ⟨c²⟩ = ⟨u²⟩ + ⟨v²⟩ + ⟨w²⟩ = 3⟨u²⟩.",
+    "6. Hence pV = ⅓Nm⟨c²⟩.",
+    "7. Experiment gives pV = NkT. Equate: ⅓Nm⟨c²⟩ = NkT, so ½m⟨c²⟩ = (3/2)kT.",
+    "8. Rearrange: c(r.m.s.) = √(3kT/m). Using molar mass M (in kg mol⁻¹): c(r.m.s.) = √(3RT/M).",
+    "9. Ideal gas internal energy: U = N × (3/2)kT = (3/2)nRT, since potential energy is zero."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "You can put the temperature in °C into pV = nRT or ½m⟨c²⟩ = (3/2)kT.",
+     "right": "These equations only work with absolute temperature in kelvin. Using °C is treated as wrong physics and stops the marks from that point."
+    },
+    {
+     "wrong": "The r.m.s. speed is the same as the mean speed.",
+     "right": "Root mean square means: square each speed, find the mean of the squares, then take the square root. It is larger than the simple mean speed."
+    },
+    {
+     "wrong": "(3/2)kT is the internal energy of the gas.",
+     "right": "(3/2)kT is the mean kinetic energy of one molecule. Multiply by the number of molecules N for the internal energy."
+    },
+    {
+     "wrong": "An ideal gas has potential energy because its molecules attract each other.",
+     "right": "The model assumes no intermolecular forces except in collisions, so potential energy is zero and internal energy is all random kinetic energy."
+    },
+    {
+     "wrong": "Kinetic theory assumes molecules are small.",
+     "right": "The assumption is a comparison: the total volume of the molecules is negligible compared with the volume of the container; similarly collision time is negligible compared with time between collisions."
+    }
+   ],
+   "sim": "gas",
+   "sim_guide": "Hold the volume fixed and raise the temperature: watch the pressure readout climb in proportion to the kelvin temperature, and see the speed distribution shift right and flatten. Then hold the temperature fixed and halve the volume to see pressure double. Note that the peak of the distribution is not the r.m.s. speed, and that some particles are always much faster than average.",
+   "exam_shapes": [
+    {
+     "shape": "Use pV = nRT or a gas law ratio, converting to kelvin",
+     "moves": [
+      "rearrange",
+      "ratio",
+      "units"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "19(d)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "1(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(c)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Calculate r.m.s. speed or mean kinetic energy from temperature (or molar mass from speed)",
+     "moves": [
+      "rearrange",
+      "chain",
+      "units"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(d)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "4(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Internal energy or total kinetic energy of an ideal gas",
+     "moves": [
+      "chain",
+      "explain-chain"
+     ],
+     "marks_typical": "2–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "21(d)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "20(b)(ii)2"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "4(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Kinetic theory assumptions, pressure from collisions, and derivations",
+     "moves": [
+      "recall-fact",
+      "explain-chain",
+      "rearrange"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "21(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "20(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "20(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Gas law practical and estimating absolute zero from a graph",
+     "moves": [
+      "plan",
+      "linearise",
+      "graph-read"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "17(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "20(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "20(b)(ii)1"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "10"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Gas maths needs kelvin.",
+     "write": "First line of every gas calculation: T = 27 + 273 = 300 K."
+    },
+    {
+     "understand": "Pressure comes from momentum changes at the walls.",
+     "write": "Molecules collide with the walls and their momentum changes; the wall exerts a force on them so they exert an equal and opposite force on the wall (Newton's third law); pressure = total force ÷ area of the wall."
+    },
+    {
+     "understand": "r.m.s. is a recipe.",
+     "write": "Square each speed, find the mean of the squares, take the square root: c(r.m.s.) = √[(c₁² + c₂² + ...)/N]."
+    },
+    {
+     "understand": "Per molecule or per mole, never mixed.",
+     "write": "Pair k with the mass of one molecule (m = M/N_A), or R with the molar mass in kg mol⁻¹. Convert g mol⁻¹ to kg mol⁻¹."
+    },
+    {
+     "understand": "Average KE depends only on T.",
+     "write": "½m⟨c²⟩ = (3/2)kT, so at the same temperature all gases have the same mean kinetic energy per molecule; lighter molecules have higher r.m.s. speeds."
+    },
+    {
+     "understand": "Internal energy of an ideal gas is all kinetic.",
+     "write": "Internal energy of an ideal gas = sum of the random kinetic energies of all the particles; U = (3/2)NkT = (3/2)nRT; no potential energy because there are no intermolecular forces."
+    },
+    {
+     "understand": "Derivations must stay general.",
+     "write": "Start from pV = nRT and m = nM, substitute into ρ = m/V and let n cancel; never set n = 1."
+    }
+   ],
+   "traps": [
+    "Celsius in a gas calculation is wrong physics with no error carried forward, so every later mark goes too (nov2020 Paper 1 Q21(a)(i) and (a)(ii), jun2023 Paper 1 Q20(b)(i)).",
+    "Quoting the mean square speed when the question wants r.m.s. (forgetting the square root) loses the final mark, and in the helium escape six-marker comparing ⟨c²⟩ with escape velocity was a reported error (jun2019 Paper 1 Q21(d)(i), jun2018 Paper 1 Q22(b)).",
+    "Taking the arithmetic mean of speeds instead of the r.m.s. is wrong physics even in a show-that (jun2024 Paper 1 Q20(b)(i)).",
+    "Finding (3/2)kT for one molecule and forgetting to multiply by the number of molecules, or forgetting × N_A to get molar mass from one molecule's mass (jun2019 Paper 1 Q21(d)(ii), jun2024 Paper 1 Q20(b)(ii)).",
+    "Leaving molar mass in g mol⁻¹ gives speeds out by a factor of about 30 (jun2024 Paper 3 Q1(b)(ii)).",
+    "'Molecules are small' is not credited as an assumption: say their volume is negligible compared with the container (jun2024 Paper 3 Q1(b)(i)).",
+    "In the open oven question the number of molecules falls as air escapes; assuming N is constant breaks the argument (nov2021 Paper 3 Q4(a))."
+   ],
+   "stats": {
+    "parts": 42,
+    "marks": 95,
+    "sessions": 15
+   }
+  },
+  {
+   "id": "c5-circular",
+   "title": "Circular motion and centripetal force",
+   "module": 5,
+   "principle": "An object moving in a circle at constant speed is accelerating because its direction keeps changing. The acceleration points to the centre, a = v²/r = ω²r, and it needs a resultant force towards the centre, F = mv²/r, supplied by real forces such as tension, friction, gravity or contact forces.",
+   "spec": [
+    "5.2.1(a)",
+    "5.2.1(b)",
+    "5.2.1(c)",
+    "5.2.2(a)",
+    "5.2.2(b)",
+    "5.2.2(c)",
+    "5.2.2(d)(i)",
+    "5.2.2(d)(ii)"
+   ],
+   "idea": [
+    "Whirl a bung on a string. Its speed may be constant, but its velocity is not, because velocity has a direction and the direction changes all the time. A changing velocity means acceleration, and by Newton's second law acceleration needs a resultant force. Let go of the string and the bung flies off along a tangent: no force, no turning. So circular motion is the result of a force that is always perpendicular to the velocity. It changes direction without changing speed, because it never pushes along the motion and so does no work.",
+    "Angles in circular motion are measured in radians. One radian is the angle where the arc length equals the radius, so a full circle is 2π rad. This makes the link between turning and moving simple: arc length s = rθ. Angular velocity ω is the angle swept per second: ω = 2π/T = 2πf, in rad s⁻¹. Every point on a rigid turning object has the same ω, but points further out move faster: v = ωr.",
+    "Where does the acceleration point? Over a short time the velocity arrow swings round, and the change in velocity points towards the centre. Its size is a = v²/r = ω²r. Fast and tight turns need big accelerations. The resultant force needed is the centripetal force F = mv²/r = mω²r.",
+    "Centripetal force is not a new kind of force. It is the name for the resultant of the real forces, whatever they are, that points to the centre. For a satellite it is gravity; for a car on a flat bend it is friction; for a bung it is the tension; for a train on a banked track it is the horizontal component of the normal contact force. Never draw an extra arrow labelled 'centripetal force' and never talk about a 'centrifugal force' pushing outwards: the feeling of being thrown outwards is just your body trying to continue in a straight line.",
+    "In a vertical circle the weight sometimes helps and sometimes fights. At the top of a loop, weight and contact force both point to the centre: mg + N = mv²/r. The slowest speed that keeps contact is when N = 0, so v = √(gr). At the bottom the contact force must hold up the weight and provide the centripetal force: N − mg = mv²/r, which is why you feel heavy at the bottom of a swing."
+   ],
+   "buildup": [
+    "1. Radian: θ = s/r, so a full circle (s = 2πr) is 2π rad, and 360° = 2π rad.",
+    "2. Angular velocity: ω = Δθ/Δt = 2π/T = 2πf.",
+    "3. Linear speed: in one period the object travels 2πr, so v = 2πr/T = ωr.",
+    "4. In a small time Δt the velocity turns through angle Δθ = ωΔt; the change in velocity has size vΔθ and points towards the centre.",
+    "5. Hence a = Δv/Δt = vω = v²/r = ω²r, directed towards the centre.",
+    "6. Newton's second law: resultant force towards the centre F = ma = mv²/r = mω²r.",
+    "7. To solve: draw the real forces, resolve them along the radius, and set (resultant inward force) = mv²/r. E.g. conical pendulum: T cos θ = mg (vertical) and T sin θ = mω²r (horizontal)."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "An object moving in a circle at constant speed is not accelerating.",
+     "right": "Its velocity changes direction continuously, so it accelerates towards the centre with a = v²/r."
+    },
+    {
+     "wrong": "Centripetal force is an extra force that appears when things go round in circles.",
+     "right": "It is the resultant of the real forces (tension, friction, gravity, contact) directed towards the centre; it is not added to the free body diagram."
+    },
+    {
+     "wrong": "A centrifugal force throws you outwards on a bend.",
+     "right": "There is no outward force in the ground frame. Your body tends to continue in a straight line; the seat or door pushes you inwards to make you turn."
+    },
+    {
+     "wrong": "Speed in an orbit is v = r/T.",
+     "right": "Distance travelled in one period is the circumference, so v = 2πr/T."
+    },
+    {
+     "wrong": "Doubling the speed at fixed radius doubles the centripetal force.",
+     "right": "F = mv²/r, so doubling v quadruples F; and at fixed F, doubling r increases v by a factor of √2, not 2."
+    }
+   ],
+   "sim": "circular",
+   "sim_guide": "Keep the radius fixed and double the speed: the force arrow grows four times. Then keep the speed fixed and halve the radius to see the force double. Watch the velocity arrow stay tangent while the acceleration and force arrows always point to the centre. Switch off the force and see the object leave along the tangent.",
+   "exam_shapes": [
+    {
+     "shape": "Convert between period, frequency, angular velocity and speed (including rev/min)",
+     "moves": [
+      "rearrange",
+      "units",
+      "chain"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "17(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "21(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "4(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "6(c)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Calculate centripetal acceleration or force, or a radius from the force",
+     "moves": [
+      "chain",
+      "units",
+      "rearrange"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "22(a)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "6(c)"
+      }
+     ]
+    },
+    {
+     "shape": "Explain which real force provides the centripetal force and why",
+     "moves": [
+      "explain-chain",
+      "vectors"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "4(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "6(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "1(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "6(b)(iii)2"
+      }
+     ]
+    },
+    {
+     "shape": "Vertical circles and resolving: contact force, losing contact, conical pendulum",
+     "moves": [
+      "vectors",
+      "rearrange",
+      "show-that"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "21(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "8"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "11"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "17(a)(iv)"
+      }
+     ]
+    },
+    {
+     "shape": "Proportional reasoning with F = mv²/r and ω = 2πf",
+     "moves": [
+      "ratio",
+      "rearrange"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "22(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "3"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "20(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "6(b)(i)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Constant speed, changing velocity.",
+     "write": "The direction of the velocity changes, so the velocity changes; therefore the object accelerates; by Newton's second law there must be a resultant force, directed towards the centre."
+    },
+    {
+     "understand": "Name the force that does the job.",
+     "write": "The centripetal force is provided by the friction between the tyres and the road (or the tension, gravitational force, horizontal component of the normal contact force)."
+    },
+    {
+     "understand": "Speed comes from the circumference.",
+     "write": "v = 2πr/T. For 1600 rev min⁻¹: f = 1600/60 = 26.7 Hz, T = 1/f."
+    },
+    {
+     "understand": "Use the radius, not the diameter.",
+     "write": "Write r = d/2 = 0.25 m before substituting into mv²/r."
+    },
+    {
+     "understand": "Write the radial equation.",
+     "write": "At the top: mg + N = mv²/r; losing contact when N = 0 gives v = √(gr). At the bottom: N − mg = mv²/r."
+    },
+    {
+     "understand": "Weightlessness is falling together.",
+     "write": "Apparent weightlessness: the person and the craft have the same acceleration (gravity provides the centripetal force for both), so there is no contact force; gravity has not disappeared."
+    }
+   ],
+   "traps": [
+    "Any mention of centrifugal force scored zero in the banked conveyor question; say which real force provides the inward resultant (jun2019 Paper 3 Q4(b)(ii)).",
+    "Using v = R/T instead of 2πR/T is wrong physics (jun2025 Paper 1 Q22(a)(ii)).",
+    "Forgetting to convert rev/min to rev/s, or using the diameter as the radius, throws out the speed (jun2018 Paper 1 Q21(b)).",
+    "At the bottom of a rotating drum the contact force must also support the weight: N = mg + mω²r, not mω²r alone (jun2025 Paper 1 Q8).",
+    "For a conical pendulum, taking the whole tension as the centripetal force or swapping sin and cos limits the marks (jun2023 Paper 1 Q17(a)(iv), jun2017 Paper 3 Q6(b)(i)).",
+    "At fixed force, doubling r multiplies v by √2; doubling v instead was the reported error (nov2021 Paper 1 Q22(b)).",
+    "Hours not converted to seconds before finding ω for the Earth's spin (jun2022 Paper 3 Q1(b)(i))."
+   ],
+   "stats": {
+    "parts": 28,
+    "marks": 61,
+    "sessions": 13
+   }
+  },
+  {
+   "id": "c5-shm",
+   "title": "Simple harmonic motion and its energy",
+   "module": 5,
+   "principle": "Simple harmonic motion happens whenever the acceleration is proportional to the displacement from equilibrium and always directed back towards it: a = −ω²x. The solution is a sine or cosine curve whose period does not depend on amplitude, and energy swaps between kinetic and potential with a constant total.",
+   "spec": [
+    "5.3.1(a)",
+    "5.3.1(b)",
+    "5.3.1(c)(i)",
+    "5.3.1(c)(ii)",
+    "5.3.1(d)",
+    "5.3.1(e)",
+    "5.3.1(f)",
+    "5.3.1(g)",
+    "5.3.2(a)",
+    "5.3.2(b)"
+   ],
+   "idea": [
+    "Pull a mass on a spring down and let go. The further you pull, the harder the spring pulls back. That simple rule, restoring force proportional to displacement and pointing back to the middle, is the whole recipe for simple harmonic motion (SHM). In symbols, a = −ω²x: the minus sign says the acceleration is opposite to the displacement, and ω² is the constant of proportionality. A pendulum swinging through small angles, a tuning fork prong, a floating object bobbing and atoms in a crystal all obey it.",
+    "Follow one cycle. At maximum displacement (the amplitude A) the mass is momentarily at rest but the restoring force, and so the acceleration, is largest. It speeds up towards the centre; as it passes through equilibrium the force is zero, acceleration is zero and the speed is maximum. Then it overshoots and slows down on the other side. So displacement, velocity and acceleration are all sinusoidal, but shifted in phase: velocity is a quarter cycle (π/2) ahead of displacement, and acceleration is exactly opposite to displacement (π out of phase).",
+    "The angular frequency ω = 2πf = 2π/T links SHM to circular motion: the motion is like the shadow of a point going round a circle at steady angular velocity. That is why the solutions are x = A cos ωt (if timing starts at maximum displacement) or x = A sin ωt (if timing starts at equilibrium). Here ωt is an angle in radians, so your calculator must be in radian mode. The speed at displacement x is v = ±ω√(A² − x²), which is largest at x = 0: v(max) = ωA. The largest acceleration is a(max) = ω²A at the ends.",
+    "A striking property: the period does not depend on amplitude. Pull the spring twice as far and the mass travels twice as far, but the force is twice as big so it moves faster, and the trip takes exactly the same time. Such an oscillator is called isochronous, which is why pendulums make good clocks. For a mass on a spring ω² = k/m, so T = 2π√(m/k); for a simple pendulum ω² = g/L, so T = 2π√(L/g). These come from matching the restoring force to a = −ω²x.",
+    "Energy keeps swapping. At the ends all the energy is potential (elastic for a spring, gravitational for a pendulum) and kinetic energy is zero; at the centre it is all kinetic. With no damping the total is constant: E = ½mω²A². Kinetic energy against displacement is an upside down parabola, potential energy an upright parabola, and they always add to the same horizontal line. Against time, kinetic energy goes up and down twice per oscillation and is never negative."
+   ],
+   "buildup": [
+    "1. Definition: a ∝ −x, written a = −ω²x, where x is displacement from equilibrium.",
+    "2. Try x = A cos ωt: v = dx/dt = −Aω sin ωt; a = dv/dt = −Aω² cos ωt = −ω²x. So it is a solution, with period T = 2π/ω.",
+    "3. Using sin²ωt + cos²ωt = 1: v² = A²ω² sin²ωt = ω²(A² − x²), so v = ±ω√(A² − x²) and v(max) = ωA at x = 0.",
+    "4. a(max) = ω²A at x = ±A. Phase: v leads x by π/2; a is in antiphase with x.",
+    "5. Mass on spring: F = −kx so a = −(k/m)x, hence ω² = k/m and T = 2π√(m/k). Simple pendulum (small angles): ω² = g/L, T = 2π√(L/g). Neither depends on A.",
+    "6. Kinetic energy: E(k) = ½mv² = ½mω²(A² − x²). Potential energy: E(p) = ½mω²x² (for a spring ½kx²). Total E = ½mω²A², constant.",
+    "7. Doubling A quadruples the total energy and the maximum kinetic energy, but leaves T unchanged."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "SHM means the acceleration opposes the velocity.",
+     "right": "In SHM the acceleration is always directed towards equilibrium, opposite to the displacement. Damping forces oppose velocity, which is a different idea."
+    },
+    {
+     "wrong": "A larger amplitude makes the period longer because the mass travels further.",
+     "right": "The period is independent of amplitude: a larger amplitude means a larger restoring force and higher speeds, which exactly compensate."
+    },
+    {
+     "wrong": "Use sin for every SHM displacement equation.",
+     "right": "Choose by the starting position: released from maximum displacement at t = 0 gives x = A cos ωt; starting at equilibrium gives x = A sin ωt."
+    },
+    {
+     "wrong": "ω in a = −ω²x is the same as the frequency f.",
+     "right": "ω = 2πf in rad s⁻¹. Substituting f, or forgetting to square ω, are the commonest SHM errors."
+    },
+    {
+     "wrong": "Kinetic energy in SHM is ½kx².",
+     "right": "½kx² is the elastic potential energy at displacement x. Kinetic energy is ½k(A² − x²), largest at x = 0."
+    }
+   ],
+   "sim": "shm",
+   "sim_guide": "Start with zero damping and watch the x, v and a traces together: v peaks when x crosses zero, and a is always the mirror image of x. Double the amplitude and check that the period stays the same while the maximum speed doubles. Then open the energy view and see kinetic and potential energy trade places twice per cycle with a flat total.",
+   "exam_shapes": [
+    {
+     "shape": "State the conditions for SHM or explain why a system performs SHM",
+     "moves": [
+      "definition",
+      "explain-chain"
+     ],
+     "marks_typical": "2",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Use a = −ω²x, v(max) = ωA or a(max) = ω²A with ω = 2πf",
+     "moves": [
+      "chain",
+      "rearrange",
+      "units"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "2(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "5(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "5(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Find displacement at a given time with x = A cos ωt or x = A sin ωt",
+     "moves": [
+      "given-formula",
+      "graph-read",
+      "recall-fact"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "9"
+      }
+     ]
+    },
+    {
+     "shape": "Period, frequency or spring constant from a given formula or a T² graph",
+     "moves": [
+      "show-that",
+      "given-formula",
+      "linearise"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "21(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "20(b)(ii)1"
+      }
+     ]
+    },
+    {
+     "shape": "Energy in SHM: energy–displacement graphs, stores and scaling with amplitude",
+     "moves": [
+      "energy",
+      "graph-draw",
+      "graph-read"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(b)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "21(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "12"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Acceleration is proportional to displacement and points home.",
+     "write": "SHM: the acceleration (or resultant force) is directly proportional to the displacement from the equilibrium position and is always directed towards the equilibrium position."
+    },
+    {
+     "understand": "Work out ω before anything else.",
+     "write": "ω = 2πf = 2π × 25 = 157 rad s⁻¹, then square it for a = ω²x. Write ω and ω² on separate lines."
+    },
+    {
+     "understand": "ωt is an angle in radians.",
+     "write": "Calculator in radian mode: x = 0.040 cos(2π × 0.50 × 0.30). Check t = 0: cos if starting at maximum displacement, sin if starting at equilibrium."
+    },
+    {
+     "understand": "Period does not care about amplitude.",
+     "write": "The oscillator is isochronous: the period is independent of amplitude, so a larger initial displacement increases the amplitude but leaves the period unchanged."
+    },
+    {
+     "understand": "Energy swaps but the total stays.",
+     "write": "At the extremes KE = 0 and potential energy is maximum; at equilibrium KE is maximum; total energy is constant (if undamped) and proportional to A²."
+    },
+    {
+     "understand": "Pendulum on the Moon.",
+     "write": "T = 2π√(L/g); g on the Moon is about one sixth of Earth's, so T is longer by a factor of about √6 (about 2.4); the clock runs slow. Say 'g is smaller', not 'less gravity'."
+    }
+   ],
+   "traps": [
+    "Calculator in degree mode for x = A cos ωt loses the final mark; ωt is in radians (jun2019 Paper 1 Q18(a)(ii), nov2020 Paper 1 Q22(b)(i)).",
+    "Using sine when the motion starts at maximum displacement, or cosine when it starts at equilibrium (jun2024 Paper 1 Q9).",
+    "Using f instead of ω, or ω instead of ω², in a = ω²A: one scheme calls ω = 37.7 an explicit wrong answer when ω² was meant (jun2022 Paper 1 Q20(b)(ii)1, jun2018 Paper 3 Q2(a)).",
+    "Leaving the amplitude in cm or mm before using v(max) = ωA (nov2020 Paper 1 Q22(b)(ii), jun2019 Paper 1 Q4).",
+    "Stating the SHM condition without the direction (towards equilibrium), or relating acceleration to velocity, loses a mark (jun2025 Paper 1 Q18(b)(ii)).",
+    "In a vertical spring oscillator the spring stays stretched, so elastic energy never reaches zero; writing KE = ½kx² is wrong physics (jun2019 Paper 1 Q18(b), jun2023 Paper 1 Q21(c)).",
+    "Doubling the amplitude multiplies the maximum KE by 4, not 2 or √2 (jun2024 Paper 1 Q12)."
+   ],
+   "stats": {
+    "parts": 40,
+    "marks": 85,
+    "sessions": 15
+   }
+  },
+  {
+   "id": "c5-damping",
+   "title": "Damping, forced oscillations and resonance",
+   "module": 5,
+   "principle": "Damping forces oppose motion and remove energy, so free oscillations die away. A system driven by a periodic force oscillates at the driving frequency, and its amplitude is greatest (resonance) when the driving frequency equals its natural frequency. More damping lowers and broadens the resonance peak.",
+   "spec": [
+    "5.3.3(a)",
+    "5.3.3(b)(i)",
+    "5.3.3(b)(ii)",
+    "5.3.3(c)",
+    "5.3.3(d)",
+    "5.3.3(e)"
+   ],
+   "idea": [
+    "Pluck a guitar string and leave it: it vibrates at its own natural frequency, a free oscillation. In the real world air resistance and friction always act against the motion. These damping forces oppose the velocity, so they do negative work and drain energy to the surroundings. The amplitude shrinks with each swing. Light damping (air) lets it oscillate many times as the amplitude decays; heavy damping (oil) stops it in a few swings or none. Because the oscillator is isochronous, the period stays the same as the amplitude dies away.",
+    "Now keep pushing instead of leaving it. A swing pushed by a parent, a bridge stepped on by marching soldiers, a car panel shaken by the engine: these are forced oscillations. After a short settling period, the driven object oscillates at the driving frequency, not at its own natural frequency. How big the oscillations get depends on how close the driving frequency is to the natural frequency.",
+    "When the driving frequency equals the natural frequency, energy is fed in at exactly the right moment each cycle, like pushing a swing just as it starts to move away. The amplitude grows until the energy lost to damping per cycle equals the energy supplied. This is resonance: maximum amplitude, with the maximum transfer of energy from driver to oscillator. A graph of amplitude against driving frequency has a single peak at the natural frequency (very slightly below it if damping is heavy). At very low driving frequency the object simply follows the driver, with amplitude equal to the driver's.",
+    "Damping controls how dramatic resonance is. More damping makes the whole curve lower at every frequency, makes the peak flatter and wider, and moves it slightly to lower frequency. Resonance can be useful (radio tuning, microwave ovens heating water, musical instruments, MRI) or destructive (footbridges swaying under walkers, buildings in earthquakes, wine glasses shattering). Engineers add dampers to reduce the peak amplitude, or design structures so that their natural frequencies are far from likely driving frequencies."
+   ],
+   "buildup": [
+    "1. Free oscillation: no external periodic force; it oscillates at its natural frequency f₀.",
+    "2. Damping force opposes velocity, usually growing with speed; it does negative work, so the total energy, and with it the amplitude, falls over time.",
+    "3. Since E ∝ A², losing energy reduces the amplitude; the period stays constant (isochronous).",
+    "4. Forced oscillation: a periodic driving force at frequency f makes the system oscillate at f.",
+    "5. Amplitude depends on f: small far from f₀, maximum when f = f₀ (resonance), when the energy input per cycle is largest.",
+    "6. At steady state, energy supplied per cycle = energy dissipated by damping per cycle, which sets the peak height.",
+    "7. Increasing damping: lower amplitude at all frequencies, broader and flatter peak, peak shifted slightly below f₀; the curves do not cross."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Damping force opposes the acceleration.",
+     "right": "Damping opposes the velocity (the direction of motion) and depends on the speed."
+    },
+    {
+     "wrong": "As damped oscillations die away, the period gets shorter.",
+     "right": "For an isochronous oscillator the period stays constant while the amplitude decreases."
+    },
+    {
+     "wrong": "A driven system oscillates at its own natural frequency.",
+     "right": "It oscillates at the driving frequency; its amplitude is largest when that equals the natural frequency."
+    },
+    {
+     "wrong": "More damping makes the resonance peak sharper.",
+     "right": "More damping makes the peak lower and broader, with a slight shift to lower frequency."
+    },
+    {
+     "wrong": "Resonance is always something to avoid.",
+     "right": "It is useful in many devices (tuning circuits, instruments, microwave heating) and is avoided only where large amplitudes cause damage."
+    }
+   ],
+   "sim": "shm",
+   "sim_guide": "Turn on light damping and watch the amplitude decay while the period stays fixed; increase damping until it barely oscillates. Then switch on the driver and sweep its frequency slowly: the amplitude peaks when it matches the natural frequency. Repeat with more damping and compare the lower, wider resonance curve.",
+   "exam_shapes": [
+    {
+     "shape": "Sketch a resonance curve and show the effect of more damping",
+     "moves": [
+      "graph-draw",
+      "graph-read"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(c)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(c)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "4(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "12"
+      }
+     ]
+    },
+    {
+     "shape": "Explain resonance in a real structure and give its consequence",
+     "moves": [
+      "explain-chain"
+     ],
+     "marks_typical": "2",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "18(c)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "20(b)(ii)3"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "2(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Sketch a damped oscillation or explain damping and period",
+     "moves": [
+      "graph-draw",
+      "recall-fact",
+      "explain-chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "20(b)(ii)2"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "19(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "9"
+      }
+     ]
+    },
+    {
+     "shape": "How a forced oscillator behaves: driving frequency, natural frequency, multiple choice",
+     "moves": [
+      "recall-fact",
+      "graph-draw"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "4(c)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "10"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "4"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "12"
+      }
+     ]
+    },
+    {
+     "shape": "Plan or interpret a resonance investigation (often level of response)",
+     "moves": [
+      "plan",
+      "graph-read",
+      "evaluate"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "18(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "4(b)(ii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Damping drains energy.",
+     "write": "Damping: energy is transferred to the surroundings (thermal energy) by air resistance or friction, so the amplitude decreases; the period is unchanged."
+    },
+    {
+     "understand": "The driver sets the beat.",
+     "write": "In forced oscillation the object oscillates at the driving frequency. Name the driver and the driven object."
+    },
+    {
+     "understand": "Resonance is a match.",
+     "write": "Resonance: the driving frequency equals the natural frequency, giving maximum amplitude (maximum energy transfer). Quote the natural frequency value if it was found earlier."
+    },
+    {
+     "understand": "Give a consequence.",
+     "write": "Walkers provide a periodic force at about the natural frequency of the bridge, so the bridge resonates; the large amplitude could damage the structure or make it unsafe."
+    },
+    {
+     "understand": "Damped curve sits underneath.",
+     "write": "Sketch: one peak at f₀; the more damped curve lower at all frequencies, broader, peak slightly to the left, never crossing the original."
+    }
+   ],
+   "traps": [
+    "Resonance curves with more than one peak, or a peak away from the natural frequency, lose credit (jun2019 Paper 1 Q18(c)(i)).",
+    "Drawing the more damped curve higher or sharper, or letting the curves cross, scores nothing for that mark (jun2019 Paper 1 Q18(c)(ii), specimen Paper 3 Q4(b)(iii)).",
+    "A damped oscillation sketch whose period changes as the amplitude decays is wrong (jun2022 Paper 1 Q20(b)(ii)2).",
+    "Not linking the 1 Hz driving frequency to the natural frequency found earlier, or giving no specific consequence of the large amplitude, drops the second mark (jun2022 Paper 1 Q20(b)(ii)3, jun2019 Paper 1 Q18(c)(iii)).",
+    "Damping opposes velocity, not acceleration (jun2018 Paper 1 Q9).",
+    "A 50 ms period is 20 Hz, not 200 Hz: period to frequency slips cost easy resonance marks (jun2024 Paper 1 Q10).",
+    "In the resonance plan, axes without labels or no marked natural frequency held answers down; describing how to make the waves was not needed (jun2025 Paper 1 Q18(c))."
+   ],
+   "stats": {
+    "parts": 17,
+    "marks": 32,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c5-gfield",
+   "title": "Gravitational fields, potential and escape velocity",
+   "module": 5,
+   "principle": "Every mass creates a gravitational field. Field strength g is force per unit mass and falls as 1/r² from a point mass; gravitational potential is work done per unit mass bringing a mass from infinity, V = −GM/r, which is negative because gravity is attractive. Energy changes come from differences in potential, not from mgh.",
+   "spec": [
+    "5.4.1(a)",
+    "5.4.1(b)",
+    "5.4.1(c)",
+    "5.4.1(d)",
+    "5.4.1(e)",
+    "5.4.2(a)",
+    "5.4.2(b)",
+    "5.4.2(c)",
+    "5.4.4(a)",
+    "5.4.4(b)",
+    "5.4.4(c)",
+    "5.4.4(d)",
+    "5.4.4(e)"
+   ],
+   "idea": [
+    "At AS you treated g as a fixed 9.81 N kg⁻¹. That works near the Earth's surface, where the field is nearly uniform, but it fails for satellites, moons and stars. Every mass produces a gravitational field: a region where another mass feels a force. Field strength g is the force per unit mass on a small test mass, g = F/m, measured in N kg⁻¹. Field lines show the direction of the force on a mass, and they point inwards towards a planet, radially, crowding together where the field is strong. Gravity is one of several fields that give forces at a distance; electric fields in Module 6 follow the same pattern.",
+    "Newton's law of gravitation says two point masses attract with F = GMm/r², where r is the distance between their centres and G = 6.67 × 10⁻¹¹ N m² kg⁻². A sphere behaves as if all its mass were at its centre, so r is measured from the centre, never from the surface. Divide by m and the field strength of a point mass is g = GM/r². The minus signs in the specification (F = −GMm/r², g = −GM/r²) just say 'attractive, towards the mass'. Because of the inverse square, going from the surface (r = R) to a height of one Earth radius (r = 2R) cuts g to a quarter.",
+    "Potential is about energy. Gravitational potential V at a point is the work done per unit mass to bring a small mass from infinity to that point. We choose zero potential at infinity. Bringing a mass towards a planet, gravity does the pulling, so you would have to do negative work: every potential near a mass is negative. V = −GM/r. It rises towards zero as you move away. Gravitational potential energy of a mass m is E = mV = −GMm/r. The near surface formula mgh is only a special case for small heights.",
+    "To find the energy needed to move a mass between two points, use the change in potential: ΔE = m(V₂ − V₁). Equivalently, the work done is the area under the force–distance graph between the two radii. Moving outwards, V increases (becomes less negative), so you must supply energy. The gradient of a V–r graph gives the field strength: g = −ΔV/Δr.",
+    "Escape velocity is the minimum launch speed for an object to reach infinity with no more energy supplied. Its kinetic energy must be enough to climb all the way up to V = 0: ½mv² = GMm/r, so v(esc) = √(2GM/r) = √(2gr) at the surface. For Earth that is about 11 km s⁻¹. It does not depend on the mass of the object. Comparing it with the speeds of gas molecules explains why small planets lose their atmospheres."
+   ],
+   "buildup": [
+    "1. Field strength: g = F/m (N kg⁻¹). Field lines show direction of force on a mass; radial and inward for a spherical mass.",
+    "2. Newton's law: F = GMm/r², r centre to centre. So for a point mass g = GM/r²; hence gr² = constant for one planet and g₁/g₂ = (r₂/r₁)².",
+    "3. Near the surface (h ≪ R) g is nearly constant: uniform field with parallel, equally spaced field lines.",
+    "4. Potential: V = −GM/r, zero at infinity, unit J kg⁻¹. Potential energy: E(p) = mV = −GMm/r.",
+    "5. Work to move m from r₁ to r₂: W = m(V₂ − V₁) = GMm(1/r₁ − 1/r₂) = area under F–r graph.",
+    "6. Field strength is the negative of the potential gradient: g = −dV/dr. Equipotentials are perpendicular to field lines (concentric circles round a planet).",
+    "7. Escape: ½mv² − GMm/R = 0 at the minimum, so v(esc) = √(2GM/R). Using GM = gR²: v(esc) = √(2gR).",
+    "8. Null point between two bodies: GM₁/r₁² = GM₂/r₂² with r₂ = separation − r₁; it lies nearer the smaller mass."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Distance r in GMm/r² is the height above the surface.",
+     "right": "r is measured from the centre of the planet: r = R + h."
+    },
+    {
+     "wrong": "Gravitational potential is positive and increases as you go down.",
+     "right": "Potential is zero at infinity and negative everywhere else; it becomes more negative closer to the mass."
+    },
+    {
+     "wrong": "Potential energy change in orbit problems is mgh.",
+     "right": "mgh assumes g is constant. Far from the surface use m(V₂ − V₁) with V = −GM/r."
+    },
+    {
+     "wrong": "Gravitational potential is the work done on 1 kg.",
+     "right": "It is the work done per unit mass in bringing a small mass from infinity to the point. 'On 1 kg' is rejected and 'from infinity' is essential."
+    },
+    {
+     "wrong": "A heavier rocket needs a bigger escape velocity.",
+     "right": "v(esc) = √(2GM/r) is independent of the mass being launched; a heavier rocket needs more energy but the same speed."
+    }
+   ],
+   "sim": "orbit",
+   "sim_guide": "Move the probe outwards from the planet's surface and read off g and V: g falls as 1/r² (a quarter at double the radius) while V climbs towards zero as 1/r (half as negative at double the radius). Compare the energy needed to reach a given radius with the area under the force graph.",
+   "exam_shapes": [
+    {
+     "shape": "Inverse square scaling of g or F with distance from the centre",
+     "moves": [
+      "ratio"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "4(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "17(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "5"
+      }
+     ]
+    },
+    {
+     "shape": "Calculate with Newton's law of gravitation or g = GM/r²",
+     "moves": [
+      "rearrange",
+      "units",
+      "chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "1(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "9"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "24(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Define gravitational potential or potential energy; state V = −GM/r",
+     "moves": [
+      "definition",
+      "recall-fact"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "3(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Energy change or impact speed from a change in potential, or from a graph",
+     "moves": [
+      "energy",
+      "chain",
+      "graph-read"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "13"
+      }
+     ]
+    },
+    {
+     "shape": "Derive or use escape velocity",
+     "moves": [
+      "energy",
+      "show-that",
+      "rearrange"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "23(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "14"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "23(b)(ii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Field strength is force per kilogram.",
+     "write": "Gravitational field strength: the gravitational force per unit mass on a small mass placed at that point; g = F/m."
+    },
+    {
+     "understand": "Potential is energy per kilogram from infinity.",
+     "write": "Gravitational potential: the work done per unit mass to move a small mass from infinity to that point. It is zero at infinity and negative elsewhere."
+    },
+    {
+     "understand": "Measure from the centre.",
+     "write": "Write r = R + h = 6.4 × 10⁶ + 3.6 × 10⁷ = 4.2 × 10⁷ m before substituting."
+    },
+    {
+     "understand": "Energy change needs a potential difference and a mass.",
+     "write": "ΔE = m ΔV = m(GM/r₁ − GM/r₂). Multiply by the mass: potential alone is J kg⁻¹, not J."
+    },
+    {
+     "understand": "Escape is KE paying off the potential energy.",
+     "write": "For escape, KE at the surface = GMm/R; ½mv² = GMm/R, the m cancels, v = √(2GM/R)."
+    },
+    {
+     "understand": "Inverse square in a ratio.",
+     "write": "g ∝ 1/r², so g₂ = g₁ × (r₁/r₂)². Show the square explicitly."
+    }
+   ],
+   "traps": [
+    "Using the height instead of the distance from the centre, or 1/r instead of 1/r², are the standard errors in g at altitude (nov2020 Paper 3 Q4(b)(i), specimen Paper 1 Q22(b)(ii)).",
+    "'Work done on 1 kg' and leaving out 'from infinity' are both rejected in the potential definition (nov2020 Paper 1 Q23(b)(i), nov2021 Paper 3 Q3(a)).",
+    "The minus sign on gravitational potential energy is one of the few signs that is required: dropping it was rejected in the star question (jun2023 Paper 1 Q23(b)(ii)).",
+    "Using a single potential, or a constant g, instead of a difference in potential caps the energy part at about 1 mark (nov2020 Paper 1 Q23(c)).",
+    "Potential versus potential energy, field versus force: forgetting to multiply by the mass gives partial credit only (jun2022 Paper 1 Q23(b)(ii), jun2025 Paper 1 Q22(b)(i)).",
+    "When the question asks for the separation of the surfaces, subtract both radii from the centre-to-centre distance (jun2025 Paper 1 Q9).",
+    "For a null point between two planets, use (separation − r) for the second distance and square both (jun2018 Paper 1 Q17(c)(ii)).",
+    "Escape velocity derived from the force GMm/r² instead of energy gets nothing (jun2017 Paper 1 Q23(b)(i))."
+   ],
+   "stats": {
+    "parts": 51,
+    "marks": 98,
+    "sessions": 16
+   }
+  },
+  {
+   "id": "c5-orbits",
+   "title": "Orbits, Kepler's laws and geostationary satellites",
+   "module": 5,
+   "principle": "For a circular orbit, gravity provides the centripetal force: GMm/r² = mω²r. This gives Kepler's third law T² = (4π²/GM)r³, so the period depends only on the central mass and the radius, and a satellite in orbit has kinetic energy equal to half the magnitude of its potential energy.",
+   "spec": [
+    "5.4.3(a)",
+    "5.4.3(b)",
+    "5.4.3(c)",
+    "5.4.3(d)",
+    "5.4.3(e)"
+   ],
+   "idea": [
+    "Kepler found three rules from careful observations of the planets, decades before Newton explained them. First: each planet moves in an ellipse with the Sun at one focus (not the centre). Second: a line from the Sun to the planet sweeps out equal areas in equal times, so the planet moves fastest when it is closest to the Sun. Third: the square of the period is proportional to the cube of the mean distance from the Sun, T² ∝ r³.",
+    "Newton showed the third law is just circular motion plus his law of gravitation. Gravity is the only force on the planet, so it must provide the centripetal force: GMm/r² = mω²r = m(2π/T)²r. The planet's mass cancels, and rearranging gives T² = (4π²/GM) r³. The bracket is the same for everything orbiting the same central body, so T²/r³ is constant for all the planets of the Sun, or all the moons of Jupiter, or all Earth's satellites. Measure T and r for one moon and you can weigh the planet: M = 4π²r³/(GT²).",
+    "Two quick consequences. The orbital speed v = √(GM/r) falls as r increases, so outer planets move more slowly. And because T² ∝ r³, the period grows faster than the radius: a planet at four times the distance takes eight times as long (√(4³) = 8). In ratio form with the Earth as reference, distances in astronomical units and periods in years make the constant equal to 1: T(years)² = r(AU)³.",
+    "A geostationary satellite stays above the same point on the equator. For that it must orbit with a period of exactly one day (about 86 400 s, strictly one sidereal day), in the plane of the equator, in the same direction as the Earth spins (west to east). Kepler's third law then fixes its radius at about 4.2 × 10⁷ m from the Earth's centre, roughly 36 000 km above the surface. Such satellites are used for communications and TV broadcasts, because ground dishes can point at a fixed spot in the sky, and for weather monitoring.",
+    "Orbit energy ties this to potential. In a circular orbit ½mv² = GMm/2r, while the potential energy is −GMm/r. So kinetic energy is half the size of potential energy, and the total energy is −GMm/2r: negative, because the satellite is bound. Moving to a higher orbit makes the total energy less negative (it needs energy in) even though the satellite then travels more slowly."
+   ],
+   "buildup": [
+    "1. Gravity provides the centripetal force: GMm/r² = mv²/r = mω²r.",
+    "2. Substitute ω = 2π/T: GM/r² = 4π²r/T².",
+    "3. Rearrange: T² = (4π²/GM) r³. Since 4π²/GM is constant for one central mass, T² ∝ r³ (Kepler's third law).",
+    "4. Ratio form: T₁²/T₂² = r₁³/r₂³, so T₂ = T₁ (r₂/r₁)^(3/2) and r₂ = r₁ (T₂/T₁)^(2/3).",
+    "5. Orbital speed: v = √(GM/r); also v = 2πr/T.",
+    "6. Geostationary: T = 86 400 s, so r³ = GMT²/4π² = (6.67 × 10⁻¹¹ × 6.0 × 10²⁴ × 86 400²)/(4π²) ≈ 7.6 × 10²² m³, r ≈ 4.2 × 10⁷ m.",
+    "7. Energy: E(k) = ½mv² = GMm/2r; E(p) = −GMm/r; total E = −GMm/2r.",
+    "8. Binary stars orbit their common centre of mass with the same period; the lighter star has the larger orbit and the higher speed. The force uses the full separation; each orbit radius is a fraction of it."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "The Sun is at the centre of a planet's elliptical orbit.",
+     "right": "Kepler's first law puts the Sun (or central body) at one focus of the ellipse."
+    },
+    {
+     "wrong": "A geostationary satellite is stationary.",
+     "right": "It moves at about 3 km s⁻¹ around the Earth; it only appears stationary because its period matches the Earth's rotation."
+    },
+    {
+     "wrong": "Use the height above the surface as r in T² = (4π²/GM)r³.",
+     "right": "r is the orbital radius measured from the centre of the planet: radius of the planet plus height."
+    },
+    {
+     "wrong": "To find the orbit radius, cube root T² × constant and you are done whatever the units.",
+     "right": "T must be in seconds (86 400 s for a day) and remember the cube root at the end; in ratio problems take the square root or cube root of the right side."
+    },
+    {
+     "wrong": "Astronauts in orbit are weightless because there is no gravity there.",
+     "right": "Gravity is still strong (about 90% of surface g in low orbit). They feel weightless because they and the craft fall with the same acceleration, so there is no contact force."
+    }
+   ],
+   "sim": "orbit",
+   "sim_guide": "Increase the orbit radius and watch the period rise faster than the radius: plot T² against r³ and confirm a straight line through the origin. Find the radius at which the period is 24 hours and compare it with the geostationary value. Check that the orbital speed falls and the total energy becomes less negative as the orbit gets bigger.",
+   "exam_shapes": [
+    {
+     "shape": "Derive T² = (4π²/GM)r³ or use it to find a planet's mass",
+     "moves": [
+      "rearrange",
+      "show-that",
+      "recall-fact"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "17(a)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "22(b)(iii)"
+      }
+     ]
+    },
+    {
+     "shape": "Geostationary orbit: conditions, radius and speed",
+     "moves": [
+      "recall-fact",
+      "rearrange",
+      "units"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "11"
+      }
+     ]
+    },
+    {
+     "shape": "Kepler's third law by ratio (often in AU and years)",
+     "moves": [
+      "ratio",
+      "evaluate"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "1(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "11"
+      }
+     ]
+    },
+    {
+     "shape": "State or apply Kepler's first and second laws",
+     "moves": [
+      "definition",
+      "explain-chain",
+      "recall-fact"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "1(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "22(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "23(a)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Orbital energy (KE = ½|GPE|, total −GMm/2r) and binary stars",
+     "moves": [
+      "energy",
+      "show-that",
+      "given-formula"
+     ],
+     "marks_typical": "2–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "3(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "20(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "3(a)(ii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Gravity is the centripetal force.",
+     "write": "The gravitational force provides the centripetal force: GMm/r² = mω²r, with ω = 2π/T; so T² = (4π²/GM) r³, and 4π²/GM is a constant."
+    },
+    {
+     "understand": "Geostationary has three conditions.",
+     "write": "Geostationary orbit: period 24 hours (one day), orbit in the plane of the equator, moving in the same direction as the Earth's rotation. 'Stays in the same place' alone is not enough."
+    },
+    {
+     "understand": "Seconds and cube roots.",
+     "write": "T = 24 × 3600 = 86 400 s; r³ = GMT²/4π²; r = (…)^(1/3) = 4.2 × 10⁷ m. Height = r − R."
+    },
+    {
+     "understand": "Ratios avoid G and M.",
+     "write": "T² ∝ r³: (T/1 year)² = (r/1 AU)³, so T = 5.2^(3/2) = 11.9 years. Do not average distances."
+    },
+    {
+     "understand": "Equal areas means faster when closer.",
+     "write": "Kepler's second law: equal areas are swept out in equal times by the line from the Sun to the planet, so the planet travels further per unit time, and so faster, when nearer the Sun."
+    },
+    {
+     "understand": "Total orbit energy is negative.",
+     "write": "E(total) = E(k) + E(p) = GMm/2r − GMm/r = −GMm/2r. Keep the minus sign."
+    }
+   ],
+   "traps": [
+    "Using T = 24 hours instead of 86 400 s, or forgetting the cube root, are the reported geostationary errors (jun2024 Paper 1 Q22(a)(ii), jun2019 Paper 1 Q23(b)(ii)).",
+    "Subtracting the Earth's radius when the question asks for the orbital radius, or using the altitude as r (jun2019 Paper 1 Q23(b)(ii), jun2023 Paper 1 Q11).",
+    "'Stays in the same place' is rejected as a geostationary condition (jun2024 Paper 1 Q22(a)(i)).",
+    "In Kepler ratio questions, forgetting the square root, or averaging the closest and furthest distances, loses the answer mark (jun2025 Paper 1 Q22(a)(i), jun2022 Paper 1 Q23(b)(i)).",
+    "Putting the Sun (or Mars) at the centre instead of at one focus loses the Kepler's first law mark (jun2025 Paper 1 Q22(b)(ii), jun2023 Paper 3 Q1(a)(ii)).",
+    "Almost everyone omitted the negative sign on the total orbital energy in the geostationary six-marker, which kept them out of Level 3 (nov2021 Paper 1 Q20(b)).",
+    "For equal-mass binary stars, the force uses the full separation D but each star orbits at radius D/2 (jun2018 Paper 3 Q3(a)(ii))."
+   ],
+   "stats": {
+    "parts": 23,
+    "marks": 42,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c5-stars",
+   "title": "Stars: life cycles, spectra, Wien and Stefan",
+   "module": 5,
+   "principle": "A star is a balance between gravity pulling inwards and gas and radiation pressure pushing out, powered by fusion. Its mass decides its fate. Its light tells us everything else: Wien's law gives surface temperature from the peak wavelength, Stefan's law links luminosity, radius and temperature, and spectral lines identify the elements.",
+   "spec": [
+    "5.5.1(a)",
+    "5.5.1(b)",
+    "5.5.1(c)",
+    "5.5.1(d)",
+    "5.5.1(e)",
+    "5.5.1(f)",
+    "5.5.1(g)",
+    "5.5.2(a)",
+    "5.5.2(b)",
+    "5.5.2(c)",
+    "5.5.2(d)",
+    "5.5.2(e)",
+    "5.5.2(f)",
+    "5.5.2(g)",
+    "5.5.2(h)",
+    "5.5.2(i)",
+    "5.5.2(j)",
+    "5.5.2(k)"
+   ],
+   "idea": [
+    "Start with the vocabulary. Planets orbit stars; planetary satellites (moons) orbit planets; comets are small icy bodies in very elliptical orbits; a solar system is a star with everything that orbits it; a galaxy is a collection of billions of stars held together by gravity; the universe is everything. A star is born when a cloud of interstellar dust and gas (mainly hydrogen) collapses under its own gravity. The collapse heats the core until it is hot enough for hydrogen nuclei to fuse into helium. The energy released produces radiation pressure and gas pressure, which balance gravity. The star is now stable on the main sequence, where it spends most of its life.",
+    "What happens next depends on mass. A low mass star like the Sun runs out of hydrogen in its core, expands into a red giant, then gently throws off its outer layers as a planetary nebula, leaving a hot, dense core: a white dwarf. No fusion happens in a white dwarf; it is held up by electron degeneracy pressure (electrons cannot be squeezed into the same quantum states). That pressure can only support a core up to the Chandrasekhar limit, about 1.4 solar masses. A massive star swells into a red supergiant, fuses heavier elements up to iron, then its core collapses and it explodes as a supernova. The remnant is a neutron star (incredibly dense, about the density of a nucleus) or, if massive enough, a black hole, whose escape velocity exceeds the speed of light.",
+    "The Hertzsprung–Russell (HR) diagram plots luminosity (total power output, in watts or relative to the Sun) upwards against surface temperature, with temperature increasing to the left. Most stars lie on a diagonal band, the main sequence. Red giants and red supergiants are top right (cool but huge, so very luminous); white dwarfs are bottom left (hot but tiny, so dim).",
+    "Starlight is a thermal spectrum. Hotter objects emit more at every wavelength and peak at shorter wavelengths. Wien's displacement law: λ(max) T = 2.9 × 10⁻³ m K, so peak wavelength is inversely proportional to absolute temperature. Stefan's law gives luminosity: L = 4πr²σT⁴, surface area times σT⁴ per square metre. Measure λ(max) to get T, measure L (from brightness and distance), and you can calculate a star's radius.",
+    "Spectral lines come from atoms. Electrons in isolated atoms can only have certain discrete energies. The levels are negative because zero is defined as the electron being free (just removed from the atom), and you must supply energy to free it. When an electron drops between levels it emits a photon with energy hf = hc/λ = ΔE, giving bright emission lines from hot gas. When white light passes through cooler gas, photons with exactly these energies are absorbed as electrons jump up, giving dark absorption lines on a continuous spectrum. Every element has its own pattern, so the dark lines in a star's spectrum reveal what its outer layers are made of. A diffraction grating spreads the light out so wavelengths can be measured precisely: d sin θ = nλ."
+   ],
+   "buildup": [
+    "1. Formation: gravitational collapse of dust and gas raises core temperature; hydrogen fuses to helium; radiation and gas pressure balance gravity (main sequence).",
+    "2. Low mass (< about 8 solar masses, core < 1.4 solar masses): red giant → planetary nebula → white dwarf (electron degeneracy pressure, no fusion).",
+    "3. High mass: red supergiant → supernova → neutron star (core above the Chandrasekhar limit) or black hole (escape velocity > c).",
+    "4. Wien: λ(max) ∝ 1/T, so λ(max) T = 2.9 × 10⁻³ m K and λ₁T₁ = λ₂T₂.",
+    "5. Stefan: L = 4πr²σT⁴ with σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴. Ratio form: L₁/L₂ = (r₁/r₂)² (T₁/T₂)⁴.",
+    "6. Radius: r = √(L/(4πσT⁴)); find T from Wien first.",
+    "7. Intensity at distance d: I = L/(4πd²), the power spread over a sphere.",
+    "8. Lines: ΔE = hf = hc/λ between discrete negative energy levels; emission when electrons fall, absorption when they rise.",
+    "9. Grating: d sin θ = nλ, where d = 1/(lines per metre)."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "A star like the Sun will end as a supernova and a neutron star.",
+     "right": "Low mass stars become red giants, shed a planetary nebula and leave a white dwarf. Only massive stars (red supergiants) go supernova."
+    },
+    {
+     "wrong": "The Chandrasekhar limit decides whether a massive star becomes a neutron star or a black hole.",
+     "right": "The Chandrasekhar limit (about 1.4 solar masses) is the maximum mass a white dwarf can have, supported by electron degeneracy pressure."
+    },
+    {
+     "wrong": "A larger peak wavelength means a hotter star.",
+     "right": "Wien's law is an inverse proportionality: longer peak wavelength means a cooler surface, with T in kelvin."
+    },
+    {
+     "wrong": "Dark lines in the Sun's spectrum are caused by Earth's atmosphere absorbing light.",
+     "right": "They are mainly caused by the cooler gas in the star's outer layers absorbing photons whose energies match the gaps between energy levels."
+    },
+    {
+     "wrong": "Luminosity is how bright a star looks.",
+     "right": "Luminosity is the total power radiated by the star. How bright it looks from Earth is the intensity, which also depends on distance: I = L/(4πd²)."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Describe the evolution of a low mass or massive star, or the formation of a neutron star",
+     "moves": [
+      "recall-fact",
+      "explain-chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "21(c)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "3(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "12"
+      }
+     ]
+    },
+    {
+     "shape": "HR diagram regions, end states and their properties (including a six-mark item)",
+     "moves": [
+      "recall-fact",
+      "evaluate",
+      "graph-draw"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "19(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "14"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "22"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(c)"
+      }
+     ]
+    },
+    {
+     "shape": "Use Wien's law for temperature and Stefan's law for radius or luminosity",
+     "moves": [
+      "ratio",
+      "rearrange",
+      "show-that"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(a)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "24(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "3(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Explain absorption lines or a photon wavelength from energy levels",
+     "moves": [
+      "explain-chain",
+      "rearrange",
+      "evaluate"
+     ],
+     "marks_typical": "2–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "23(b)(v)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "21"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "23(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Luminosity, intensity and the inverse square law over a sphere",
+     "moves": [
+      "chain",
+      "units",
+      "rearrange"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "3(c)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "12"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "23(b)(i)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Balance keeps a star stable.",
+     "write": "Main sequence: the inward gravitational force is balanced by outward radiation pressure and gas pressure from fusion of hydrogen into helium in the core."
+    },
+    {
+     "understand": "Mass decides the ending.",
+     "write": "Sun: red giant, planetary nebula, white dwarf. Massive star: red supergiant, supernova, neutron star or black hole. Keep the order; stages in the wrong order count as a contradiction."
+    },
+    {
+     "understand": "Wien is an inverse law.",
+     "write": "λ(max) ∝ 1/T, so T₂ = T₁ × λ₁/λ₂. State that a shorter peak wavelength means a higher surface temperature."
+    },
+    {
+     "understand": "Stefan has r² and T⁴.",
+     "write": "L = 4πr²σT⁴ ⇒ r = √(L/(4πσT⁴)). In ratios square the radius ratio and raise the temperature ratio to the fourth power."
+    },
+    {
+     "understand": "Absorption: cooler gas in front of a hot source.",
+     "write": "Continuous spectrum from the hot core passes through cooler gas in the outer layers; electrons absorb photons whose energy equals a difference between energy levels and move to higher levels; those wavelengths are missing (dark lines); re-emission is in all directions."
+    },
+    {
+     "understand": "Luminosity is total power.",
+     "write": "Luminosity: the total radiant power output of a star (W). Intensity at Earth: I = L/(4πd²)."
+    }
+   ],
+   "traps": [
+    "Mixing the low mass and high mass routes (a supernova for the Sun) loses the description marks, and stages in the wrong order count as contradictions (nov2020 Paper 1 Q24(a), jun2022 Paper 1 Q21(c)(ii)).",
+    "Inverting Wien's law gives a far too low temperature (jun2018 Paper 1 Q19(b)(i), jun2025 Paper 1 Q13).",
+    "In Stefan's law calculations, forgetting the square root for r, or using T² instead of T⁴, are the main errors (jun2024 Paper 1 Q21(a)(ii), nov2020 Paper 3 Q3(a)(ii)).",
+    "Using °C instead of kelvin in Wien or Stefan ratios gives a distractor answer (specimen Paper 1 Q14, jun2017 Paper 1 Q7).",
+    "Describing emission when the question is about absorption lines was widespread, and the energy-matching condition was often missing (jun2024 Paper 1 Q23(b)(i), nov2021 Paper 1 Q23(b)(v)).",
+    "Power spreads over a sphere of area 4πd², not πd² or 2πd² (P2 jun2025 Q12, jun2024 Paper 1 Q21(b)(ii)).",
+    "Neutron star properties like 'made of neutrons' or 'high density' alone are too vague; compare the density to a nucleus (jun2023 Paper 3 Q3(a)(ii)).",
+    "On the HR diagram, temperature increases to the left (jun2018 Paper 1 Q19(b)(ii), jun2023 Paper 1 Q22)."
+   ],
+   "stats": {
+    "parts": 49,
+    "marks": 105,
+    "sessions": 14
+   }
+  },
+  {
+   "id": "c5-cosmology",
+   "title": "Cosmology: distances, Hubble's law and the Big Bang",
+   "module": 5,
+   "principle": "Nearby stellar distances come from parallax; distant galaxies are measured by their red shift. Almost all galaxies recede with speed proportional to distance (v = H₀d), which shows that space itself is expanding from a hot, dense beginning. The cosmic microwave background is the cooled radiation left from that beginning.",
+   "spec": [
+    "5.5.3(a)",
+    "5.5.3(b)",
+    "5.5.3(c)",
+    "5.5.3(d)",
+    "5.5.3(e)",
+    "5.5.3(f)",
+    "5.5.3(g)",
+    "5.5.3(h)",
+    "5.5.3(i)",
+    "5.5.3(j)",
+    "5.5.3(k)",
+    "5.5.3(l)",
+    "5.5.3(m)",
+    "5.5.3(n)",
+    "5.5.3(o)"
+   ],
+   "idea": [
+    "Astronomical distances need big units. The astronomical unit (AU) is the mean Earth–Sun distance, 1.50 × 10¹¹ m. A light-year (ly) is the distance light travels in one year, 9.46 × 10¹⁵ m. The parsec (pc) comes from geometry: it is the distance at which a star would show a parallax angle of one second of arc (1/3600 of a degree), using a baseline of 1 AU. 1 pc = 3.09 × 10¹⁶ m ≈ 3.26 ly.",
+    "Parallax is how you judge distance with two eyes. As the Earth orbits the Sun, a nearby star appears to shift against the background of very distant stars, which act as fixed reference points. Observations six months apart see it from opposite sides of the orbit. The parallax angle p is half of the total angular shift, and d (in parsec) = 1/p (in arcseconds). Small angles mean big distances. For very distant stars the angle becomes too small to measure reliably, which limits the method to relatively nearby stars.",
+    "Further away we use light. When a source moves away from us, the wavelengths we receive are stretched: red shift. For speeds much less than light, Δλ/λ ≈ Δf/f ≈ v/c, where λ is the wavelength measured in the laboratory (the emitted wavelength) and Δλ is the shift. Hubble found that the spectral lines of distant galaxies are red shifted, and the further away the galaxy, the faster it recedes: v ≈ H₀d. H₀ is the Hubble constant, about 70 km s⁻¹ Mpc⁻¹, or in SI units about 2.3 × 10⁻¹⁸ s⁻¹.",
+    "Why should everything run away from us? Not because we are at the centre. The cosmological principle says that, viewed on the largest scales, the universe is homogeneous (matter is spread uniformly) and isotropic (it looks the same in every direction), and the laws of physics are the same everywhere. Then every observer in every galaxy would see the same thing: space itself is stretching. Run the expansion backwards and everything was once together in a hot, dense state: the Big Bang, which gave rise to the expansion of space-time. If galaxies have always moved at the same speed, the time since then is t ≈ d/v = 1/H₀, about 14 billion years.",
+    "The strongest evidence is the cosmic microwave background (CMB). The early universe was filled with high energy radiation. As space expanded the radiation's wavelengths were stretched and it cooled, until today it reaches us from every direction as microwaves with a black body spectrum corresponding to 2.7 K. In order after the Big Bang: rapid expansion (inflation); quarks, leptons and photons; then protons and neutrons (hadrons); then light nuclei; then neutral atoms, which made the universe transparent; then stars and galaxies. Finally, galaxy rotation curves show that outer stars move too fast for the visible mass alone, pointing to dark matter, and the expansion is accelerating, attributed to dark energy. Current estimates: about 68% dark energy, 27% dark matter and only about 5% ordinary matter."
+   ],
+   "buildup": [
+    "1. Units: 1 AU = 1.50 × 10¹¹ m; 1 ly = 9.46 × 10¹⁵ m; 1 pc = 3.09 × 10¹⁶ m = 3.26 ly.",
+    "2. Parallax: p = ½ × (total shift over six months). With the baseline 1 AU, tan p ≈ p (radians) = 1 AU/d.",
+    "3. In practical units: d (pc) = 1/p (arcsec). 1 arcsec = 1/3600 degree.",
+    "4. Doppler for EM waves (v ≪ c): Δλ/λ = Δf/f = v/c, with λ the rest (laboratory) wavelength; red shift when receding.",
+    "5. Hubble's law: v = H₀d. Converting: 70 km s⁻¹ Mpc⁻¹ = 7.0 × 10⁴ m s⁻¹ ÷ 3.09 × 10²² m = 2.3 × 10⁻¹⁸ s⁻¹.",
+    "6. Age estimate: t = d/v = 1/H₀ = 1/(2.3 × 10⁻¹⁸) ≈ 4.4 × 10¹⁷ s ≈ 1.4 × 10¹⁰ years.",
+    "7. CMB: radiation from the early universe, stretched by expansion; today a 2.7 K black body spectrum peaking in microwaves (Wien gives about 1 mm).",
+    "8. Composition: ordinary matter about 5%, dark matter about 27%, dark energy about 68%."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "The parallax angle is the whole angular shift seen over six months.",
+     "right": "The total shift is 2p, because the baseline across the orbit is 2 AU. Halve it before using d = 1/p."
+    },
+    {
+     "wrong": "In Δλ/λ = v/c, λ is the observed wavelength.",
+     "right": "λ is the rest (laboratory) wavelength. Dividing by the observed wavelength is treated as wrong physics in several schemes."
+    },
+    {
+     "wrong": "Red shift is the evidence and also the theory of the Big Bang.",
+     "right": "Red shift (Hubble's law) is the observation showing the universe is expanding; the Big Bang is the theory it supports, along with the CMB."
+    },
+    {
+     "wrong": "Homogeneous means the universe looks the same in all directions.",
+     "right": "That is isotropic. Homogeneous means matter is spread uniformly, with roughly the same density everywhere on a large scale."
+    },
+    {
+     "wrong": "We are at the centre of the expansion because everything moves away from us.",
+     "right": "Every observer in every galaxy sees the same recession: space itself is expanding, consistent with the cosmological principle."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Explain stellar parallax, define the parsec, and convert parallax to distance",
+     "moves": [
+      "explain-chain",
+      "definition",
+      "units"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "24(a)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "15"
+      }
+     ]
+    },
+    {
+     "shape": "Recession speed from a Doppler shift in a spectrum",
+     "moves": [
+      "rearrange",
+      "graph-read"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2017",
+       "q": "21(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "15"
+      }
+     ]
+    },
+    {
+     "shape": "Hubble's law: distances, unit conversion of H₀ and the age of the universe",
+     "moves": [
+      "units",
+      "chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "14"
+      },
+      {
+       "paper": 1,
+       "slug": "nov2020",
+       "q": "7"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Evidence for the Big Bang and the CMB (including a six-mark item)",
+     "moves": [
+      "explain-chain",
+      "recall-fact",
+      "evaluate"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "specimen",
+       "q": "23(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "23(b)(iii)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "23(e)"
+      }
+     ]
+    },
+    {
+     "shape": "Cosmological principle, timeline of the universe and dark matter",
+     "moves": [
+      "recall-fact",
+      "definition"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "23(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "23(c)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2023",
+       "q": "13"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2024",
+       "q": "15"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Parallax uses the far stars as a backdrop.",
+     "write": "The nearby star appears to move against the background of very distant (effectively fixed) stars as the Earth orbits the Sun; the parallax angle is half the angular shift between observations six months apart."
+    },
+    {
+     "understand": "A parsec is defined by one arcsecond.",
+     "write": "Parsec: the distance at which a star subtends a parallax angle of one arcsecond, with a baseline of 1 AU (the Earth–Sun distance)."
+    },
+    {
+     "understand": "Divide by the rest wavelength.",
+     "write": "v = c × Δλ/λ(rest): v = 3.0 × 10⁸ × (667 − 656)/656 = 5.0 × 10⁶ m s⁻¹."
+    },
+    {
+     "understand": "Keep H₀ in consistent units.",
+     "write": "Convert H₀ to s⁻¹ (km → m, Mpc → m), or keep v in km s⁻¹ with d in Mpc. Write the conversion line."
+    },
+    {
+     "understand": "Observation versus theory.",
+     "write": "Evidence for the Big Bang: galactic red shift / Hubble's law shows the universe is expanding; the CMB at 2.7 K is the stretched radiation from the hot early universe."
+    },
+    {
+     "understand": "Homogeneous and isotropic are different.",
+     "write": "Homogeneous: uniform density of matter on a large scale. Isotropic: looks the same in every direction."
+    }
+   ],
+   "traps": [
+    "Forgetting to halve the six-month shift to get the parallax angle, or not converting degrees to arcseconds (jun2025 Paper 1 Q7, jun2019 Paper 1 Q24(a)(i)).",
+    "Dividing by the observed wavelength instead of the rest wavelength is treated as wrong physics (jun2024 Paper 1 Q23(b)(ii), jun2025 Paper 1 Q23(a), jun2019 Paper 1 Q15).",
+    "When asked for the observed wavelength, add the shift to the emitted wavelength; giving Δλ alone or mixing km s⁻¹ with m s⁻¹ lost marks (jun2018 Paper 1 Q23(b)(i)).",
+    "Missing the mega prefix or the km to m step when converting H₀ (jun2023 Paper 1 Q15, nov2020 Paper 1 Q7).",
+    "'Red shift' as the evidence for the Big Bang is ignored when the question wants the conclusion it supports; give expansion (Hubble's law) or the CMB (jun2024 Paper 1 Q23(b)(iii)).",
+    "Confusing homogeneous with isotropic, or 'the same everywhere' without saying what is the same (jun2018 Paper 1 Q23(a)).",
+    "In the Big Bang six-marker, listing CMB facts without linking them to expansion, and not explaining why Andromeda is blue shifted, held answers down (specimen Paper 1 Q23(c)).",
+    "Saying the CMB comes from stars, rather than the hot early universe stretched by expansion (jun2022 Paper 3 Q4(a))."
+   ],
+   "stats": {
+    "parts": 40,
+    "marks": 66,
+    "sessions": 13
+   }
+  }
+ ]
+}

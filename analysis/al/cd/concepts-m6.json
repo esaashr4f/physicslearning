@@ -1,0 +1,2838 @@
+{
+ "concepts": [
+  {
+   "id": "c6-capacitors",
+   "title": "Capacitors: capacitance, combinations and stored energy",
+   "module": 6,
+   "principle": "A capacitor stores separated charge: equal and opposite charges sit on two conductors with an insulator between them. The charge stored is proportional to the p.d., Q = CV, and the energy stored is the work done pushing each extra bit of charge on against the p.d. already there, which is the area under a straight V–Q line: W = ½QV.",
+   "spec": [
+    "6.1.1(a)",
+    "6.1.1(b)",
+    "6.1.1(c)",
+    "6.1.1(d)",
+    "6.1.1(e)(i)",
+    "6.1.1(e)(ii)",
+    "6.1.2(a)",
+    "6.1.2(b)",
+    "6.1.2(c)"
+   ],
+   "idea": [
+    "A capacitor is two metal plates with an insulator (the dielectric) between them. Connect it to a cell and no charge crosses the gap. Instead the cell pulls electrons off one plate and pushes the same number onto the other, round the outside of the circuit. One plate ends up with charge −Q, the other with +Q, and the flow stops when the p.d. across the plates matches the e.m.f. 'The charge on a capacitor' always means Q on each plate, not the sum (which is zero).",
+    "Capacitance C = Q/V is how much charge the plates hold per volt. One farad is one coulomb per volt, which is huge, so real values are in μF, nF or pF. For parallel plates, C = ε₀εᵣA/d: bigger plates hold more charge, closer plates hold more because each plate's charge pulls harder on the other's, and a dielectric with relative permittivity εᵣ multiplies C by εᵣ. A charged isolated sphere also has a capacitance, C = 4πε₀R, but that formula belongs to a lone sphere, never to a pair of plates.",
+    "Capacitors combine the other way round from resistors. In parallel each capacitor sees the same p.d. and their charges add, so C = C₁ + C₂. In series every capacitor carries the same charge Q (the electrons pushed off one plate must arrive at the next) while the p.d.s add, so 1/C = 1/C₁ + 1/C₂ and the total is smaller than the smallest one.",
+    "Charging takes work. The first bit of charge goes on easily, but each later bit is pushed against the p.d. built up by the charge already there. On a graph of V against Q (a straight line through the origin, gradient 1/C) the work done is the area under the line, a triangle: W = ½QV. Using Q = CV this is also ½CV² and ½Q²/C. The missing half is not a mistake: the battery supplies QV, and half of it is dissipated as heat in the resistance of the circuit during charging.",
+    "Because W = ½CV², energy is not proportional to V. Discharging from 6 V to 3 V releases three quarters of the stored energy, not half. Capacitors are used where energy must be delivered quickly, such as camera flashes, defibrillators and back-up supplies, because they can discharge in a very short time."
+   ],
+   "buildup": [
+    "1. Definition: C = Q/V, unit farad (F) = C V⁻¹. Q is the charge on either plate.",
+    "2. Parallel plates: C = εA/d with ε = εᵣε₀; with vacuum or air, C = ε₀A/d. εᵣ has no unit; ε and ε₀ are in F m⁻¹.",
+    "3. Parallel combination: same V, charges add, so CV = C₁V + C₂V, giving C = C₁ + C₂.",
+    "4. Series combination: same Q, p.d.s add, so Q/C = Q/C₁ + Q/C₂, giving 1/C = 1/C₁ + 1/C₂.",
+    "5. Energy: adding a small charge ΔQ at p.d. V takes work VΔQ, a thin strip under the V–Q line; summing the strips gives the triangle area W = ½QV.",
+    "6. Substituting Q = CV: W = ½CV² = ½Q²/C. Choose the form that uses the quantities you actually have.",
+    "7. Charge sharing: when a charged capacitor C₀ (at p.d. E) is connected across an uncharged C, total charge is conserved: C₀E = (C₀ + C)V, so V = C₀E/(C₀ + C).",
+    "8. Isolated plates pulled apart at constant Q: d doubles so C halves, V = Q/C doubles, and W = ½Q²/C doubles. The extra energy is the work done pulling against the attraction of the oppositely charged plates."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Charge flows through the capacitor from one plate to the other.",
+     "right": "No charge crosses the insulator. Electrons move round the external circuit: they leave one plate and an equal number arrive on the other."
+    },
+    {
+     "wrong": "Capacitors combine like resistors: series values add.",
+     "right": "It is the other way round. Parallel capacitances add; series capacitances combine by reciprocals and the total is less than the smallest."
+    },
+    {
+     "wrong": "Energy stored is QV.",
+     "right": "QV is what the supply delivers. The stored energy is ½QV, the area of the triangle under the V–Q graph."
+    },
+    {
+     "wrong": "C = 4πε₀R works for plates if it gives the right number.",
+     "right": "That is the isolated sphere formula. For plates use C = ε₀εᵣA/d; the sphere formula for plates is wrong physics even when the value matches."
+    },
+    {
+     "wrong": "If the p.d. halves, half the energy is released.",
+     "right": "W ∝ V², so halving V leaves a quarter of the energy; three quarters is released. Always subtract two energies, never put ΔV into ½CV²."
+    },
+    {
+     "wrong": "Relative permittivity and permittivity are the same thing.",
+     "right": "εᵣ is a ratio with no unit; the permittivity of the material is ε = εᵣε₀ in F m⁻¹."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Combine capacitors in series and parallel, then find charge or energy",
+     "moves": [
+      "chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "4"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "21(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "20(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "5(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Parallel-plate capacitance and permittivity of a dielectric",
+     "moves": [
+      "chain",
+      "units",
+      "rearrange"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "22(b)(ii)2"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "22(a)(iv)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "22(c)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Energy stored from the V–Q graph or W = ½QV = ½CV²",
+     "moves": [
+      "graph-read",
+      "rearrange",
+      "chain",
+      "energy"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "22(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "5(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "20(e)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "3(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Predict C, V and energy when plate separation changes (ratio reasoning)",
+     "moves": [
+      "ratio",
+      "energy",
+      "rearrange"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "22(a)(i)1"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "22(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "9"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "22(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Charging by electron flow, charge sharing and counting electrons",
+     "moves": [
+      "explain-chain",
+      "rearrange",
+      "chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "20(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "2(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "4(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "20(b)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Charge moves round the circuit, not across the gap.",
+     "write": "Electrons flow from plate A round the circuit onto plate B; plate B gains −Q and plate A is left with +Q. No electrons cross the dielectric."
+    },
+    {
+     "understand": "Capacitors combine opposite to resistors.",
+     "write": "Parallel: C = C₁ + C₂ (same p.d.). Series: 1/C = 1/C₁ + 1/C₂ (same charge on each)."
+    },
+    {
+     "understand": "Energy is the area under the V–Q line.",
+     "write": "Energy stored = area under the V–Q graph = ½QV. Show the triangle if the question gives the graph."
+    },
+    {
+     "understand": "The plate formula needs the permittivity of the material.",
+     "write": "C = εᵣε₀A/d; for paper of εᵣ = 2.3 use ε = 2.3 × 8.85 × 10⁻¹² F m⁻¹, with A in m² and d in m."
+    },
+    {
+     "understand": "Energy goes as V squared.",
+     "write": "ΔW = ½CV₁² − ½CV₂², then average power = ΔW/t."
+    },
+    {
+     "understand": "Pulling isolated plates apart adds energy.",
+     "write": "Work is done against the attractive force between the oppositely charged plates, so the stored energy increases."
+    },
+    {
+     "understand": "Proportional is not equal.",
+     "write": "Write Q ∝ 1/d (with V constant), not Q = 1/d, and test it from the graph by showing Q × d is constant for at least two pairs of readings."
+    }
+   ],
+   "traps": [
+    "Using C = 4πε₀R for a pair of plates because the number comes out right is marked as wrong physics (jun2024 Paper 2 Q22(a)(iv)).",
+    "Quoting relative permittivity when permittivity is asked, or using 2.3 instead of 2.3ε₀, scores at most 1 of 2 (jun2022 Paper 2 Q22(b)(ii)2, jun2025 Paper 2 Q22(c)(i)).",
+    "Putting the change in p.d. into ½CV² instead of subtracting two energies was the main error in jun2023 Paper 2 Q20(e)(ii).",
+    "Writing W = QV for stored energy is wrong physics (jun2023 Paper 3 Q5(a)(i), jun2019 Paper 3 Q3(b)(i)).",
+    "Halving Q = CV to get 'the charge on one plate' loses the mark: Q is already the charge on each plate (jun2024 Paper 2 Q22(a)(v)).",
+    "Using the resistor rules to combine capacitors gives the favourite wrong option in the MCQs (jun2024 Paper 2 Q4).",
+    "Explaining the energy gain when plates separate with only an equation misses the mark; name the attraction between the plates (jun2022 Paper 2 Q22(a)(ii)).",
+    "Power-of-ten slips with μF, pF, cm² and mm cost marks in nearly every capacitor calculation; convert before substituting."
+   ],
+   "stats": {
+    "parts": 28,
+    "marks": 56,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c6-rc",
+   "title": "Capacitor charge and discharge: exponentials and the time constant",
+   "module": 6,
+   "principle": "When a capacitor discharges through a resistor, the current at any moment is proportional to the charge still left (I = V/R = Q/CR). A rate of loss proportional to the amount remaining gives exponential decay, with a constant ratio in equal time intervals and a time constant τ = CR.",
+   "spec": [
+    "6.1.3(a)(i)",
+    "6.1.3(a)(ii)",
+    "6.1.3(b)",
+    "6.1.3(c)",
+    "6.1.3(d)",
+    "6.1.3(e)"
+   ],
+   "idea": [
+    "Picture a charged capacitor connected across a resistor. At first the p.d. is large, so a large current flows and charge drains quickly. As charge leaves, the p.d. falls, so the current falls, so charge drains more slowly. The rate of loss is always proportional to what is left. That one fact is the whole of exponential decay, and it is exactly the same mathematics as radioactive decay later in this module.",
+    "The signature of an exponential is the constant ratio: in every equal time interval the quantity falls by the same fraction. If the charge falls to 0.9 of its value in one second, it falls to 0.9 × 0.9 = 0.81 after two seconds, and so on. It never quite reaches zero. This is why spreadsheet and iterative questions remove a fixed fraction each step, not a fixed amount.",
+    "The time constant τ = CR (ohms × farads = seconds) sets the speed. After one time constant, Q, V and I during discharge have fallen to 1/e, about 37 %, of their starting values. After about 5CR the capacitor is effectively discharged. A bigger resistance means a smaller current for the same p.d., so a slower discharge; a bigger capacitance means more charge to shift for the same p.d.",
+    "Charging is the mirror image. The capacitor p.d. rises as V = V₀(1 − e^(−t/CR)) towards the supply e.m.f., reaching about 63 % after one time constant. Meanwhile the current, and so the p.d. across the resistor, falls exponentially as V₀e^(−t/CR), because the resistor gets whatever is left of the e.m.f. Mixing up which of these belongs to which component is the single most common way to lose marks here.",
+    "Natural logs turn the curve into a straight line. Taking ln of V = V₀e^(−t/CR) gives ln V = ln V₀ − t/CR, a line with gradient −1/CR and intercept ln V₀. This is new at A level and appears in almost every series, either as a 'show that' or as a gradient to analyse."
+   ],
+   "buildup": [
+    "1. During discharge, I = V/R and V = Q/C, so the current is I = Q/CR.",
+    "2. Current is the rate of loss of charge: ΔQ/Δt = −Q/CR. The minus sign says Q decreases.",
+    "3. Iterative model: in each small step Δt, ΔQ = −(Q/CR)Δt; the new Q is the old Q minus this. Each step removes the fraction Δt/CR of what is left.",
+    "4. The solution is Q = Q₀e^(−t/CR). Since V ∝ Q and I ∝ Q, also V = V₀e^(−t/CR) and I = I₀e^(−t/CR).",
+    "5. At t = CR, Q = Q₀e⁻¹ ≈ 0.37Q₀. So τ = CR is the time for Q, V or I to fall to 1/e of its initial value.",
+    "6. Half-time: Q₀/2 = Q₀e^(−T/CR) gives T = CR ln 2 ≈ 0.69CR.",
+    "7. Charging: V_C = V₀(1 − e^(−t/CR)) and V_R = V₀e^(−t/CR); at every instant V_C + V_R = V₀.",
+    "8. Linear form: ln V = −(1/CR)t + ln V₀. Compare with y = mx + c: y = ln V, x = t, gradient m = −1/CR, intercept c = ln V₀.",
+    "9. Solving for time: t = −CR ln(V/V₀) = CR ln(V₀/V). Use natural logs, not lg."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "The time constant is the time to fall by 37 %.",
+     "right": "It is the time to fall TO 1/e, about 37 %, of the initial value (a fall of about 63 %)."
+    },
+    {
+     "wrong": "The time constant is CR.",
+     "right": "CR is how you calculate it. The definition is the time for the charge, current or p.d. to fall to 1/e of its starting value."
+    },
+    {
+     "wrong": "A charging capacitor's p.d. follows V₀e^(−t/CR).",
+     "right": "That is the resistor's p.d. (and the current) during charging. The capacitor's p.d. rises as V₀(1 − e^(−t/CR))."
+    },
+    {
+     "wrong": "The half-life of the discharge is the time constant.",
+     "right": "The halving time is CR ln 2, about 0.69CR. Reading 50 % off the graph gives T, not τ."
+    },
+    {
+     "wrong": "In a spreadsheet model the charge drops by the same amount every step.",
+     "right": "It drops by the same fraction: ΔQ = −QΔt/CR is recalculated from the new Q every row."
+    },
+    {
+     "wrong": "A capacitor is fully discharged after a few time constants.",
+     "right": "In the model it never reaches exactly zero; each time constant leaves 37 % of what was there."
+    }
+   ],
+   "sim": "capacitor",
+   "sim_guide": "Discharge a capacitor and mark the time when V reaches 37 % of its start value; then double R and check that this time doubles. Switch to the ln V graph and read the gradient, confirming it equals −1/CR. Finally watch a charge: compare the rising capacitor p.d. with the falling resistor p.d. and note that they always add to the e.m.f.",
+   "exam_shapes": [
+    {
+     "shape": "Use an exponential (charging or discharging form) to find a time, p.d. or resistance",
+     "moves": [
+      "exponential",
+      "rearrange",
+      "chain"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "20(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "20(e)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "3(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "21(b)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Show the ln graph is linear, then get C or R from its gradient",
+     "moves": [
+      "linearise",
+      "exponential",
+      "show-that",
+      "graph-read"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "22(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "3(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "22(b)(ii)1"
+      }
+     ]
+    },
+    {
+     "shape": "Define the time constant or read it from a decay graph",
+     "moves": [
+      "definition",
+      "graph-read",
+      "exponential"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "6(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "6(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "7"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "14"
+      }
+     ]
+    },
+    {
+     "shape": "Constant-ratio property and iterative (spreadsheet) decay models",
+     "moves": [
+      "exponential",
+      "chain"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "6"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "8"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "8"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "8"
+      }
+     ]
+    },
+    {
+     "shape": "Practical: circuit design, choice of timer, current–time sketches",
+     "moves": [
+      "plan",
+      "evaluate",
+      "graph-draw",
+      "exponential"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "20(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "20(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "20(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "6(b)(iv)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Rate of loss is proportional to what is left.",
+     "write": "ΔQ/Δt = −Q/CR, so Q = Q₀e^(−t/CR)."
+    },
+    {
+     "understand": "τ marks the 37 % point.",
+     "write": "Time constant: the time for the charge (or current, or p.d.) to fall to 1/e (about 37 %) of its initial value."
+    },
+    {
+     "understand": "Decide which component you are describing.",
+     "write": "Charging: V_C = V₀(1 − e^(−t/CR)); V_R = V₀e^(−t/CR). State which one you are using before substituting."
+    },
+    {
+     "understand": "Logs straighten the curve.",
+     "write": "ln V = −(1/CR)t + ln V₀; compared with y = mx + c, gradient = −1/CR. Keep the minus sign and say what y, x and m are."
+    },
+    {
+     "understand": "A stopwatch cannot catch a fast discharge.",
+     "write": "τ = CR = 0.010 s, far shorter than human reaction time (about 0.2 s), so use a data logger or oscilloscope."
+    },
+    {
+     "understand": "Equal steps, equal fractions.",
+     "write": "In each interval Q is multiplied by the same factor; e.g. 0.9 per step gives 0.9 × 0.9 = 0.81 after two steps."
+    },
+    {
+     "understand": "Read tangents for current.",
+     "write": "Current = gradient of the Q–t graph; draw the tangent at the steepest point with a large triangle and convert μC and ms."
+    }
+   ],
+   "traps": [
+    "'Falls by 1/e' or 'falls by 37 %' is explicitly refused for the time constant; it is 'falls to' (jun2022 Paper 3 Q6(a), jun2023 Paper 2 Q20(c)).",
+    "Using the discharge equation for a charging capacitor was capped at 2 of 4 in nov2021 Paper 2 Q20(a); the resistor p.d. is the decaying one (jun2019 Paper 2 Q13, jun2018 Paper 2 Q9).",
+    "Reading the time to halve and calling it the time constant is the favourite MCQ distractor (nov2020 Paper 2 Q7).",
+    "Dropping the minus sign, or comparing ln(V/V₀) = −t/CR with y = mx, loses the 'show that' mark (jun2018 Paper 2 Q22(a), jun2022 Paper 2 Q22(b)(i)).",
+    "Forgetting the 10⁻⁶ on a 1/R axis or the ms on a time axis turns a good gradient into a wrong C (jun2017 Paper 3 Q3(b)(iii)).",
+    "Subtracting a constant amount in an iterative model gives a round-number distractor (nov2021 Paper 2 Q6, jun2024 Paper 2 Q8).",
+    "Saying 'human error' without comparing the time constant with reaction time scores little (jun2023 Paper 2 Q20(c)); changing R or C to slow it down changes the experiment (jun2023 Paper 2 Q20(d)).",
+    "Using lg instead of ln, or 0.9 instead of 0.1 for a 10 % discharge, gives the wrong resistance (jun2017 Paper 3 Q3(c))."
+   ],
+   "stats": {
+    "parts": 29,
+    "marks": 62,
+    "sessions": 14
+   }
+  },
+  {
+   "id": "c6-efield-point",
+   "title": "Electric fields of point charges: Coulomb's law, potential and energy",
+   "module": 6,
+   "principle": "A charge creates a field around itself that pushes or pulls on any other charge. For a point charge (or a uniformly charged sphere treated as one) the field strength falls as 1/r² and the potential as 1/r. Field strength is force per unit positive charge (a vector); potential is work done per unit positive charge brought from infinity (a scalar).",
+   "spec": [
+    "6.2.1(a)",
+    "6.2.1(b)",
+    "6.2.1(c)",
+    "6.2.1(d)",
+    "6.2.2(a)",
+    "6.2.2(b)",
+    "6.2.2(c)",
+    "6.2.2(d)",
+    "6.2.4(a)",
+    "6.2.4(b)",
+    "6.2.4(c)",
+    "6.2.4(d)",
+    "6.2.4(e)"
+   ],
+   "idea": [
+    "You already know gravitational fields from Module 5, and electric fields follow the same pattern with charge in place of mass. A charge Q fills the space around it with a field; put a test charge q there and it feels a force. Electric field strength E = F/q is the force per coulomb on a small positive test charge, measured in N C⁻¹ (the same as V m⁻¹). Field lines show the direction a positive charge would be pushed: out of positive charges, into negative ones, and always meeting a conducting surface at right angles.",
+    "Coulomb's law says the force between two point charges is F = Qq/4πε₀r². It is an inverse square law, like Newton's law of gravitation, and for the same reason: the field spreads out over the surface of a sphere of area 4πr². A charged sphere behaves, outside itself, exactly as if all its charge sat at its centre, so r is always measured centre to centre. The big difference from gravity is that charge comes in two signs, so electric forces can repel as well as attract.",
+    "Potential is the energy idea. The electric potential at a point is the work done per unit positive charge in bringing a small charge from infinity to that point, and it is zero at infinity. Near a positive charge you must push a positive test charge in against repulsion, so the potential is positive, V = Q/4πε₀r. Near a negative charge it is negative. The electric potential energy of a charge q at that point is Vq = Qq/4πε₀r.",
+    "The two quantities behave differently when several charges are present. Field strength is a vector, so fields from two charges add as arrows and can cancel. Potential is a scalar, so potentials simply add with their signs. Midway between equal and opposite charges the potentials cancel (V = 0) but the fields point the same way and add. That is the opposite of what happens between two equal masses, and it catches many students.",
+    "Work done against a varying force is the area under the force–distance graph, which equals the change in potential energy. This is how you find the distance of closest approach of an alpha particle fired at a nucleus: all its kinetic energy becomes electric potential energy, ½mv² = Qq/4πε₀r, with r (not r²) in the formula."
+   ],
+   "buildup": [
+    "1. Definition: E = F/q, force per unit positive charge; vector; unit N C⁻¹.",
+    "2. Coulomb's law: F = Qq/(4πε₀r²), with 1/(4πε₀) ≈ 8.99 × 10⁹ N m² C⁻². Like charges repel, unlike attract.",
+    "3. Field of a point charge: divide by q, E = Q/(4πε₀r²). For a sphere of radius R carrying Q, use r ≥ R measured from the centre.",
+    "4. Potential: V = Q/(4πε₀r), defined as zero at infinity; positive near positive charges, negative near negative ones.",
+    "5. Potential energy of q at distance r from Q: E_p = Vq = Qq/(4πε₀r). The work done moving q from r₁ to r₂ is q(V₂ − V₁), the area under the F–r graph between them.",
+    "6. Isolated sphere: its surface potential is V = Q/(4πε₀R), so its capacitance is C = Q/V = 4πε₀R.",
+    "7. Closest approach: initial kinetic energy = Qq/(4πε₀r), so r = Qq/(4πε₀ × KE), with Q = Ze and an alpha charge of 2e.",
+    "8. Comparison with gravity: both radial, inverse square fields from point sources with potentials ∝ 1/r and zero at infinity. Gravity acts on mass and only attracts, so g potential is always negative; electric fields act on charge and can attract or repel."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Potential and field strength formulas are interchangeable.",
+     "right": "Field strength has r², potential has r. Using the field formula for a potential, or E = V/d for a radial field, is wrong physics."
+    },
+    {
+     "wrong": "Measure r from the surfaces of two charged spheres.",
+     "right": "Treat each sphere as a point charge at its centre: r is centre to centre."
+    },
+    {
+     "wrong": "Midway between opposite charges the field is zero, like between two equal masses.",
+     "right": "Between opposite charges the fields add; it is the potential that is zero there."
+    },
+    {
+     "wrong": "Potentials from two charges add like vectors.",
+     "right": "Potential is a scalar. Add the values with their signs: +30 V and −50 V give −20 V."
+    },
+    {
+     "wrong": "An alpha particle has charge e, and a nucleus has charge equal to its nucleon number.",
+     "right": "An alpha has charge +2e; a nucleus has charge Ze, using the proton number, not A."
+    },
+    {
+     "wrong": "Work done = force × distance for an approaching charge.",
+     "right": "The force varies with r. Use the change in potential energy, or the area under the F–r graph."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Coulomb's law forces, including the resultant of two forces at an angle",
+     "moves": [
+      "chain",
+      "vectors"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "23(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "9"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "6(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Field strength or potential of a point charge or sphere, often finding Q",
+     "moves": [
+      "rearrange",
+      "show-that"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "20(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "23(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "8"
+      }
+     ]
+    },
+    {
+     "shape": "Combine potentials as scalars and fields as vectors",
+     "moves": [
+      "ratio",
+      "vectors"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "8"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "13"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "4"
+      }
+     ]
+    },
+    {
+     "shape": "Energy changes and distance of closest approach",
+     "moves": [
+      "energy",
+      "units",
+      "rearrange",
+      "chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "23(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "13"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "13"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "23(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Define potential, draw field lines, compare with gravitational fields",
+     "moves": [
+      "definition",
+      "recall-fact",
+      "graph-draw"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "20(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "15"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "20(a)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Field strength is force on a unit positive charge.",
+     "write": "Electric field strength: the force per unit positive charge at that point (E = F/q)."
+    },
+    {
+     "understand": "Potential is energy per charge, counted from infinity.",
+     "write": "Electric potential: the work done per unit positive charge in bringing a small charge from infinity to the point."
+    },
+    {
+     "understand": "Pick the formula by the quantity.",
+     "write": "Field: E = Q/4πε₀r². Potential: V = Q/4πε₀r. Force: F = Qq/4πε₀r². Energy: Qq/4πε₀r."
+    },
+    {
+     "understand": "Spheres act as point charges.",
+     "write": "Model the sphere as a point charge at its centre; r = distance between centres."
+    },
+    {
+     "understand": "Forces at an angle need components.",
+     "write": "Resultant = 2F cos 30° (by symmetry), not F + F, and state its direction."
+    },
+    {
+     "understand": "Kinetic energy becomes potential energy at closest approach.",
+     "write": "KE (in J) = (Ze)(2e)/(4πε₀r) → r = …; convert MeV to J first."
+    },
+    {
+     "understand": "Similarities and differences need both sides.",
+     "write": "Both: radial, inverse square, potential ∝ 1/r. Differences: mass vs charge; gravity only attracts, electric forces attract or repel."
+    }
+   ],
+   "traps": [
+    "Using the field equation (r²) for a potential was the main error in jun2024 Paper 2 Q22(b)(i); using E = V/d with the radial formula scores zero (jun2017 Paper 2 Q20(c)(i)).",
+    "Not squaring r, or using surface-to-surface distance, gives the most popular wrong options (jun2019 Paper 2 Q8, jun2019 Paper 2 Q2).",
+    "Adding two Coulomb forces at 60° as plain numbers gives 460 N instead of about 400 N (nov2020 Paper 2 Q23(a)(i)).",
+    "Giving the alpha particle charge e, or the nucleus charge from its nucleon number, loses marks (jun2023 Paper 2 Q9, nov2020 Paper 3 Q6(b), jun2018 Paper 2 Q23(b)(ii)).",
+    "For closest approach, using r², leaving MeV unconverted or using R = r₀A^(1/3) are all named errors (jun2018 Paper 2 Q23(b)(ii)).",
+    "Expecting zero field midway between opposite charges by analogy with gravity: only about a third chose correctly (nov2021 Paper 2 Q4).",
+    "In 'which statement is incorrect' MCQs, read the word incorrect (jun2022 Paper 2 Q15).",
+    "Leaving out 'positive' or 'from infinity' in the definition of potential drops the mark (jun2017 Paper 2 Q20(b))."
+   ],
+   "stats": {
+    "parts": 22,
+    "marks": 40,
+    "sessions": 10
+   }
+  },
+  {
+   "id": "c6-efield-uniform",
+   "title": "Uniform electric fields and charged particles between plates",
+   "module": 6,
+   "principle": "Between parallel plates the field is uniform: the same strength E = V/d and direction everywhere. A charge there feels a constant force EQ, so it moves exactly like a projectile under gravity: constant velocity along the plates, constant acceleration across them, and energy gained equal to QV.",
+   "spec": [
+    "6.2.3(a)",
+    "6.2.3(b)",
+    "6.2.3(c)"
+   ],
+   "idea": [
+    "Connect two parallel metal plates to a supply and the region between them fills with a uniform field. The field lines are straight, parallel, equally spaced, meet both plates at right angles and point from the positive plate to the negative. The strength is E = V/d: the p.d. across the plates divided by their separation. So 'volts per metre' is just another name for newtons per coulomb. Near the edges the field bulges outwards, but A level questions ignore that.",
+    "Because E is the same everywhere between the plates, a charge Q there feels the same force F = EQ = QV/d wherever it is. Do not use Coulomb's law here: the plates are not point charges. A constant force means constant acceleration a = EQ/m, so all of suvat from AS applies. An electron's weight is so tiny compared with the electric force that you ignore gravity, unless the question is about something heavy like a charged oil drop.",
+    "An electron fired between the plates parallel to them is a perfect copy of a ball thrown horizontally. Along the plates there is no force, so its horizontal speed is constant and the time inside is t = L/v. Across the plates it starts with zero sideways velocity and accelerates uniformly, so its deflection is s = ½at². The path is a parabola. A positron, with the same mass and opposite charge, makes the mirror-image parabola.",
+    "Energy gives a short cut. Moving a charge Q through a p.d. V transfers energy QV, so an electron accelerated through 1 V gains 1 eV. If an electron is fired into a field that opposes it, its kinetic energy falls linearly with distance (constant force times distance), so a graph of KE against distance is a straight line, not a curve.",
+    "Parallel plates are also a capacitor, C = εA/d, with the field E = V/d between them. Balancing problems combine the field force with weight: a charged drop held stationary has EQ = mg, and if the p.d. is changed the resultant force is the difference between the two, never just the electric force."
+   ],
+   "buildup": [
+    "1. Uniform field strength: E = V/d (V m⁻¹ = N C⁻¹), with d in metres.",
+    "2. Force on a charge: F = EQ = QV/d, the same everywhere between the plates.",
+    "3. Acceleration: a = F/m = QV/(md), directed along the field for positive charges and against it for negative ones.",
+    "4. Entering parallel to the plates at speed v: horizontal velocity stays v, so the time in the field is t = L/v.",
+    "5. Vertical motion starts from rest: v_y = at and y = ½at². Combining gives y = (QV/2md)(L/v)², a parabola.",
+    "6. Energy transferred crossing the full p.d.: W = QV; for an electron W = eV joules, i.e. V electronvolts.",
+    "7. Stopping an electron fired against the field: ½mv² = eEs, so stopping distance s = mv²/(2eE); KE falls linearly with distance.",
+    "8. Charged drop: stationary when EQ = mg; with the p.d. tripled, resultant = 3mg − mg = 2mg, so a = 2g upwards."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Use Coulomb's law for a charge between plates.",
+     "right": "The plates are not point charges. Between them the field is uniform: E = V/d and F = EQ."
+    },
+    {
+     "wrong": "The electron enters with its horizontal speed in the vertical direction too.",
+     "right": "Vertical motion starts from rest; only the horizontal speed is v. Use y = ½at² with u = 0."
+    },
+    {
+     "wrong": "A stationary charged drop feels no electric force.",
+     "right": "Stationary means balanced: the electric force equals the weight."
+    },
+    {
+     "wrong": "The electric force alone is the resultant force on the drop.",
+     "right": "Weight still acts. Resultant = electric force − weight."
+    },
+    {
+     "wrong": "Electrons are pushed in the direction of the field.",
+     "right": "Field direction is defined for positive charge; electrons are pushed opposite to the field."
+    },
+    {
+     "wrong": "Kinetic energy against distance for a decelerating electron is a curve.",
+     "right": "Constant force means KE changes by the same amount per metre: a straight line."
+    }
+   ],
+   "sim": "beam",
+   "sim_guide": "Select the electric field and fire an electron parallel to the plates. Double the plate p.d. and check the deflection at the exit doubles; double the entry speed and check it falls to a quarter (time inside halves, y ∝ t²). Then swap to a positron and confirm the path is a mirror image of the same size.",
+   "exam_shapes": [
+    {
+     "shape": "Field strength E = V/d and force EQ, including balanced charged drops",
+     "moves": [
+      "chain",
+      "show-that",
+      "ratio",
+      "vectors"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "1(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "22(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "22(a)(iii)"
+      }
+     ]
+    },
+    {
+     "shape": "Electron deflected between plates: acceleration, time and deflection",
+     "moves": [
+      "chain",
+      "show-that",
+      "vectors"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "24(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "24(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "24(a)(iii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "19(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Energy transferred by a uniform field and KE–distance graphs",
+     "moves": [
+      "energy",
+      "chain",
+      "units",
+      "graph-draw"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "1(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "19(b)(iv)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "21(c)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Draw uniform field lines, give directions and sketch particle paths",
+     "moves": [
+      "graph-draw",
+      "vectors"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "21(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "22(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "24(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "1(a)(ii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "The field between plates is uniform.",
+     "write": "E = V/d = 4000/0.080 = 5.0 × 10⁴ V m⁻¹; F = EQ. Show the substitution in a 'show that'."
+    },
+    {
+     "understand": "Treat the directions separately.",
+     "write": "Horizontally: constant velocity, t = L/v. Vertically: u = 0, s = ½at²."
+    },
+    {
+     "understand": "Show that needs every number.",
+     "write": "Write a = eE/m with all values substituted, including the electron mass, and give more figures than printed (e.g. 8.78 × 10¹⁵ m s⁻²)."
+    },
+    {
+     "understand": "Energy from a p.d. is QV.",
+     "write": "Work done on electron = eV (or F × d with F = eE); answer in joules unless eV is asked."
+    },
+    {
+     "understand": "Field lines between plates are regular.",
+     "write": "At least four parallel, equally spaced lines touching both plates at right angles, arrows from + to −."
+    },
+    {
+     "understand": "Balanced forces, then unbalanced.",
+     "write": "Stationary: EQ = mg. New resultant = 3mg − mg = 2mg, so a = 2g ≈ 20 m s⁻² upwards."
+    },
+    {
+     "understand": "Electrons go against the field.",
+     "write": "The field points upwards because electrons, being negative, are accelerated opposite to the field direction."
+    }
+   ],
+   "traps": [
+    "Using Coulomb's law instead of E = V/d for a charge between plates was named in nov2020 Paper 3 Q1(a)(i); substituting 4000 V as if it were a speed in ½mv² appeared in jun2025 Paper 3 Q1(a)(i).",
+    "About one in five wrote 0 N for the electric force on a stationary drop (jun2019 Paper 2 Q22(b)(i)).",
+    "Taking the electric force as the resultant gives 3g instead of 2g (jun2019 Paper 2 Q22(b)(ii)); g = 10 was not accepted there.",
+    "Including the horizontal speed as an initial vertical velocity, or using s = at, loses the deflection marks (nov2021 Paper 2 Q24(a)(iii)).",
+    "Show-that answers with too little substitution or no extra significant figure score nothing (nov2021 Paper 2 Q24(a)(i), jun2022 Paper 2 Q19(b)(i)).",
+    "Drawing a curve for kinetic energy against distance in a uniform field kept only the first mark (jun2022 Paper 2 Q19(b)(iv)).",
+    "Saying the field points the way electrons move: only about a third earned full marks (jun2025 Paper 3 Q1(a)(ii)).",
+    "Writing 32k instead of 32 × 10³ in a show-that, or leaving km and mV unconverted, is a power-of-ten loss (jun2024 Paper 2 Q22(a)(iii))."
+   ],
+   "stats": {
+    "parts": 19,
+    "marks": 40,
+    "sessions": 9
+   }
+  },
+  {
+   "id": "c6-magnetic",
+   "title": "Magnetic fields and forces on currents and moving charges",
+   "module": 6,
+   "principle": "Moving charge makes magnetic fields, and magnetic fields push on moving charge. The force is always perpendicular to both the field and the motion: F = BIL sin θ on a wire, F = BQv on a single charge. Because the force on a charge is perpendicular to its velocity, it does no work and bends the path into a circle.",
+   "spec": [
+    "6.3.1(a)",
+    "6.3.1(b)",
+    "6.3.1(c)",
+    "6.3.1(d)",
+    "6.3.1(e)(i)",
+    "6.3.1(e)(ii)",
+    "6.3.1(f)",
+    "6.3.2(a)",
+    "6.3.2(b)",
+    "6.3.2(c)"
+   ],
+   "idea": [
+    "Magnetic fields come from moving charges, either currents in wires or the spinning electrons in permanent magnets. Field lines run from north to south outside a magnet. Round a long straight wire they are concentric circles, getting further apart with distance, with direction given by the right-hand grip rule (thumb along conventional current, fingers curl with the field). A flat coil gives loops through its centre; a long solenoid gives a uniform field inside, like a bar magnet's outside it.",
+    "Put a current-carrying wire across a magnetic field and it feels a force F = BIL sin θ, where θ is the angle between wire and field. Fleming's left-hand rule gives the direction: First finger Field, seCond finger Current (conventional), thuMb Motion. This defines the magnetic flux density B: one tesla is the field that gives a force of 1 N on 1 m of wire carrying 1 A at right angles to it. You can measure B with a wire clamped above magnets on a digital balance: the change in reading times g is the force.",
+    "A current is just moving charges, so a single charge moving at right angles to a field feels F = BQv. For an electron, point your second finger opposite to its motion, because conventional current flows the other way. Two parallel wires carrying currents in the same direction attract: each sits in the other's field, and Fleming's rule on that field gives a force towards the other wire.",
+    "Because the magnetic force is always at right angles to the velocity, it changes the direction of motion but never the speed. A perpendicular force of constant size is exactly what makes circular motion, so a charged particle in a uniform field moves in a circle: BQv = mv²/r, giving r = mv/BQ. Faster or heavier particles curve less; stronger fields or bigger charges curve more. The momentum mv = BQr can be found straight from the radius.",
+    "Add an electric field at right angles to the magnetic one and you have a velocity selector. The electric force EQ does not depend on speed; the magnetic force BQv does. Set them in opposite directions and they cancel for exactly one speed, v = E/B. Particles at that speed go straight through; faster ones are bent one way, slower ones the other. Note that it is the forces that balance, not the fields."
+   ],
+   "buildup": [
+    "1. Force on a wire: F = BIL sin θ; maximum BIL when the wire is perpendicular to B, zero when parallel.",
+    "2. Definition of B: B = F/(IL) for a wire at right angles to the field; unit tesla, T = N A⁻¹ m⁻¹.",
+    "3. Current as moving charge: a charge Q crosses length L in time t = L/v, so I = Q/t = Qv/L, and BIL = BQv.",
+    "4. Force on a charge moving perpendicular to B: F = BQv, perpendicular to v, so no work is done and speed is constant.",
+    "5. Circular path: BQv = mv²/r, so r = mv/(BQ) and momentum p = BQr.",
+    "6. Velocity selector: E perpendicular to B; forces balance when EQ = BQv, so v = E/B, independent of charge and mass.",
+    "7. Current balance: F = Δm × g (Δm in kg); plot F against I, gradient = BL, so B = gradient/L.",
+    "8. Combined fields in a circle: the centripetal force is the resultant of the magnetic and electric forces, mv²/r = BQv − EQ when they oppose."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "The magnetic force speeds up or slows down a charged particle.",
+     "right": "It is always perpendicular to velocity, so it does no work; only the direction changes."
+    },
+    {
+     "wrong": "Use the right-hand grip rule with the direction electrons flow.",
+     "right": "Grip and Fleming's rules use conventional current, which is opposite to electron flow."
+    },
+    {
+     "wrong": "In a velocity selector the electric and magnetic fields are made equal.",
+     "right": "The forces are equal: EQ = BQv. The fields must also be perpendicular to each other."
+    },
+    {
+     "wrong": "Parallel wires attract because of the charges or electrons in them.",
+     "right": "Each wire sits in the other's magnetic field; Fleming's left-hand rule on that field gives the attraction."
+    },
+    {
+     "wrong": "The flux density unit is the weber.",
+     "right": "B is in tesla. The weber is the unit of flux, φ = BA."
+    },
+    {
+     "wrong": "A balance reading with the current on is the force on the wire.",
+     "right": "The force is the change in reading (converted from g to kg) times g."
+    }
+   ],
+   "sim": "beam",
+   "sim_guide": "Choose the magnetic field and fire a particle at right angles to it. Double the speed and check the radius doubles; double B and check it halves. Then switch on the electric field as well and adjust it until the particle goes straight through: read E and B and confirm v = E/B. Try a slower particle and watch which way it bends.",
+   "exam_shapes": [
+    {
+     "shape": "F = BIL sin θ and finding B from a current balance, with uncertainty",
+     "moves": [
+      "rearrange",
+      "units",
+      "chain",
+      "uncertainty"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "4"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "19(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "2(c)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "15"
+      }
+     ]
+    },
+    {
+     "shape": "Field patterns and force directions (grip rule, Fleming's left-hand rule)",
+     "moves": [
+      "vectors",
+      "explain-chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "19(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "22(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2025",
+       "q": "1(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "5"
+      }
+     ]
+    },
+    {
+     "shape": "Circular orbit in a magnetic field: radius, B or momentum",
+     "moves": [
+      "rearrange",
+      "ratio"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "22(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "20(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "10"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "11"
+      }
+     ]
+    },
+    {
+     "shape": "Velocity selector and particles in combined electric and magnetic fields",
+     "moves": [
+      "explain-chain",
+      "vectors",
+      "chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "24(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "13"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "6(b)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "2(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Force on a moving charge F = BQv, and why it does no work",
+     "moves": [
+      "units",
+      "chain",
+      "ratio",
+      "explain-chain"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "11"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "11"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "6(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "22(a)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Field round a wire spreads out.",
+     "write": "Concentric circles centred on the wire, spacing increasing outwards, direction from the right-hand grip rule."
+    },
+    {
+     "understand": "Wires attract through fields.",
+     "write": "Current in X produces a magnetic field at Y (into the page); by Fleming's left-hand rule the force on Y is towards X."
+    },
+    {
+     "understand": "Perpendicular force means circular motion.",
+     "write": "BQv = mv²/r, so r = mv/BQ. The force is perpendicular to velocity, so no work is done and the speed is constant."
+    },
+    {
+     "understand": "Velocity selector: forces cancel at one speed.",
+     "write": "Magnetic field perpendicular to E; EQ = BQv, so only particles with v = E/B are undeflected; others are deflected."
+    },
+    {
+     "understand": "Balance readings to force.",
+     "write": "F = (change in reading in kg) × 9.81; B = F/(IL) with L in metres."
+    },
+    {
+     "understand": "Uncertainty in B from the readings.",
+     "write": "Add percentage uncertainties of F, I and L; quote B to 2 s.f. and its uncertainty to 1 s.f., to the same decimal place."
+    },
+    {
+     "understand": "Force changes only if speed changes.",
+     "write": "In a uniform field with v perpendicular to B, F = BQv changes only because the speed is different."
+    }
+   ],
+   "traps": [
+    "Using the balance reading with the current on as the force, or leaving grams unconverted, were named errors (nov2021 Paper 2 Q19(b)).",
+    "About half drew the field round a straight wire in the wrong direction, and many spaced the circles equally (nov2021 Paper 2 Q19(a)).",
+    "Saying the fields (rather than the forces) are equal, or making B parallel to E, fails the velocity selector question (nov2021 Paper 2 Q24(c)).",
+    "Ignoring the electric force and using r = mv/BQ in combined fields is wrong physics (jun2024 Paper 3 Q6(b)(ii)).",
+    "Explaining a change of magnetic force by a change of angle, when the motion stays perpendicular, earns nothing (jun2024 Paper 3 Q6(b)(i)).",
+    "Applying the grip rule to electron flow gives the wrong field direction (jun2025 Paper 3 Q1(c)).",
+    "Forgetting to find speed from kinetic energy before using F = BQv (jun2025 Paper 2 Q11), or omitting sin 30° in F = BIL sin θ (nov2020 Paper 2 Q4).",
+    "Using the diameter of a circular track as the radius halves the value of B (jun2019 Paper 2 Q20(a))."
+   ],
+   "stats": {
+    "parts": 26,
+    "marks": 54,
+    "sessions": 14
+   }
+  },
+  {
+   "id": "c6-induction",
+   "title": "Electromagnetic induction: flux linkage, Faraday, Lenz, generators and transformers",
+   "module": 6,
+   "principle": "An e.m.f. is induced in a circuit whenever the magnetic flux linking it changes. Its size equals the rate of change of flux linkage (Faraday's law) and its direction is such that any current it drives opposes the change that caused it (Lenz's law): ε = −Δ(Nφ)/Δt.",
+   "spec": [
+    "6.3.3(a)",
+    "6.3.3(b)",
+    "6.3.3(c)",
+    "6.3.3(d)(i)",
+    "6.3.3(d)(ii)",
+    "6.3.3(e)",
+    "6.3.3(f)(i)",
+    "6.3.3(f)(ii)"
+   ],
+   "idea": [
+    "Magnetic flux φ measures how much field passes through an area: φ = BA cos θ, where θ is the angle between the field and the normal to the area. Its unit is the weber (Wb = T m²). A coil of N turns has every turn threaded by the same flux, so its flux linkage is Nφ. Keep these apart: flux is per turn, flux linkage counts every turn once. Most lost marks in this topic come from forgetting N, or from multiplying by N twice.",
+    "Faraday's law: the size of the induced e.m.f. is proportional to how fast the magnetic flux linkage changes (in SI units it simply equals that rate). It is the change that matters, not how much flux there is. A strong steady magnet sitting in a coil induces nothing; a weak magnet moved quickly induces a lot. You can change the linkage by moving a magnet, moving or rotating the coil, or changing the current that makes the field, as in a transformer.",
+    "Lenz's law gives the direction, and it is energy conservation in disguise. The induced current always opposes the change in flux. Push a north pole into a coil and the coil's current makes a north pole facing it, repelling it, so you must do work: that work becomes the electrical energy. If the current helped the motion you would get energy for nothing. Notice the wording: it opposes the change, not the field. When a field collapses, the induced current tries to keep it going.",
+    "In an a.c. generator a coil rotates in a uniform field. Its flux linkage NBA cos ωt varies sinusoidally, and the e.m.f. is the gradient of that graph. So the e.m.f. is largest when the linkage is zero (the coil plane parallel to the field, cutting across it fastest) and zero when the linkage is greatest. The e.m.f. graph is 90° (a quarter cycle) out of phase with the flux linkage graph, which is not the same as antiphase (180°). Spin the coil faster and you get both a shorter period and a larger peak, because the peak e.m.f. is BANω.",
+    "A transformer uses induction without movement. An alternating current in the primary makes an alternating flux; the laminated iron core carries it to the secondary, where the changing flux linkage induces an alternating e.m.f. For an ideal transformer Vₛ/Vₚ = nₛ/nₚ = Iₚ/Iₛ. A steady d.c. supply gives constant flux and therefore no output, except a brief pulse when switched on or off. Laminations cut eddy currents, the same induced currents that heat the base of a pan on an induction hob."
+   ],
+   "buildup": [
+    "1. Flux: φ = BA cos θ (θ between B and the normal to the coil); unit Wb = T m².",
+    "2. Flux linkage: Nφ = NBA cos θ; unit Wb (sometimes written Wb-turns).",
+    "3. Faraday and Lenz together: ε = −Δ(Nφ)/Δt. The size of the average e.m.f. is the change in linkage divided by the time taken.",
+    "4. Graphically, the e.m.f. is minus the gradient of the flux linkage against time graph; with a B–t graph, ε = N × A × (gradient of B against t).",
+    "5. Generator: Nφ = BAN cos ωt, so ε = BANω sin ωt with peak ε₀ = BANω. Doubling the rotation rate doubles ω: peak doubles, period halves.",
+    "6. Phase: ε is a maximum when Nφ = 0 and zero when Nφ is a maximum, a 90° phase difference.",
+    "7. Ideal transformer: the same rate of change of flux links every turn, so V ∝ n, giving Vₛ/Vₚ = nₛ/nₚ; with no energy loss VₚIₚ = VₛIₛ, so Iₚ/Iₛ = nₛ/nₚ.",
+    "8. A transformer needs a.c.: constant current gives constant flux, so Δ(Nφ)/Δt = 0 and no e.m.f. is induced."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Faraday's law: the induced current depends on how quickly the flux changes.",
+     "right": "It is the induced e.m.f. that depends on the rate of change of flux linkage; the current also depends on the resistance of the circuit."
+    },
+    {
+     "wrong": "Biggest flux linkage gives biggest e.m.f.",
+     "right": "The e.m.f. depends on the rate of change. It is largest where the linkage graph is steepest, which is where the linkage is zero."
+    },
+    {
+     "wrong": "Lenz's law says the induced current opposes the magnetic field.",
+     "right": "It opposes the change in flux. If the field is falling, the induced current acts to maintain it."
+    },
+    {
+     "wrong": "If the question gives flux linkage, multiply by N to be safe.",
+     "right": "Flux linkage already includes N. Multiplying an already-linked value by N again scored zero."
+    },
+    {
+     "wrong": "Flux linkage and e.m.f. graphs for a generator are in antiphase.",
+     "right": "They are a quarter cycle (90°) out of phase. Antiphase means 180°, which is wrong here."
+    },
+    {
+     "wrong": "A transformer works with a steady d.c. supply.",
+     "right": "Steady current gives constant flux and no induced e.m.f.; only switching on or off gives a brief pulse."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "State Faraday's law, or use Lenz's law to give a direction",
+     "moves": [
+      "definition",
+      "explain-chain",
+      "vectors"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "18(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "15"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "5(b)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Calculate flux linkage, its change, and the average induced e.m.f.",
+     "moves": [
+      "vectors",
+      "rearrange",
+      "units",
+      "chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "21(c)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "12"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "18(b)(iii)"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "5(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Generator and flux graphs: when e.m.f. peaks, phase, effect of faster rotation",
+     "moves": [
+      "graph-read",
+      "graph-draw",
+      "ratio"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "21(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "21(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "12"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2018",
+       "q": "5(a)(ii)"
+      }
+     ]
+    },
+    {
+     "shape": "Explain an induction chain (transformer, switching, hob, falling magnet)",
+     "moves": [
+      "explain-chain"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "22(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "21(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "3(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2024",
+       "q": "4(c)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Transformer ratios and planning a transformer or search coil experiment",
+     "moves": [
+      "ratio",
+      "chain",
+      "plan",
+      "linearise"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "14"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "22(b)(ii)1"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "18(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "22(b)(ii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Changing linkage induces e.m.f.",
+     "write": "Faraday's law: magnitude of induced e.m.f. is proportional to the rate at which the magnetic flux linkage changes. Say e.m.f. (not current) and flux linkage (not flux or flux density)."
+    },
+    {
+     "understand": "Direction opposes the change.",
+     "write": "Lenz's law: the induced current opposes the change in flux that produced it; so here it tries to maintain the decreasing field."
+    },
+    {
+     "understand": "Flux linkage counts each turn once.",
+     "write": "Change in flux linkage = NBA(cos θ₁ − cos θ₂); then ε = Δ(Nφ)/Δt. Use the turns of the coil where the e.m.f. is induced."
+    },
+    {
+     "understand": "Maximum e.m.f. where linkage changes fastest.",
+     "write": "When B (or the linkage) is zero the gradient of the flux linkage–time graph is greatest, so the induced e.m.f. is a maximum."
+    },
+    {
+     "understand": "Transformer explained step by step.",
+     "write": "Alternating current in the primary gives an alternating flux in the core; this flux links the secondary; the changing flux linkage induces an e.m.f."
+    },
+    {
+     "understand": "Transformer equation.",
+     "write": "Vₛ/Vₚ = nₛ/nₚ = Iₚ/Iₛ; check whether it steps up or down before substituting."
+    },
+    {
+     "understand": "Alternating is the precise word.",
+     "write": "Connect the primary to an alternating (a.c.) supply, e.g. a signal generator; 'changing' or 'variable' supply is not accepted."
+    }
+   ],
+   "traps": [
+    "Writing 'induced current' or 'electromagnetic force' for e.m.f., or leaving out 'rate of change', loses the Faraday mark (nov2020 Paper 2 Q22(b)(i), jun2024 Paper 2 Q18(b)(i)).",
+    "Giving flux instead of flux linkage, or multiplying by N twice, is the commonest calculation error (nov2021 Paper 2 Q12, jun2025 Paper 2 Q21(c)(ii)).",
+    "Using the primary turns, N = 1 or the turns difference in ε = NΔφ/Δt scored 2 of 4 (jun2024 Paper 2 Q18(b)(iii)); 'W' for the weber is wrong.",
+    "Saying the e.m.f. is largest when the flux linkage is largest was the most popular wrong answer (jun2018 Paper 2 Q21(a)(i), jun2025 Paper 2 Q21(a)).",
+    "Drawing flux linkage in phase with e.m.f. loses the sketch mark: it is 90° out of phase (jun2018 Paper 3 Q5(a)(ii)).",
+    "For faster rotation, shortening the period but keeping the same peak misses half the answer (jun2025 Paper 2 Q21(b)); halved B with doubled f keeps the peak (jun2018 Paper 2 Q21(b)).",
+    "Quoting the equation alone, or vague 'magnetism goes through the rod', does not explain induction (jun2017 Paper 2 Q22(b)(i), jun2022 Paper 2 Q21(a)).",
+    "Planning with a d.c. supply, or plotting I against N and just saying 'inverse', limits a transformer plan (jun2024 Paper 2 Q18(a))."
+   ],
+   "stats": {
+    "parts": 40,
+    "marks": 85,
+    "sessions": 16
+   }
+  },
+  {
+   "id": "c6-nucleus-particles",
+   "title": "The nucleus and fundamental particles",
+   "module": 6,
+   "principle": "Nearly all the mass of an atom is in a tiny, dense, positive nucleus held together by the short-range strong nuclear force. Nucleons are hadrons built from quarks; electrons and neutrinos are leptons and are fundamental. Every particle has an antiparticle of the same mass and opposite charge, and in any decay charge, nucleon (baryon) number and lepton number are conserved.",
+   "spec": [
+    "6.4.1(a)",
+    "6.4.1(b)",
+    "6.4.1(c)",
+    "6.4.1(d)",
+    "6.4.1(e)",
+    "6.4.1(f)",
+    "6.4.1(g)",
+    "6.4.2(a)",
+    "6.4.2(b)",
+    "6.4.2(c)",
+    "6.4.2(d)",
+    "6.4.2(e)",
+    "6.4.2(f)",
+    "6.4.2(g)",
+    "6.4.2(h)",
+    "6.4.2(i)",
+    "6.4.2(j)",
+    "6.4.2(k)",
+    "6.4.2(l)"
+   ],
+   "idea": [
+    "Rutherford's team fired alpha particles at thin gold foil. Almost all went straight through, so the atom is mostly empty space. A few were deflected through large angles, and a tiny fraction bounced almost straight back, which needs a very strong repulsion from something small, massive and positively charged: the nucleus. The atom is about 10⁻¹⁰ m across; the nucleus is about 10⁻¹⁵ m, a hundred thousand times smaller.",
+    "Nuclei are written ᴬ_Z X: Z is the proton number, A the nucleon number, so A − Z is the number of neutrons. Isotopes have the same Z and different A. Nuclear radius follows R = r₀A^(1/3) with r₀ ≈ 1.2 fm. Since volume ∝ R³ ∝ A and mass ∝ A, every nucleus has about the same density, roughly 10¹⁷ kg m⁻³, vastly more than ordinary matter because atoms are mostly empty.",
+    "Protons repel each other electrically, so something stronger holds the nucleus together: the strong nuclear force. It acts between nucleons (really between quarks), is attractive out to about 3 fm, falls to nothing beyond that, and becomes repulsive below about 0.5 fm, which stops the nucleus collapsing. Between a proton and a neutron there is no electric force at all, because the neutron is uncharged.",
+    "Particles are sorted by which forces they feel. Hadrons, such as protons and neutrons, are made of quarks and feel both the strong and the weak force. Leptons, such as electrons and neutrinos, are fundamental (not made of anything smaller) and feel the weak force but not the strong force. Quarks come in up (+⅔e), down (−⅓e) and strange (−⅓e), and antiquarks have the opposite charges. A proton is uud (charge +1) and a neutron is udd (charge 0). In an atom, the fundamental particles are the electrons and the quarks.",
+    "Beta decay is the weak force changing a quark. In β⁻ decay a down quark becomes an up quark: d → u + e⁻ + ν̄ₑ, so a neutron becomes a proton and an electron and an electron ANTIneutrino fly out. In β⁺ decay an up quark becomes a down: u → d + e⁺ + νₑ, with a positron and an electron neutrino. The pairing is fixed by lepton number: an electron (lepton) pairs with an antineutrino (antilepton), a positron with a neutrino. When a particle meets its antiparticle they annihilate into photons; a single high-energy photon near a nucleus can create a pair. Each photon from electron–positron annihilation at rest carries mₑc², and pair production needs at least 2mₑc²."
+   ],
+   "buildup": [
+    "1. Scattering evidence: most alphas undeflected → mostly empty space; few deflected through large angles → small, massive, positive nucleus.",
+    "2. Notation: ᴬ_Z X; neutrons = A − Z; isotopes share Z.",
+    "3. Radius: R = r₀A^(1/3), r₀ ≈ 1.2 × 10⁻¹⁵ m. For A = 13, R ≈ 1.2 × 13^(1/3) ≈ 2.8 fm.",
+    "4. Density: ρ = Au/(4/3 πR³) = Au/(4/3 πr₀³A) = 3u/(4πr₀³) ≈ 2 × 10¹⁷ kg m⁻³, independent of A.",
+    "5. Quark charges: u = +⅔e, d = −⅓e, s = −⅓e; antiquarks opposite. uud = +1e, udd = 0.",
+    "6. β⁻: n → p + e⁻ + ν̄ₑ; quark level d → u + e⁻ + ν̄ₑ. Charge check: −⅓ = +⅔ − 1 + 0.",
+    "7. β⁺: p → n + e⁺ + νₑ; quark level u → d + e⁺ + νₑ. Charge check: +⅔ = −⅓ + 1 + 0.",
+    "8. Annihilation (at rest): e⁻ + e⁺ → 2γ, each photon E = mₑc² ≈ 8.2 × 10⁻¹⁴ J, λ = hc/E ≈ 2.4 × 10⁻¹² m.",
+    "9. Pair production threshold: hc/λ = 2mₑc², so λ = h/(2mₑc) ≈ 1.2 × 10⁻¹² m (about 1.02 MeV)."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "In β⁻ decay an up quark changes into a down quark.",
+     "right": "β⁻ is d → u (neutron to proton). β⁺ is u → d."
+    },
+    {
+     "wrong": "β⁻ decay emits an electron and a neutrino.",
+     "right": "It emits an electron and an electron antineutrino; β⁺ emits a positron and a neutrino."
+    },
+    {
+     "wrong": "The strong force is simply attractive.",
+     "right": "It is attractive from about 0.5 fm to about 3 fm and repulsive closer than about 0.5 fm."
+    },
+    {
+     "wrong": "Protons and neutrons are fundamental particles.",
+     "right": "They are hadrons made of quarks. The fundamental particles in an atom are electrons and quarks."
+    },
+    {
+     "wrong": "Leptons are made of a quark and an antiquark.",
+     "right": "Leptons contain no quarks; they are fundamental and do not feel the strong force."
+    },
+    {
+     "wrong": "Annihilation wavelength comes from λ = h/mc.",
+     "right": "That is de Broglie with speed c, which is wrong physics. Find the photon energy E = mₑc² and use λ = hc/E."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Alpha scattering: conclusions from the evidence, paths, sizes",
+     "moves": [
+      "explain-chain",
+      "graph-draw",
+      "recall-fact"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "23(a)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "6(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "2"
+      }
+     ]
+    },
+    {
+     "shape": "Nuclear radius R = r₀A^(1/3) and constant nuclear density",
+     "moves": [
+      "ratio",
+      "chain",
+      "evaluate"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "11"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "23(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "21(c)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "3(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Describe the strong nuclear force and the forces between nucleons",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "20(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "23(a)(iii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "3"
+      }
+     ]
+    },
+    {
+     "shape": "Quarks, hadrons and leptons, and beta decay at quark level",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "20(e)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "19(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "20(b)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "3(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Annihilation and pair production: photon energy and wavelength",
+     "moves": [
+      "chain",
+      "energy",
+      "rearrange"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "22(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "24(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "22(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "5"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Link each conclusion to an observation.",
+     "write": "Most alpha particles pass straight through, so the atom is mostly empty space; a few are deflected through large angles, so the nucleus is small, dense and positive."
+    },
+    {
+     "understand": "Strong force needs its full description.",
+     "write": "Short range; acts between nucleons; attractive up to about 3 fm, repulsive below about 0.5 fm."
+    },
+    {
+     "understand": "Density is constant because R³ ∝ A.",
+     "write": "Mass ∝ A and volume ∝ R³ ∝ A, so density = mass/volume is independent of A. Use the data to calculate it for each nucleus."
+    },
+    {
+     "understand": "Name both leptons with the right partner.",
+     "write": "β⁻: electron and electron antineutrino. β⁺: positron and electron neutrino."
+    },
+    {
+     "understand": "Quark change in β⁻ decay.",
+     "write": "d → u + e⁻ + ν̄ₑ (or udd → uud)."
+    },
+    {
+     "understand": "Two photons share annihilation energy.",
+     "write": "Each photon: E = mₑc² = 8.2 × 10⁻¹⁴ J; λ = hc/E = 2.4 × 10⁻¹² m."
+    },
+    {
+     "understand": "Pair production creates two particles.",
+     "write": "Minimum photon energy = 2mₑc², so λ_max = h/(2mₑc)."
+    }
+   ],
+   "traps": [
+    "Writing a neutrino instead of an antineutrino in β⁻ decay is the single most repeated error (jun2024 Paper 2 Q20(e), jun2019 Paper 2 Q20(b)(i)); the reverse slip appears in β⁺ (jun2022 Paper 3 Q3(a), jun2024 Paper 2 Q20(d)(ii)).",
+    "Writing u → d for β⁻ decay, or calling the positron an electron, loses the mark (jun2022 Paper 2 Q20(b), jun2025 Paper 2 Q19(b)).",
+    "Describing the strong force as attractive only, or claiming an electrostatic force between a proton and a neutron (jun2022 Paper 2 Q20(a)).",
+    "Using λ = h/mc for annihilation or pair production is wrong physics; forgetting the factor of 2 for two particles caps the answer (jun2023 Paper 2 Q22(b), jun2017 Paper 2 Q24(c)).",
+    "A purely algebraic proof that nuclear density is constant, without using the data, was capped below Level 3 (jun2022 Paper 2 Q20(b), nov2020 Paper 2 Q21(c)).",
+    "Scaling radius with A instead of A^(1/3), or using the proton number in R = r₀A^(1/3) (jun2019 Paper 2 Q11, jun2024 Paper 2 Q12).",
+    "Saying electrons are made of quarks, or not stating that quarks are fundamental (nov2020 Paper 2 Q21(a)).",
+    "Confusing atomic size (10⁻¹⁰ m) with nuclear size (10⁻¹⁵ m) was poorly answered (jun2025 Paper 2 Q2)."
+   ],
+   "stats": {
+    "parts": 36,
+    "marks": 69,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c6-radioactivity",
+   "title": "Radioactive decay: radiations, activity, decay constant and half-life",
+   "module": 6,
+   "principle": "Radioactive decay is spontaneous and random: each unstable nucleus has a fixed probability λ of decaying per unit time. So the activity A = λN is proportional to the number left, and N and A fall exponentially, N = N₀e^(−λt), with a half-life t½ = ln 2/λ.",
+   "spec": [
+    "6.4.3(a)",
+    "6.4.3(b)(i)",
+    "6.4.3(b)(ii)",
+    "6.4.3(c)",
+    "6.4.3(d)",
+    "6.4.3(e)(i)",
+    "6.4.3(e)(ii)",
+    "6.4.3(f)(i)",
+    "6.4.3(f)(ii)",
+    "6.4.3(g)",
+    "6.4.3(h)"
+   ],
+   "idea": [
+    "An unstable nucleus emits radiation to become more stable. Alpha particles (helium nuclei, ⁴₂He) are strongly ionising and stopped by paper or a few cm of air. Beta-minus particles (fast electrons) and beta-plus particles (positrons) are less ionising and stopped by a few mm of aluminium. Gamma rays are high-energy photons, weakly ionising, and only reduced by thick lead or concrete. In a magnetic field β⁻ and β⁺ curve opposite ways and gamma goes straight.",
+    "Decay equations must balance both numbers. Alpha decay lowers A by 4 and Z by 2. β⁻ decay keeps A and raises Z by 1 (emitting ⁰₋₁e and an antineutrino); β⁺ keeps A and lowers Z by 1 (emitting ⁰₊₁e and a neutrino). Nuclei with too many neutrons tend to β⁻ decay; nuclei with too few tend to β⁺ decay.",
+    "Decay is spontaneous (nothing outside, such as temperature, affects it) and random (you cannot predict which nucleus will decay next, or when). But each nucleus has the same probability λ per second of decaying, so in a sample of N nuclei about λN decay each second. That is the activity A = λN, in becquerels (decays per second). Because the decay rate is proportional to what is left, N falls exponentially, exactly like charge on a discharging capacitor. Dice simulations and spreadsheets model it by removing a fixed fraction λΔt each step.",
+    "The half-life is the time for N (or A) to halve, t½ = ln 2/λ. Units must match: if A is in Bq (per second), λ must be in s⁻¹, so a half-life in hours must be converted to seconds first. In A = A₀e^(−λt) you may work in hours or years throughout, as long as λ and t use the same unit. Carbon dating uses the known half-life of carbon-14 (5700 years) and the fraction remaining in dead material, assuming the carbon-14 proportion in living things has stayed constant.",
+    "Taking logs makes the decay linear: ln A = ln A₀ − λt. A graph of ln(corrected count rate) against time has gradient −λ. In the lab you must measure the background count first and subtract it, and handle sources with tongs, at arm's length, for the minimum time."
+   ],
+   "buildup": [
+    "1. Activity: A = −ΔN/Δt = λN; unit Bq = s⁻¹. λ is the probability of decay per unit time.",
+    "2. Iterative model: ΔN = −λNΔt each step; a fixed fraction, not a fixed number, decays.",
+    "3. Solution: N = N₀e^(−λt) and A = A₀e^(−λt).",
+    "4. Half-life: N₀/2 = N₀e^(−λt½) → λt½ = ln 2.",
+    "5. Units: with A in Bq, convert t½ to seconds before λ = ln 2/t½. Example: t½ = 6.0 h = 21 600 s → λ = 3.2 × 10⁻⁵ s⁻¹.",
+    "6. Time to fall to a fraction f: f = e^(−λt) → t = −ln f/λ = ln(1/f)/λ. 'Falls to 3 %' means f = 0.03; 'falls by 3 %' means f = 0.97.",
+    "7. Linear form: ln A = −λt + ln A₀; gradient −λ, intercept ln A₀.",
+    "8. Carbon dating: fraction of C-14 remaining = e^(−λt), λ = ln 2/5700 y⁻¹ ≈ 1.22 × 10⁻⁴ y⁻¹. For 0.78 remaining, t = −ln 0.78/1.22 × 10⁻⁴ ≈ 2000 y.",
+    "9. Decay chains: count alphas from the drop in A (ΔA/4), then β⁻ decays from what is needed to fix Z (each alpha lowers Z by 2, each β⁻ raises it by 1)."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "λ = ln 2/t½ with t½ in hours can go straight into A = λN with A in Bq.",
+     "right": "Becquerels are per second, so λ must be in s⁻¹: convert the half-life to seconds first."
+    },
+    {
+     "wrong": "'Falls to 3 %' means multiply by 0.97.",
+     "right": "Falls to 3 % means A/A₀ = 0.03. Only 'falls by 3 %' would be 0.97."
+    },
+    {
+     "wrong": "A long half-life makes a source dangerous because it lasts.",
+     "right": "A long half-life means a small λ and so, for the same N, a very low activity."
+    },
+    {
+     "wrong": "Random decay means the half-life is unpredictable.",
+     "right": "Individual decays are unpredictable, but with huge numbers the fraction decaying per second is fixed, so the half-life is constant."
+    },
+    {
+     "wrong": "β⁻ decay emits a neutrino.",
+     "right": "β⁻ emits an electron and an antineutrino; β⁺ emits a positron and a neutrino."
+    },
+    {
+     "wrong": "Half of N₀ after two half-lives have decayed.",
+     "right": "After two half-lives a quarter is left, so three quarters have decayed. Read whether the question asks for the number left or the number decayed."
+    }
+   ],
+   "sim": "decay",
+   "sim_guide": "Start with a large N and mark when the count reaches half, then a quarter: check the intervals are equal. Change λ and confirm that λt½ stays at 0.693. Switch to the ln N graph, read the gradient, and compare it with −λ. Then try a small starting N and see the random scatter that disappears for large samples.",
+   "exam_shapes": [
+    {
+     "shape": "Number of nuclei from activity using A = λN (unit conversion)",
+     "moves": [
+      "chain",
+      "units",
+      "exponential"
+     ],
+     "marks_typical": "3–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "24(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "21(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "23(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "3(c)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Exponential decay: time, age or remaining activity",
+     "moves": [
+      "exponential",
+      "rearrange",
+      "chain"
+     ],
+     "marks_typical": "2–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "20(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "19(c)"
+      }
+     ]
+    },
+    {
+     "shape": "Write or balance nuclear decay equations",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 3,
+       "slug": "jun2017",
+       "q": "1(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "24(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "22(a)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "2(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Practical: half-life from an ln graph, identifying or absorbing radiations",
+     "moves": [
+      "plan",
+      "graph-read",
+      "linearise",
+      "explain-chain"
+     ],
+     "marks_typical": "2–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "21(d)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2022",
+       "q": "3(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "24(b)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Randomness, half-life counting and iterative models (MCQ)",
+     "moves": [
+      "recall-fact",
+      "exponential",
+      "ratio"
+     ],
+     "marks_typical": "1",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "2"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "15"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "6"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "9"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Activity is proportional to the nuclei left.",
+     "write": "A = λN with A in Bq and λ in s⁻¹; λ = ln 2/t½ with t½ in seconds."
+    },
+    {
+     "understand": "Use the fraction remaining.",
+     "write": "Falls to 3 %: 0.03 = e^(−λt), so t = −ln 0.03/λ. Give the time in the unit asked (hours, years)."
+    },
+    {
+     "understand": "Balance top and bottom.",
+     "write": "Nucleon numbers on top, proton numbers below; β⁻: ⁰₋₁e + ν̄; β⁺: ⁰₊₁e + ν."
+    },
+    {
+     "understand": "The ln graph gives λ.",
+     "write": "ln(corrected count rate) against t has gradient −λ; t½ = ln 2/λ, keeping the time unit consistent."
+    },
+    {
+     "understand": "Background must be removed.",
+     "write": "Measure the background count with no source, then subtract it from every reading before taking logs."
+    },
+    {
+     "understand": "Compare, don't just state.",
+     "write": "X has the higher activity because its half-life is shorter (larger λ) than Y's."
+    },
+    {
+     "understand": "Carbon dating assumption.",
+     "write": "Assume the proportion of carbon-14 (relative to carbon-12) in living things has not changed over time."
+    }
+   ],
+   "traps": [
+    "Using λ in h⁻¹ or min⁻¹ with an activity in Bq is capped at 1 mark (jun2018 Paper 2 Q24(b)(ii), jun2024 Paper 2 Q21(b)(i)); mixing minutes with λ in s⁻¹ gave 798 Bq (jun2025 Paper 2 Q19(c)).",
+    "'Falls to 3 %' worked with 0.97 scored at most 1 (jun2024 Paper 2 Q21(b)(ii)); using ln 0.05 when 95 % remains is the same slip (jun2019 Paper 2 Q20(b)(ii)).",
+    "Writing 1 = 0.78e^(−λt) gives a negative age and is wrong physics (nov2020 Paper 2 Q21(b)(ii)).",
+    "Rounding λ early moved a final answer out of range (680 instead of 670 Bq in jun2025 Paper 2 Q19(c)).",
+    "Choosing the original number instead of the number decayed in half-life counting: only about a third correct (jun2022 Paper 2 Q2).",
+    "A bare 'long half-life' is ignored; the mark is for its consequence, very low activity (jun2024 Paper 2 Q21(c)).",
+    "Vague safety ('wear a lab coat') and no background correction kept practical answers in low levels (jun2024 Paper 2 Q21(d)); testing for alpha that was not there wasted jun2022 Paper 3 Q3(b).",
+    "Cloud chambers, fluorescent screens or firing at a wire do not identify beta; use aluminium or deflection (jun2018 Paper 2 Q24(b)(i))."
+   ],
+   "stats": {
+    "parts": 43,
+    "marks": 91,
+    "sessions": 15
+   }
+  },
+  {
+   "id": "c6-nuclear-energy",
+   "title": "Nuclear energy: mass defect, binding energy, fission and fusion",
+   "module": 6,
+   "principle": "Mass and energy are equivalent, ΔE = Δmc². A nucleus has less mass than its separate nucleons; this mass defect corresponds to its binding energy. Any reaction that ends with nuclei of higher binding energy per nucleon releases energy, which is why heavy nuclei release energy by fission and light nuclei by fusion.",
+   "spec": [
+    "6.4.4(a)",
+    "6.4.4(b)",
+    "6.4.4(c)",
+    "6.4.4(d)",
+    "6.4.4(e)",
+    "6.4.4(f)",
+    "6.4.4(g)",
+    "6.4.4(h)",
+    "6.4.4(i)",
+    "6.4.4(j)",
+    "6.4.4(k)"
+   ],
+   "idea": [
+    "Einstein's ΔE = Δmc² says mass is a form of energy. Because c² is enormous, a tiny loss of mass releases a huge amount of energy: 1 u of mass (1.66 × 10⁻²⁷ kg) is worth about 931 MeV. In nuclear reactions the masses of the products are slightly less than the masses of the reactants, and that missing mass appears as kinetic energy of the products and as gamma photons. In annihilation the whole mass of a particle and its antiparticle turns into photon energy; in pair production photon energy turns into mass.",
+    "Weigh a helium-4 nucleus and it has less mass than two free protons plus two free neutrons. That difference is the mass defect. To pull the nucleus apart into separate nucleons you would have to supply energy equal to the mass defect times c²: that is the binding energy. A bigger binding energy does not mean the nucleus contains more energy; it means it is in a deeper hole and is harder to break up. A single proton (hydrogen-1) has no binding energy at all, because there is nothing to bind.",
+    "The useful measure of stability is binding energy per nucleon. Plotted against nucleon number it rises steeply for light nuclei, peaks around iron-56 at about 8.8 MeV per nucleon, and falls slowly for heavy nuclei. Any change that moves nuclei towards the peak raises the binding energy per nucleon, so the products are more tightly bound and energy is released. Light nuclei release energy by joining (fusion); heavy nuclei by splitting (fission).",
+    "In induced fission a slow (thermal) neutron is absorbed by uranium-235, making unstable uranium-236, which splits into two medium nuclei and two or three fast neutrons. Those neutrons can cause further fissions: a chain reaction. A reactor has fuel rods (enriched uranium), a moderator (such as water or graphite) to slow the neutrons so they are more likely to cause fission, control rods (boron or cadmium) that absorb neutrons to control the rate, and a coolant to carry the heat away. Spent fuel contains products with long half-lives, so waste must be stored securely for thousands of years.",
+    "Fusion needs light nuclei to get close enough for the strong force to act, but they are both positive and repel strongly. Only at very high temperatures (millions of kelvin, as in the core of the Sun) do the nuclei have enough kinetic energy to overcome this repulsion. That is why fusion is hard to achieve on Earth, even though its fuel (isotopes of hydrogen) is plentiful and it makes little long-lived waste."
+   ],
+   "buildup": [
+    "1. ΔE = Δmc². With Δm in kg and c = 3.00 × 10⁸ m s⁻¹, ΔE is in J; divide by 1.60 × 10⁻¹³ for MeV.",
+    "2. Mass defect of ᴬ_Z X: Δm = Zm_p + (A − Z)m_n − m_nucleus.",
+    "3. Binding energy = Δmc²; binding energy per nucleon = Δmc²/A.",
+    "4. Energy released in a reaction: Q = (total mass before − total mass after)c², remembering every neutron on each side.",
+    "5. Using the graph: total binding energy = (BE per nucleon) × A for each nucleus; energy released = total BE of products − total BE of reactants.",
+    "6. Example: ²H + ³H → ⁴He + n. Reading about 1.1, 2.8 and 7.1 MeV per nucleon gives 4 × 7.1 − (2 × 1.1 + 3 × 2.8) ≈ 17.8 MeV ≈ 2.8 × 10⁻¹² J.",
+    "7. Energy from a mass of fuel: number of nuclei = (mass in g/molar mass) × N_A; total energy = number × energy per reaction (fusion may use two or four nuclei per reaction).",
+    "8. Rate of reactions in a star: mass lost per second = L/c², reactions per second = L/(energy per reaction)."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Binding energy is the energy holding the nucleus together, or just Δmc².",
+     "right": "It is the minimum energy needed to separate a nucleus into its individual nucleons (or the energy released when it forms from them)."
+    },
+    {
+     "wrong": "Control rods slow neutrons down.",
+     "right": "The moderator slows neutrons; control rods absorb them."
+    },
+    {
+     "wrong": "In a chain reaction the daughter nuclei go on to split more uranium.",
+     "right": "It is the two or three neutrons released per fission that cause further fissions."
+    },
+    {
+     "wrong": "Fusion needs high temperature so atoms can collide.",
+     "right": "Nuclei repel; they need high kinetic energy to get close enough (within about 3 fm) for the strong force to act."
+    },
+    {
+     "wrong": "Light nuclei fuse because iron is the most stable.",
+     "right": "Energy is released because the binding energy per nucleon of the product is greater than that of the reactants."
+    },
+    {
+     "wrong": "The nucleus with the highest binding energy per nucleon has the highest total binding energy.",
+     "right": "Total binding energy is (per nucleon) × A, so heavy nuclei have the largest totals even though their value per nucleon is lower."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "Define binding energy and calculate binding energy per nucleon from masses",
+     "moves": [
+      "definition",
+      "chain",
+      "recall-fact"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "20(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "25(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "13"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "24(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Energy released from mass defect or binding energy per nucleon data",
+     "moves": [
+      "chain",
+      "energy",
+      "units",
+      "graph-read"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "20(c)(ii)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "5(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "25(a)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "10"
+      }
+     ]
+    },
+    {
+     "shape": "Fission reactor components and the chain reaction",
+     "moves": [
+      "recall-fact",
+      "explain-chain"
+     ],
+     "marks_typical": "1–2",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "21(b)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "21(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "21(a)"
+      }
+     ]
+    },
+    {
+     "shape": "Why fusion needs high temperature and why it releases energy",
+     "moves": [
+      "explain-chain",
+      "recall-fact",
+      "energy"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "24(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "25(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "20(c)(i)"
+      },
+      {
+       "paper": 3,
+       "slug": "nov2020",
+       "q": "3(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Extended response: fission and fusion compared, energy per kilogram of fuel",
+     "moves": [
+      "chain",
+      "evaluate",
+      "explain-chain",
+      "units"
+     ],
+     "marks_typical": "4–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "23(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "21(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "specimen",
+       "q": "7(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "21(b)(iii)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Binding energy is energy you must put in.",
+     "write": "Binding energy: the minimum energy required to separate a nucleus into its constituent protons and neutrons."
+    },
+    {
+     "understand": "Product more tightly bound means energy out.",
+     "write": "The product nucleus has a greater binding energy per nucleon than the reactants, so energy is released."
+    },
+    {
+     "understand": "Per nucleon is not total.",
+     "write": "Total BE = BE per nucleon × nucleon number; energy released = total BE after − total BE before."
+    },
+    {
+     "understand": "Mass defect needs care.",
+     "write": "Keep all figures in the masses, subtract, then × 1.661 × 10⁻²⁷ kg u⁻¹ × c². Include every neutron."
+    },
+    {
+     "understand": "Reactor roles are precise.",
+     "write": "Control rods absorb neutrons; the moderator slows neutrons down so that they can be absorbed by U-235 and cause fission."
+    },
+    {
+     "understand": "Chain reaction is about neutrons.",
+     "write": "Each fission releases two or three neutrons that go on to cause further fissions."
+    },
+    {
+     "understand": "Fusion needs nuclei, not atoms.",
+     "write": "The nuclei repel (both positive); at very high temperature they have enough kinetic energy to get within range of the strong nuclear force."
+    }
+   ],
+   "traps": [
+    "Under half could define binding energy; 'energy holding the nucleus together' and 'mass defect × c²' alone are refused (jun2024 Paper 2 Q20(a)).",
+    "Reading binding energy per nucleon off the graph and not multiplying by the nucleon number was the commonest slip (jun2024 Paper 2 Q20(c)(ii)).",
+    "Rounding the masses before subtracting destroys a mass defect (jun2023 Paper 3 Q5(c)); dividing by 6 instead of 14, or not giving 3 s.f., lost marks in nov2021 Paper 2 Q25(b)(ii).",
+    "Naming the moderator in a control rod answer makes it ambiguous; 'collide' is not 'absorb' (jun2019 Paper 2 Q21(b)(ii), nov2021 Paper 2 Q23(a)).",
+    "Saying atoms, ions or particles must 'hit' the nucleus to fuse is refused (jun2017 Paper 2 Q24(b), jun2018 Paper 2 Q25(a)(i)).",
+    "Forgetting that two deuterium nuclei (or four hydrogen nuclei) fuse per reaction distorts energy per kilogram (nov2021 Paper 2 Q23(b), specimen Paper 3 Q7(b)(ii)).",
+    "Answering only the description or only the calculation of a two-strand six-mark question caps the level (jun2023 Paper 2 Q21(b)).",
+    "Unqualified claims such as 'fusion is safer' or 'renewable' scored nothing in the comparison (jun2023 Paper 2 Q21(c))."
+   ],
+   "stats": {
+    "parts": 27,
+    "marks": 74,
+    "sessions": 13
+   }
+  },
+  {
+   "id": "c6-xray-nuclear-imaging",
+   "title": "Imaging with X-rays and gamma rays: X-ray tubes, attenuation, CAT, tracers and PET",
+   "module": 6,
+   "principle": "X-ray and nuclear imaging both rely on high-energy photons crossing the body. X-ray images show where photons are absorbed (I = I₀e^(−μx)) by four interaction mechanisms; tracer images show where a gamma-emitting or positron-emitting substance has collected, and so reveal how organs are working.",
+   "spec": [
+    "6.5.1(a)",
+    "6.5.1(b)",
+    "6.5.1(c)",
+    "6.5.1(d)",
+    "6.5.1(e)",
+    "6.5.1(f)",
+    "6.5.1(g)",
+    "6.5.2(a)",
+    "6.5.2(b)",
+    "6.5.2(c)",
+    "6.5.2(d)",
+    "6.5.2(e)"
+   ],
+   "idea": [
+    "An X-ray tube is an evacuated glass tube. A heated filament (the cathode) releases electrons by thermionic emission; a high p.d., tens of kilovolts, accelerates them to a metal target on the anode, often tungsten. When they slam into it, most of their kinetic energy becomes heat (so the anode is cooled and often rotated to spread the heating), and about 1 % becomes X-ray photons. Some photons come from electrons decelerating near nuclei (a continuous spread of energies); others from incoming electrons knocking inner-shell electrons out, after which an outer electron drops into the gap and emits a characteristic X-ray. The maximum photon energy equals eV, set by the accelerating p.d.",
+    "X-ray photons lose intensity in matter in four ways. Simple scatter: a low-energy photon bounces off an electron without losing energy. Photoelectric effect: the photon is absorbed and an electron is freed. Compton effect: the photon frees an electron and itself scatters with less energy (longer wavelength). Pair production: a photon of at least 1.02 MeV near a nucleus turns into an electron and a positron, the reverse of annihilation. For medical X-rays the photoelectric effect dominates, and it depends strongly on proton number, which is why bone (calcium) shows up against soft tissue.",
+    "The intensity falls exponentially with thickness, I = I₀e^(−μx), where μ is the attenuation coefficient, the same mathematics as radioactive decay. Soft tissues have similar μ, so contrast media with high proton number, barium sulfate swallowed for the gut or iodine injected into blood vessels, are used to make them visible. A CAT (computerised axial tomography) scan rotates an X-ray tube producing a thin fan-shaped beam around the patient with a ring of detectors; a computer builds up slices into a 3D image that distinguishes soft tissues far better than a flat X-ray, at the cost of a larger dose.",
+    "Medical tracers work the other way round: the source goes inside the patient. Technetium-99m emits only gamma photons (which escape the body and ionise weakly) and has a half-life of about 6 hours, long enough for a scan but short enough to keep the dose low. A gamma camera detects them: a lead collimator lets through only photons travelling along its tubes, a scintillator crystal turns each gamma photon into a flash of many light photons, photomultiplier tubes turn the light into electrical pulses, and a computer forms the image.",
+    "PET (positron emission tomography) uses a positron emitter such as fluorine-18 in a glucose-like tracer that collects in active tissue such as tumours. Each positron travels a tiny distance and annihilates with an electron, producing two gamma photons that travel in opposite directions. A ring of detectors records both, and the difference in their arrival times locates where the annihilation happened along the line joining the two detectors. The positron itself is never detected."
+   ],
+   "buildup": [
+    "1. Electron energy at the anode: eV; maximum photon energy hf_max = eV, so λ_min = hc/(eV).",
+    "2. Attenuation: I = I₀e^(−μx); μ and x in matching units (cm⁻¹ with cm).",
+    "3. Finding μ: μ = −ln(I/I₀)/x. If 30 % is transmitted, I/I₀ = 0.30, not 0.70.",
+    "4. Two layers: multiply the transmitted fractions, I/I₀ = e^(−μ₁x₁) × e^(−μ₂x₂).",
+    "5. Half-value thickness: x½ = ln 2/μ.",
+    "6. Energy delivered at depth: intensity I = I₀e^(−μx), power P = IA (A in m²), energy E = Pt.",
+    "7. Pair production threshold: 2mₑc² ≈ 1.64 × 10⁻¹³ J ≈ 1.02 MeV, so only photons above about 10⁶ eV can do it.",
+    "8. PET location: if the photons arrive Δt apart, the annihilation point is cΔt/2 from the midpoint between the detectors."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Compton scattering is the X-ray reflecting and an electron being excited.",
+     "right": "The photon is scattered with less energy (longer wavelength) and an electron is removed from the atom."
+    },
+    {
+     "wrong": "Pair production is the same as annihilation.",
+     "right": "They are opposites: pair production turns a photon into an electron–positron pair; annihilation turns a pair into photons."
+    },
+    {
+     "wrong": "The scintillator converts gamma rays into an electrical signal.",
+     "right": "The scintillator converts each gamma photon into many light photons; the photomultiplier converts light into an electrical pulse."
+    },
+    {
+     "wrong": "The collimator lets through photons perpendicular to its tubes.",
+     "right": "Only photons travelling parallel to the axis of the lead tubes pass through; others are absorbed."
+    },
+    {
+     "wrong": "In PET the positrons are detected.",
+     "right": "The positron annihilates almost at once; the two gamma photons travelling in opposite directions are detected."
+    },
+    {
+     "wrong": "Gamma tracers are used because gamma does not ionise.",
+     "right": "Gamma is weakly ionising, not non-ionising, and penetrates tissue so it can be detected outside the body."
+    },
+    {
+     "wrong": "Iodine and technetium are both contrast media.",
+     "right": "Iodine and barium are contrast media for X-rays; technetium-99m is a radioactive tracer."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "X-ray tube structure and how X-ray photons are produced",
+     "moves": [
+      "recall-fact",
+      "explain-chain",
+      "energy"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "18(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "18(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "22(c)"
+      }
+     ]
+    },
+    {
+     "shape": "Describe attenuation mechanisms (photoelectric, Compton, pair production)",
+     "moves": [
+      "recall-fact"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "21(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "24(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "23(b)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2023",
+       "q": "6(c)(i)"
+      }
+     ]
+    },
+    {
+     "shape": "Attenuation calculations with I = I₀e^(−μx)",
+     "moves": [
+      "exponential",
+      "rearrange",
+      "chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "18(e)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "24(b)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "21(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "12"
+      }
+     ]
+    },
+    {
+     "shape": "Tracers and the gamma camera: components and half-life trade-off",
+     "moves": [
+      "recall-fact",
+      "definition",
+      "explain-chain"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "24(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "23(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "21(a)(i)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "22(d)"
+      }
+     ]
+    },
+    {
+     "shape": "PET and CAT scanning: how the image is formed and why use them",
+     "moves": [
+      "explain-chain",
+      "recall-fact"
+     ],
+     "marks_typical": "2–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "22"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "19(d)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2017",
+       "q": "25(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "25(b)"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Electron energy becomes photon energy.",
+     "write": "Heated filament emits electrons; a high p.d. accelerates them to the anode; their kinetic energy is converted into X-ray photons (and heat)."
+    },
+    {
+     "understand": "Compton needs both halves.",
+     "write": "The X-ray photon is scattered with less energy (longer wavelength) and an electron is removed from the atom."
+    },
+    {
+     "understand": "Attenuation is exponential.",
+     "write": "I/I₀ = e^(−μx), so μ = −ln(I/I₀)/x; quote μ as a positive value with a unit such as cm⁻¹."
+    },
+    {
+     "understand": "Each gamma camera part has one job.",
+     "write": "Collimator: passes only photons parallel to its tubes. Scintillator: one gamma photon → many light photons. Photomultiplier: light → electrical pulse."
+    },
+    {
+     "understand": "PET finds the annihilation point by timing.",
+     "write": "Positron annihilates with an electron giving two gamma photons in opposite directions; the difference in arrival times at the detector ring locates the source."
+    },
+    {
+     "understand": "Define a tracer without the word trace.",
+     "write": "A tracer is a radioactive substance put into the body whose position can be detected, showing the function of an organ."
+    },
+    {
+     "understand": "CAT beats a flat X-ray.",
+     "write": "CAT gives a 3D image from many slices and distinguishes soft tissues with similar attenuation coefficients."
+    }
+   ],
+   "traps": [
+    "Over half scored zero describing Compton scattering; 'reflected', 'excited' and wave descriptions are refused (nov2021 Paper 2 Q21(a), jun2022 Paper 2 Q24(a)).",
+    "Describing pair production as annihilation, or saying the photon hits an atom rather than passing near a nucleus (jun2019 Paper 2 Q23(b), jun2023 Paper 3 Q6(c)(i)).",
+    "Swapping anode and cathode, using a cell, or putting the high voltage across the heater were named X-ray tube errors (jun2019 Paper 2 Q23(a)).",
+    "Using 70 % when 30 % is transmitted, or quoting a negative μ, loses the answer mark (jun2025 Paper 2 Q18(e), jun2022 Paper 2 Q24(b)(i)).",
+    "Swapping the roles of scintillator and photomultiplier, or saying 'perpendicular' for the collimator (nov2020 Paper 2 Q24(b), jun2022 Paper 2 Q23(a)).",
+    "'Different directions' is not 'opposite directions' in PET, and the arrival-time difference is often missing (jun2025 Paper 2 Q19(d), nov2021 Paper 2 Q22).",
+    "'Clearer image' or 'more detail' is not enough as a CAT advantage (nov2021 Paper 2 Q21(c)).",
+    "Defining a tracer as something that can be 'traced' was refused; only about a quarter scored (jun2024 Paper 2 Q21(a)(i))."
+   ],
+   "stats": {
+    "parts": 41,
+    "marks": 92,
+    "sessions": 12
+   }
+  },
+  {
+   "id": "c6-ultrasound",
+   "title": "Ultrasound imaging: transducers, acoustic impedance and Doppler",
+   "module": 6,
+   "principle": "Ultrasound is a longitudinal sound wave above 20 kHz. It reflects wherever acoustic impedance Z = ρc changes, and the fraction reflected depends on the size of that change, so the echoes map boundaries between tissues. Reflection from moving blood shifts the frequency, which measures the blood's speed.",
+   "spec": [
+    "6.5.3(a)",
+    "6.5.3(b)",
+    "6.5.3(c)",
+    "6.5.3(d)",
+    "6.5.3(e)",
+    "6.5.3(f)",
+    "6.5.3(g)"
+   ],
+   "idea": [
+    "Ultrasound is ordinary sound, a longitudinal mechanical wave, at frequencies above 20 kHz, beyond human hearing. Medical scanners use a few MHz, giving wavelengths of under a millimetre in tissue so small structures can be resolved. Unlike X-rays it is non-ionising, which is why it is used for scanning babies in the womb.",
+    "The transducer both sends and receives. A piezoelectric crystal changes shape when a p.d. is applied across it and, conversely, produces a p.d. when it is squashed or stretched. An alternating p.d. at the crystal's resonant frequency makes it vibrate and emit ultrasound pulses; in the gaps between pulses, returning echoes make it vibrate and produce small p.d.s that are detected. A steady p.d. would just change its shape once.",
+    "Every material has an acoustic impedance Z = ρc, its density times the speed of sound in it (unit kg m⁻² s⁻¹). At a boundary the fraction of intensity reflected is I_r/I₀ = (Z₂ − Z₁)²/(Z₂ + Z₁)². If the impedances are equal nothing reflects and there is no echo; the bigger the mismatch, the stronger the echo. Air has a tiny Z compared with skin, so almost all ultrasound would reflect at the skin. A coupling gel with an impedance close to skin is spread on first; this is impedance matching.",
+    "An A-scan sends a pulse along one line and plots echo strength against time. The time between echoes from the front and back of a structure, times the speed of sound, gives twice its thickness, because the pulse goes there and back. A B-scan sweeps many lines and shows each echo as a dot whose brightness depends on its strength, building up a 2D image.",
+    "Ultrasound reflected from moving blood cells comes back at a slightly different frequency, the Doppler effect. For a transducer at angle θ to the blood flow, Δf/f = 2v cos θ/c, where c is the speed of ultrasound in blood (about 1500 m s⁻¹, not the speed of light). The factor 2 is there because the moving cells first receive a shifted frequency and then re-emit it shifted again. The probe must be angled: at 90° cos θ = 0 and there is no shift."
+   ],
+   "buildup": [
+    "1. Ultrasound: longitudinal wave, f > 20 kHz; λ = c/f, e.g. 1500/(3.0 × 10⁶) = 5.0 × 10⁻⁴ m.",
+    "2. Acoustic impedance: Z = ρc, with ρ in kg m⁻³ (convert from g cm⁻³ by × 1000) and c in m s⁻¹.",
+    "3. Reflected fraction: I_r/I₀ = (Z₂ − Z₁)²/(Z₂ + Z₁)²; transmitted fraction = 1 − I_r/I₀ (ignoring absorption).",
+    "4. Equal impedances give zero reflection; this is the principle of the coupling gel.",
+    "5. A-scan depth: distance = c × t/2 for an echo returning after time t; thickness = c × Δt/2 between two echoes.",
+    "6. Doppler: Δf = 2fv cos θ/c, so v = cΔf/(2f cos θ).",
+    "7. Example: f = 4.0 MHz, Δf = 650 Hz, θ = 50°, c = 1500 m s⁻¹ gives v = 1500 × 650/(2 × 4.0 × 10⁶ × cos 50°) ≈ 0.19 m s⁻¹."
+   ],
+   "misconceptions": [
+    {
+     "wrong": "Ultrasound is sound we cannot hear (or an electromagnetic wave).",
+     "right": "It is a longitudinal mechanical wave with frequency above 20 kHz; both 'longitudinal' and the number matter."
+    },
+    {
+     "wrong": "Reflection at a boundary depends on the density difference.",
+     "right": "It depends on the difference in acoustic impedance, Z = ρc, which includes the speed of sound."
+    },
+    {
+     "wrong": "Reflection depends on the attenuation coefficient.",
+     "right": "Attenuation describes loss within a material; reflection at a boundary depends on acoustic impedance."
+    },
+    {
+     "wrong": "The gel lubricates the probe or just removes air.",
+     "right": "The gel has an impedance close to that of skin, so very little ultrasound is reflected at the skin surface."
+    },
+    {
+     "wrong": "In the Doppler formula c is the speed of light.",
+     "right": "c is the speed of ultrasound in the tissue, about 1500 m s⁻¹."
+    },
+    {
+     "wrong": "A direct p.d. makes the crystal produce ultrasound.",
+     "right": "A steady p.d. only deforms it once; an alternating p.d. makes it vibrate."
+    }
+   ],
+   "sim": null,
+   "sim_guide": "",
+   "exam_shapes": [
+    {
+     "shape": "What ultrasound is and how a piezoelectric transducer emits and receives it",
+     "moves": [
+      "definition",
+      "recall-fact",
+      "explain-chain"
+     ],
+     "marks_typical": "1–6",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "17(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "24(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2025",
+       "q": "15"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "17(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Acoustic impedance and fraction reflected at a boundary",
+     "moves": [
+      "chain",
+      "units",
+      "ratio"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2022",
+       "q": "12"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2021",
+       "q": "14"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2018",
+       "q": "12"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "24(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Explain echoes: impedance mismatch, coupling gel, A-scan timing",
+     "moves": [
+      "explain-chain",
+      "recall-fact"
+     ],
+     "marks_typical": "1–3",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "17(c)(ii)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "16(a)"
+      },
+      {
+       "paper": 2,
+       "slug": "jun2019",
+       "q": "24(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "16(b)"
+      }
+     ]
+    },
+    {
+     "shape": "Doppler ultrasound: blood speed from the frequency shift",
+     "moves": [
+      "rearrange",
+      "vectors",
+      "explain-chain"
+     ],
+     "marks_typical": "1–4",
+     "refs": [
+      {
+       "paper": 2,
+       "slug": "jun2023",
+       "q": "17(d)"
+      },
+      {
+       "paper": 3,
+       "slug": "jun2019",
+       "q": "6(b)"
+      },
+      {
+       "paper": 2,
+       "slug": "specimen",
+       "q": "24(c)"
+      },
+      {
+       "paper": 2,
+       "slug": "nov2020",
+       "q": "1"
+      }
+     ]
+    }
+   ],
+   "translate": [
+    {
+     "understand": "Ultrasound needs two facts.",
+     "write": "Ultrasound: a longitudinal wave with a frequency greater than 20 kHz."
+    },
+    {
+     "understand": "Piezoelectric works both ways.",
+     "write": "An alternating p.d. makes the piezoelectric crystal vibrate, emitting ultrasound; returning ultrasound makes the crystal vibrate and generate a p.d."
+    },
+    {
+     "understand": "Echo strength follows the impedance mismatch.",
+     "write": "The fraction reflected depends on the difference in acoustic impedance (Z = ρc) between the two media; a larger difference gives a stronger echo."
+    },
+    {
+     "understand": "No boundary, no echo.",
+     "write": "There is no change in acoustic impedance, so no ultrasound is reflected."
+    },
+    {
+     "understand": "Gel matches impedances.",
+     "write": "The gel has an acoustic impedance similar to skin, so little ultrasound is reflected at the skin and most enters the body."
+    },
+    {
+     "understand": "Halve the round trip.",
+     "write": "Thickness = speed × time difference between echoes ÷ 2."
+    },
+    {
+     "understand": "Doppler formula with the speed of sound.",
+     "write": "v = cΔf/(2f cos θ), with c the speed of ultrasound in blood and θ the angle between beam and blood flow."
+    }
+   ],
+   "traps": [
+    "Only about a fifth said 'longitudinal'; 'beyond human hearing' without 20 kHz misses the other mark (jun2023 Paper 2 Q17(a)).",
+    "Using 'attenuation coefficient' or density instead of acoustic impedance: about 40 % used the right term (jun2023 Paper 2 Q17(c)(ii), jun2019 Paper 2 Q24(b)).",
+    "Comparing tissue B with tissue C directly instead of each with its surroundings (jun2023 Paper 2 Q17(c)(ii)).",
+    "Using the speed of light, the reflected frequency for Δf, or forgetting the factor 2 in the Doppler equation (jun2023 Paper 2 Q17(d), jun2019 Paper 3 Q6(b)).",
+    "Forgetting to halve the time for an A-scan echo doubles the thickness (nov2020 Paper 2 Q16(b)).",
+    "Not converting g cm⁻³ to kg m⁻³ gives the wrong impedance (jun2022 Paper 2 Q12); using densities in place of impedances gives a wrong reflected fraction (jun2018 Paper 2 Q12).",
+    "Saying a steady p.d. makes the crystal vibrate (jun2019 Paper 2 Q24(a)).",
+    "In the six-mark transducer and gel question many strong candidates answered only one part (jun2023 Paper 2 Q17(b))."
+   ],
+   "stats": {
+    "parts": 19,
+    "marks": 39,
+    "sessions": 10
+   }
+  }
+ ]
+}
