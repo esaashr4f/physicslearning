@@ -1,0 +1,496 @@
+{
+ "1": {
+  "needs": [
+   "E-Q=It",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge equals current times time, so an ampere-second is a coulomb.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "E-series-parallel"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallel resistances combine by reciprocals and series ones add.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "E-debroglie",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-ray wavelengths are around 10⁻¹⁰ m; momentum is h divided by wavelength.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Water closes the tube: node at the water, antinode at the top, so L = λ/4, 3λ/4, 5λ/4…",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "E-elec-power",
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Two equal resistors in series share the supply p.d. equally; power ∝ V² for a fixed resistance.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "D-errors",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An accurate value is close to the true value; a smaller uncertainty range is better if it still includes the true value.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "E-intensity",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Sound spreading uniformly from a point obeys an inverse square law, and intensity ∝ amplitude², so amplitude ∝ 1/r.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "E-C-sphere"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An isolated sphere's capacitance is 4πε₀R, depending only on its size.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-cap-exp",
+   "E-tau"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A charging capacitor's p.d. follows V = V₀(1 − e^(−t/CR)); the resistor's p.d. is the remainder.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "E-r=mv/BQ",
+   "E-BQv",
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The magnetic force BQv provides the centripetal force, so radius is mv/BQ.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For products and powers percentage uncertainties add, multiplied by the power.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-reflect-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The fraction of intensity reflected at a boundary depends on the two acoustic impedances via the booklet formula.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "M-area-curve",
+   "E-E=F/Q",
+   "E-work",
+   "D-electric-field-strength"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done by a varying force is the area under its force–distance graph; field strength is force per unit charge.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "F-beta-decay",
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In β⁺ decay an up quark becomes a down quark, emitting a positron and an electron neutrino.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "F-cat-scan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Iodine and barium are X-ray contrast media; they are different from radioactive tracers.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "D-si",
+   "E-R=V/I",
+   "E-W=VQ",
+   "E-Q=It",
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Express p.d. as energy per charge, energy in kg m² s⁻², charge in A s, then divide by current.",
+  "derivable": true
+ },
+ "16(b)(i)": {
+  "needs": [
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance is p.d. divided by current at a point on the I–V graph.",
+  "derivable": true
+ },
+ "16(b)(ii)1": {
+  "needs": [
+   "E-emf",
+   "P-kirchhoff2",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In series the same current flows; terminal p.d. is the sum of component p.d.s; lost volts = Ir.",
+  "derivable": true
+ },
+ "16(b)(ii)2": {
+  "needs": [
+   "E-resistivity",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistivity = RA/L with length in metres.",
+  "derivable": true
+ },
+ "16(b)(ii)3": {
+  "needs": [
+   "E-Anev",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "n in I = Anev is number of carriers per unit volume, so divide total carriers by rod volume.",
+  "derivable": true
+ },
+ "17": {
+  "needs": [
+   "E-divider",
+   "F-ldr-thermistor",
+   "P-kirchhoff2",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "LDR resistance falls in light; in a divider the p.d. shares in proportion to resistance; frequency is 1/period.",
+  "derivable": false
+ },
+ "18(a)": {
+  "needs": [
+   "E-refraction",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [
+   "Law of reflection"
+  ],
+  "assumed": "Snell's law n sin θ constant; angle of reflection equals angle of incidence; angles on a line sum to 180°.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "D-polarisation",
+   "K-pag"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A Polaroid filter transmits one plane of oscillation; rotating it varies the intensity of polarised light.",
+  "derivable": false
+ },
+ "18(c)": {
+  "needs": [
+   "E-refraction",
+   "E-speed",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light speed in glass is c/n; the refracted path is longer than the depth by 1/cos r.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "D-diffraction",
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How reflection, diffraction and interference appear on a ripple tank picture.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "P-superposition",
+   "D-coherence",
+   "E-pathdiff"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Coherent waves superpose; arriving in phase gives a maximum and in antiphase gives a minimum.",
+  "derivable": true
+ },
+ "20(a)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Draw a best-fit line without forcing it through the origin, and find its gradient from a large triangle.",
+  "derivable": true
+ },
+ "20(a)(ii)": {
+  "needs": [
+   "E-photon",
+   "K-linearise",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In V₀ = (hc/e)(1/λ) the gradient is hc/e; give answers to the requested significant figures.",
+  "derivable": true
+ },
+ "20(a)(iii)": {
+  "needs": [
+   "K-evaluate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage difference = (experimental − accepted)/accepted × 100.",
+  "derivable": true
+ },
+ "20(a)(iv)": {
+  "needs": [
+   "D-errors",
+   "K-evaluate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Random error shows as scatter, systematic error as an offset; repeats reduce random error, removing ambient light the offset.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "P-photon",
+   "D-workfunction",
+   "F-photoelectric-obs",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each photon frees at most one electron if its energy exceeds the work function; UV photons carry more energy than visible.",
+  "derivable": false
+ },
+ "21(a)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Induced e.m.f. equals rate of change of flux linkage, the gradient of the B–t graph.",
+  "derivable": true
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "E-faraday",
+   "E-flux",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "e.m.f. = N × A × rate of change of B; convert cm² to m².",
+  "derivable": true
+ },
+ "21(b)": {
+  "needs": [
+   "E-faraday",
+   "F-generator-transformer",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A generator's peak e.m.f. is proportional to B and to rotation frequency; period is 1/f.",
+  "derivable": true
+ },
+ "22(a)": {
+  "needs": [
+   "E-cap-exp",
+   "M-ln-exp",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Taking natural logs of an exponential decay gives a straight line; compare with y = mx + c.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "E-tau",
+   "E-permittivity",
+   "K-instruments",
+   "K-ln-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient magnitude gives 1/CR; C = εA/d for parallel plates; plate overlap area and paper thickness need measuring.",
+  "derivable": true
+ },
+ "23(a)(i)": {
+  "needs": [
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A difference in base-10 logs gives a ratio as a power of ten.",
+  "derivable": true
+ },
+ "23(a)(ii)": {
+  "needs": [
+   "F-rutherford"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rutherford's conclusions: atom mostly empty; tiny, dense, positive nucleus holding most mass.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "P-energy",
+   "E-V-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work is done against electrostatic repulsion, so kinetic energy turns into electric potential energy.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-V-point",
+   "P-energy",
+   "E-eV-joule",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At closest approach all KE becomes potential energy Qq/4πε₀r; nuclear charge is Z × e; MeV to J.",
+  "derivable": true
+ },
+ "24(a)(i)": {
+  "needs": [
+   "P-nuclear-conservation",
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nucleon and proton numbers balance; an alpha particle is a helium-4 nucleus.",
+  "derivable": false
+ },
+ "24(a)(ii)": {
+  "needs": [
+   "P-nuclear-conservation",
+   "F-beta-decay"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "β⁻ decay keeps nucleon number, raises Z by one and emits an electron and an electron antineutrino.",
+  "derivable": false
+ },
+ "24(b)(i)": {
+  "needs": [
+   "F-radiations",
+   "K-radiation-absorption"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Beta-minus particles are stopped by a few mm of aluminium and are deflected as negative charges in fields.",
+  "derivable": false
+ },
+ "24(b)(ii)": {
+  "needs": [
+   "E-decay-exp",
+   "E-half-life",
+   "E-activity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "λ = ln 2/half-life; activity decays exponentially; N = A/λ needs λ in s⁻¹ when A is in Bq.",
+  "derivable": true
+ },
+ "25(a)(i)": {
+  "needs": [
+   "D-strong-force",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Like charges repel; the strong force acts only over about 10⁻¹⁵ m, so the proton must get very close.",
+  "derivable": false
+ },
+ "25(a)(ii)": {
+  "needs": [
+   "D-binding-energy",
+   "P-energy",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy released or absorbed equals the change in total binding energy; photon wavelength from E = hc/λ.",
+  "derivable": true
+ },
+ "25(a)(iii)": {
+  "needs": [
+   "F-pet",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fluorine-18 emits positrons and is used in PET scanning, which shows organ function.",
+  "derivable": false
+ },
+ "25(b)": {
+  "needs": [
+   "F-cat-scan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A CAT scanner rotates a thin fan-shaped X-ray beam around the patient; detectors and a computer build slices into 3D images.",
+  "derivable": false
+ }
+}

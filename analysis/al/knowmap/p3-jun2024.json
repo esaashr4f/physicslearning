@@ -1,0 +1,296 @@
+{
+ "1(a)": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A pipe open at both ends has antinodes at each end, so the fundamental fits half a wavelength.",
+  "derivable": false
+ },
+ "1(b)(i)": {
+  "needs": [
+   "P-ideal-gas-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic theory assumptions: negligible particle volume, elastic collisions, brief collisions, no forces between collisions.",
+  "derivable": false
+ },
+ "1(b)(ii)": {
+  "needs": [
+   "E-kelvin",
+   "E-nodes",
+   "E-v=fλ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Using a supplied formula with T in kelvin and M in kg mol⁻¹; wavelength fixed by pipe length.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "E-cap-exp",
+   "E-series-parallel",
+   "E-cap-combos",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Exponential current decay with time constant RC; series resistances and parallel capacitances add; ln(½) = −ln2.",
+  "derivable": true
+ },
+ "2(b)": {
+  "needs": [
+   "D-errors",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Precision means repeat readings closely grouped; spread or percentage uncertainty from half the range.",
+  "derivable": false
+ },
+ "2(c)": {
+  "needs": [
+   "K-method",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean of repeated readings, recorded to the same decimal places as the column.",
+  "derivable": true
+ },
+ "2(d)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Labelling axes with quantity and unit, choosing a linear scale, plotting accurately.",
+  "derivable": true
+ },
+ "2(d)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Best-fit straight line with points evenly scattered either side.",
+  "derivable": true
+ },
+ "2(d)(iii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient from a large triangle using points on the line.",
+  "derivable": true
+ },
+ "2(d)(iv)": {
+  "needs": [
+   "K-linearise",
+   "K-uncertainty",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient equals (ln2)RC; percentage uncertainty in R equals that in C if gradient is exact.",
+  "derivable": true
+ },
+ "2(e)(i)": {
+  "needs": [
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Systematic errors shift results the same way each time; random errors scatter them.",
+  "derivable": false
+ },
+ "2(e)(ii)": {
+  "needs": [
+   "K-linearise",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A low final point lowers the best-fit gradient, and R is proportional to the gradient.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "P-newton3",
+   "P-newton2",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Third law pairs act on different bodies; acceleration needs a resultant force exceeding weight.",
+  "derivable": true
+ },
+ "3(b)": {
+  "needs": [
+   "E-suvat",
+   "M-trig",
+   "E-g-point",
+   "M-inverse-square",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resolving velocity, suvat under constant acceleration, neglecting drag, and g falling as 1/r² with height.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "K-pag",
+   "E-hooke",
+   "E-W=mg",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hanging masses, measuring extension as stretched minus original length, and k as gradient of force–extension.",
+  "derivable": false
+ },
+ "4(b)(i)": {
+  "needs": [
+   "E-hooke",
+   "E-F=ma",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Extra spring force beyond equilibrium is the resultant force on release; F = kx then F = ma.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "SHM defining equation a = −ω²x and frequency f = ω/2π.",
+  "derivable": true
+ },
+ "4(c)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "P-motor-effect",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A moving magnet changes flux linkage and induces current; a current's magnetic field exerts force on a magnet.",
+  "derivable": true
+ },
+ "4(c)(ii)": {
+  "needs": [
+   "D-resonance",
+   "F-resonance-curves",
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Forced oscillators vibrate at the driving frequency, with maximum amplitude at their natural frequency.",
+  "derivable": false
+ },
+ "5(a)(i)": {
+  "needs": [
+   "D-internal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal resistance is resistance inside the source, causing energy loss as charge passes through.",
+  "derivable": false
+ },
+ "5(a)(ii)": {
+  "needs": [
+   "D-emf-pd"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "E.m.f. is energy transferred into electrical form per unit charge.",
+  "derivable": false
+ },
+ "5(b)": {
+  "needs": [
+   "E-emf",
+   "M-straight-line",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Operating point must satisfy both the cell's ε = V + Ir line and the lamp's I–V curve.",
+  "derivable": true
+ },
+ "5(c)": {
+  "needs": [
+   "K-pag",
+   "E-emf",
+   "F-ldr-thermistor",
+   "K-linearise",
+   "K-uncertainty",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal-resistance practical with thermistor as load varied by temperature; V–I graph; error bars and worst-fit lines.",
+  "derivable": false
+ },
+ "6(a)": {
+  "needs": [
+   "E-E=F/Q"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electric force equals field strength times charge.",
+  "derivable": true
+ },
+ "6(b)(i)": {
+  "needs": [
+   "E-BQv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Magnetic force BQv depends on speed when B and Q are fixed and motion is perpendicular to the field.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "E-BQv",
+   "E-centripetal",
+   "P-centripetal",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Centripetal force is the resultant of magnetic and electric forces; speed from F = BQv.",
+  "derivable": true
+ },
+ "6(b)(iii)1": {
+  "needs": [
+   "P-vectors",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Perpendicular forces combine by Pythagoras.",
+  "derivable": true
+ },
+ "6(b)(iii)2": {
+  "needs": [
+   "P-centripetal",
+   "E-work",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform circular motion needs resultant force perpendicular to velocity; a parallel component does work and changes speed.",
+  "derivable": true
+ }
+}

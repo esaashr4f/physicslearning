@@ -1,0 +1,1109 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2018",
+ "slug": "jun2018",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark needed before dependent A marks; A = accuracy mark depending on an earlier M or C mark; C = compensatory method mark that can be implied by a correct later answer; B = independent mark.",
+  "ECF (error carried forward) is allowed within a question for arithmetic (AE), transcription (TE) and power-of-ten (POT) slips, but not for wrong physics or a wrong equation (XP), even if that happens to give the right number.",
+  "Extra significant figures are not penalised; too few significant figures is penalised only once in the whole paper, and the scheme states where 2 s.f. or 1 s.f. answers are acceptable.",
+  "Equations may be written with any subject unless the guidance says otherwise; 'show that' items need full substitution and an answer to more s.f. than the given value.",
+  "Level-of-response (*) questions are marked holistically: Level 3 = 5-6, Level 2 = 3-4, Level 1 = 1-2 marks, judged on the science content and on how clear and logically structured the reasoning is.",
+  "Conventions: / separates alternatives, () marks words not essential, underlined words must appear, AW = alternative wording, ORA = or reverse argument, BOD = benefit of doubt, CON = a contradiction loses the mark.",
+  "Multiple-choice items are worth 1 mark each with only the single correct letter credited.",
+  "Mark scheme note: Q5(b) guidance says 'see page 9' but the level descriptors are actually on page 11 of the mark scheme PDF."
+ ],
+ "questions": [
+  {
+   "q": "1(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 2,
+   "ms_page": 5,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.3 Resistance",
+   "subtopic": "resistance of wire against temperature",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Plan an experiment with a coiled wire in a water bath to test R = R₀(1 + kθ) and find k, with precautions.",
+   "answer": "Measure V, I at many θ; plot R against θ; straight line, intercept R₀, k = gradient/R₀",
+   "marking_points": [
+    "Level 3 (5-6): clear description and analysis",
+    "Level 2 (3-4): some description and some analysis",
+    "Level 1 (1-2): limited description or analysis",
+    "Indicative method: R₀ from ice-water (or extrapolation); record V and I over range of temperatures; insulated wire; small current or brief switching to avoid self-heating; stir; wait for equilibrium; avoid parallax; precise/digital meters",
+    "Indicative analysis: R = V/I; R against θ (or R/R₀ against θ) is a straight line; k = gradient/R₀ (or gradient of R/R₀ graph)"
+   ],
+   "allow_reject_ignore": [
+    "R₀ by ice bath or by extrapolation are alternatives"
+   ],
+   "pitfalls": [
+    "Not explaining how k comes from the gradient",
+    "No precautions against self-heating",
+    "Asterisked: structure counts"
+   ],
+   "equations": [
+    "R = V/I",
+    "R = R₀ + R₀kθ"
+   ],
+   "skills": [
+    "practical",
+    "graph",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "linearise",
+    "given-formula"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Plan method, choose linear graph, interpret gradient and intercept."
+  },
+  {
+   "q": "1(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 6,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "resistance from power rating",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the heating element resistance is 53 Ω from its voltage and power rating.",
+   "answer": "R = 230²/1000 = 52.9 Ω",
+   "marking_points": [
+    "C1: R = V²/P (or P = VI and R = V/I)",
+    "A1: full substitution giving 52.9 Ω"
+   ],
+   "allow_reject_ignore": [
+    "Show-that: substitution and answer both needed"
+   ],
+   "pitfalls": [
+    "Just quoting 53 without working"
+   ],
+   "equations": [
+    "P = V²/R"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Rearrange power equation to given value."
+  },
+  {
+   "q": "1(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 5,
+   "ms_page": 6,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.4 Resistivity",
+   "subtopic": "length of coiled wire",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the wire wound on the ceramic cylinder is 5.3 m long.",
+   "answer": "120 turns × π × 0.014 m = 5.28 m",
+   "marking_points": [
+    "C1: number of turns = 180/1.5 = 120",
+    "A1: length = π × 0.014 × 120 = 5.28 m"
+   ],
+   "allow_reject_ignore": [
+    "Show-that: full substitution needed"
+   ],
+   "pitfalls": [
+    "Using radius in place of diameter",
+    "mm/cm conversion slips"
+   ],
+   "equations": [
+    "circumference = πd"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "show-that",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Turns from pitch then circumference multiplied."
+  },
+  {
+   "q": "1(b)(iii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 5,
+   "ms_page": 6,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.4 Resistivity",
+   "subtopic": "wire gauge from resistivity",
+   "type": "calculation-multi-step",
+   "secondary_types": [
+    "compare-suggest"
+   ],
+   "command_word": "Determine",
+   "context": "Use resistance and length to find the wire's cross-section and pick its gauge from the table.",
+   "answer": "swg 28",
+   "marking_points": [
+    "M1: A = ρl/R = 1.1 × 10⁻⁶ × 5.28/52.9",
+    "A1: A = 0.11 × 10⁻⁶ m² (or d = 0.37 mm)",
+    "A1: swg = 28"
+   ],
+   "allow_reject_ignore": [
+    "A marks need the M mark",
+    "Max 1 for working backwards from table data to 53 Ω"
+   ],
+   "pitfalls": [
+    "Confusing diameter and area columns"
+   ],
+   "equations": [
+    "R = ρL/A"
+   ],
+   "skills": [
+    "data-analysis"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange resistivity then match table value."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 6,
+   "ms_page": 7,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "amplitude from maximum acceleration",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the sphere's maximum displacement from frequency and maximum acceleration.",
+   "answer": "5.6 × 10⁻² m",
+   "marking_points": [
+    "C1: ω = 2π × 0.15 = 0.942 rad s⁻¹",
+    "C1: A = 0.050/ω²",
+    "A1: A = 5.6 × 10⁻² m"
+   ],
+   "allow_reject_ignore": [
+    "Allow 0.057 m",
+    "Using ω not ω² (0.053 m) is a TE, max 2"
+   ],
+   "pitfalls": [
+    "Not squaring ω",
+    "Using f in place of ω"
+   ],
+   "equations": [
+    "ω = 2πf",
+    "a_max = ω²A"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "ω from f then rearranged a = ω²A."
+  },
+  {
+   "q": "2(b)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 7,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.3 Damping",
+   "subtopic": "resonance and tuned mass damper",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the damper's natural frequency must match about 0.15 Hz.",
+   "answer": "Resonance gives maximum energy transfer from tower to sphere",
+   "marking_points": [
+    "B1: maximum energy transfer from tower to sphere (or maximum damping / sphere amplitude)",
+    "B1: occurs when driving frequency equals sphere's natural frequency (resonance)"
+   ],
+   "allow_reject_ignore": [
+    "AW e.g. sphere driven at its natural frequency"
+   ],
+   "pitfalls": [
+    "Saying resonance should be avoided"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Link frequency matching to resonance to energy transfer."
+  },
+  {
+   "q": "2(c)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 7,
+   "ms_page": 7,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "spring constant from frequency",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show the effective spring constant is about 6 × 10⁵ N m⁻¹ from mass and frequency.",
+   "answer": "k = 5.9 × 10⁵ N m⁻¹",
+   "marking_points": [
+    "C1: ω² = k/m (or kA = m a_max)",
+    "M1: k = 6.6 × 10⁵ × (2π × 0.15)²",
+    "A1: k = 5.9 × 10⁵ N m⁻¹ (not just 6 × 10⁵)"
+   ],
+   "allow_reject_ignore": [
+    "ω² from (a) allowed; ECF of A"
+   ],
+   "pitfalls": [
+    "Giving only 6 × 10⁵"
+   ],
+   "equations": [
+    "a = −(k/m)x",
+    "ω² = k/m"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "given-formula",
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Match given equation to ω², rearrange for k."
+  },
+  {
+   "q": "2(c)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.1 Springs",
+   "subtopic": "elastic energy stored",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Use k to find energy transferred to the springs for a 0.71 m displacement.",
+   "answer": "1.5 × 10⁵ J",
+   "marking_points": [
+    "C1: E = ½kx² = 0.5 × 5.9 × 10⁵ × 0.71²",
+    "A1: 1.5 × 10⁵ J (1.48-1.51)"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (c)(i); 3.0 × 10⁵ J using 2k scores 1"
+   ],
+   "pitfalls": [
+    "Omitting the ½"
+   ],
+   "equations": [
+    "E = ½kx²"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "energy"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single elastic energy calculation."
+  },
+  {
+   "q": "3(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.2 Newton's law of gravitation",
+   "subtopic": "equal-mass binary geometry",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why two equal-mass stars in one circular orbit must stay diametrically opposite.",
+   "answer": "Mutual gravity must point to centre, so line joining stars is a diameter",
+   "marking_points": [
+    "M1: gravitational attraction provides the centripetal force",
+    "A1: force acts along line joining stars, which must pass through the centre (a diameter)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Arguing only from symmetry without forces"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Centripetal force direction implies geometry."
+  },
+  {
+   "q": "3(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "binary star mass",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Use the given formula to find each star's mass in solar masses.",
+   "answer": "2.2 M☉",
+   "marking_points": [
+    "C1: T = 20.5 × 86400 s and R = 1.8 × 10¹⁰ m",
+    "C1: correct substitution into m = 16π²R³/(GT²)",
+    "A1: m = 4.4 × 10³⁰ kg = 2.2 M☉"
+   ],
+   "allow_reject_ignore": [
+    "Using 2R or T = 1 day scores 2"
+   ],
+   "pitfalls": [
+    "Using the separation 2R as R",
+    "Not converting days to seconds"
+   ],
+   "equations": [
+    "m = 16π²R³/(GT²)"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "given-formula",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Substitute into supplied equation after conversions."
+  },
+  {
+   "q": "3(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 9,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "Doppler shift of orbiting stars",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the maximum Doppler shift in nm of a 656 nm line from the orbiting stars.",
+   "answer": "0.14 nm",
+   "marking_points": [
+    "C1: v = 2πR/T ≈ 6.4 × 10⁴ m s⁻¹",
+    "A1: Δλ = (v/c)λ = 0.14 nm"
+   ],
+   "allow_reject_ignore": [
+    "ECF for wrong v; errors in R or T not penalised again"
+   ],
+   "pitfalls": [
+    "Using 2R",
+    "Giving answer in m"
+   ],
+   "equations": [
+    "v = 2πR/T",
+    "Δλ/λ = v/c"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Orbital speed feeds Doppler equation."
+  },
+  {
+   "q": "3(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "orbits of unequal binary",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw orbits of a 4m and m binary about a centre of mass at the larger star's surface.",
+   "answer": "Concentric circles about CoM, radii 1:4",
+   "marking_points": [
+    "B1: two circles centred on CoM at the large star's surface with radii in ratio 1:4"
+   ],
+   "allow_reject_ignore": [
+    "Full reasonable circles; arrows ignored"
+   ],
+   "pitfalls": [
+    "Centring orbits on the larger star's centre"
+   ],
+   "equations": [
+    "m₁r₁ = m₂r₂"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Inverse mass ratio sets radii."
+  },
+  {
+   "q": "3(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 9,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.1 Kinematics of circular motion",
+   "subtopic": "speeds in binary orbit",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the less massive star moves faster.",
+   "answer": "Same period, larger orbit radius",
+   "marking_points": [
+    "B1: both stars have the same period/angular speed",
+    "B1: smaller star has a longer path / larger radius (v = 2πR/T)"
+   ],
+   "allow_reject_ignore": [
+    "Arguments via F = mv²/r score zero"
+   ],
+   "pitfalls": [
+    "Using F = mv²/r argument"
+   ],
+   "equations": [
+    "v = 2πR/T"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Same period plus larger radius gives larger speed."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 10,
+   "ms_page": 9,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.1 Work and conservation of energy",
+   "subtopic": "derivation for trolley speed",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show",
+   "context": "Derive v² = 1.20mg/(m + 0.800) for a trolley pulled by a falling mass through 0.600 m.",
+   "answer": "½(m + 0.8)v² = 0.6mg",
+   "marking_points": [
+    "M1: loss of GPE of m = gain in KE (AW), or suvat with F = Ma",
+    "A1: ½(m + 0.8)v² = 0.6mg leading to given result"
+   ],
+   "allow_reject_ignore": [
+    "Must treat the masses as different (not mgh = ½mv²)"
+   ],
+   "pitfalls": [
+    "Using only the hanging mass's KE"
+   ],
+   "equations": [
+    "mgh = ½(m + M)v²",
+    "v² = u² + 2as"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "energy",
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Energy conservation across both masses rearranged."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 10,
+   "ms_page": 9,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "squaring with uncertainty",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Complete",
+   "context": "Complete the v² entry and its absolute uncertainty for the last table row.",
+   "answer": "4.93 ± 0.22 m² s⁻²",
+   "marking_points": [
+    "B1: v² = 4.93 (4.9)",
+    "B1: ± 0.22 (or ± 0.2, matching decimal places)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not doubling percentage uncertainty when squaring"
+   ],
+   "equations": [
+    "v = L/t",
+    "%Δ(v²) = 2 × %Δv"
+   ],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Square value and double percentage uncertainty."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 11,
+   "ms_page": 9,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "plotting with error bar",
+   "type": "graph-plot",
+   "secondary_types": [],
+   "command_word": "Plot",
+   "context": "Plot the missing point with error bar and draw a best-fit line.",
+   "answer": "Point plotted; best-fit line",
+   "marking_points": [
+    "B1: point and error bar plotted within ½ small square",
+    "B1: best-fit line through all points shown"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (b)(i) or misplotted point"
+   ],
+   "pitfalls": [
+    "Line not passing through error bars"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Plot and draw line."
+  },
+  {
+   "q": "4(c)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 9,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "gradient meaning",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the gradient of v² against m/(m + 0.800) equals 1.20g.",
+   "answer": "Compare with y = mx + c",
+   "marking_points": [
+    "B1: y = v², x = m/(m + 0.800), compared with y = mx + c so gradient = 1.20g"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not identifying x and y"
+   ],
+   "equations": [
+    "v² = 1.20g × m/(m + 0.800)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "linearise",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Match equation to straight-line form."
+  },
+  {
+   "q": "4(c)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 11,
+   "ms_page": 9,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "worst-fit line uncertainty in g",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "graph-gradient"
+   ],
+   "command_word": "Determine",
+   "context": "Draw a worst-fit line and find the absolute uncertainty in g given best-fit g = 9.5 m s⁻².",
+   "answer": "± 0.8 to 1.1 m s⁻²",
+   "marking_points": [
+    "B1: acceptable worst-fit line through error bars",
+    "B1: large triangle (Δx > 0.13)",
+    "B1: worst gradient used to find g (≈ 12.5 or 10.3)",
+    "B1: uncertainty to 1 d.p., 0.8-1.1 m s⁻²"
+   ],
+   "allow_reject_ignore": [
+    "ECF throughout from the worst-fit line"
+   ],
+   "pitfalls": [
+    "Forgetting to divide gradient by 1.20",
+    "Small triangle"
+   ],
+   "equations": [
+    "g = gradient/1.20",
+    "Δg = |g_worst − g_best|"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-draw",
+    "graph-read",
+    "uncertainty"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Worst line, gradient, convert to g, difference."
+  },
+  {
+   "q": "4(d)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "effect of tilted card",
+   "type": "practical-evaluate",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Discuss",
+   "context": "Discuss how a card not perpendicular to the light beam would affect the value of g found.",
+   "answer": "Time shorter → v larger → steeper gradient → g too large",
+   "marking_points": [
+    "B1: effective card length shorter / time shorter",
+    "B1: calculated speed larger",
+    "B1: gradient steeper (v² ∝ g)",
+    "B1: so g overestimated"
+   ],
+   "allow_reject_ignore": [
+    "Each mark builds on the previous; ECF max 3 if card seen as longer"
+   ],
+   "pitfalls": [
+    "Stopping after saying the time changes"
+   ],
+   "equations": [
+    "v = L/t"
+   ],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Chain of consequences through to g."
+  },
+  {
+   "q": "5(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 13,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "e.m.f. from rotating magnet",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain the alternating e.m.f. trace from a spinning magnet in terms of flux linkage.",
+   "answer": "Changing flux linkage induces alternating e.m.f.",
+   "marking_points": [
+    "B1: flux in coil changes as magnet spins (e.m.f. ∝ rate of change of flux linkage)",
+    "B1: giving a sinusoidal/alternating e.m.f., or flux max when e.m.f. zero (or vice versa)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying e.m.f. is proportional to flux itself"
+   ],
+   "equations": [
+    "ε = −d(NΦ)/dt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Link rotation to flux change to e.m.f. shape."
+  },
+  {
+   "q": "5(a)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 13,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "flux linkage graph",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch flux linkage against time given the e.m.f. curve.",
+   "answer": "Sinusoid 90° out of phase with e.m.f.",
+   "marking_points": [
+    "B1: ± cosine-type wave of the same period and constant amplitude, at least one cycle"
+   ],
+   "allow_reject_ignore": [
+    "Must be a reasonable sinusoid"
+   ],
+   "pitfalls": [
+    "Drawing it in phase with e.m.f."
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Sketch shifted sinusoid."
+  },
+  {
+   "q": "5(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "maximum flux with unit",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Use the given relation to find the maximum flux through a 150-turn coil, with unit.",
+   "answer": "5.3 × 10⁻⁵ Wb",
+   "marking_points": [
+    "B1: Φ = 1.2/(2π × 24 × 150) = 5.3 × 10⁻⁵",
+    "B1: unit Wb or T m²"
+   ],
+   "allow_reject_ignore": [
+    "No other unit forms; not T m⁻²"
+   ],
+   "pitfalls": [
+    "Forgetting to divide by N",
+    "Wrong unit"
+   ],
+   "equations": [
+    "V₀ = 2πf NΦ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "given-formula",
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Rearrange given equation, divide out turns, give unit."
+  },
+  {
+   "q": "5(b)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "transformer e.m.f. against frequency",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Describe an investigation, with diagram, of how peak e.m.f. in coil Y depends on supply frequency in coil X.",
+   "answer": "Signal generator on X, oscilloscope on Y, constant current, vary f, plot V₀ against f: line through origin",
+   "marking_points": [
+    "Level 3 (5-6): clear description, measurements and full analysis",
+    "Level 2 (3-4): some description, measurements and analysis",
+    "Level 1 (1-2): limited description and/or measurements and/or analysis",
+    "Indicative: signal generator to coil X; coil Y to voltmeter/oscilloscope; keep current in X constant (rheostat/ammeter); vary f; read V₀ from trace height × y-gain; period from time-base so f = 1/T; plot V₀ against f; straight line through origin confirms proportionality"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not keeping the current in X constant",
+    "No graphical test of proportionality",
+    "Asterisked: structure counts"
+   ],
+   "equations": [
+    "V₀ ∝ f",
+    "f = 1/T"
+   ],
+   "skills": [
+    "practical",
+    "graph",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Experimental design with control variable and proportionality test."
+  },
+  {
+   "q": "6(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.1 Wave motion",
+   "subtopic": "critical angle",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the critical angle for a crystal of refractive index 1.69 in air.",
+   "answer": "36°",
+   "marking_points": [
+    "C1: sin C = 1/1.69",
+    "A1: C = 36°"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 1.69 instead of 1/1.69"
+   ],
+   "equations": [
+    "sin C = 1/n"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Direct use of sin C = 1/n."
+  },
+  {
+   "q": "6(a)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.1 Wave motion",
+   "subtopic": "total internal reflection",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the light follows the zig-zag path inside the crystal.",
+   "answer": "TIR because angle of incidence exceeds 36°",
+   "marking_points": [
+    "B1: total internal reflection",
+    "B1: angle of incidence greater than critical angle"
+   ],
+   "allow_reject_ignore": [
+    "Allow i > C"
+   ],
+   "pitfalls": [
+    "Not mentioning the critical angle condition"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Condition linked to TIR."
+  },
+  {
+   "q": "6(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 17,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon energy in eV",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show that a 450 nm photon carries less than 3 eV.",
+   "answer": "2.76 eV",
+   "marking_points": [
+    "C1: E = hc/λ substituted",
+    "C1: E = 4.42 × 10⁻¹⁹ J",
+    "A1: 2.76 eV (2+ s.f.)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not converting J to eV",
+    "Rounding to 3 eV"
+   ],
+   "equations": [
+    "E = hc/λ",
+    "1 eV = 1.60 × 10⁻¹⁹ J"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Photon energy then unit conversion."
+  },
+  {
+   "q": "6(c)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 17,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.2 The photoelectric effect",
+   "subtopic": "maximum KE of photoelectron",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show photoelectron maximum KE is tiny compared with the 100 eV gained at the dynode.",
+   "answer": "≈ 0.46 eV ≪ 100 eV",
+   "marking_points": [
+    "B1: 2.76 − 2.3 = 0.46 eV, much less than 100 eV"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (b); 0.5 or 0.7 eV accepted"
+   ],
+   "pitfalls": [
+    "Not doing the subtraction"
+   ],
+   "equations": [
+    "KE_max = hf − φ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Einstein equation in eV then compare."
+  },
+  {
+   "q": "6(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 17,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.1.1 Charge",
+   "subtopic": "current from electron pulse",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find average anode current from 2000 photoelectrons each multiplied 4⁹ times over a 2.5 ns pulse.",
+   "answer": "0.034 A",
+   "marking_points": [
+    "C1: N = 2000 × 4⁹ = 5.24 × 10⁸",
+    "C1: Q = Ne = 8.4 × 10⁻¹¹ C",
+    "A1: I = Q/t = 0.034 A"
+   ],
+   "allow_reject_ignore": [
+    "ECF for wrong N; 1.7 × 10⁻⁵ A without the 2000 scores 2"
+   ],
+   "pitfalls": [
+    "Omitting the 2000 factor",
+    "Using 4 × 9 instead of 4⁹"
+   ],
+   "equations": [
+    "Q = Ne",
+    "I = Q/t"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Number of electrons, charge, then current."
+  }
+ ]
+}

@@ -1,0 +1,526 @@
+{
+ "1": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "When two measured values are subtracted, their absolute uncertainties are added.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "P-newton1",
+   "P-moments",
+   "E-moment"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An object is in equilibrium only if both the resultant force and the resultant moment are zero.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "E-elec-power",
+   "E-W=VQ",
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is energy per second, p.d. is energy per coulomb and current is charge per second.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-hooke",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [
+   "Springs in series and parallel"
+  ],
+  "assumed": "Springs in series share the same force and extensions add; parallel branches share the load.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-pressure",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure is force over the area it acts on; a thin ring's area is circumference times wall thickness.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-F=ma",
+   "P-newton1",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant speed the driving force equals total resistance; an unbalanced force gives acceleration F/m.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-suvat",
+   "P-vectors",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vertical and horizontal motions are independent; perpendicular velocity components combine by Pythagoras.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "D-terminal",
+   "F-drag-factors",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag depends on shape and area; terminal velocity is reached when drag balances weight.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "F-phase-change",
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "During melting temperature stays constant while the potential energy of the particles increases.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "D-si",
+   "E-shc",
+   "E-work",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Derived units can be rewritten in kg, m, s and K by using defining equations such as E = mcΔθ.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "F-massive-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A supernova of a massive star leaves either a neutron star or a black hole.",
+  "derivable": false
+ },
+ "12": {
+  "needs": [
+   "E-wien",
+   "F-low-mass-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A red giant has a cooler surface; Wien's law says a cooler body peaks at a longer wavelength.",
+  "derivable": false
+ },
+ "13": {
+  "needs": [
+   "D-spectra",
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hot dense surfaces give continuous spectra; absorption lines come from cooler stellar gas; emission is a downward transition.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "E-stefan",
+   "E-kelvin",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stefan's law uses absolute temperature; with equal radii luminosity scales as T to the fourth power.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "E-Vg",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done equals the gain in gravitational potential energy, found from the change in −GMm/r.",
+  "derivable": true
+ },
+ "16(a)(i)": {
+  "needs": [
+   "E-speed",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time equals distance over speed; a semicircle's length is half the circumference.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance travelled is speed multiplied by time.",
+  "derivable": true
+ },
+ "16(b)(i)": {
+  "needs": [
+   "D-graph-meaning",
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform acceleration is a straight sloping v–t line; constant velocity is horizontal.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "E-suvat",
+   "E-speed",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Two objects draw level when their displacements from the same start are equal.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "E-efficiency",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy equals power times time; input energy equals useful energy divided by efficiency.",
+  "derivable": true
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "E-power",
+   "E-F=ma",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Driving force is power over speed; acceleration is resultant force over mass.",
+  "derivable": true
+ },
+ "17(b)(i)": {
+  "needs": [
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The forces on a cyclist on a slope and their directions: weight, normal contact, drive and drag.",
+  "derivable": false
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "P-newton1",
+   "M-trig",
+   "E-power",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant speed forces along the slope balance; the weight component along it is mg sin θ.",
+  "derivable": true
+ },
+ "17(c)": {
+  "needs": [
+   "P-vectors",
+   "D-forces",
+   "P-moments",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Projectile motions are independent; drag slows motion; an unsupported weight gives a turning moment.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "K-pag",
+   "E-stress-strain",
+   "K-instruments",
+   "K-graph",
+   "K-safety",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The standard Young modulus practical: loading a long wire, measuring length, diameter and extension, then using a graph.",
+  "derivable": false
+ },
+ "18(b)(i)": {
+  "needs": [
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic means returning to original shape when unloaded; plastic means permanently deformed.",
+  "derivable": false
+ },
+ "18(b)(ii)": {
+  "needs": [
+   "E-elastic",
+   "D-materials",
+   "P-energy",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a force–extension graph is work done; a loop area is energy turned to heat.",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The area under a force–time graph is impulse, which equals change in momentum.",
+  "derivable": true
+ },
+ "19(b)(i)": {
+  "needs": [
+   "P-newton3",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Forces between interacting bodies are equal and opposite; the middle disc feels a push from each side.",
+  "derivable": true
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "P-newton2",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "If a body's momentum does not change, the resultant force on it is zero.",
+  "derivable": true
+ },
+ "19(b)(iii)": {
+  "needs": [
+   "P-momentum",
+   "E-Ek",
+   "D-collisions",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a perfectly elastic collision both momentum and kinetic energy are conserved.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "K-gas-laws",
+   "D-thermal-equilibrium",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In gas-law work all the gas must be at the bath temperature, which needs stirring and time.",
+  "derivable": false
+ },
+ "20(b)(i)": {
+  "needs": [
+   "P-kinetic-model",
+   "D-absolute-zero",
+   "E-ideal-gas"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gas pressure comes from particle collisions; particles still move at 0 °C, only stopping near absolute zero.",
+  "derivable": false
+ },
+ "20(b)(ii)1": {
+  "needs": [
+   "E-ideal-gas",
+   "D-mole",
+   "K-linearise",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "pV = nRT, so the gradient of pV against temperature is nR; moles times Avogadro gives particle number.",
+  "derivable": true
+ },
+ "20(b)(ii)2": {
+  "needs": [
+   "E-mean-ke",
+   "E-ideal-gas",
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An ideal monatomic gas's internal energy is all kinetic: N × (3/2)kT, equal to (3/2)pV.",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "D-shm",
+   "P-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "SHM needs a restoring acceleration proportional to displacement and directed towards equilibrium.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum acceleration is ω²A, with ω = 2π/T read from the period on the graph.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-vmax",
+   "E-Ek",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum speed in SHM is ωA; kinetic energy is half mass times speed squared.",
+  "derivable": false
+ },
+ "21(c)": {
+  "needs": [
+   "F-shm-energy",
+   "F-shm-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "KE is greatest at the equilibrium position and is never negative, peaking twice each cycle.",
+  "derivable": true
+ },
+ "21(d)": {
+  "needs": [
+   "K-shm-timing",
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ways to record fast motion, such as motion sensors with loggers or video against a scale.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "E-newton-grav",
+   "D-centre-gravity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational force ∝ product of masses and ∝ 1/separation², measured between centres of mass.",
+  "derivable": false
+ },
+ "22(b)(i)": {
+  "needs": [
+   "D-geostationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Everyday uses of satellites, such as communications and weather forecasting.",
+  "derivable": false
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "E-g-point",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength of a point mass falls as 1/r², so it scales from the surface value 9.81 N kg⁻¹.",
+  "derivable": true
+ },
+ "22(b)(iii)": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In orbit the local g provides the centripetal acceleration ω²r, with ω = 2π/T.",
+  "derivable": true
+ },
+ "22(c)": {
+  "needs": [
+   "E-g-point",
+   "E-density",
+   "M-geometry",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Surface g gives the Earth's mass via g = GM/R²; density is mass over sphere volume.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "D-astro-distances"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallax is the apparent shift of a near star against far stars as Earth orbits; the parsec's definition.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-doppler-em",
+   "E-hubble",
+   "E-ly-pc",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Redshift gives recession speed; age ≈ 1/H₀ = distance over speed, in SI units.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "D-spectra",
+   "F-star-formation"
+  ],
+  "given": [],
+  "new": [
+   "Hydrogen is the most abundant element in stars"
+  ],
+  "assumed": "Stars are mostly hydrogen, so its spectral lines are the strongest and easiest to measure.",
+  "derivable": false
+ },
+ "23(c)": {
+  "needs": [
+   "F-big-bang-evidence",
+   "P-doppler",
+   "P-big-bang",
+   "E-hubble"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "CMBR as stretched remnant radiation; redshift means recession; nearby galaxies can approach under gravity.",
+  "derivable": false
+ }
+}

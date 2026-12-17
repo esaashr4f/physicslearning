@@ -1,0 +1,547 @@
+{
+ "1": {
+  "needs": [
+   "E-g=F/m",
+   "D-g",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength is force per unit mass, so its unit differs from those of potential and of G.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "D-materials",
+   "F-material-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A brittle material stays linear right up to fracture with no plastic region; breaking strength is the highest force reached.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "E-Ek",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy grows with the square of speed, so a quantity proportional to it scales by the speed ratio squared.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-suvat",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For falling from rest with constant acceleration, v² = 2gh, so h is proportional to v².",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "K-uncertainty",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For a product, percentage uncertainties add; the absolute uncertainty is then quoted sensibly with the value.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-stress-strain",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stress is force divided by area, and kPa must be converted to Pa.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-wien",
+   "E-kelvin",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Peak wavelength is inversely proportional to absolute temperature, so Celsius values must first be turned into kelvin.",
+  "derivable": false
+ },
+ "8": {
+  "needs": [
+   "P-newton2",
+   "P-newton1",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A resultant force sets acceleration direction only; velocity may be in either direction, so slowing down is possible.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-g-point",
+   "E-Vg",
+   "P-field-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength of a point mass falls as 1/r², potential as 1/r, and orbital period rises with r.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "P-doppler",
+   "E-doppler-em",
+   "D-spectra"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distant stars recede, so their spectral lines keep the same pattern but shift towards longer wavelength.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-elastic",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy is half the force times extension when Hooke's law holds; extension must be in metres.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance fallen from rest is ½gt²; the distance in an interval is the difference of two such values.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-p=mv",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is a vector; a change opposite to the motion can reverse the direction of travel.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "E-kinetic-theory",
+   "D-rms",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "With pressure, volume and molecular mass fixed, N times mean square speed stays constant.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "E-hubble"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hubble's law relates a galaxy's recession speed to its distance from us.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done equals force times distance moved in the direction of the force.",
+  "derivable": true
+ },
+ "16(b)": {
+  "needs": [
+   "E-speed",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "When two motions take the same time, the ratio of speeds equals the ratio of distances.",
+  "derivable": true
+ },
+ "16(c)": {
+  "needs": [
+   "E-Ep",
+   "E-efficiency",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Useful work in lifting is the gain in gravitational potential energy; efficiency compares it with the input work.",
+  "derivable": false
+ },
+ "17(a)": {
+  "needs": [
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A thermometer or temperature sensor is used; stirring and reading at eye level improve accuracy.",
+  "derivable": true
+ },
+ "17(b)(i)": {
+  "needs": [
+   "K-instruments",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A scale with smaller divisions has better resolution and gives a smaller reading uncertainty.",
+  "derivable": true
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "E-pressure",
+   "M-units",
+   "M-sigfigs",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure is force per area, with area units squared; an uncertainty converts by the same factor.",
+  "derivable": true
+ },
+ "17(c)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Points and error bars are plotted to within half a small square.",
+  "derivable": true
+ },
+ "17(c)(ii)": {
+  "needs": [
+   "D-absolute-zero",
+   "E-ideal-gas",
+   "K-gas-laws",
+   "K-graph",
+   "M-straight-line",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absolute zero is the lowest temperature, where particle energy is minimal; for an ideal gas pressure is proportional to kelvin temperature.",
+  "derivable": false
+ },
+ "17(d)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A worst acceptable line through the error bars gives a second intercept; the difference is the uncertainty.",
+  "derivable": true
+ },
+ "17(e)": {
+  "needs": [
+   "K-evaluate",
+   "D-thermal-equilibrium",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gas and water reach the same temperature only at thermal equilibrium; a lag gives a systematic error.",
+  "derivable": true
+ },
+ "18(a)(i)": {
+  "needs": [
+   "E-density",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Volume of a cylinder is πr²L from its diameter; density is mass divided by volume in SI units.",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "E-density",
+   "E-upthrust",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Objects less dense than water float; a human body has a density close to that of water and this wood.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Falling from rest with acceleration g, the speed after a drop is found from v² = 2gs.",
+  "derivable": true
+ },
+ "18(c)(i)": {
+  "needs": [
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A body moving down through a fluid feels weight downward, with upthrust and drag acting upward.",
+  "derivable": false
+ },
+ "18(c)(ii)": {
+  "needs": [
+   "P-newton2",
+   "F-drag-factors",
+   "E-upthrust",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag grows with speed while upthrust and weight are fixed, so the resultant changes as the object slows.",
+  "derivable": false
+ },
+ "18(d)": {
+  "needs": [
+   "K-graph",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Direct proportion needs a straight line through the origin; a curve or intercept rules it out.",
+  "derivable": true
+ },
+ "19(a)(i)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega",
+   "M-rearrange"
+  ],
+  "given": [
+   "P-shm"
+  ],
+  "new": [],
+  "assumed": "Comparing a given acceleration with a = −ω²x identifies ω², and ω relates to period.",
+  "derivable": true
+ },
+ "19(a)(ii)": {
+  "needs": [
+   "D-damping",
+   "P-energy",
+   "F-shm-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistive forces remove energy and reduce amplitude; the period of small swings does not depend on amplitude.",
+  "derivable": true
+ },
+ "19(b)": {
+  "needs": [
+   "K-shm-timing",
+   "K-method",
+   "K-linearise",
+   "K-instruments",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Timing many oscillations with a marker at the centre reduces error; T² against L should be linear.",
+  "derivable": true
+ },
+ "19(c)(i)": {
+  "needs": [
+   "D-wave-terms",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A pendulum ticks twice per period, so one tick each second means a period of two seconds.",
+  "derivable": true
+ },
+ "19(c)(ii)": {
+  "needs": [
+   "M-ratio",
+   "D-g"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational field strength on the Moon is much smaller than on Earth.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "E-power",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy equals power times time, with kW to W and minutes to seconds.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "E-shc",
+   "E-latent",
+   "P-energy",
+   "D-latent"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy first raises water to boiling point, and what remains vaporises some water at constant temperature.",
+  "derivable": true
+ },
+ "21(a)(i)": {
+  "needs": [
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A free electron at rest has zero energy; a bound electron must gain energy to escape.",
+  "derivable": false
+ },
+ "21(a)(ii)1": {
+  "needs": [
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy gained in a transition is the difference between the two level energies.",
+  "derivable": true
+ },
+ "21(a)(ii)2": {
+  "needs": [
+   "E-hf=dE",
+   "E-eV-joule",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals the level gap; electronvolts convert to joules; λ = hc/E.",
+  "derivable": true
+ },
+ "21(b)(i)": {
+  "needs": [
+   "P-energy-levels",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An electron dropping to a lower level emits one photon carrying the energy difference.",
+  "derivable": false
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-grating",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "From d sin θ = nλ, a smaller grating spacing gives larger diffraction angles.",
+  "derivable": true
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "E-doppler-em"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fractional wavelength shift equals recession speed over the speed of light.",
+  "derivable": true
+ },
+ "21(b)(iv)": {
+  "needs": [
+   "D-spectra"
+  ],
+  "given": [],
+  "new": [
+   "Hydrogen is the most abundant element"
+  ],
+  "assumed": "Hydrogen is by far the most common element in stars, so its lines appear in every galaxy.",
+  "derivable": false
+ },
+ "21(c)": {
+  "needs": [
+   "E-hubble",
+   "P-doppler",
+   "E-doppler-em",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Farther galaxies recede faster (Hubble) and look dimmer; orbital motion adds a periodic Doppler shift.",
+  "derivable": true
+ },
+ "22(a)": {
+  "needs": [
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal energy is the total of randomly distributed molecular kinetic and potential energies.",
+  "derivable": false
+ },
+ "22(b)": {
+  "needs": [
+   "D-internal-energy",
+   "F-phase-change",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Temperature measures mean molecular kinetic energy; melting at constant temperature increases molecular potential energy.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "E-Vg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential at the surface of a sphere is −GM/r with r the radius.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "P-energy",
+   "E-Ek",
+   "E-Vg",
+   "D-escape-velocity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "To escape, kinetic energy must at least equal the energy needed to reach infinity, GMm/r.",
+  "derivable": false
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "M-units"
+  ],
+  "given": [
+   "E-escape"
+  ],
+  "new": [],
+  "assumed": "Substituting mass and radius from the table into the given escape velocity expression.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "E-mean-ke",
+   "D-escape-velocity",
+   "D-rms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Planets nearer the Sun are hotter; hotter gas molecules move faster and more of them exceed escape speed.",
+  "derivable": true
+ }
+}

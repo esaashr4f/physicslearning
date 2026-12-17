@@ -1,0 +1,299 @@
+{
+ "1(a)(i)": {
+  "needs": [
+   "E-E=V/d",
+   "E-W=VQ",
+   "E-E=F/Q"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform field p.d. = field strength × distance; work on a charge = charge × p.d.; electron charge e.",
+  "derivable": true
+ },
+ "1(a)(ii)": {
+  "needs": [
+   "D-electric-field-strength",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field direction is the force direction on a positive charge; electrons feel force opposite to the field.",
+  "derivable": false
+ },
+ "1(b)": {
+  "needs": [
+   "E-hf=dE",
+   "P-energy-levels",
+   "E-eV-joule",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals gap between levels; green lies between red and UV in photon energy.",
+  "derivable": true
+ },
+ "1(c)": {
+  "needs": [
+   "F-field-patterns",
+   "D-current"
+  ],
+  "given": [],
+  "new": [
+   "Right-hand grip rule"
+  ],
+  "assumed": "Conventional current opposes electron flow; field circles a straight current by the right-hand grip rule.",
+  "derivable": false
+ },
+ "1(d)": {
+  "needs": [
+   "E-elec-power",
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current through a resistive medium heats it; energetic charges can ionise atoms.",
+  "derivable": false
+ },
+ "2(a)": {
+  "needs": [
+   "P-motor-effect",
+   "P-superposition",
+   "D-stationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alternating current in a field gives an oscillating force; reflected waves superpose to form a stationary wave.",
+  "derivable": false
+ },
+ "2(b)(i)": {
+  "needs": [
+   "E-BIL",
+   "E-nodes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Frequency of a stretched-string harmonic depends on tension, length and mass per unit length, not driving force.",
+  "derivable": false
+ },
+ "2(b)(ii)": {
+  "needs": [
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weigh a known length of wire on a balance, measure its length with a rule, then divide.",
+  "derivable": true
+ },
+ "2(c)(i)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A worst acceptable line is the steepest or shallowest straight line through all error bars.",
+  "derivable": true
+ },
+ "2(c)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient uncertainty is the difference between worst and best gradients, as a percentage of best.",
+  "derivable": true
+ },
+ "2(c)(iii)": {
+  "needs": [
+   "K-linearise",
+   "K-uncertainty",
+   "M-straight-line"
+  ],
+  "given": [
+   "E-nodes"
+  ],
+  "new": [],
+  "assumed": "Gradient of √W against L equals 2f√μ; square root halves percentage uncertainty of μ.",
+  "derivable": true
+ },
+ "2(c)(iv)": {
+  "needs": [
+   "K-uncertainty",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A result is accurate if the accepted value lies within its uncertainty range.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "P-flux-linkage",
+   "P-energy",
+   "F-generator-transformer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Relative motion of coil and magnet changes flux linkage and induces an e.m.f. that drives current.",
+  "derivable": false
+ },
+ "3(b)": {
+  "needs": [
+   "D-internal-energy",
+   "F-phase-change",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal energy is total particle KE and PE; heating raises KE, melting raises PE.",
+  "derivable": false
+ },
+ "3(c)": {
+  "needs": [
+   "E-shc",
+   "E-latent",
+   "E-Ep",
+   "E-efficiency"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored by lifting (mgh) and by heating plus melting; efficiency gives useful output; practical trade-offs.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "P-moments",
+   "D-centre-gravity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weight acting below a pivot gives a restoring moment; a small lever arm makes small forces produce large deflections.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "D-errors",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A zero error appears as a non-zero intercept; extrapolate the best-fit curve to zero deflection.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "E-C=Q/V",
+   "D-errors",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Q = CV with corrected voltage; number of electrons = charge ÷ e; pF = 10⁻¹² F.",
+  "derivable": true
+ },
+ "5(a)": {
+  "needs": [
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ionising radiation damages DNA and cells.",
+  "derivable": false
+ },
+ "5(b)(i)": {
+  "needs": [
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alpha is strongly ionising with a very short range, absorbed by a few cm of air.",
+  "derivable": false
+ },
+ "5(b)(ii)": {
+  "needs": [
+   "F-xray-tube",
+   "F-radiations",
+   "P-random-decay",
+   "K-safety"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-rays from decelerated electrons in a tube; gamma from excited nuclei after decay; shielding and switching off.",
+  "derivable": false
+ },
+ "6(a)(i)": {
+  "needs": [
+   "E-stress-strain",
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Strain is extension divided by original length.",
+  "derivable": false
+ },
+ "6(a)(ii)": {
+  "needs": [
+   "E-stress-strain",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Young modulus = stress/strain; stress = force/area; area from diameter; GPa to Pa.",
+  "derivable": true
+ },
+ "6(a)(iii)": {
+  "needs": [
+   "K-evaluate",
+   "E-stress-strain"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tiny force or strain is easily masked by other disturbances (noise).",
+  "derivable": false
+ },
+ "6(b)(i)": {
+  "needs": [
+   "E-newton-grav"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's law of gravitation uses centre-to-centre separation.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "E-Vg",
+   "E-centripetal",
+   "E-Ek",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravity provides centripetal force about the midpoint; total energy is KE plus negative GPE.",
+  "derivable": true
+ },
+ "6(b)(iii)": {
+  "needs": [
+   "D-wave-terms",
+   "M-rearrange"
+  ],
+  "given": [
+   "E-Vg"
+  ],
+  "new": [],
+  "assumed": "Read wave periods from a graph and evaluate a given formula twice, then subtract.",
+  "derivable": true
+ },
+ "6(b)(iv)": {
+  "needs": [
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is energy transferred per unit time.",
+  "derivable": true
+ }
+}

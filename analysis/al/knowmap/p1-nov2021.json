@@ -1,0 +1,520 @@
+{
+ "1": {
+  "needs": [
+   "D-graph-meaning",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Velocity is the gradient of a displacement-time graph, so the steepest section means fastest motion.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "F-prefixes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The powers of ten that the SI prefixes pico to tera (and femto) stand for.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "F-stopping",
+   "E-suvat",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stopping distance is thinking plus braking distance; braking at constant deceleration follows v² = u² + 2as.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Celsius temperature equals kelvin temperature minus 273.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "E-doppler-em",
+   "E-hubble",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Redshift fraction Δλ/λ equals v/c and recession speed equals H₀ times distance.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-vmax",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum SHM speed is ω times amplitude, with ω = 2πf.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "D-graph-meaning",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a force–distance graph is work done, which equals the change in gravitational potential energy.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "P-newton1",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In equilibrium the upward components of the cable tensions balance the weight.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-kinetic-theory",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic theory equation pV = ⅓Nm⟨c²⟩ links pressure, volume, number and mass of particles to mean square speed.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "E-power",
+   "E-W=mg",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Lifting at steady speed needs a force equal to the weight; power is force times velocity.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-kepler3",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's third law: period squared is proportional to orbital radius cubed for the same central body.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A forced oscillation is driven by an external periodic force rather than left to oscillate freely.",
+  "derivable": false
+ },
+ "13": {
+  "needs": [
+   "D-graph-meaning",
+   "M-area-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored equals the area under a force–extension graph, found by counting squares for a curve.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "P-newton2",
+   "E-F=ma",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acceleration equals resultant force divided by mass; weight is mg acting downwards.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "E-parallax"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance in parsecs is the reciprocal of parallax angle in arcseconds.",
+  "derivable": true
+ },
+ "16(a)(i)": {
+  "needs": [
+   "D-si"
+  ],
+  "given": [
+   "E-suvat"
+  ],
+  "new": [],
+  "assumed": "Base units of distance, time and acceleration; pure numbers such as one half carry no unit.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "K-pag",
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The standard trapdoor and electromagnet method for g, with suitable instruments and good measuring practice.",
+  "derivable": false
+ },
+ "16(b)(i)": {
+  "needs": [
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is mass times velocity.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "D-graph-meaning",
+   "E-F=dp/dt",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Impulse equals area under a force–time graph and equals change in momentum, which is a vector.",
+  "derivable": true
+ },
+ "16(b)(iii)": {
+  "needs": [
+   "P-momentum",
+   "P-newton3",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The trapdoor receives an impulse equal and opposite to that on the ball, so it gains that momentum.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "K-uncertainty",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uncertainty of repeat readings is half the range; percentage uncertainty divides by the mean.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "K-linearise",
+   "K-method",
+   "K-instruments",
+   "K-shm-timing",
+   "K-safety",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to time oscillations, choose instruments, linearise a power-law formula and get a constant from the gradient.",
+  "derivable": true
+ },
+ "18(a)(i)": {
+  "needs": [
+   "E-shc",
+   "E-power",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Heater energy is power times time; E = mcΔθ for heating without change of state.",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "E-latent",
+   "E-power",
+   "F-phase-change"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Melting happens at constant temperature; energy supplied during the plateau equals mL.",
+  "derivable": true
+ },
+ "18(a)(iii)": {
+  "needs": [
+   "E-shc",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant heating power a smaller rate of temperature rise means a larger specific heat capacity.",
+  "derivable": true
+ },
+ "18(b)(i)": {
+  "needs": [
+   "F-states",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In solids molecules vibrate about fixed positions; in liquids they move around randomly.",
+  "derivable": false
+ },
+ "18(b)(ii)": {
+  "needs": [
+   "D-internal-energy",
+   "F-phase-change",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Temperature rise means higher molecular kinetic energy; during a phase change potential energy rises at constant temperature.",
+  "derivable": true
+ },
+ "18(b)(iii)": {
+  "needs": [
+   "D-absolute-zero"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absolute zero, 0 K, is where molecular kinetic energy would be zero.",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "P-moments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The principle of moments including the equilibrium condition and taking moments about one point.",
+  "derivable": false
+ },
+ "19(b)(i)": {
+  "needs": [
+   "P-moments",
+   "E-moment",
+   "M-trig",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Moment is force times perpendicular distance; resolve an angled force and take moments about the pivot.",
+  "derivable": true
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "P-newton1",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For equilibrium the horizontal forces balance, using the horizontal component of the handle force.",
+  "derivable": true
+ },
+ "19(c)": {
+  "needs": [
+   "D-centre-gravity",
+   "P-moments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An object tips when the line of action of its weight passes beyond the pivot at its base.",
+  "derivable": true
+ },
+ "20(a)(i)": {
+  "needs": [
+   "F-field-patterns",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field around a spherical mass is radial with lines pointing inwards to its centre.",
+  "derivable": false
+ },
+ "20(a)(ii)": {
+  "needs": [
+   "E-Vg",
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational potential around a spherical mass depends only on distance from its centre.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "D-geostationary",
+   "E-Vg",
+   "E-Ek",
+   "E-v=ωr",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Features of geostationary orbits; GPE is −GMm/r; orbital speed from 2πr/T; total energy is KE plus GPE.",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "E-omega",
+   "P-shm",
+   "M-units"
+  ],
+  "given": [
+   "E-shm-a"
+  ],
+  "new": [],
+  "assumed": "Comparing with a = −ω²x gives ω² = k/m; period is 2π/ω; return to equilibrium takes a quarter period.",
+  "derivable": true
+ },
+ "21(b)(i)": {
+  "needs": [
+   "P-energy",
+   "E-elastic",
+   "E-Ep"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy ½kx² is converted to gravitational potential energy mgh.",
+  "derivable": true
+ },
+ "21(b)(ii)1": {
+  "needs": [
+   "P-vectors",
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal and vertical motions are independent; a horizontal launch has zero initial vertical velocity.",
+  "derivable": true
+ },
+ "21(b)(ii)2": {
+  "needs": [
+   "P-vectors",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal velocity stays constant, so horizontal distance is speed times the fixed flight time.",
+  "derivable": true
+ },
+ "22(a)(i)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Speed in a circle is ωr with ω = 2πf; compare with y = mx to read the gradient.",
+  "derivable": true
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "K-graph",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drawing a best-fit line, finding a gradient with axis multipliers and linking gradient to 2πr.",
+  "derivable": true
+ },
+ "22(a)(iii)": {
+  "needs": [
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Centripetal force is mv²/r; proton mass from the data booklet.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "E-centripetal",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At fixed force and mass, v² is proportional to r.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "E-g-point",
+   "K-uncertainty",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "g = GM/r²; percentage uncertainties add, with the radius term doubled because r is squared.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Luminosity is the total power radiated by a star.",
+  "derivable": false
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-stefan",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stefan's law L = 4πr²σT⁴, so radius scales as √L / T².",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "E-wien"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wien's law: peak wavelength is inversely proportional to surface temperature.",
+  "derivable": true
+ },
+ "23(b)(iv)": {
+  "needs": [
+   "E-wien",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stars of different temperature have different peak wavelengths, seen as different colours.",
+  "derivable": true
+ },
+ "23(b)(v)": {
+  "needs": [
+   "P-energy-levels",
+   "P-photon",
+   "D-spectra",
+   "E-hf=dE"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrons absorb only photons whose energy matches a level gap; re-emission is in random directions.",
+  "derivable": true
+ },
+ "23(c)": {
+  "needs": [
+   "F-massive-star",
+   "D-escape-velocity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Properties of black holes: tiny size, huge density, escape velocity above c, no light escapes.",
+  "derivable": false
+ }
+}

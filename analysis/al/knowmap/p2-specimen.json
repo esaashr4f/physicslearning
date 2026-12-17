@@ -1,0 +1,475 @@
+{
+ "1": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties add when quantities multiply or divide; a squared quantity doubles its share.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "D-current",
+   "F-carriers"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Free electrons drift slowly through a metal and keep colliding with the vibrating lattice ions.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "E-emf",
+   "D-internal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The open-circuit reading is the e.m.f.; the drop when current flows is the lost volts Ir.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "D-photon",
+   "F-em-spectrum",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photons travel at c in a vacuum, carry no charge and have energy hf.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "F-electron-diffraction",
+   "E-debroglie",
+   "D-diffraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrons diffract noticeably only when their de Broglie wavelength is close to atomic spacing.",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "E-photon",
+   "E-photon-rate",
+   "E-efficiency"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photons per second equals light power divided by the energy of one photon, hc/λ.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-W=VQ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrical energy supplied is p.d. × current × time, with time in seconds.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "E-V-point",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential from a point charge ∝ Q/r and potentials from several charges add as signed scalars.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-faraday",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Induced e.m.f. equals the rate of change of flux linkage, the gradient of a flux linkage–time graph.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "D-binding-energy",
+   "F-be-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total binding energy is binding energy per nucleon multiplied by nucleon number.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-attenuation",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-ray intensity falls exponentially with thickness: I = I₀e^(−μx).",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "P-nuclear-conservation",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nucleon and proton numbers balance in nuclear equations; neutrons = nucleon number − proton number.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "F-xray-tube",
+   "E-photon",
+   "E-W=VQ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The shortest X-ray wavelength comes from an electron giving all its energy eV to one photon.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "F-beta-decay",
+   "D-hadron-lepton",
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Beta-minus decay is a weak interaction where d → u with an electron and an antineutrino emitted.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "E-BIL"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force on a current-carrying wire in a field is BIL sin θ, with θ the angle between wire and field.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "E-R=V/I",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance is p.d. divided by current; points are plotted precisely on given axes.",
+  "derivable": true
+ },
+ "16(b)": {
+  "needs": [
+   "E-resistivity",
+   "K-linearise",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "R = ρL/A so the gradient of R against L is ρ/A; anomalous points are left out of the fit.",
+  "derivable": true
+ },
+ "16(c)": {
+  "needs": [
+   "D-errors",
+   "K-evaluate",
+   "E-resistivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A zero error shifts every reading by the same amount; trace its effect through R to the gradient.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "P-kirchhoff2",
+   "E-R=V/I",
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Series p.d.s add to the e.m.f.; the same current flows through series components.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "F-circuit-symbols",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Voltmeters have very high resistance and belong in parallel; in series they block current.",
+  "derivable": false
+ },
+ "17(c)": {
+  "needs": [
+   "E-divider",
+   "P-kirchhoff2",
+   "P-resistance"
+  ],
+  "given": [
+   "F-ldr-thermistor"
+  ],
+  "new": [],
+  "assumed": "In a potential divider p.d.s share in proportion to resistance, so a falling thermistor resistance shifts the output.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "D-stationary",
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A wave reflected back along a string superposes with the incoming wave to make nodes and antinodes.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Adjacent nodes are half a wavelength apart; wave speed is frequency times wavelength.",
+  "derivable": false
+ },
+ "18(c)": {
+  "needs": [
+   "E-v=fλ",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "With the same pattern the wavelength is fixed, so frequency is proportional to wave speed.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "F-photoelectric-obs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The photoelectric effect is electrons leaving a metal surface when suitable EM radiation hits it.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "P-photon",
+   "F-photoelectric-obs",
+   "D-workfunction",
+   "E-photoelectric"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Waves cannot explain a threshold frequency; one photon giving its energy to one electron can.",
+  "derivable": false
+ },
+ "19(c)(i)": {
+  "needs": [
+   "E-photoelectric",
+   "E-photon",
+   "E-eV-joule",
+   "E-Ek"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy minus work function gives the maximum kinetic energy of the emitted electron.",
+  "derivable": false
+ },
+ "19(c)(ii)": {
+  "needs": [
+   "F-photoelectric-obs",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity changes the number of photons, not the energy of each photon.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "F-capacitor-charging",
+   "D-current"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charging moves electrons round the circuit from one plate to the other, leaving equal and opposite charges.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "E-cap-combos",
+   "E-cap-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Series capacitors combine by reciprocals, parallel ones add; energy stored is ½CV².",
+  "derivable": true
+ },
+ "20(c)": {
+  "needs": [
+   "K-capacitors",
+   "D-time-constant",
+   "E-cap-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In one time constant a discharging quantity falls to about 37% (1/e) of its starting value.",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "F-field-comparison",
+   "P-field-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Both radial fields obey inverse square laws; gravity acts on mass and only attracts, electric acts on charge both ways.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "P-field-model",
+   "P-newton1",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Like charges repel; each hanging sphere is in equilibrium under weight, tension and electric force.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-coulomb",
+   "E-W=mg",
+   "M-trig",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In equilibrium the thread's angle satisfies tan θ = electric force / weight.",
+  "derivable": true
+ },
+ "21(c)(i)": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A uniform field between plates has parallel, evenly spaced lines from + to −.",
+  "derivable": false
+ },
+ "21(c)(ii)": {
+  "needs": [
+   "E-E=F/Q",
+   "E-work",
+   "E-Ek",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done against the field (force eE × distance) reduces the electron's kinetic energy.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "P-motor-effect",
+   "E-work",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A force perpendicular to velocity does no work, so speed stays the same while direction changes.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "E-BQv",
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The magnetic force BQv provides the centripetal force mv²/r for a charged particle.",
+  "derivable": true
+ },
+ "22(c)": {
+  "needs": [
+   "F-pair-annihilation",
+   "E-mass-energy",
+   "E-photon",
+   "D-antiparticle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In annihilation the pair's rest energy goes to two photons; a positron has the electron's mass.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "K-radiation-absorption",
+   "K-safety",
+   "E-attenuation",
+   "K-graph",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to measure count rate through varying absorber thickness with a GM tube, safely, and analyse it.",
+  "derivable": false
+ },
+ "23(b)": {
+  "needs": [
+   "E-activity",
+   "E-half-life",
+   "D-mole"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay constant is ln 2 over half-life; number of nuclei is activity over λ; moles = N/N_A.",
+  "derivable": true
+ },
+ "23(c)": {
+  "needs": [
+   "F-pet"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "PET tracers are short-lived and made near accelerators, so access to scans is limited.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "D-ultrasound"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A piezoelectric crystal changes shape when a p.d. is applied across it.",
+  "derivable": false
+ },
+ "24(b)": {
+  "needs": [
+   "E-reflect-ratio",
+   "D-acoustic-impedance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reflected intensity fraction depends on (Z₂ − Z₁)²/(Z₂ + Z₁)² and is zero when impedances match.",
+  "derivable": true
+ },
+ "24(c)": {
+  "needs": [
+   "E-doppler-us",
+   "F-ultrasound-scans",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ultrasound reflected from moving blood changes frequency; the shift gives blood speed; it is non-invasive.",
+  "derivable": false
+ }
+}

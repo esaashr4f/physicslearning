@@ -1,0 +1,1178 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2019",
+ "slug": "jun2019",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: B = independent mark that must be seen; M = method mark on which later A marks depend; C = compensatory method mark that can be awarded if later working shows it was known; A = accuracy mark dependent on an M or C mark.",
+  "Significant figures: when data are given to 2 s.f., answers to 2 or more s.f. are accepted; answers to fewer than 2 s.f. are penalised only once in the whole paper, unless guidance states an exception.",
+  "Error carried forward (ECF) is allowed within a question for arithmetic (AE), transcription (TE) and power-of-ten (POT) slips, but never for wrong physics or an incorrect equation (XP), even if it happens to give the right number.",
+  "A response that contradicts itself (CON) scores nothing for that point; BOD marks the benefit of the doubt.",
+  "Level-of-response (*) questions are marked holistically: Level 3 = 5–6, Level 2 = 3–4, Level 1 = 1–2 marks; the indicative points are a guide, and the communication strand (a clear, logically structured line of reasoning) decides the mark within a level.",
+  "Conventions: '/' separates acceptable alternatives; 'allow' = acceptable, 'not'/'reject' = no credit, 'ignore' = irrelevant; words in brackets are not essential; underlined words must appear; AW = alternative wording; ORA = or reverse argument.",
+  "For substitution into an equation, any subject of the equation is allowed unless the guidance says otherwise.",
+  "In 'show that' questions the final given value carries no mark (A0); credit is for the full working, usually with the answer to more s.f. than given."
+ ],
+ "questions": [
+  {
+   "q": "1(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "moles of trapped air",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the amount in moles of pressurised air in a bottle rocket at 17 °C.",
+   "answer": "n ≈ 0.12 mol",
+   "marking_points": [
+    "C1: n = pV/RT = 2.4 × 10⁵ × 1.2 × 10⁻³ / (8.31 × 290)",
+    "A1: 0.12 mol"
+   ],
+   "allow_reject_ignore": [
+    "Allow pV = NkT with N/N_A"
+   ],
+   "pitfalls": [
+    "Using 17 instead of 290 K",
+    "Using 1.5 litres instead of the 1.2 litres of air",
+    "Not converting litres to m³"
+   ],
+   "equations": [
+    "pV = nRT"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Rearrange ideal gas equation with unit conversions."
+  },
+  {
+   "q": "1(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 6,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "Boyle's law expansion",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "The air expands isothermally as all water leaves; find its final pressure.",
+   "answer": "≈ 1.9 × 10⁵ Pa",
+   "marking_points": [
+    "C1: pV = constant (p₁V₁ = p₂V₂)",
+    "C1: p = 2.4 × 10⁵ × 1.2/1.5",
+    "A1: 1.9(2) × 10⁵ Pa"
+   ],
+   "allow_reject_ignore": [
+    "Alternative: p = nRT/V with V = 1.5 × 10⁻³ m³, ECF from (a)"
+   ],
+   "pitfalls": [
+    "Using 0.30 litres as the final volume",
+    "Inverting the volume ratio"
+   ],
+   "equations": [
+    "p₁V₁ = p₂V₂"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Realise final volume is whole bottle and apply Boyle's law."
+  },
+  {
+   "q": "1(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 6,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "thrust from pressure difference",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the initial upward force on the rocket is about 15 N using pressures and hole area.",
+   "answer": "≈ 15.4 N",
+   "marking_points": [
+    "C1: Δp = (2.4 − 1.0) × 10⁵ = 1.4 × 10⁵ Pa",
+    "C1: force = Δp × A = 1.4 × 10⁵ × 1.1 × 10⁻⁴",
+    "A0: ≈ 15 N"
+   ],
+   "allow_reject_ignore": [
+    "Alternative: 26.4 N from inside minus 11.0 N from atmosphere",
+    "Special case 1 mark for 26.4 N (ignoring atmosphere)",
+    "Ignore attempts to include weight"
+   ],
+   "pitfalls": [
+    "Forgetting atmospheric pressure on the outside"
+   ],
+   "equations": [
+    "F = pA"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "show-that",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Pressure difference times area to reach given value."
+  },
+  {
+   "q": "1(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "initial acceleration of water rocket",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Using the upward force, find the rocket's initial acceleration including the water's mass.",
+   "answer": "a ≈ 34 m s⁻²",
+   "marking_points": [
+    "C1: mass = 0.050 + 0.30 = 0.35 kg",
+    "C1: 15.4 − 0.35 × 9.81 = 0.35a",
+    "A1: 34 m s⁻² (33 with 15 N)"
+   ],
+   "allow_reject_ignore": [
+    "ECF for wrong mass; no ECF from (c)(i)"
+   ],
+   "pitfalls": [
+    "Ignoring the mass of the water",
+    "Forgetting to subtract weight"
+   ],
+   "equations": [
+    "ρ = m/V",
+    "F_res = ma",
+    "W = mg"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Water mass from density, then resultant force, then a."
+  },
+  {
+   "q": "1(d)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "effect of more water on height",
+   "type": "compare-suggest",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Discuss",
+   "context": "Discuss whether extra water at launch would make the rocket climb higher.",
+   "answer": "Thrust same, weight up, acceleration down but longer thrust; outcome depends on both",
+   "marking_points": [
+    "B1×3 from: initial upward force unchanged; initial weight increases; resultant force decreases; initial acceleration decreases; rate of change of momentum decreases; water takes longer to expel; conclusion that height depends on more than one factor"
+   ],
+   "allow_reject_ignore": [
+    "Ignore answers assuming higher pressure",
+    "Allow fuel for water"
+   ],
+   "pitfalls": [
+    "Giving only one effect and a firm yes/no",
+    "Assuming pressure rises with more water"
+   ],
+   "equations": [
+    "F = ma"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Weigh competing effects of weight and thrust duration."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "nuclear equations for Co-60 production and decay",
+   "type": "other",
+   "secondary_types": [],
+   "command_word": "Complete",
+   "context": "Complete equations for neutron capture by Co-59 and beta-minus decay of Co-60 to nickel.",
+   "answer": "¹₀n; ⁶⁰₂₈Ni; ⁰₋₁e; ν̄ₑ",
+   "marking_points": [
+    "B1: nucleon numbers 1, 60, 0",
+    "B1: proton numbers 0, 28, −1",
+    "B1: electron antineutrino symbol"
+   ],
+   "allow_reject_ignore": [
+    "If numbers shown on antineutrino, both must be 0"
+   ],
+   "pitfalls": [
+    "Writing a neutrino instead of antineutrino",
+    "Proton number of Ni wrong (should rise by one)"
+   ],
+   "equations": [
+    "conservation of A and Z"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Balance nucleon and proton numbers and recall antineutrino."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "beta absorption by lead",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why beta emission from the source would not affect a gamma absorption experiment using lead.",
+   "answer": "Beta absorbed by lead",
+   "marking_points": [
+    "B1: beta particles cannot penetrate / are absorbed by the lead"
+   ],
+   "allow_reject_ignore": [
+    "Not 'gamma stopped'",
+    "Ignore alpha"
+   ],
+   "pitfalls": [
+    "Mentioning the zero-thickness reading (beta would reach detector)"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall penetrating power of beta."
+  },
+  {
+   "q": "2(b)(ii)1",
+   "section": "",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "log-linearising exponential absorption",
+   "type": "derivation",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that ln N against d gives gradient −μ and intercept ln N₀.",
+   "answer": "ln N = −μd + ln N₀",
+   "marking_points": [
+    "B1: ln N = ln N₀ − μd compared with y = mx + c"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not comparing with y = mx + c"
+   ],
+   "equations": [
+    "N = N₀e^(−μd)",
+    "ln N = ln N₀ − μd"
+   ],
+   "skills": [
+    "graph",
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "linearise",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Take logs and identify gradient and intercept."
+  },
+  {
+   "q": "2(b)(ii)2",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "uncertainty in ln N",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Complete",
+   "context": "Complete the missing ln N value and its absolute uncertainty for N = 300 ± 40.",
+   "answer": "5.70 ± 0.14",
+   "marking_points": [
+    "B1: 5.70",
+    "B1: ± 0.14 with working (e.g. ln340 − ln300 or (5.83 − 5.56)/2)"
+   ],
+   "allow_reject_ignore": [
+    "Both to 2 d.p.; allow ± 0.13",
+    "Allow ΔN/N only if Δ(ln N) ≈ ΔN/N quoted"
+   ],
+   "pitfalls": [
+    "Taking ln of the uncertainty (ln 40)",
+    "Wrong number of decimal places"
+   ],
+   "equations": [
+    "Δ(ln N) ≈ ΔN/N"
+   ],
+   "skills": [
+    "uncertainty",
+    "sig-figs"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Propagate uncertainty through logarithm."
+  },
+  {
+   "q": "2(b)(ii)3",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "plotting point and best/worst fit lines",
+   "type": "graph-plot",
+   "secondary_types": [],
+   "command_word": "Plot",
+   "context": "Plot the missing point with error bar and draw best-fit and worst-fit lines.",
+   "answer": "Point at (50, 5.70) with bar; best and worst lines",
+   "marking_points": [
+    "B1: point plotted within half a small square",
+    "B1: best-fit line and worst-fit line through all error bars"
+   ],
+   "allow_reject_ignore": [
+    "ECF from table values",
+    "Worst fit is steepest or shallowest line through all bars"
+   ],
+   "pitfalls": [
+    "Worst-fit line missing some error bars",
+    "Best-fit line forced through first point"
+   ],
+   "equations": [],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Plot, then draw best and worst lines."
+  },
+  {
+   "q": "2(b)(ii)4",
+   "section": "",
+   "marks": 4,
+   "qp_page": 8,
+   "ms_page": 9,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "μ from gradient with uncertainty",
+   "type": "graph-gradient",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Determine",
+   "context": "Use the graph to find μ in m⁻¹ with its absolute uncertainty.",
+   "answer": "μ ≈ 54 ± 6 m⁻¹",
+   "marking_points": [
+    "B1: gradient of best fit = −μ ≈ 54 m⁻¹ (51–56)",
+    "B1: large triangle used (Δd > 25 mm)",
+    "B1: uncertainty = |worst gradient − best gradient|",
+    "B1: value and uncertainty to same decimal places"
+   ],
+   "allow_reject_ignore": [
+    "ECF from plotted point and worst-fit line",
+    "Ignore POT error in gradients"
+   ],
+   "pitfalls": [
+    "Leaving gradient in mm⁻¹",
+    "Small triangle",
+    "Mismatched decimal places"
+   ],
+   "equations": [
+    "gradient = −μ"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty",
+    "units",
+    "sig-figs"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "uncertainty",
+    "units",
+    "linearise"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Gradient with unit conversion, then worst-fit difference."
+  },
+  {
+   "q": "2(b)(ii)5",
+   "section": "",
+   "marks": 2,
+   "qp_page": 8,
+   "ms_page": 9,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "half-thickness",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Find the lead thickness that halves the number of gamma photons detected.",
+   "answer": "d½ ≈ 0.013 m",
+   "marking_points": [
+    "C1: μd½ = ln 2",
+    "A1: 0.013 m"
+   ],
+   "allow_reject_ignore": [
+    "ECF from μ",
+    "Alternative: ln(N₀/2) = 7.67 read from graph"
+   ],
+   "pitfalls": [
+    "Using log₁₀ instead of ln",
+    "Leaving answer in mm when m asked"
+   ],
+   "equations": [
+    "d½ = ln2/μ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "exponential",
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Half-value condition with logarithms."
+  },
+  {
+   "q": "3(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "emf shape for falling magnet",
+   "type": "explain",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Explain",
+   "context": "Explain the shape of the induced emf–time graph as a magnet falls through a coil.",
+   "answer": "Flux change induces emf; sign reverses; zero at centre; second peak larger and narrower",
+   "marking_points": [
+    "B1×3 from: emf proportional to rate of change of flux linkage; peaks opposite sign as flux increases then decreases (Lenz); emf zero when magnet at centre (no flux change); second peak larger because magnet faster; second pulse narrower, equal areas since same total flux change"
+   ],
+   "allow_reject_ignore": [
+    "Not voltage, p.d. or current for emf",
+    "Each point must link to a graph feature",
+    "Not 'torch is inverted'"
+   ],
+   "pitfalls": [
+    "Describing the graph without explaining with flux change",
+    "Saying 'magnet approaches then leaves' without flux argument"
+   ],
+   "equations": [
+    "ε = −NΔΦ/Δt"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Link Faraday/Lenz reasoning to each graph feature."
+  },
+  {
+   "q": "3(b)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 11,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.2 Energy",
+   "subtopic": "energy stored after many pulses",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Two charge pulses per inversion; find energy stored in a 0.12 F capacitor after 80 inversions.",
+   "answer": "≈ 8.6 J",
+   "marking_points": [
+    "C1: Q = 9.0 × 10⁻³ × 2 × 80 = 1.44 C",
+    "C1: W = Q²/2C",
+    "A1: 8.6 J"
+   ],
+   "allow_reject_ignore": [
+    "ECF for wrong Q (e.g. 0.72 C gives 2.2 J for 2 marks)"
+   ],
+   "pitfalls": [
+    "Forgetting two pulses per inversion",
+    "Using W = QV with wrong V"
+   ],
+   "equations": [
+    "W = Q²/2C"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Total charge then capacitor energy."
+  },
+  {
+   "q": "3(b)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Electrical energy and power",
+   "subtopic": "time from energy and power",
+   "type": "estimate",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Estimate how long the stored energy lights a 50 mW LED.",
+   "answer": "≈ 170 s",
+   "marking_points": [
+    "A1: t = 8.6/0.050 ≈ 170 s"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (b)(i)"
+   ],
+   "pitfalls": [
+    "Not converting mW to W"
+   ],
+   "equations": [
+    "W = Pt"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single equation with mW conversion."
+  },
+  {
+   "q": "3(c)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 12,
+   "ms_page": 12,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.1 Planning",
+   "subtopic": "efficiency of mechanical torch",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Plan measurements and analysis to test whether energy-conversion efficiency of the torch depends on the number of inversions.",
+   "answer": "Input nmgh; output Pt or ½CV²; efficiency vs n",
+   "marking_points": [
+    "Level 3 (5–6): clear input-energy determination, procedure and analysis",
+    "Level 2 (3–4): input energy and procedure without analysis, or analysis with limited input/procedure",
+    "Level 1 (1–2): limited selection; max L1 if GPE not used as input",
+    "Input: count inversions n; balance for magnet mass; ruler for tube and magnet lengths; h = tube − magnet length; GPE = nmgh",
+    "Procedure: invert n times with torch off; ensure full fall; either time LED until out (dark room/video) or measure capacitor p.d./charge; repeat for different n",
+    "Analysis: W = Pt or ½CV² (½Q²/C); efficiency = W/nmgh; compare or plot efficiency against n (or W against nmgh) and discuss trend"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not using GPE as input energy (caps at Level 1)",
+    "No method to measure the output energy",
+    "Asterisked (*) question: quality of extended response assessed"
+   ],
+   "equations": [
+    "E_p = mgh",
+    "W = Pt",
+    "W = ½CV²",
+    "efficiency = useful out/total in"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "energy",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Design energy measurements and judge efficiency trend."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 14,
+   "ms_page": 13,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.3.1 Scalars and vectors",
+   "subtopic": "forces on a stationary suitcase on incline",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Resolve forces on a suitcase on a 30° belt to find friction and normal contact force.",
+   "answer": "F ≈ 39 N, R ≈ 68 N",
+   "marking_points": [
+    "C1: W = 8.0 × 9.81 = 78.5 N",
+    "A1: F = W sin30 ≈ 39 N",
+    "A1: R = W cos30 ≈ 68 N"
+   ],
+   "allow_reject_ignore": [
+    "One of two A marks if F and R swapped",
+    "Scale drawing accepted within ±2 N",
+    "Special case 2/3 for W = 80 N"
+   ],
+   "pitfalls": [
+    "Swapping sin and cos",
+    "Using g = 10"
+   ],
+   "equations": [
+    "F = W sin θ",
+    "R = W cos θ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Resolve weight parallel and perpendicular to slope."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 15,
+   "ms_page": 13,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "centripetal force on suitcase",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the centripetal force on the suitcase moving at 1.5 m s⁻¹ round a 2.0 m radius arc.",
+   "answer": "9.0 N",
+   "marking_points": [
+    "C1: F = mv²/r = 8.0 × 1.5²/2.0",
+    "A1: 9.0 N"
+   ],
+   "allow_reject_ignore": [
+    "Allow 1 s.f."
+   ],
+   "pitfalls": [
+    "Forgetting to square v"
+   ],
+   "equations": [
+    "F = mv²/r"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single substitution."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 15,
+   "ms_page": 14,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "forces on banked conveyor bend",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why friction is larger and normal force smaller on the curved section than on the straight.",
+   "answer": "Resultant needed towards centre; only F has inward component; vertical balance forces R down",
+   "marking_points": [
+    "B1: suitcase accelerates / changes direction / has a resultant force",
+    "B1: resultant acts horizontally towards centre of the circle",
+    "B1: centripetal force can only come from an increase in F",
+    "B1: larger vertical component of F means R's vertical component must fall to balance W"
+   ],
+   "allow_reject_ignore": [
+    "Any mention of centrifugal force scores zero",
+    "Ignore treating centripetal force as an extra force",
+    "Allow Fcos30 − Rsin30 increasing to 9.0 N"
+   ],
+   "pitfalls": [
+    "Invoking centrifugal force",
+    "Treating centripetal force as an additional force"
+   ],
+   "equations": [
+    "F_c = mv²/r"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Resolve forces with centripetal requirement and vertical equilibrium."
+  },
+  {
+   "q": "5(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 16,
+   "ms_page": 15,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "grating wavelength and uncertainty",
+   "type": "level-of-response",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Describe",
+   "context": "Use grating, ruler distance and image position to describe finding red wavelength and estimate its percentage uncertainty.",
+   "answer": "d = 3.3 μm, sinθ ≈ 0.196, λ ≈ 650 nm; ≈ 3% uncertainty",
+   "marking_points": [
+    "Level 3 (5–6): clear procedure or correct λ plus reasonable uncertainty estimate",
+    "Level 2 (3–4): procedure or correct λ without uncertainty, or clear uncertainty with limited procedure",
+    "Level 1 (1–2): limited points; max L1 if λ = ax/D used",
+    "Procedure: nλ = d sinθ with n = 1; d from 300 lines per mm; θ from x = 0.10 m and 0.50 m (not protractor)",
+    "Calculation: d ≈ 3.3 × 10⁻⁶ m; tanθ = 0.2, θ ≈ 11.3°, sinθ ≈ 0.196 (small-angle approximation allowed); λ ≈ 650 nm",
+    "Uncertainty: d negligible; distances ±0.5–2 mm; about 3% in sinθ so about 3% in λ"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using the double-slit formula λ = ax/D",
+    "Measuring θ with a protractor",
+    "Ignoring uncertainty",
+    "Asterisked (*) question: quality of extended response assessed"
+   ],
+   "equations": [
+    "nλ = d sinθ",
+    "tanθ = x/L",
+    "d = 1/N"
+   ],
+   "skills": [
+    "practical",
+    "uncertainty",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "vectors",
+    "uncertainty",
+    "plan"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Geometry gives angle, grating equation gives λ, combine uncertainties."
+  },
+  {
+   "q": "5(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 18,
+   "ms_page": 16,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon energy",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that a 486 nm photon has energy 4.09 × 10⁻¹⁹ J.",
+   "answer": "4.09 × 10⁻¹⁹ J",
+   "marking_points": [
+    "M1: E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 486 × 10⁻⁹",
+    "A0: 4.09 × 10⁻¹⁹ J"
+   ],
+   "allow_reject_ignore": [
+    "Full substitution leading to 3 s.f. needed"
+   ],
+   "pitfalls": [
+    "Not converting nm",
+    "Not showing full substitution"
+   ],
+   "equations": [
+    "E = hc/λ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "show-that",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single substitution to given value."
+  },
+  {
+   "q": "5(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 16,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "energy-level transition",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw the electron transition on the energy level diagram that emits a 486 nm photon.",
+   "answer": "Downward arrow −1.36 to −5.45 (×10⁻¹⁹ J)",
+   "marking_points": [
+    "B1: arrow pointing downwards",
+    "B1: from −1.36 to −5.45"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Arrow pointing upwards (absorption)",
+    "Choosing levels with wrong energy gap"
+   ],
+   "equations": [
+    "ΔE = hf"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Find pair of levels with matching gap."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 20,
+   "ms_page": 17,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "Doppler effect",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "Describe the Doppler effect.",
+   "answer": "Observed frequency differs from source frequency due to relative motion",
+   "marking_points": [
+    "B1: observed frequency differs from emitted frequency when source and observer move relative to each other"
+   ],
+   "allow_reject_ignore": [
+    "Allow wavelength; must contrast observed with source frequency"
+   ],
+   "pitfalls": [
+    "Saying the source frequency changes"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Precise description."
+  },
+  {
+   "q": "6(b)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 20,
+   "ms_page": 17,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.3 Using ultrasound",
+   "subtopic": "Doppler ultrasound blood flow",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how ultrasound measures blood flow speed in an artery.",
+   "answer": "Reflection from moving blood cells shifts frequency; shift gives speed",
+   "marking_points": [
+    "B1×2 from: ultrasound reflected from moving blood cells; probe at an angle to artery; reflected frequency differs from emitted; frequency change (with known speed of sound) gives blood speed"
+   ],
+   "allow_reject_ignore": [
+    "Allow Δf = 2fv cosθ/c with c the speed of ultrasound"
+   ],
+   "pitfalls": [
+    "Using c as speed of light"
+   ],
+   "equations": [
+    "Δf = 2fv cosθ/c"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Reflection then frequency shift then speed."
+  },
+  {
+   "q": "6(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 21,
+   "ms_page": 18,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.1 Kinematics of circular motion",
+   "subtopic": "speed from period",
+   "type": "show-that",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Show",
+   "context": "Use the frequency–time graph to show the loudspeaker's speed is 7.5 m s⁻¹.",
+   "answer": "T = 0.50 s, v = 2π × 0.60/0.50 ≈ 7.54 m s⁻¹",
+   "marking_points": [
+    "C1: period read as 0.50 s (frequency 2.0 Hz)",
+    "M1: v = 2πr/T",
+    "A0: 7.5 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Alternative via ω = 4π rad s⁻¹ and v = rω"
+   ],
+   "pitfalls": [
+    "Reading half the period as the period"
+   ],
+   "equations": [
+    "v = 2πr/T",
+    "v = rω"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read period from graph and substitute."
+  },
+  {
+   "q": "6(c)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 21,
+   "ms_page": 18,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "Doppler shift for sound",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Calculate the largest frequency shift detected by the microphone.",
+   "answer": "Δf ≈ 40 Hz",
+   "marking_points": [
+    "C1: Δf ≈ vf/c = 7.5 × 1700/330",
+    "A1: 40 Hz (or 39 Hz)"
+   ],
+   "allow_reject_ignore": [
+    "c here is the speed of sound"
+   ],
+   "pitfalls": [
+    "Using the speed of light"
+   ],
+   "equations": [
+    "Δf/f ≈ v/c"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "given-formula"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Doppler formula adapted to sound."
+  },
+  {
+   "q": "6(c)(iii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 21,
+   "ms_page": 18,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "scaling frequency axis",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Complete",
+   "context": "Add the scale to the frequency axis of the graph using the frequency shift.",
+   "answer": "Peaks at 1740 Hz and 1660 Hz",
+   "marking_points": [
+    "B1: y-axis scaled correctly (at least 1740 or 1660 labelled)"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (c)(ii)"
+   ],
+   "pitfalls": [
+    "Labelling with Δf rather than actual frequencies"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Apply shift either side of 1700 Hz."
+  },
+  {
+   "q": "6(c)(iv)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 21,
+   "ms_page": 18,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "source position for minimum frequency",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Mark",
+   "context": "Mark where the loudspeaker is on its circle at the point X on the frequency graph.",
+   "answer": "Point where speaker moves directly away from microphone",
+   "marking_points": [
+    "B1: X placed at the bottom of the circle in the plan view"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Marking the position nearest or farthest from microphone instead of where velocity is directly away"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "vectors",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Relate minimum frequency to velocity direction away from observer."
+  },
+  {
+   "q": "6(d)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 21,
+   "ms_page": 18,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "accuracy and precision",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Define accuracy and precision of measurements.",
+   "answer": "Accuracy: closeness to true value; precision: closeness of repeated values",
+   "marking_points": [
+    "B1: accuracy is how close measured value is to the true value",
+    "B1: precision is how closely repeated measured values agree"
+   ],
+   "allow_reject_ignore": [
+    "Allow small spread / low scatter for precision"
+   ],
+   "pitfalls": [
+    "Swapping the two definitions",
+    "Defining precision as number of decimal places"
+   ],
+   "equations": [],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "definition",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Two precise definitions."
+  }
+ ]
+}

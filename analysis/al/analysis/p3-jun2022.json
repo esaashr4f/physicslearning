@@ -1,0 +1,1065 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2022",
+ "slug": "jun2022",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark that must be seen before dependent A marks can score; A = accuracy/answer mark tied to an M or C mark; C = compensatory method mark, credited if later correct working implies it; B = independent mark that must be explicitly seen.",
+  "Error carried forward (ECF) is allowed within a question for arithmetic (AE), transcription (TE) and power-of-ten (POT) slips, but not for wrong physics or an incorrect equation (XP).",
+  "Significant figures: extra s.f. are not penalised; an answer to fewer than 2 s.f. is penalised once only across the whole paper, unless the guidance for a part says otherwise.",
+  "When substituting into an equation, any subject is accepted unless the guidance states otherwise.",
+  "Level-of-response (*) questions (3(b) and 5(b)(i)): pick the best-fit level from the top down using the indicative science; the science sets the level, the communication statement decides the higher or lower mark in it (L1 = 1–2, L2 = 3–4, L3 = 5–6).",
+  "Conventions: / separates alternatives; words in brackets are not essential; underlined words are required; AW = alternative wording, ORA = or reverse argument; 'Not'/'Reject' = no credit; 'Ignore' = irrelevant.",
+  "List-style answers: only the number of responses asked for is marked, reading left to right then line by line; for long answers with two attempts, only the first is marked.",
+  "Contradictory responses score zero even if one part is correct; in multiple choice, two letters in the box score zero."
+ ],
+ "questions": [
+  {
+   "q": "1(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 2,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.2 Newton's law of gravitation",
+   "subtopic": "surface g of Venus",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Gravitational field strength at Venus's surface to 3 s.f.",
+   "answer": "8.87 N kg⁻¹",
+   "marking_points": [
+    "C1: g = GM/r²",
+    "C1: full substitution with r = 6050 × 10³ m",
+    "A1: 8.87 N kg⁻¹ (exactly 3 s.f.)"
+   ],
+   "allow_reject_ignore": [
+    "Allow r = 6050 for second C1; negative allowed",
+    "Paper SF penalty not used; 3 s.f. strictly required"
+   ],
+   "pitfalls": [
+    "Leaving radius in km",
+    "Wrong number of s.f."
+   ],
+   "equations": [
+    "g = GM/r²"
+   ],
+   "skills": [
+    "sig-figs",
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Convert km then substitute."
+  },
+  {
+   "q": "1(b)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 2,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "centripetal acceleration at equator",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Centripetal acceleration of probe at Venus's equator from its rotation period.",
+   "answer": "5.42 × 10⁻⁷ m s⁻²",
+   "marking_points": [
+    "C1: a = ω²r with ω = 2π/T (or v²/r with v = 2πr/T)",
+    "C1: substitution with T = 5830 × 3600 s",
+    "A1: 5.42 × 10⁻⁷ m s⁻²"
+   ],
+   "allow_reject_ignore": [
+    "Allow 2 s.f.",
+    "km error not penalised again if already in (a)"
+   ],
+   "pitfalls": [
+    "Not converting hours to seconds"
+   ],
+   "equations": [
+    "ω = 2π/T",
+    "a = ω²r"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Period to ω, then a = ω²r."
+  },
+  {
+   "q": "1(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "upthrust in Venus atmosphere",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Upthrust on each probe using Venus's g and atmosphere density.",
+   "answer": "≈980 N",
+   "marking_points": [
+    "C1: displaced mass = 65 × 1.7",
+    "C1: weight displaced = 65 × 1.7 × 8.87",
+    "A1: 980 N"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (a); not g = 9.81"
+   ],
+   "pitfalls": [
+    "Using Earth's g"
+   ],
+   "equations": [
+    "U = ρVg"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Displaced mass then weight."
+  },
+  {
+   "q": "1(b)(iii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "normal force at pole vs equator",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain which probe feels the larger normal contact force.",
+   "answer": "Probe A at pole: at equator part of W − U provides centripetal force",
+   "marking_points": [
+    "B1 ×2 (any two): forces balanced at pole, resultant at equator; R_A = W − U; W − U − R_B = ma; centripetal force ≈ 4.1 × 10⁻⁴ N; R_A ≈ 5760 N; R_B slightly smaller",
+    "B1: conclusion A greater, following reasoning including upthrust"
+   ],
+   "allow_reject_ignore": [
+    "Not 'reaction or upthrust provides centripetal force'",
+    "Allow conclusion that difference is negligible so roughly equal",
+    "MS working shows 680 × 8.87 but 760 kg is the given mass; 5760 N matches 760 kg"
+   ],
+   "pitfalls": [
+    "Treating centripetal force as an extra applied force"
+   ],
+   "equations": [
+    "F = ma",
+    "R = W − U − mrω²"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "vectors",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Compare equilibrium and N2L at two locations."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 5,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.2 Implementing",
+   "subtopic": "timing oscillations accurately",
+   "type": "practical-method",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "How to measure the rod's period accurately.",
+   "answer": "Stopwatch, time many oscillations, divide",
+   "marking_points": [
+    "B1: use a stopwatch/timer",
+    "B1: time n oscillations (n ≥ 5) and divide by n"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Timing one oscillation"
+   ],
+   "equations": [
+    "T = t/n"
+   ],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "plan"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Simple timing method."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "gradient of T² against L",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show gradient of T² vs L graph is 8π²/3g from given f formula.",
+   "answer": "T² = (8π²/3g)L",
+   "marking_points": [
+    "B1: f = 1/T",
+    "B1: working to T² = (8π²/3g)L"
+   ],
+   "allow_reject_ignore": [
+    "Subject must be T²"
+   ],
+   "pitfalls": [
+    "Algebra errors squaring"
+   ],
+   "equations": [
+    "f = (1/2π)√(3g/2L)",
+    "f = 1/T"
+   ],
+   "skills": [
+    "derivation",
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "given-formula",
+    "rearrange",
+    "linearise",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange given formula into linear form."
+  },
+  {
+   "q": "2(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "g from gradient",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Find g from gradient 2.64 s² m⁻¹.",
+   "answer": "9.97 m s⁻²",
+   "marking_points": [
+    "C1: g = 8π²/(3 × 2.64)",
+    "A1: 9.97 m s⁻² (≥3 s.f.)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Rounding to 10"
+   ],
+   "equations": [
+    "gradient = 8π²/3g"
+   ],
+   "skills": [
+    "sig-figs"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single rearrangement."
+  },
+  {
+   "q": "2(b)(iii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "worst-fit line",
+   "type": "graph-plot",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw a worst-fit line on the T²–L graph.",
+   "answer": "Steepest or shallowest line through all error bars",
+   "marking_points": [
+    "B1: worst line through all error bars (±½ square)"
+   ],
+   "allow_reject_ignore": [
+    "Two lines both must be correct"
+   ],
+   "pitfalls": [
+    "Line missing an error bar"
+   ],
+   "equations": [],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-draw",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Draw extreme line."
+  },
+  {
+   "q": "2(b)(iv)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "% uncertainty in g",
+   "type": "uncertainty-error",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Percentage uncertainty in g from the worst-fit line.",
+   "answer": "≈10% (steep) or ≈27% (shallow)",
+   "marking_points": [
+    "B1: worst gradient from large triangle (ΔL ≥ 0.06 m)",
+    "M1: % uncertainty from worst g vs 9.97 (or worst vs best gradient)",
+    "A1: consistent with own line"
+   ],
+   "allow_reject_ignore": [
+    "Negative allowed"
+   ],
+   "pitfalls": [
+    "Using a small triangle"
+   ],
+   "equations": [
+    "% = |worst − best|/best × 100"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "uncertainty"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Gradient of worst line then percentage difference."
+  },
+  {
+   "q": "2(b)(v)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "accuracy evaluation",
+   "type": "practical-evaluate",
+   "secondary_types": [],
+   "command_word": "Evaluate",
+   "context": "Use 9.81 m s⁻² to judge the accuracy of the student's g with a calculation.",
+   "answer": "1.6% difference, within uncertainty so accurate",
+   "marking_points": [
+    "M1: % difference ≈1.6% (or absolute 0.16)",
+    "A1: conclusion consistent with (iv)"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (b)(ii)"
+   ],
+   "pitfalls": [
+    "Confusing accuracy with precision"
+   ],
+   "equations": [
+    "% difference = |9.97 − 9.81|/9.81 × 100"
+   ],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty",
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Compare difference with uncertainty."
+  },
+  {
+   "q": "3(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 8,
+   "ms_page": 12,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.2 Fundamental particles",
+   "subtopic": "beta-plus equation",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Write",
+   "context": "Write the nuclear equation for a proton's beta-plus decay.",
+   "answer": "p → n + e⁺ + ν",
+   "marking_points": [
+    "M1: p → n (or u → d)",
+    "A1: + positron + neutrino"
+   ],
+   "allow_reject_ignore": [
+    "A/Z values must be correct if given",
+    "Not antineutrino"
+   ],
+   "pitfalls": [
+    "Using an antineutrino",
+    "Wrong nucleon/proton numbers"
+   ],
+   "equations": [
+    "p → n + e⁺ + νₑ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Recall decay products."
+  },
+  {
+   "q": "3(b)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 8,
+   "ms_page": 13,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "identifying gamma, β⁻, β⁺ safely (LoR)",
+   "type": "level-of-response",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "*Explain how to identify gamma, β⁻ and β⁺ sources safely with absorbers, magnet and GM tube.",
+   "answer": "Gamma passes Al and is undeflected; betas stopped by Al, deflected oppositely by magnet",
+   "marking_points": [
+    "L3 (5–6): detailed method and analysis distinguishing all three",
+    "L2 (3–4): some method and analysis distinguishing two",
+    "L1 (1–2): limited",
+    "Indicative method: background count; tongs/distance/limited time; fixed counting time; aluminium absorbers; magnetic field across beam; move counter to find deflection",
+    "Indicative analysis: gamma penetrates Al and is undeflected (neutral); betas stopped by few mm Al and deflected; β⁺ and β⁻ deflected opposite ways (opposite charge); use Fleming's left-hand rule"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting safety or background count",
+    "Not explaining how β⁺ vs β⁻ are told apart"
+   ],
+   "equations": [
+    "F = Bqv"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Design method and link observations to charge/penetration."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 10,
+   "ms_page": 14,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "origin of CMB",
+   "type": "describe",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "Describe the origin of the cosmic microwave background.",
+   "answer": "Hot early universe radiation, stretched by expansion",
+   "marking_points": [
+    "B1 ×2 (any two): Big Bang/very hot early universe/gamma photons; universe expanded and cooled to 2.7 K; photon wavelengths stretched (redshifted)"
+   ],
+   "allow_reject_ignore": [
+    "Allow cosmos/space, not matter"
+   ],
+   "pitfalls": [
+    "Saying radiation comes from stars"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Linked: hot origin → expansion → redshift."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 10,
+   "ms_page": 14,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "Wien's law in past",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest and explain",
+   "context": "Suggest how the CMB spectrum looked in the distant past.",
+   "answer": "Peak at shorter wavelength since T higher (λmax ∝ 1/T)",
+   "marking_points": [
+    "B1: λmax ∝ 1/T",
+    "B1: peak at shorter wavelength in past"
+   ],
+   "allow_reject_ignore": [
+    "Not λmax = 1/T; shape ignored"
+   ],
+   "pitfalls": [
+    "Shifting the peak to longer wavelength"
+   ],
+   "equations": [
+    "λmax ∝ 1/T"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Higher T → shorter peak wavelength."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 11,
+   "ms_page": 14,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon energy",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Energy of a 1.1 mm photon.",
+   "answer": "1.8 × 10⁻²² J",
+   "marking_points": [
+    "C1: E = hc/λ substituted",
+    "A1: 1.8 × 10⁻²² J"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "mm conversion"
+   ],
+   "equations": [
+    "E = hc/λ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "One equation with unit conversion."
+  },
+  {
+   "q": "4(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 11,
+   "ms_page": 15,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon flux on hand",
+   "type": "estimate",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Estimate CMB photons per second striking the back of a hand.",
+   "answer": "≈2.5 × 10¹⁴ s⁻¹",
+   "marking_points": [
+    "C1: 3 × 10⁻⁶/1.8 × 10⁻²² (≈1.7 × 10¹⁶ m⁻² s⁻¹) or power 4.5 × 10⁻⁸ W",
+    "A1: ≈2.5 × 10¹⁴ s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Allow 2 or 3 × 10¹⁴"
+   ],
+   "pitfalls": [
+    "cm² to m² conversion"
+   ],
+   "equations": [
+    "P = IA",
+    "N = P/E"
+   ],
+   "skills": [
+    "estimate",
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Intensity × area, divide by photon energy."
+  },
+  {
+   "q": "4(b)(iv)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 15,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "temperature rise rate in tank",
+   "type": "estimate",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Maximum temperature rise per second for a 5.0 m deep water tank absorbing CMB.",
+   "answer": "≈1 × 10⁻¹³ °C s⁻¹",
+   "marking_points": [
+    "C1: E = mcΔθ with m = ρV",
+    "C1: Δθ/t = I/(ρhc) = 3 × 10⁻⁶/(1000 × 5 × 4200)",
+    "A1: ≈1 × 10⁻¹³ °C s⁻¹ (1.43 × 10⁻¹³)"
+   ],
+   "allow_reject_ignore": [
+    "Non-standard letters allowed"
+   ],
+   "pitfalls": [
+    "Trying to find tank area (it cancels)"
+   ],
+   "equations": [
+    "E = mcΔθ",
+    "P = IA",
+    "m = ρAh"
+   ],
+   "skills": [
+    "estimate"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "energy",
+    "rearrange",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Recognise area cancels; combine power and heating."
+  },
+  {
+   "q": "5(a)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 13,
+   "ms_page": 16,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.1.2 Mean drift velocity",
+   "subtopic": "drift velocity",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show maximum drift velocity is about 0.1 mm s⁻¹.",
+   "answer": "1.1 × 10⁻⁴ m s⁻¹",
+   "marking_points": [
+    "B1: I = nAve",
+    "M1: full substitution",
+    "A1: 1.1 × 10⁻⁴ m s⁻¹ (≥2 s.f. first)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "mA conversion"
+   ],
+   "equations": [
+    "I = nAve"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange I = nAve."
+  },
+  {
+   "q": "5(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 13,
+   "ms_page": 16,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "SHM amplitude from vmax",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Amplitude of electron SHM from max drift velocity at 11 GHz.",
+   "answer": "≈1.6 × 10⁻¹⁵ m",
+   "marking_points": [
+    "C1: ω = 2πf ≈ 6.9 × 10¹⁰ rad s⁻¹",
+    "C1: A = vmax/ω",
+    "A1: 1.6 × 10⁻¹⁵ m"
+   ],
+   "allow_reject_ignore": [
+    "Using 1 × 10⁻⁴ gives 1.4–1.45 × 10⁻¹⁵ m (or 1 × 10⁻¹⁵ to 1 s.f.)"
+   ],
+   "pitfalls": [
+    "GHz conversion",
+    "Using f instead of ω"
+   ],
+   "equations": [
+    "ω = 2πf",
+    "v_max = ωA"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "ω from f, then A = v/ω."
+  },
+  {
+   "q": "5(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 13,
+   "ms_page": 16,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "amax vs frequency",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Without calculating, explain how electron max acceleration depends on f at constant current.",
+   "answer": "amax ∝ f since vmax fixed",
+   "marking_points": [
+    "M1: amax = ωvmax = 2πf vmax",
+    "A1: vmax constant so amax ∝ f"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying a ∝ f² (ignoring that A changes)"
+   ],
+   "equations": [
+    "a_max = ω²A",
+    "v_max = ωA"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "ratio",
+    "rearrange",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Combine SHM relations, constant v gives a ∝ f."
+  },
+  {
+   "q": "5(b)(i)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 14,
+   "ms_page": 17,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "two-source microwave interference (LoR)",
+   "type": "level-of-response",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "*Explain the intensity pattern, the f–x relationship, and how to verify it experimentally.",
+   "answer": "Interference; x = cD/(af) so x ∝ 1/f; vary f, measure x, plot x against 1/f",
+   "marking_points": [
+    "L3 (5–6): clear explanation and clear description",
+    "L2 (3–4): one clear, or some of both",
+    "L1 (1–2): limited",
+    "Indicative: superposition; path difference nλ, in phase, constructive, max; (n+½)λ, antiphase, destructive, min",
+    "Indicative: λ = ax/D and c = fλ so x = cD/(af), x ∝ 1/f",
+    "Indicative: ruler along PQ (measure several spacings); oscilloscope for f; vary f with a, D fixed; fx constant or 1/x vs f straight line through origin"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not keeping a and D constant",
+    "Omitting phase/path difference reasoning"
+   ],
+   "equations": [
+    "λ = ax/D",
+    "c = fλ"
+   ],
+   "skills": [
+    "extended-writing",
+    "practical"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "rearrange",
+    "plan",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Interference reasoning, derive relation, design test."
+  },
+  {
+   "q": "5(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 15,
+   "ms_page": 18,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.2 Electromagnetic waves",
+   "subtopic": "polarisation and interference",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Describe and explain",
+   "context": "Patterns as transmitter X is rotated through 180°.",
+   "answer": "Pattern fades to none at 90°, returns at 180° with maxima/minima swapped",
+   "marking_points": [
+    "B1: at 90° pattern disappears (constant intensity)",
+    "B1: at 180° same intensities but maxima and minima swapped",
+    "B1: perpendicular polarisations do not interfere"
+   ],
+   "allow_reject_ignore": [
+    "Not zero intensity along PQ"
+   ],
+   "pitfalls": [
+    "Missing the swap at 180° (phase inversion)"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Polarisation component and phase reversal reasoning."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 17,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "time constant definition",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Define the time constant of a CR circuit.",
+   "answer": "Time for current/charge/p.d. to fall to 1/e of initial",
+   "marking_points": [
+    "B1: time for current (or charge/p.d.) to fall to 1/e (37%) of initial"
+   ],
+   "allow_reject_ignore": [
+    "Not 'fall by 1/e'; ignore τ = CR"
+   ],
+   "pitfalls": [
+    "Saying 'falls by 1/e'"
+   ],
+   "equations": [
+    "τ = CR"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Definition recall."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 19,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.1 Wave motion",
+   "subtopic": "frequency from graph",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Frequency of the square-wave input from V–t graph.",
+   "answer": "25 Hz",
+   "marking_points": [
+    "B1: T = 40 ms",
+    "B1: f = 25 Hz"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Reading half-period as period"
+   ],
+   "equations": [
+    "f = 1/T"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Read period then invert."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "time constant from Q–t graph",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Time constant in ms from a discharging section of Q–t graph.",
+   "answer": "≈14 ms",
+   "marking_points": [
+    "C1: Q₀/e (≈2.9 μC) or use of Q = Q₀e^(−t/CR)",
+    "A1: 14 ± 1 ms"
+   ],
+   "allow_reject_ignore": [
+    "Any initial charge; decay equation route allowed"
+   ],
+   "pitfalls": [
+    "Using 50% instead of 37%"
+   ],
+   "equations": [
+    "Q = Q₀e^(−t/CR)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Find 1/e value then read time."
+  },
+  {
+   "q": "6(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "current from tangent",
+   "type": "graph-gradient",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Maximum current from tangent to Q–t graph.",
+   "answer": "5.0–7.0 × 10⁻⁴ A",
+   "marking_points": [
+    "M1: tangent at steepest part",
+    "A1: 5.0–7.0 × 10⁻⁴ A"
+   ],
+   "allow_reject_ignore": [
+    "Negative allowed; 1 s.f. allowed"
+   ],
+   "pitfalls": [
+    "μC and ms prefix errors"
+   ],
+   "equations": [
+    "I = ΔQ/Δt"
+   ],
+   "skills": [
+    "graph",
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Tangent gradient with unit prefixes."
+  },
+  {
+   "q": "6(b)(iv)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 19,
+   "ms_page": 20,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "sketch current–time",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch current against time with labelled scaled axis.",
+   "answer": "Exponential decays alternating sign every 20 ms",
+   "marking_points": [
+    "B1: axis labelled with current unit, ± scale fitting max current",
+    "M1: exponential decay in each section",
+    "A1: sign alternates at 20, 40, 60, 80 ms"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not showing negative current on discharge"
+   ],
+   "equations": [
+    "I = I₀e^(−t/CR)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-draw",
+    "exponential"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Sketch decays with sign flips and scale."
+  }
+ ]
+}

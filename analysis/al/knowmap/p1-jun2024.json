@@ -1,0 +1,556 @@
+{
+ "1": {
+  "needs": [
+   "F-prefixes",
+   "D-si",
+   "E-kelvin",
+   "E-pressure"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Prefix meanings such as milli, that a pascal is a newton per square metre, kelvin–Celsius conversion and which units match.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-si",
+   "E-mean-ke",
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The SI base units and how to turn the joule into kg m² s⁻² via work = force × distance.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Centripetal force mω²r with ω = 2π/T, and how to read off a proportionality when force and mass stay fixed.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-suvat",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Equations of uniformly accelerated motion from rest, and how light-gate blocking times relate to distance moved.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-upthrust",
+   "E-density",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Archimedes' principle, that a floating object's weight equals upthrust, and density as mass per volume.",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "P-moments",
+   "P-newton1",
+   "E-moment",
+   "D-centre-gravity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Principle of moments, equilibrium of vertical forces, and that a uniform beam's weight acts at its centre.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "D-graph-meaning",
+   "F-stopping",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Thinking time does not depend on speed; v–t gradient is deceleration, fixed by braking force and mass.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "M-trig",
+   "M-radians",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resolving a tension into components and small-angle behaviour: sine ≈ tangent, cosine ≈ 1.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-shm-x",
+   "E-omega",
+   "M-sin-cos-time"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Sine solution when timing starts at equilibrium, cosine when at maximum displacement, and ω = 2πf.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "D-resonance",
+   "F-resonance-curves",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Meaning of natural frequency and resonance in forced oscillations, and period as the reciprocal of frequency.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-centripetal",
+   "P-centripetal",
+   "D-forces",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the top of a curve weight minus normal force supplies mv²/r; 'weightless' means normal force is zero.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-vmax",
+   "E-Ek",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Released displacement is the amplitude; maximum speed is ωA, and kinetic energy goes as speed squared.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "P-momentum",
+   "E-p=mv",
+   "M-trig",
+   "D-collisions"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is a vector conserved in collisions; perpendicular momenta add by Pythagoras.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "D-escape-velocity",
+   "E-Vg",
+   "E-Ek",
+   "E-g-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Escape needs KE to equal the magnitude of surface GPE; surface field strength g = GM/r².",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "D-dark"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Galaxy rotation curves are evidence for dark matter; other options relate to unrelated star or cosmology ideas.",
+  "derivable": false
+ },
+ "16(a)(i)": {
+  "needs": [
+   "D-terminal",
+   "D-graph-meaning",
+   "P-newton2"
+  ],
+  "given": [
+   "F-drag-factors"
+  ],
+  "new": [],
+  "assumed": "Growing drag reduces resultant force so acceleration (gradient of speed–time) falls until speed levels off.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "D-terminal",
+   "P-newton1",
+   "P-newton2"
+  ],
+  "given": [
+   "F-drag-factors"
+  ],
+  "new": [],
+  "assumed": "Drag grows with speed; when it balances the weight component down the slope the resultant force is zero.",
+  "derivable": true
+ },
+ "16(a)(iii)": {
+  "needs": [
+   "M-trig",
+   "P-newton1",
+   "M-rearrange"
+  ],
+  "given": [
+   "F-drag-factors"
+  ],
+  "new": [],
+  "assumed": "Component of weight along a slope is W sinθ, and at terminal speed it equals the drag.",
+  "derivable": true
+ },
+ "16(b)": {
+  "needs": [
+   "E-power",
+   "P-newton1",
+   "M-rearrange"
+  ],
+  "given": [
+   "F-drag-factors"
+  ],
+  "new": [],
+  "assumed": "At top speed driving force equals drag, and power equals force times velocity.",
+  "derivable": true
+ },
+ "16(c)": {
+  "needs": [
+   "E-power",
+   "M-ratio"
+  ],
+  "given": [
+   "F-drag-factors"
+  ],
+  "new": [],
+  "assumed": "Combining P = Fv with drag ∝ v² gives power ∝ v³, so speed scales as cube root of power.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's second law stated in momentum form, involving the resultant force.",
+  "derivable": false
+ },
+ "17(b)(i)": {
+  "needs": [
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resolving a vector with cosine for the adjacent and sine for the opposite component.",
+  "derivable": true
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "P-newton3",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A body changing the air's momentum exerts a force on it; the air exerts an equal, opposite force back.",
+  "derivable": true
+ },
+ "17(b)(iii)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force equals rate of change of momentum, i.e. mass flow rate times velocity change.",
+  "derivable": true
+ },
+ "18(a)(i)": {
+  "needs": [
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Extension is the change in length, found here from the drop in height reading. (Erratum: mark given to all.)",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "K-graph",
+   "F-material-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Accurate plotting, smooth best-fit curves, and that rubber's unloading curve lies below its loading curve.",
+  "derivable": false
+ },
+ "18(a)(iii)": {
+  "needs": [
+   "E-hooke",
+   "F-material-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hooke's law means force proportional to extension, shown by a straight line through the origin.",
+  "derivable": false
+ },
+ "18(a)(iv)1": {
+  "needs": [
+   "D-graph-meaning",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a force–extension graph is energy (force × distance), whose SI unit is the joule.",
+  "derivable": true
+ },
+ "18(a)(iv)2": {
+  "needs": [
+   "D-graph-meaning",
+   "P-energy",
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work in on loading minus work out on unloading stays in the rubber as internal (thermal) energy.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "K-evaluate",
+   "D-errors",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How friction, rope stretch and measurement of long vertical distances affect accuracy of tension and length.",
+  "derivable": false
+ },
+ "19": {
+  "needs": [
+   "K-grating",
+   "E-grating",
+   "K-linearise",
+   "K-safety",
+   "M-trig",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Grating practical: measuring maxima positions, d from lines per mm, plotting d sinθ against n, laser safety and accuracy steps.",
+  "derivable": false
+ },
+ "20(a)(i)": {
+  "needs": [
+   "D-internal-energy",
+   "P-ideal-gas-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal energy definition and that ideal-gas particles have no potential energy, only random kinetic energy.",
+  "derivable": false
+ },
+ "20(a)(ii)": {
+  "needs": [
+   "M-rearrange"
+  ],
+  "given": [
+   "E-kinetic-theory",
+   "E-ideal-gas"
+  ],
+  "new": [],
+  "assumed": "Equating two expressions for pV and rearranging to show mean KE ∝ T.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "D-rms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Root mean square speed: square each speed, take the mean, then the square root.",
+  "derivable": false
+ },
+ "20(b)(ii)": {
+  "needs": [
+   "E-mean-ke",
+   "D-mole",
+   "D-rms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "½m⟨c²⟩ = (3/2)kT links particle mass to temperature; molar mass is particle mass times Avogadro constant.",
+  "derivable": true
+ },
+ "20(c)(i)": {
+  "needs": [
+   "P-energy",
+   "D-internal-energy",
+   "D-thermal-equilibrium"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Temperature stays constant when the rate of energy input equals the rate of energy loss.",
+  "derivable": true
+ },
+ "20(c)(ii)": {
+  "needs": [
+   "E-ideal-gas",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At fixed volume and amount of gas, pressure is proportional to absolute temperature.",
+  "derivable": true
+ },
+ "21(a)(i)": {
+  "needs": [
+   "E-wien",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wien's law: peak wavelength inversely proportional to surface temperature, used with the Sun as reference.",
+  "derivable": true
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stefan's law relating luminosity, radius and surface temperature, rearranged for radius.",
+  "derivable": true
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-efficiency",
+   "E-intensity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Efficiency links useful output to input power; intensity is power per unit area.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-intensity",
+   "M-geometry",
+   "E-ly-pc"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Luminosity spreads over a sphere of area 4πd², so intensity falls as inverse square of distance.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "F-hr-diagram",
+   "K-uncertainty",
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Main sequence is a band, so one temperature spans a luminosity range; uncertainty halves under a square root.",
+  "derivable": false
+ },
+ "22(a)(i)": {
+  "needs": [
+   "D-geostationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Conditions for a geostationary orbit: one-day period, equatorial, same rotation direction as Earth.",
+  "derivable": false
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "E-kepler3",
+   "D-geostationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's third law in Newtonian form and that a geostationary period is one day.",
+  "derivable": false
+ },
+ "22(b)(i)": {
+  "needs": [
+   "E-newton-grav",
+   "E-centripetal",
+   "E-E=mVg",
+   "P-centripetal"
+  ],
+  "given": [
+   "E-Vg"
+  ],
+  "new": [],
+  "assumed": "Gravity provides the centripetal force; GPE is −GMm/r.",
+  "derivable": true
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "P-energy",
+   "E-E=mVg"
+  ],
+  "given": [
+   "E-Vg"
+  ],
+  "new": [],
+  "assumed": "GPE change from potential difference times mass, and orbital KE equals half the magnitude of orbital GPE.",
+  "derivable": true
+ },
+ "22(c)": {
+  "needs": [
+   "E-Ek",
+   "E-Ep",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic and gravitational potential energy per kilogram, and comparing contributions with the total energy needed.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "E-hf=dE",
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals the difference between two energy levels, and E = hc/λ.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "D-spectra",
+   "P-energy-levels",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absorption lines: cooler gas absorbs photons of specific energies, exciting electrons, so those wavelengths are missing.",
+  "derivable": false
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-doppler-em"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Doppler shift: fractional wavelength change equals recession speed over speed of light.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "P-big-bang",
+   "F-big-bang-evidence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Galactic redshift indicating recession is evidence for an expanding universe and the Big Bang.",
+  "derivable": false
+ }
+}

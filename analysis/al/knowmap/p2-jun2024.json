@@ -1,0 +1,562 @@
+{
+ "1": {
+  "needs": [
+   "E-kWh",
+   "D-si",
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A kilowatt-hour is a unit of energy, and the joule expressed in base units is kg m² s⁻².",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Neutrinos are leptons and interact only through the weak nuclear force.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "D-ultrasound",
+   "F-cat-scan",
+   "F-pet",
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "CAT and X-ray use X-rays and PET uses gamma photons, all ionising; ultrasound is a sound wave.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-cap-combos"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Series capacitors combine by reciprocals; parallel capacitors simply add — the opposite of resistors.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "D-errors",
+   "K-instruments",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A positive zero error must be subtracted from the reading; area of a circle from diameter; mm² to m².",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "K-instruments",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reading an oscilloscope: divisions times volts per division and time-base setting; frequency is 1/period.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-activity",
+   "P-exponential-decay"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Activity equals λN: it depends on decay constant and on number of nuclei, which falls with time and scales with mass.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "K-spreadsheet-model"
+  ],
+  "given": [
+   "E-dQdt"
+  ],
+  "new": [],
+  "assumed": "Iterative modelling: each step removes ΔQ = (Q/CR)Δt from the current charge.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "D-stationary",
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a stationary wave all points within a loop are in phase; adjacent loops are in antiphase.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "E-emf",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearranging ε = V + Ir as V = −rI + ε to match y = mx + c.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-BQv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force on a charge moving perpendicular to a field is BQv, with e as the charge.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-nuclear-radius"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nuclear radius grows as the cube root of nucleon number.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "D-antiparticle",
+   "F-quarks"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charges of common particles and antiparticles; the positron has charge +e.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "P-kirchhoff2",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Identical cells in parallel give the e.m.f. of one cell; cells in series add.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "D-electronvolt",
+   "E-photon",
+   "E-Ek",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy gained through 1 V is 1 eV; kinetic energy ½mv²; photon energy hf; compare in joules.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Voltmeters go in parallel across the component; ammeters go in series.",
+  "derivable": false
+ },
+ "16(b)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plotting points accurately to within half a small square.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drawing a smooth best-fit curve through scattered data, not dot-to-dot or a forced straight line.",
+  "derivable": true
+ },
+ "16(c)": {
+  "needs": [
+   "E-R=V/I"
+  ],
+  "given": [
+   "F-ldr-thermistor"
+  ],
+  "new": [],
+  "assumed": "Resistance equals voltage over current; current rising at fixed p.d. means resistance falls.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "E-divider",
+   "P-kirchhoff2",
+   "F-ldr-thermistor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A component directly across a supply with no internal resistance always has the full supply p.d.; divider sharing depends on resistance ratio.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "P-superposition",
+   "E-pathdiff",
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Constructive interference where waves arrive in phase (whole-wavelength path difference), destructive where in antiphase.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "E-young",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "λ = ax/D applies to any two-source interference including sound; x is the spacing between adjacent maxima.",
+  "derivable": true
+ },
+ "17(c)": {
+  "needs": [
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resultant displacement is the sum of individual displacements, so unequal amplitudes cannot fully cancel.",
+  "derivable": true
+ },
+ "17(d)(i)": {
+  "needs": [
+   "E-intensity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity is power per unit area at right angles to the direction of energy flow.",
+  "derivable": false
+ },
+ "17(d)(ii)": {
+  "needs": [
+   "E-intensity",
+   "P-superposition",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity ∝ amplitude²; at the central maximum amplitudes add.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "K-search-coil",
+   "E-transformer",
+   "F-generator-transformer",
+   "K-linearise",
+   "K-method",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Transformers need a.c.; how to vary secondary turns and measure secondary current; linearising Is ∝ 1/Ns.",
+  "derivable": false
+ },
+ "18(b)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faraday's law: induced e.m.f. is proportional to rate of change of magnetic flux linkage.",
+  "derivable": false
+ },
+ "18(b)(ii)": {
+  "needs": [
+   "E-transformer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Turns ratio equals voltage ratio for an ideal transformer.",
+  "derivable": true
+ },
+ "18(b)(iii)": {
+  "needs": [
+   "E-faraday",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Induced e.m.f. equals N times rate of change of flux; flux measured in webers.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "E-photon",
+   "E-eV-joule",
+   "E-efficiency"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy hc/λ, converting between keV and joules, and applying an efficiency to energy output.",
+  "derivable": true
+ },
+ "19(b)(i)": {
+  "needs": [
+   "D-workfunction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work function is the minimum energy needed to free an electron from a metal surface.",
+  "derivable": false
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "E-photoelectric",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Einstein's photoelectric equation, with work function converted from eV to J.",
+  "derivable": true
+ },
+ "19(b)(iii)": {
+  "needs": [
+   "E-Q=It",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current is charge per second; each photoelectron carries charge e.",
+  "derivable": true
+ },
+ "19(b)(iv)": {
+  "needs": [
+   "P-photon",
+   "F-photoelectric-obs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The photoelectric effect is a one-to-one photon–electron interaction; other model simplifications.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "D-binding-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy is the minimum energy to separate a nucleus completely into its nucleons.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "D-binding-energy",
+   "F-be-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy exists only between nucleons; a lone proton has nothing to bind.",
+  "derivable": false
+ },
+ "20(c)(i)": {
+  "needs": [
+   "F-be-curve",
+   "D-binding-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy is released when products have higher binding energy per nucleon; light nuclei rise steeply on the curve.",
+  "derivable": false
+ },
+ "20(c)(ii)": {
+  "needs": [
+   "D-binding-energy",
+   "F-be-curve",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total binding energy is nucleon number times BE per nucleon; released energy is the increase; MeV to J.",
+  "derivable": false
+ },
+ "20(c)(iii)": {
+  "needs": [
+   "E-mass-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass lost per second times c² gives energy per second; divide by energy per fusion.",
+  "derivable": true
+ },
+ "20(d)(i)": {
+  "needs": [
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge is conserved in nuclear reactions.",
+  "derivable": true
+ },
+ "20(d)(ii)": {
+  "needs": [
+   "P-nuclear-conservation",
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A positron emitted in proton–proton fusion is accompanied by an electron neutrino.",
+  "derivable": false
+ },
+ "20(d)(iii)": {
+  "needs": [
+   "F-quarks"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A proton is made of two up quarks and one down quark.",
+  "derivable": false
+ },
+ "20(e)": {
+  "needs": [
+   "F-beta-decay",
+   "F-quarks"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In β⁻ decay a down quark becomes an up quark, emitting an electron and an electron antineutrino.",
+  "derivable": false
+ },
+ "21(a)(i)": {
+  "needs": [
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tracer is a radioactive substance put into the body so its location can be detected from outside.",
+  "derivable": false
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "F-radiations",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gamma rays are weakly ionising and highly penetrating.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-half-life",
+   "E-activity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay constant from half-life in seconds, then number of nuclei from activity = λN.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-decay-exp",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Exponential decay of activity and solving for time with natural logs.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "E-activity",
+   "D-half-life"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A very long half-life means a tiny decay constant, so activity λN is very small.",
+  "derivable": true
+ },
+ "21(d)": {
+  "needs": [
+   "K-half-life",
+   "K-safety",
+   "K-ln-graph",
+   "E-half-life",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Counting with a GM tube, background correction, handling safety, and that the ln-graph gradient is −λ.",
+  "derivable": false
+ },
+ "22(a)(i)": {
+  "needs": [
+   "F-field-patterns",
+   "D-electric-field-strength"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform field between parallel plates: equally spaced parallel lines from positive to negative.",
+  "derivable": false
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A uniform field needs flat parallel plates with evenly spread charge; real clouds are irregular.",
+  "derivable": true
+ },
+ "22(a)(iii)": {
+  "needs": [
+   "E-E=V/d"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform field strength equals p.d. over separation.",
+  "derivable": true
+ },
+ "22(a)(iv)": {
+  "needs": [
+   "E-C-plates",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallel-plate capacitance ε₀A/d, with plate area from the circular cloud's radius.",
+  "derivable": true
+ },
+ "22(a)(v)": {
+  "needs": [
+   "E-C=Q/V"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge on each plate equals capacitance times p.d.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "E-V-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential of a point charge Q/4πε₀r, using height above ground as r.",
+  "derivable": true
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform discharge means constant current; number of electrons is charge divided by e.",
+  "derivable": true
+ }
+}

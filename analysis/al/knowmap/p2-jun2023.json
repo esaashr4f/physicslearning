@@ -1,0 +1,561 @@
+{
+ "1": {
+  "needs": [
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The seven SI base units, including the ampere.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage difference compares an experimental value with the accepted value.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "D-hadron-lepton",
+   "D-strong-force",
+   "F-beta-decay",
+   "D-antiparticle"
+  ],
+  "given": [],
+  "new": [
+   "weak force acts on all hadrons and leptons and alone changes quark flavour"
+  ],
+  "assumed": "Hadrons (including antiprotons and neutrons) feel the strong and weak forces; only the weak force changes quark type.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-kWh",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy in kW h is power in kW times time in hours; cost is energy times price per unit.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "P-motor-effect",
+   "F-charge-in-B"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fleming's left-hand rule for a positive charge moving in a magnetic field (current along velocity).",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "D-tracer",
+   "F-gamma-camera"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Technetium-99m is a metastable gamma emitter used as a medical tracer.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power dissipated in a resistor is V²/R.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "D-resistivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistivity depends only on the material (and temperature), not on the wire's dimensions.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "E-coulomb",
+   "F-radiations",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Coulomb's law; a helium nucleus carries charge +2e, a positron +e.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tube closed at one end has a node at the closed end and antinode at the open end; fundamental λ = 4L.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-refraction",
+   "E-v=fλ",
+   "D-refraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light slows in glass with unchanged frequency so wavelength shrinks; critical angle sin C = 1/n is measured from the normal.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "P-flux-linkage",
+   "F-generator-transformer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Generator e.m.f. is the rate of change of flux linkage: largest when the coil plane is parallel to the field.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-V-point",
+   "P-energy",
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done equals change in electric potential energy Qq/4πε₀r between two separations; alpha charge is +2e.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "E-transformer",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Turns ratio gives the secondary voltage; Ohm's law gives the current in the load.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faraday's law: induced e.m.f. is proportional to rate of change of flux linkage.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "P-superposition",
+   "D-diffraction",
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Double-slit fringes arise from diffraction at each slit and interference where waves overlap.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Coherent waves keep a constant phase difference.",
+  "derivable": false
+ },
+ "16(c)": {
+  "needs": [
+   "E-pathdiff",
+   "P-superposition",
+   "E-phase"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Bright fringes occur where waves arrive in phase, path difference a whole number of wavelengths.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "E-young",
+   "M-trig",
+   "E-grating"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fringe spacing from λ = ax/D; B is the second maximum; angle from tangent or d sin θ = nλ.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "D-ultrasound",
+   "D-transverse"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ultrasound is longitudinal sound above 20 kHz.",
+  "derivable": false
+ },
+ "17(b)": {
+  "needs": [
+   "D-ultrasound",
+   "D-acoustic-impedance",
+   "E-reflect-ratio",
+   "E-Z"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Piezoelectric crystals vibrate under alternating p.d. and produce p.d. when deformed; gel matches impedance to cut reflection at skin.",
+  "derivable": false
+ },
+ "17(c)(i)": {
+  "needs": [
+   "D-acoustic-impedance",
+   "E-reflect-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reflection only happens at a boundary where acoustic impedance changes.",
+  "derivable": true
+ },
+ "17(c)(ii)": {
+  "needs": [
+   "D-acoustic-impedance",
+   "E-reflect-ratio",
+   "E-Z"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reflected fraction grows with the difference in impedance between neighbouring media.",
+  "derivable": true
+ },
+ "17(d)": {
+  "needs": [
+   "E-doppler-us"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Doppler shift for blood flow; Δf is the difference between emitted and reflected frequencies; c is ultrasound speed.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "F-stationary-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An open tube has antinodes at both ends; fundamental has one node in the middle.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fundamental wavelength of an open tube is twice its length.",
+  "derivable": false
+ },
+ "18(c)": {
+  "needs": [
+   "E-nodes",
+   "E-v=fλ",
+   "F-stationary-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Next harmonic in an open tube has wavelength equal to the tube length (twice the fundamental frequency).",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "F-electron-diffraction",
+   "K-pag",
+   "E-eV"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electron diffraction tube: heated filament, accelerating anode, thin graphite and fluorescent screen in vacuum.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "P-duality",
+   "P-superposition",
+   "F-electron-diffraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rings show electrons behave as waves; bright rings are constructive and dark rings destructive interference.",
+  "derivable": false
+ },
+ "19(c)(i)": {
+  "needs": [
+   "E-W=VQ",
+   "E-eV"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done on a charge accelerated through p.d. V is charge times V.",
+  "derivable": true
+ },
+ "19(c)(ii)": {
+  "needs": [
+   "E-debroglie",
+   "E-Ek",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy gives speed or momentum; de Broglie wavelength is h over momentum.",
+  "derivable": true
+ },
+ "19(c)(iii)": {
+  "needs": [
+   "D-diffraction",
+   "P-duality"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Diffraction is significant when the gap is similar to the wavelength.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "K-capacitors",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Circuit symbols and how switches route a capacitor to charge from a supply and discharge through the same resistor.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "E-C=Q/V"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge stored equals capacitance times p.d.",
+  "derivable": true
+ },
+ "20(c)": {
+  "needs": [
+   "E-tau",
+   "D-time-constant",
+   "E-cap-exp",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time constant CR is the time to fall to 1/e of initial p.d.; human reaction time is a few tenths of a second.",
+  "derivable": false
+ },
+ "20(d)": {
+  "needs": [
+   "K-capacitors",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Data loggers or oscilloscopes record rapidly changing voltages.",
+  "derivable": false
+ },
+ "20(e)(i)": {
+  "needs": [
+   "E-cap-exp",
+   "M-ln-exp"
+  ],
+  "given": [
+   "E-tau"
+  ],
+  "new": [],
+  "assumed": "Discharge p.d. falls as V₀e^(−t/CR); take natural logs to solve for t.",
+  "derivable": true
+ },
+ "20(e)(ii)": {
+  "needs": [
+   "E-cap-energy",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored is ½CV²; energy lost is the difference of two stored energies; power is energy over time.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "F-reactor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fission reactor parts: fuel rods, control rods, moderator, coolant.",
+  "derivable": false
+ },
+ "21(b)": {
+  "needs": [
+   "F-reactor",
+   "D-fission-fusion",
+   "E-mass-energy",
+   "E-u"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Slow neutrons induce U-235 fission; moderator slows neutrons; control rods absorb them; energy released = mass difference × c².",
+  "derivable": false
+ },
+ "21(c)": {
+  "needs": [
+   "F-fusion",
+   "F-reactor",
+   "D-fission-fusion"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fusion needs very high temperatures and containment but has abundant fuel; fission is established but leaves long-lived waste.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "F-beta-decay",
+   "D-nuclide",
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In β⁺ decay a proton becomes a neutron, emitting a positron and neutrino; nucleon and proton numbers balance.",
+  "derivable": false
+ },
+ "22(b)": {
+  "needs": [
+   "F-pair-annihilation",
+   "E-mass-energy",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Annihilation of an electron and positron at rest gives two photons, each with one electron's rest energy.",
+  "derivable": false
+ },
+ "22(c)": {
+  "needs": [
+   "F-xray-tube",
+   "F-radiations",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-rays come from fast electrons decelerating in a target; gamma rays come from unstable nuclei.",
+  "derivable": false
+ },
+ "22(d)": {
+  "needs": [
+   "D-half-life",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A short half-life means activity falls quickly: less ionising dose to the patient but limited time to prepare and scan.",
+  "derivable": false
+ },
+ "23(a)(i)": {
+  "needs": [
+   "M-ln-exp",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Taking natural logs on a calculator and quoting them to suitable precision.",
+  "derivable": true
+ },
+ "23(a)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plotting points accurately on a given grid.",
+  "derivable": true
+ },
+ "23(a)(iii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A best-fit line has points spread evenly either side; do not just join end points.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "K-ln-graph",
+   "M-ln-exp",
+   "M-straight-line"
+  ],
+  "given": [
+   "E-attenuation"
+  ],
+  "new": [],
+  "assumed": "Taking ln of an exponential gives a straight line form y = mx + c.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "K-ln-graph",
+   "K-graph",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The y-intercept of ln I against x is ln I₀, so I₀ = e^intercept.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "K-graph",
+   "K-ln-graph",
+   "D-attenuation-coefficient"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient from a large triangle on the line; attenuation coefficient is minus the gradient.",
+  "derivable": true
+ },
+ "23(c)(i)": {
+  "needs": [
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential divider output is Vin × R2/(R1 + R2).",
+  "derivable": true
+ },
+ "23(c)(ii)": {
+  "needs": [
+   "E-divider",
+   "F-ldr-thermistor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Output range depends on supply e.m.f., the fixed resistor and how much the LDR resistance varies.",
+  "derivable": true
+ },
+ "23(c)(iii)": {
+  "needs": [
+   "F-ldr-thermistor",
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "LDR resistance falls as light intensity rises, reducing its share of the p.d.",
+  "derivable": false
+ }
+}

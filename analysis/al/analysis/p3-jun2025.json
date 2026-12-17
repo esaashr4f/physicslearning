@@ -1,0 +1,1114 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2025",
+ "slug": "jun2025",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark that later A marks depend on; A = accuracy mark; C = compensatory method mark credited when later working implies it; B = independent mark that must be seen.",
+  "Data given to 2 s.f. allows answers to 2 or more s.f.; an answer to fewer than 2 s.f. is penalised once only in the paper unless the guidance says otherwise.",
+  "TE (transcription error) loses the mark where it happens with ECF afterwards; XP (wrong physics or wrong equation) earns no credit even if it happens to give the right number.",
+  "Abbreviations: ECF (errors carried forward), AW (other wording accepted), ORA (reverse argument accepted); underlined words must appear; bracketed words are not essential; Not/Ignore/Allow as usual.",
+  "Level-of-response (*) questions (3(c), 5(b)(ii)): mark from Level 3 down; L3 = 5–6, L2 = 3–4, L1 = 1–2, with the mark inside a level set by quality of reasoning and structure.",
+  "No sections: all 70 marks are structured questions synoptic across the course."
+ ],
+ "questions": [
+  {
+   "q": "1(a)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 2,
+   "ms_page": 9,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "work done by uniform field on electron",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Electrons accelerate through a long region of weak uniform field; find kinetic energy gained in joules.",
+   "answer": "6.4 × 10⁻¹⁶ J",
+   "marking_points": [
+    "C1: V = Ed = 0.2 × 10⁻³ × 2.0 × 10⁷ = 4000 V (or F = eE = 3.2 × 10⁻²³ N)",
+    "C1: W = QV = 1.6 × 10⁻¹⁹ × 4000 (or W = Fd)",
+    "A1: 6.4 × 10⁻¹⁶ J"
+   ],
+   "allow_reject_ignore": [
+    "Force route F = eE then W = Fd allowed"
+   ],
+   "pitfalls": [
+    "Not converting mV and km to SI",
+    "Giving the answer in eV"
+   ],
+   "equations": [
+    "E = V/d",
+    "W = QV",
+    "F = EQ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Convert units, p.d. from field then energy from charge."
+  },
+  {
+   "q": "1(a)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 9,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "field direction for negative charge",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State and explain which way the field must point to accelerate electrons downwards.",
+   "answer": "Upwards, because electrons move opposite to field direction",
+   "marking_points": [
+    "M1: electrons (negative) move opposite to field direction",
+    "A1: field is upwards"
+   ],
+   "allow_reject_ignore": [
+    "Allow 'electrons are negatively charged' for M1"
+   ],
+   "pitfalls": [
+    "Giving downwards by treating electrons as positive"
+   ],
+   "equations": [
+    "F = EQ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Sign of charge determines force direction relative to field."
+  },
+  {
+   "q": "1(b)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 3,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "energy levels and photon wavelength",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Use a three-level oxygen energy diagram to find the green light wavelength, justifying which transition.",
+   "answer": "≈5.4 × 10⁻⁷ m (2.3 eV transition)",
+   "marking_points": [
+    "C1: transition 11.7 − 9.4 = 2.3 eV",
+    "C1: λ = hc/(2.3 × 1.6 × 10⁻¹⁹) substituted",
+    "A1: λ ≈ 5.4 × 10⁻⁷ m",
+    "B1: justify choice: green is the middle wavelength/frequency/photon energy of red, green and UV, so the middle-sized transition"
+   ],
+   "allow_reject_ignore": [
+    "Other transitions (1.9 eV → 654 nm; 4.2 eV → 296 nm) can earn the 3 calculation marks",
+    "Up to 4 marks for working backwards from green ≈ 550 nm to 2.3 eV"
+   ],
+   "pitfalls": [
+    "Picking a transition without reasoning",
+    "Using level values instead of differences"
+   ],
+   "equations": [
+    "E = hc/λ",
+    "ΔE = E₂ − E₁",
+    "1 eV = 1.6 × 10⁻¹⁹ J"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "evaluate",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Must match three transitions to three emissions by energy ordering, then compute λ."
+  },
+  {
+   "q": "1(c)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.1 Magnetic fields",
+   "subtopic": "field around a current",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "Using the diagram, state and explain the direction of the magnetic field at ground from the low horizontal electron current.",
+   "answer": "Out of the page (conventional current right to left)",
+   "marking_points": [
+    "B1: conventional current opposite to electron flow (right to left)",
+    "B1: magnetic field at the ground is out of the page"
+   ],
+   "allow_reject_ignore": [
+    "Allow annotated figure showing circular field lines around current"
+   ],
+   "pitfalls": [
+    "Using electron flow with the right-hand grip rule"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Reverse electron flow then apply grip rule."
+  },
+  {
+   "q": "1(d)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 10,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "effects of current in atmosphere",
+   "type": "compare-suggest",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest two effects the horizontal current might have on the atmosphere.",
+   "answer": "Heating; ionisation (or motor-effect force on gas)",
+   "marking_points": [
+    "B1: heating effect",
+    "B1: ionisation of atoms / lightning"
+   ],
+   "allow_reject_ignore": [
+    "Allow horizontal force/acceleration of gas from F = BIL"
+   ],
+   "pitfalls": [],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Apply known effects of current to an unfamiliar context."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "forming a stationary wave via magnetic force",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how a stationary wave forms on the current-carrying wire in a magnetic field.",
+   "answer": "Oscillating force sends waves both ways; reflections superpose",
+   "marking_points": [
+    "B1: oscillating force on current-carrying wire in magnetic field",
+    "B1: waves travelling in opposite directions superpose/interfere"
+   ],
+   "allow_reject_ignore": [
+    "Allow reflection from fixed bridge then interference; allow nodes/antinodes form",
+    "Ignore 'wire vibrates'"
+   ],
+   "pitfalls": [
+    "Not explaining the origin of the oscillation"
+   ],
+   "equations": [
+    "F = BIL"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Force cause → waves → reflection and superposition."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 11,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.1 Magnetic fields",
+   "subtopic": "flux density affects only amplitude",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why B does not appear in the fundamental frequency equation.",
+   "answer": "B only changes the force size, hence amplitude, not frequency",
+   "marking_points": [
+    "B1: B affects only force size / amplitude"
+   ],
+   "allow_reject_ignore": [
+    "Ignore 'B does not affect frequency' etc. without reason"
+   ],
+   "pitfalls": [
+    "Restating that B does not affect f"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Link B to force magnitude and amplitude only."
+  },
+  {
+   "q": "2(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.1 Planning",
+   "subtopic": "measuring mass per unit length",
+   "type": "practical-method",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest a method to find the wire's mass per unit length.",
+   "answer": "Measure length with a ruler and mass with a balance; divide",
+   "marking_points": [
+    "B1: measure length (ruler) and mass (balance)",
+    "B1: μ = mass ÷ length (or gradient of a suitable graph)"
+   ],
+   "allow_reject_ignore": [
+    "Any valid method and analysis allowed"
+   ],
+   "pitfalls": [
+    "Omitting instruments"
+   ],
+   "equations": [
+    "μ = m/L"
+   ],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "plan"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Simple method design."
+  },
+  {
+   "q": "2(c)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "worst acceptable line",
+   "type": "graph-plot",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw a worst acceptable line on the √W against L graph.",
+   "answer": "Steepest or shallowest line through all error bars",
+   "marking_points": [
+    "B1: worst line passes through all error bars (extremes of top and bottom bars within ½ small square)"
+   ],
+   "allow_reject_ignore": [
+    "Shallow line may use the penultimate bar"
+   ],
+   "pitfalls": [
+    "Line missing an error bar"
+   ],
+   "equations": [],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Draw line through error bar extremes."
+  },
+  {
+   "q": "2(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 12,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "percentage uncertainty in gradient",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "graph-gradient"
+   ],
+   "command_word": "Calculate",
+   "context": "Use the worst line to find the percentage uncertainty in the best-fit gradient.",
+   "answer": "≈ ±11% (accept 5–16%)",
+   "marking_points": [
+    "M1: gradient of worst line found (2.40–2.70 or 3.00–3.30)",
+    "C1: absolute uncertainty = difference from 2.81 (0.15–0.45)",
+    "A1: percentage uncertainty (5.0–16.0%)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using small triangle for gradient",
+    "Dividing by worst gradient instead of best"
+   ],
+   "equations": [
+    "% uncertainty = |m_worst − m_best| / m_best × 100"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Gradient from graph then absolute and percentage uncertainty."
+  },
+  {
+   "q": "2(c)(iii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "frequency from graph gradient",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find mains frequency from the gradient and μ, with percentage uncertainty.",
+   "answer": "≈49.7 Hz ± ≈12%",
+   "marking_points": [
+    "C1: f = gradient/(2√μ)",
+    "A1: f = 2.81/(2√(8.0 × 10⁻⁴)) ≈ 49.7 Hz",
+    "B1: % uncertainty = (c)(ii) + ½ × 2% = (c)(ii) + 1%"
+   ],
+   "allow_reject_ignore": [
+    "Accept 50 Hz on the line if 49.7 seen",
+    "Any substituted gradient allowed for C1"
+   ],
+   "pitfalls": [
+    "Forgetting the half-power factor on μ's uncertainty",
+    "Not identifying gradient as 2f√μ"
+   ],
+   "equations": [
+    "f₀ = (1/2L)√(W/μ)",
+    "√W = 2f√μ L"
+   ],
+   "skills": [
+    "uncertainty",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "linearise",
+    "given-formula",
+    "uncertainty",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Interpret gradient using given equation and propagate uncertainty with power rule."
+  },
+  {
+   "q": "2(c)(iv)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 9,
+   "ms_page": 12,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "accuracy against true value",
+   "type": "practical-evaluate",
+   "secondary_types": [],
+   "command_word": "Evaluate",
+   "context": "Evaluate how accurate the frequency is compared with the true 50.0 Hz.",
+   "answer": "Difference ≈0.6% is well within the ≈12% uncertainty, so accurate",
+   "marking_points": [
+    "M1: % difference ≈ 0.6% (or upper/lower bounds of f calculated)",
+    "A1: compare with % uncertainty (or bound) and conclude accurate"
+   ],
+   "allow_reject_ignore": [
+    "ECF their f, but not f = 50(.0)"
+   ],
+   "pitfalls": [
+    "Confusing accuracy with precision",
+    "No numerical comparison"
+   ],
+   "equations": [
+    "% difference = |true − measured|/true × 100"
+   ],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "evaluate",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Judge measured value against true value using uncertainty."
+  },
+  {
+   "q": "3(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 10,
+   "ms_page": 13,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "regenerative generator energy chain",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how a truck's generator uses induction to turn GPE into chemical energy in a battery.",
+   "answer": "Motion turns coil in field; changing flux linkage induces emf driving current to charge battery",
+   "marking_points": [
+    "B1: truck motion moves coil relative to magnetic field",
+    "B1: change of flux linkage induces emf driving current through battery",
+    "B1: one energy statement: gravity does work; field does work on charge; charge does work in battery"
+   ],
+   "allow_reject_ignore": [
+    "Allow magnet moving in coil; allow 'flux cutting'"
+   ],
+   "pitfalls": [
+    "No mention of flux linkage change",
+    "Missing energy transfer link"
+   ],
+   "equations": [
+    "ε = −Δ(NΦ)/Δt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Mechanical motion → induction → current → chemical store."
+  },
+  {
+   "q": "3(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 10,
+   "ms_page": 13,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "internal energy in heating and melting",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain in terms of particles how heating and melting wax stores energy.",
+   "answer": "Temperature rises raise particle KE; melting raises PE",
+   "marking_points": [
+    "Any three B1: internal energy = sum of particle KE and PE",
+    "heating solid raises KE (PE constant)",
+    "melting raises PE (work against attractions)",
+    "heating liquid raises KE"
+   ],
+   "allow_reject_ignore": [
+    "KE mark only once unless clearly separate for solid and liquid"
+   ],
+   "pitfalls": [
+    "Saying temperature rises during melting"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Stage-by-stage energy reasoning."
+  },
+  {
+   "q": "3(c)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 10,
+   "ms_page": 14,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "comparing gravitational and thermal energy storage",
+   "type": "level-of-response",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Estimate",
+   "context": "Estimate energy stored per kg in sand (mountain) and wax (thermal) systems and discuss which is better.",
+   "answer": "Sand ≈ 6.9 kJ useful; wax ≈ 290 kJ useful (~40×); discuss pros/cons",
+   "marking_points": [
+    "Level 3 (5–6): correct calculations with efficiency for both and clear quantitative comparison (or limited quantitative plus pros/cons of both)",
+    "Level 2 (3–4): some correct calculations for both including a shc step, or limited calculation plus some pros/cons",
+    "Level 1 (1–2): limited calculation or limited discussion",
+    "Indicative: mgh ≈ 9.8 kJ, ×0.7 ≈ 6.9 kJ; wax: 2.6 × 33 ≈ 86 kJ + 160 kJ + 3.0 × 19 ≈ 57 kJ ≈ 300 kJ, ×0.95 ≈ 290 kJ",
+    "Indicative: GPE: cheap available material, stores indefinitely, returns electricity directly, but needs mountains and is slow",
+    "Indicative: thermal: high energy density, any location, but hard to turn back into electricity and loses heat over time"
+   ],
+   "allow_reject_ignore": [
+    "Asterisked question: quality of extended response assessed"
+   ],
+   "pitfalls": [
+    "Forgetting latent heat or one shc stage",
+    "Omitting efficiency",
+    "Ignoring that thermal energy is hard to convert back to electricity"
+   ],
+   "equations": [
+    "ΔE = mgΔh",
+    "E = mcΔθ",
+    "E = mL",
+    "efficiency = useful/total"
+   ],
+   "skills": [
+    "extended-writing",
+    "estimate"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "energy",
+    "evaluate",
+    "estimate"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Multi-stage energy calculations combined across topics then evaluated."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 15,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.3 Equilibrium",
+   "subtopic": "centre of mass below pivot",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why the needle's centre of mass sits just below its pivot.",
+   "answer": "Needle hangs vertically when uncharged; small offset keeps sensitivity high",
+   "marking_points": [
+    "B1: below pivot gives restoring moment so needle rests vertically at zero charge",
+    "B1: small distance keeps weight's moment small, increasing sensitivity"
+   ],
+   "allow_reject_ignore": [
+    "Allow increased resolution / better discrimination between charges"
+   ],
+   "pitfalls": [
+    "Not stating rest position is vertical"
+   ],
+   "equations": [
+    "moment = Fd"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Moment of weight → rest position and sensitivity."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 13,
+   "ms_page": 15,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "zero error from graph intercept",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the student concludes the voltmeter has a 300 V zero error.",
+   "answer": "Best-fit curve meets zero deflection at 0.3 kV",
+   "marking_points": [
+    "B1: curved best-fit line reaches zero deflection at 0.3 kV, with comment"
+   ],
+   "allow_reject_ignore": [
+    "Allow statement if line missing"
+   ],
+   "pitfalls": [
+    "Drawing a straight line through scattered curved data"
+   ],
+   "equations": [],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Read intercept as systematic offset."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 13,
+   "ms_page": 15,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.1 Capacitors",
+   "subtopic": "charge and electron count from capacitance",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Estimate the number of electrons on the 20 pF electroscope at 45° deflection.",
+   "answer": "≈1.6 × 10¹¹ electrons",
+   "marking_points": [
+    "B1: voltage read at 45° from line (≈1.60 kV)",
+    "B1: corrected for zero error (≈1.30 kV)",
+    "C1: Q = CV ≈ 2.6 × 10⁻⁸ C",
+    "A1: N = Q/e ≈ 1.6 × 10¹¹"
+   ],
+   "allow_reject_ignore": [
+    "Uncorrected answers (1.9–2.1) × 10¹¹ get both calculation marks",
+    "1 s.f. answer acceptable"
+   ],
+   "pitfalls": [
+    "Forgetting to correct for zero error",
+    "Using pF incorrectly"
+   ],
+   "equations": [
+    "Q = VC",
+    "N = Q/e"
+   ],
+   "skills": [
+    "graph",
+    "estimate"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "chain",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Read graph, apply zero error from (i), then Q = VC and divide by e."
+  },
+  {
+   "q": "5(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 14,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "biological effect of ionising radiation",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why ionising radiation can make an insect infertile.",
+   "answer": "Damages DNA/cells (gametes)",
+   "marking_points": [
+    "B1: kills or damages DNA/cells/gametes"
+   ],
+   "allow_reject_ignore": [
+    "Ignore cancer or tissue damage; accept mutation or free radicals"
+   ],
+   "pitfalls": [],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall effect."
+  },
+  {
+   "q": "5(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "unsuitability of alpha",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why alpha radiation is unsuitable for irradiating many insects in a canister.",
+   "answer": "Short range/easily absorbed so would not reach across 10 cm canister",
+   "marking_points": [
+    "B1: property, e.g. low penetration/short range/strongly ionising",
+    "B1: consequence in context, e.g. doesn't reach far side of 10 cm canister; kills insects before mating"
+   ],
+   "allow_reject_ignore": [
+    "Short-range answers must compare range with canister size"
+   ],
+   "pitfalls": [
+    "Not linking range to canister size"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Property linked to context."
+  },
+  {
+   "q": "5(b)(ii)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 15,
+   "ms_page": 17,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.1 Using X-rays",
+   "subtopic": "gamma vs X-ray sources for sterilisation",
+   "type": "level-of-response",
+   "secondary_types": [],
+   "command_word": "Discuss",
+   "context": "Discuss pros and cons of gamma rays versus X-rays for sterilising insects, including production and practical/safety issues.",
+   "answer": "Gamma from nuclear decay (always on, decays); X-rays from electron deceleration (switchable, needs power)",
+   "marking_points": [
+    "Level 3 (5–6): clear production of both and clear practical/safety comparison",
+    "Level 2 (3–4): clear production of both, or one plus limited comparison, or limited production plus clear comparison",
+    "Level 1 (1–2): limited description or comparison",
+    "Indicative gamma: emitted by unstable nuclei de-exciting after alpha/beta decay, e.g. Co-60, Tc-99m; annihilation",
+    "Indicative X-rays: electrons accelerated by large p.d. hit metal target; KE to photons; deceleration and inner-shell transitions",
+    "Indicative comparison: similar penetration so similar shielding; X-ray machine large, needs power, can be switched off, energy adjustable; gamma source small, no power, always emitting, decays so needs replacing"
+   ],
+   "allow_reject_ignore": [
+    "Asterisked question: quality of extended response assessed"
+   ],
+   "pitfalls": [
+    "Describing production without comparing practicality",
+    "Claiming one is far more penetrating without justification"
+   ],
+   "equations": [],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Linked descriptions and evaluation of two technologies."
+  },
+  {
+   "q": "6(a)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 18,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "strain definition",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Define strain.",
+   "answer": "extension ÷ original length",
+   "marking_points": [
+    "B1: strain = extension / original length"
+   ],
+   "allow_reject_ignore": [
+    "Allow compression; allow symbols if defined"
+   ],
+   "pitfalls": [
+    "Using final length"
+   ],
+   "equations": [
+    "ε = x/L"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall definition."
+  },
+  {
+   "q": "6(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 16,
+   "ms_page": 18,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "force for given strain",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the force giving a strain of 10⁻²¹ in a 2 mm copper wire.",
+   "answer": "≈4 × 10⁻¹⁶ N",
+   "marking_points": [
+    "C1: area = πr² (≈3.14 × 10⁻⁶ m²)",
+    "C1: F = E × strain × area",
+    "A1: ≈4.1 × 10⁻¹⁶ N"
+   ],
+   "allow_reject_ignore": [
+    "Stress route allowed",
+    "POT error in answer scores 2"
+   ],
+   "pitfalls": [
+    "Using diameter as radius",
+    "Forgetting GPa"
+   ],
+   "equations": [
+    "E = σ/ε",
+    "σ = F/A",
+    "A = πd²/4"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Area and stress combined to get force."
+  },
+  {
+   "q": "6(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 18,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "detecting tiny strains",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Using (ii), suggest why gravitational-wave strain is so hard to detect.",
+   "answer": "Strain so tiny that equivalent force is negligible; swamped by noise",
+   "marking_points": [
+    "B1: strain/force is extremely small",
+    "B1: signal hard to separate from background noise/other forces"
+   ],
+   "allow_reject_ignore": [
+    "Ignore references to instruments"
+   ],
+   "pitfalls": [],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Interpret size of result → noise problem."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 17,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.2 Newton's law of gravitation",
+   "subtopic": "gravitational force between equal masses",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Write",
+   "context": "Write the gravitational force between two black holes of mass M separated by D.",
+   "answer": "F = GM²/D²",
+   "marking_points": [
+    "B1: F = (−)GM²/D²"
+   ],
+   "allow_reject_ignore": [
+    "Negative sign optional"
+   ],
+   "pitfalls": [
+    "Using D/2 as separation"
+   ],
+   "equations": [
+    "F = GMm/r²"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Substitute into Newton's law."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "total orbital energy in terms of period",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show",
+   "context": "Show the binary's total orbital energy is k(π²G²M⁵)^(1/3)T^(−2/3).",
+   "answer": "E = −GM²/(2D) with D³ = GMT²/(2π²)",
+   "marking_points": [
+    "M1: Mv²/(D/2) = GM²/D² or v = πD/T",
+    "M1: E = −GM²/D + 2(½Mv²) with negative GPE",
+    "A1: algebra eliminating D and v to reach the given form"
+   ],
+   "allow_reject_ignore": [
+    "Allow m for M"
+   ],
+   "pitfalls": [
+    "Using D rather than D/2 as orbit radius",
+    "Wrong sign on GPE",
+    "Counting KE of only one body"
+   ],
+   "equations": [
+    "F = mv²/r",
+    "E_p = −GMm/r",
+    "v = 2πr/T"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "rearrange",
+    "energy",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Combine circular-motion, energy and period expressions algebraically."
+  },
+  {
+   "q": "6(b)(iii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 20,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "orbital energy change from waveform periods",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Read two wave periods from the strain graph and estimate the orbital energy lost between them.",
+   "answer": "≈2 × 10⁴⁷ J",
+   "marking_points": [
+    "C1: periods AC ≈ 7.4 × 10⁻³ s or CE ≈ 4.6 × 10⁻³ s read",
+    "C1: E = −2.04 × 10⁴⁶ × T^(−2/3) evaluated (≈ −5.4 or −7.4 × 10⁴⁷ J)",
+    "A1: difference ≈ 2.0 × 10⁴⁷ J"
+   ],
+   "allow_reject_ignore": [
+    "Accept 7.2–7.6 ms and 4.4–4.8 ms; final 1.69–2.32 × 10⁴⁷ J"
+   ],
+   "pitfalls": [
+    "Misreading time scale",
+    "Errors with fractional negative powers"
+   ],
+   "equations": [
+    "E = k(π²G²M⁵)^(1/3) T^(−2/3)"
+   ],
+   "skills": [
+    "graph",
+    "estimate"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "given-formula",
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Read periods, apply given expression twice, subtract."
+  },
+  {
+   "q": "6(b)(iv)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 20,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.3 Power",
+   "subtopic": "power from energy over time",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Divide the (iii) energy loss by the B-to-D time to estimate gravitational-wave power.",
+   "answer": "≈3.4 × 10⁴⁹ W",
+   "marking_points": [
+    "C1: Δt = 0.4273 − 0.4214 ≈ 5.9 × 10⁻³ s",
+    "A1: P = E/Δt ≈ 3.4 × 10⁴⁹ W"
+   ],
+   "allow_reject_ignore": [
+    "Accept Δt 5.8–6.1 ms; ECF from (iii)"
+   ],
+   "pitfalls": [
+    "Wrong time interval"
+   ],
+   "equations": [
+    "P = ΔE/Δt"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read interval then divide energy by time."
+  }
+ ]
+}

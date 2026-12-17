@@ -1,0 +1,537 @@
+{
+ "1": {
+  "needs": [
+   "E-Ek",
+   "M-estimate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy is half mass times speed squared; an adult has a mass of roughly 70 kg.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-si",
+   "E-pressure",
+   "E-stress-strain"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure and stress are both force per unit area; strain is a ratio of lengths with no unit.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "P-newton2",
+   "E-W=mg",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weight still acts at the top, so acceleration is g downwards although velocity is momentarily zero.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "F-resonance-curves",
+   "D-damping",
+   "D-resonance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Less damping gives a taller, narrower resonance peak with the resonant frequency barely changed.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "E-newton-grav",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational force is proportional to the product of masses and inversely proportional to separation squared.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-hf=dE",
+   "E-eV-joule",
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A transition between levels emits one photon whose energy equals the level difference; eV to joule conversion.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-ly-pc",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "One parsec is about 3.1 × 10¹⁶ m; mega means 10⁶ and kilo 10³.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "P-newton1",
+   "P-vectors",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Three forces in equilibrium form a closed vector triangle; the normal force is perpendicular to the slope.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-grating",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The grating equation, sin θ cannot exceed 1, and spots appear on both sides plus a central one.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "E-elastic",
+   "E-hooke",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy is half force times extension; extension is proportional to force for a Hooke's-law spring.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-ly-pc",
+   "D-astro-distances"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Sizes of the AU, light-year and parsec in metres, from the data booklet.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "F-shm-energy",
+   "E-shm-v",
+   "E-Ek"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In SHM kinetic energy is greatest at equilibrium and zero at maximum displacement, varying with A² − x².",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "K-uncertainty",
+   "E-stress-strain"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties add for products and quotients; a squared quantity doubles its percentage uncertainty.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The area under a velocity–time graph equals the distance travelled.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "P-ideal-gas-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The kinetic-model assumptions for an ideal gas, including perfectly elastic collisions.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "D-forces",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weight acts vertically down from the centre of gravity; a tow bar pulls along the direction of travel.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "M-trig",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weight is mass times g; the component along a slope is weight times the sine of the slope angle.",
+  "derivable": false
+ },
+ "16(c)": {
+  "needs": [
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant velocity the resultant force is zero, so forces up and down the slope balance.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "E-work",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work equals force times distance moved along the force; slope length relates to height by sine.",
+  "derivable": true
+ },
+ "16(e)": {
+  "needs": [
+   "E-stress-strain",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Young modulus is stress over strain; cross-sectional area of a circular bar from its diameter.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "F-states",
+   "P-kinetic-model",
+   "D-thermal-equilibrium"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Solid atoms vibrate about fixed positions; liquid molecules move randomly; equal temperature means equal mean kinetic energy.",
+  "derivable": false
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "E-shc",
+   "E-power",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy supplied is power times time; energy to heat water is mcΔθ; the rest is lost.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "E-latent",
+   "E-W=VQ",
+   "K-latent",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "E = mL; electrical energy is VIt; a control funnel measures melting caused by the surroundings alone.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "P-energy",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy turns into gravitational potential energy on rising; horizontal velocity of a projectile stays constant.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "E-suvat",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resolve launch velocity; at the top vertical velocity is zero; use constant-acceleration equations with g.",
+  "derivable": true
+ },
+ "18(c)": {
+  "needs": [
+   "E-suvat",
+   "M-trig",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal velocity is constant; flight time on level ground is twice the time to the top.",
+  "derivable": true
+ },
+ "18(d)(i)": {
+  "needs": [
+   "D-collisions"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An inelastic collision is one in which kinetic energy is not conserved.",
+  "derivable": false
+ },
+ "18(d)(ii)": {
+  "needs": [
+   "P-momentum",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total momentum is conserved in a collision; a heavy body gains a small velocity.",
+  "derivable": true
+ },
+ "19": {
+  "needs": [
+   "K-method",
+   "K-linearise",
+   "K-instruments",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to plan a fair test, choose instruments, and check a relation with a straight-line graph through the origin.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Friction supplies the centripetal force mω²r, with ω = 2πf.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "K-log-log",
+   "M-log-graphs",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Taking lg of a power law gives a straight line whose intercept holds the constant.",
+  "derivable": true
+ },
+ "21(a)(i)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-kelvin",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "pV = nRT with temperature in kelvin; volume of a cube is side cubed.",
+  "derivable": false
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant volume and amount, pressure is proportional to kelvin temperature.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-p=mv",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is a vector, so reversing direction at the same speed changes momentum by 2mv.",
+  "derivable": true
+ },
+ "21(b)(ii)1": {
+  "needs": [
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time between hits on one wall is the round-trip distance divided by speed.",
+  "derivable": true
+ },
+ "21(b)(ii)2": {
+  "needs": [
+   "E-F=dp/dt"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Average force equals rate of change of momentum: momentum change per hit times hits per second.",
+  "derivable": true
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "E-pressure",
+   "P-kinetic-model",
+   "D-mole"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure is total force on a wall divided by its area; many atoms each contribute.",
+  "derivable": true
+ },
+ "22(a)(i)": {
+  "needs": [
+   "E-upthrust"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Archimedes' principle: upthrust equals the weight of fluid displaced.",
+  "derivable": false
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "E-pressure"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure under a liquid column equals depth times density times g.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "E-shm-x",
+   "E-omega",
+   "M-sin-cos-time"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Starting from maximum displacement x = A cos ωt with ω = 2πf and the calculator in radians.",
+  "derivable": true
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "E-vmax",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum speed in SHM is angular frequency times amplitude.",
+  "derivable": true
+ },
+ "22(b)(iii)1": {
+  "needs": [
+   "D-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Amplitude equals the initial displacement when released from rest.",
+  "derivable": true
+ },
+ "22(b)(iii)2": {
+  "needs": [
+   "P-shm",
+   "D-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The period of a simple harmonic oscillator does not depend on its amplitude.",
+  "derivable": false
+ },
+ "23(a)(i)": {
+  "needs": [
+   "P-kepler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's second law: an orbiting body moves fastest when closest to the Sun.",
+  "derivable": true
+ },
+ "23(a)(ii)": {
+  "needs": [
+   "P-kepler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's second law: the Sun–body line sweeps equal areas in equal times.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational potential is work done per unit mass bringing a mass from infinity to the point.",
+  "derivable": false
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-Vg",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "V = −GM/r is a straight line through the origin when plotted against 1/r.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "E-Vg",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of potential against 1/r has magnitude GM; G from the data booklet.",
+  "derivable": true
+ },
+ "23(c)": {
+  "needs": [
+   "E-Vg",
+   "P-energy",
+   "E-Ek"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy gained per kilogram equals the drop in gravitational potential between two radii.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "F-low-mass-star",
+   "P-stellar-equilibrium"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Late stages of a Sun-like star: core contraction, shell fusion, planetary nebula and white dwarf.",
+  "derivable": false
+ },
+ "24(b)(i)": {
+  "needs": [
+   "E-wien"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Peak wavelength is inversely proportional to surface temperature.",
+  "derivable": true
+ },
+ "24(b)(ii)": {
+  "needs": [
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stefan's law links luminosity to radius and surface temperature.",
+  "derivable": true
+ },
+ "24(c)": {
+  "needs": [
+   "D-white-dwarf-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A white dwarf cannot exceed the Chandrasekhar limit of about 1.4 solar masses.",
+  "derivable": false
+ }
+}

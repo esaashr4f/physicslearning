@@ -1122,6 +1122,45 @@ pre.model {
 .cheat .tag { display: inline-block; width: 1.1em; font-weight: 700; } .cheat .tag.w { color: var(--pen); } .cheat .tag.r { color: var(--ok); }
 .cheat ul.wr { list-style: none; padding: 0; } .cheat ul.wr li { margin: 0 0 8px; }
 .cheat table.nm td:first-child { width: 45%; color: var(--pen); } .cheat .spec { font-weight: 400; font-size: 12px; opacity: .85; }
+
+.chooser { min-height: 100vh; display: grid; place-items: center; padding: 32px 16px; background: var(--paper); }
+.chooser-in { max-width: 980px; width: 100%; display: grid; gap: 24px; }
+.chooser header { display: grid; gap: 8px; }
+.chooser h1 { margin: 0; font: 800 clamp(28px, 4vw, 40px)/1.1 var(--f-display); letter-spacing: -.02em; }
+.chooser header p { margin: 0; color: var(--ink-2); }
+.chooser .eyebrow { font: 600 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.chooser-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.choice { all: unset; box-sizing: border-box; cursor: pointer; display: grid; gap: 10px; align-content: start; padding: 22px; border-radius: var(--r); background: var(--surface); border: 1px solid var(--rule); transition: border-color .15s, transform .15s; min-width: 0; }
+.choice:hover:not(:disabled), .choice:focus-visible { border-color: var(--accent); transform: translateY(-2px); }
+.choice:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.choice .code { justify-self: start; font: 600 11px/1 var(--f-mono); letter-spacing: .08em; padding: 4px 6px; border: 1.5px solid currentColor; border-radius: 4px; }
+.choice b { font: 800 24px/1.1 var(--f-display); }
+.choice .txt { color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+.choice small { color: var(--accent); font: 600 12px/1.2 var(--f-mono); }
+.choice.soon { cursor: default; opacity: .6; border-style: dashed; }
+.chooser-note { font-size: 15px; }
+.course-sw { all: unset; cursor: pointer; display: grid; gap: 2px; margin: 8px 12px 16px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 8px; font-size: 13px; font-weight: 600; }
+.course-sw small { font-weight: 400; color: var(--ink-3); font-size: 12px; }
+.course-sw:hover, .course-sw:focus-visible { border-color: var(--accent); }
+.coursepill { all: unset; cursor: pointer; font: 600 12px/1 var(--f-mono); padding: 7px 10px; border: 1.5px solid var(--accent); color: var(--accent); border-radius: 999px; white-space: nowrap; }
+.coursepill:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 900px) { .coursepill { grid-column: 1; grid-row: 1; justify-self: start; padding: 6px 9px; font-size: 11px; } .backbtn ~ .coursepill { display: none; } }
+.al-exams { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.al-exam { display: grid; gap: 4px; } .al-exam small { color: var(--ink-3); font-size: 13px; } .al-exam b { font: 800 30px/1.1 var(--f-display); }
+.al-exam .muted, .muted { color: var(--ink-3); font-size: 13px; }
+.al-h { font: 700 18px/1.2 var(--f-display); margin: 0 0 12px; }
+.al-phases { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.al-phases li { display: grid; gap: 4px; } .al-phases small { color: var(--accent); font-weight: 600; font-size: 13px; } .al-phases b { font-size: 17px; } .al-phases p { margin: 0; color: var(--ink-2); line-height: 1.5; }
+.al-built { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 10px; }
+.al-built button { all: unset; cursor: pointer; box-sizing: border-box; display: grid; gap: 4px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r); padding: 16px; }
+.al-built button:hover, .al-built button:focus-visible { border-color: var(--accent); }
+.al-built span { color: var(--ink-2); font-size: 14px; }
+.al-tbl { border-collapse: collapse; width: 100%; font-size: 13px; }
+.al-tbl th, .al-tbl td { text-align: left; padding: 6px 8px; border-top: 1px solid var(--rule); white-space: nowrap; }
+.al-tbl th { font: 600 11px/1.2 var(--f-mono); color: var(--ink-3); border-top: 0; }
+.al-tbl td:first-child { white-space: normal; min-width: 180px; }
+.al-an .seg { display: flex; flex-wrap: wrap; }
+.msnote{margin:8px 0;padding:8px 12px;border-left:3px solid #c2410c;background:color-mix(in srgb,#c2410c 8%,transparent);border-radius:6px;font-size:14px;line-height:1.45}.msnote b{color:#c2410c;margin-right:4px}
 </style>
 
 <div id="root"></div>
@@ -1136,8 +1175,24 @@ const { useState, useEffect, useRef, useMemo, useCallback } = React;
 const html = htm.bind(React.createElement);
 pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const COURSE = (() => { try { const v = JSON.parse(localStorage.getItem("physics:course")); return ["as", "al", "combined"].includes(v) ? v : null; } catch { return null; } })();
+const AL = COURSE === "al";
+const setCourse = c => { try { if (c) localStorage.setItem("physics:course", JSON.stringify(c)); else localStorage.removeItem("physics:course"); } catch {} try { history.replaceState(null, "", location.pathname + location.search); } catch {} location.reload(); };
+const DATA = AL ? "data/al/" : "data/", PDF = AL ? "pdf/al/" : "pdf/";
+const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills"]);
 
-const SESSIONS = [
+const SESSIONS = AL ? [
+  { slug: "specimen", y: "SAM", m: "Specimen", label: "Specimen" },
+  { slug: "jun2017", y: "2017", m: "June", label: "June 2017" },
+  { slug: "jun2018", y: "2018", m: "June", label: "June 2018" },
+  { slug: "jun2019", y: "2019", m: "June", label: "June 2019" },
+  { slug: "nov2020", y: "2020", m: "Nov", label: "November 2020" },
+  { slug: "nov2021", y: "2021", m: "Nov", label: "November 2021" },
+  { slug: "jun2022", y: "2022", m: "June", label: "June 2022" },
+  { slug: "jun2023", y: "2023", m: "June", label: "June 2023" },
+  { slug: "jun2024", y: "2024", m: "June", label: "June 2024" },
+  { slug: "jun2025", y: "2025", m: "June", label: "June 2025" },
+] : [
   { slug: "specimen", y: "SAM", m: "Specimen", label: "Specimen" },
   { slug: "jun2016", y: "2016", m: "June", label: "June 2016" },
   { slug: "jun2017", y: "2017", m: "June", label: "June 2017" },
@@ -1159,12 +1214,13 @@ const GRAPHS = { slug: "graphs", y: "Claude", m: "Graphs", label: "Claude Paper:
 const COMBOS = [{ slug: "combo1", y: "Combo", m: "A", label: "Combination Paper A" }, { slug: "combo2", y: "Combo", m: "B", label: "Combination Paper B" }];
 const EXT = [{ slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 1, ext: { own: true, pdf: true, noms: true, ms: "https://www.exampaperspractice.co.uk/wp-content/uploads/Mark-scheme_-June-2026-H156_01.pdf.pdf", site: "Exam Papers Practice" } }, { slug: "jun2026", y: "2026", m: "June", label: "June 2026 (unofficial copy)", only: 2, ext: { own: true, pdf: true } }];
 const EXTMAP = Object.fromEntries(EXT.map(s => [s.only + ":" + s.slug, s])); const extOf = sel => EXTMAP[sel.paper + ":" + sel.slug];
-const RAIL = [...SESSIONS, ...EXT, COVER, SUPP, DEFS, UNITS, GRAPHS, ...COMBOS]; EXT.forEach(s => SLABEL[s.slug] = s.label); SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; SLABEL.defs = DEFS.label; SLABEL.units = UNITS.label; SLABEL.graphs = GRAPHS.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
+const RAIL = AL ? [...SESSIONS] : [...SESSIONS, ...EXT, COVER, SUPP, DEFS, UNITS, GRAPHS, ...COMBOS]; EXT.forEach(s => SLABEL[s.slug] = s.label); SLABEL.cover = COVER.label; SLABEL.supp = SUPP.label; SLABEL.defs = DEFS.label; SLABEL.units = UNITS.label; SLABEL.graphs = GRAPHS.label; COMBOS.forEach(c => SLABEL[c.slug] = c.label);
 const REAL = new Set(SESSIONS.map(s => s.slug)); const isReal = slug => REAL.has(slug); const isCombo = slug => /^combo/.test(slug);
 const railFor = paper => RAIL.filter(s => !s.only || s.only === paper);
 const goQuestion = (paper, slug, q) => dispatchEvent(new CustomEvent("h156-open", { detail: { paper, slug, q } }));
-const ER_AVAIL = new Set(["jun2018", "jun2019", "nov2020", "jun2022", "jun2023", "jun2024", "jun2025"]);
-const PAPERS = { 1: { name: "Paper 1", sub: "Breadth in physics" }, 2: { name: "Paper 2", sub: "Depth in physics" } };
+const ER_AVAIL = new Set(AL ? ["jun2018", "jun2019", "nov2020", "nov2021", "jun2022", "jun2023", "jun2024", "jun2025"] : ["jun2018", "jun2019", "nov2020", "jun2022", "jun2023", "jun2024", "jun2025"]);
+const PAPERS = AL ? { 1: { name: "Paper 1", sub: "Modelling physics", total: 100, mins: 135 }, 2: { name: "Paper 2", sub: "Exploring physics", total: 100, mins: 135 }, 3: { name: "Paper 3", sub: "Unified physics", total: 70, mins: 90 } } : { 1: { name: "Paper 1", sub: "Breadth in physics", total: 70, mins: 90 }, 2: { name: "Paper 2", sub: "Depth in physics", total: 70, mins: 90 } };
+const PAPER_IDS = AL ? [1, 2, 3] : [1, 2];
 const TYPE_LABEL = {
   "mcq": "Multiple choice", "define-state": "Define / state", "describe": "Describe", "explain": "Explain",
   "calculation-single-step": "Single-step calculation", "calculation-multi-step": "Multi-step calculation",
@@ -1175,8 +1231,8 @@ const TYPE_LABEL = {
 };
 const tl = t => TYPE_LABEL[t] || t;
 const store = {
-  get(k, d) { try { const v = localStorage.getItem("h156:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("h156:" + k, JSON.stringify(v)); } catch {} },
+  get(k, d) { try { const v = localStorage.getItem((AL ? "h556:" : "h156:") + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem((AL ? "h556:" : "h156:") + k, JSON.stringify(v)); } catch {} },
 };
 const qKey = q => {
   // sort key for "12(b)(ii)" like labels
@@ -1380,10 +1436,10 @@ function Bench({ data, sel, setSel }) {
     if (q.qp_page) setJumpL({ page: q.qp_page, nonce: Math.random() });
     if (q.ms_page) { setRight("ms"); setJumpR({ page: q.ms_page, nonce: Math.random() }); }
   };
-  const qpUrl = `pdf/p${paper}-${slug}-qp.pdf`;
+  const qpUrl = `${PDF}p${paper}-${slug}-qp.pdf`;
   useEffect(() => { if (right === "er" && !ER_AVAIL.has(slug)) setRight("ms"); }, [slug]);
   const X = extOf(sel), noMs = !!(X && X.ext.noms);
-  const msUrl = right === "ms" && noMs ? "pdf/booklet.pdf" : right === "ms" ? `pdf/p${paper}-${slug}-ms.pdf` : right === "er" ? `pdf/p${paper}-${slug}-er.pdf` : "pdf/booklet.pdf";
+  const msUrl = right === "ms" && noMs ? "pdf/booklet.pdf" : right === "ms" ? `${PDF}p${paper}-${slug}-ms.pdf` : right === "er" ? `${PDF}p${paper}-${slug}-er.pdf` : "pdf/booklet.pdf";
   const sess = SLABEL[slug];
 
   const onDown = (e) => {
@@ -1560,7 +1616,7 @@ function mdLite(t) { return String(t || "").split(/\*\*(.+?)\*\*/g).map((x, i) =
 function paras(t) { return String(t || "").split(/\n\n+/).map((x, i) => html`<p key=${i}>${mdLite(x)}</p>`); }
 function Explained({ p }) {
   const key = p.paper + ":" + p.slug; const [d, setD] = useState(() => EXPL[key] && EXPL[key].data || null); const [open, setOpen] = useState(false);
-  useEffect(() => { if (!open || d) return; if (!EXPL[key]) EXPL[key] = { prom: fetch("data/explain/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (EXPL[key].data = j)) }; EXPL[key].prom.then(setD).catch(() => setD([])); }, [open]);
+  useEffect(() => { if (!open || d) return; if (!EXPL[key]) EXPL[key] = { prom: fetch(DATA + "explain/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (EXPL[key].data = j)) }; EXPL[key].prom.then(setD).catch(() => setD([])); }, [open]);
   const e = d && d.find(x => String(x.q) === String(p.q));
   return html`<details class="kn xp" onToggle=${ev => setOpen(ev.currentTarget.open)}><summary>Explained from scratch</summary>
     ${!d ? html`<p class="shared">Loading…</p>` : !e ? html`<p class="shared">Not written for this part yet.</p>` : html`<div class="xpb">
@@ -1579,7 +1635,7 @@ function Explained({ p }) {
 const IDEAL_AVAIL = new Set(["1:jun2026", "2:jun2026"]); const IDEAL = {};
 function Ideal({ p }) {
   const key = p.paper + ":" + p.slug; const [d, setD] = useState(() => IDEAL[key] && IDEAL[key].data || null); const [open, setOpen] = useState(false);
-  useEffect(() => { if (!open || d) return; if (!IDEAL[key]) IDEAL[key] = { prom: fetch("data/ideal/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (IDEAL[key].data = j)) }; IDEAL[key].prom.then(setD).catch(() => setD([])); }, [open]);
+  useEffect(() => { if (!open || d) return; if (!IDEAL[key]) IDEAL[key] = { prom: fetch(DATA + "ideal/p" + p.paper + "-" + p.slug + ".json").then(r => r.json()).then(j => (IDEAL[key].data = j)) }; IDEAL[key].prom.then(setD).catch(() => setD([])); }, [open]);
   const e = d && d.find(x => String(x.q) === String(p.q));
   return html`<details class="kn ideal" onToggle=${ev => setOpen(ev.currentTarget.open)}><summary>Ideal answer</summary>
     ${!d ? html`<p class="shared">Loading…</p>` : !e ? html`<p class="shared">Not written for this part yet.</p>` : html`<div class="idb">
@@ -1594,6 +1650,7 @@ function PartNote({ p, showAnswer, nm, er, rc }) {
   return html`<div class="note">
     <header><b>${p.q}</b><span class="pill mk">${p.marks} mark${p.marks == 1 ? "" : "s"}</span><span class="pill ty">${tl(p.type)}</span>${p.command_word && html`<span class="pill">${p.command_word}</span>`}${p.withdrawn && html`<span class="pill mk">Withdrawn by OCR</span>`}</header>
     ${showAnswer && p.answer && html`<div class="ans">${p.answer}</div>`}
+    ${showAnswer && p.ms_note ? html`<div class="msnote"><b>${p.ms_note.verdict === "error" ? "Mark scheme error" : "Mark scheme quirk"}</b> ${p.ms_note.note}</div>` : null}
     ${showAnswer && html`<details>
       <summary>Examiner notes</summary>
       ${p.marking_points?.length ? html`<div class="blk"><span class="h">Marking points</span>${L(p.marking_points)}</div>` : null}
@@ -1636,7 +1693,7 @@ function ExtBench({ data, sel }) {
     <div class="ext-head">
       <h2>${PAPERS[sel.paper].name} · June 2026</h2>
       ${S.ext.own ? html`<p>Your own copy, stored in this app for personal use only. Do the paper, then use the notes below to mark and learn from it. ${parts.length ? `${parts.length} parts · ${total} marks.` : ""}</p>
-      <div class="ext-btns"><a class="btn" href=${`pdf/p${sel.paper}-${sel.slug}-qp.pdf`} target="_blank" rel="noopener">Open question paper</a><a class="btn ghost" href=${`pdf/p${sel.paper}-${sel.slug}-ms.pdf`} target="_blank" rel="noopener">Open mark scheme</a></div>
+      <div class="ext-btns"><a class="btn" href=${`${PDF}p${sel.paper}-${sel.slug}-qp.pdf`} target="_blank" rel="noopener">Open question paper</a><a class="btn ghost" href=${`${PDF}p${sel.paper}-${sel.slug}-ms.pdf`} target="_blank" rel="noopener">Open mark scheme</a></div>
       <p class="shared">Tip: Library › Full papers shows it side by side with the mark scheme, and jumps to each question.</p>
       <p class="shared">Checked against an independent walkthrough of the same paper. Not included in the analysis pages, which are built from OCR's released papers.</p>` : html`<p>OCR hasn't released this paper publicly yet, so it isn't stored here. Open the free copy on ${S.ext.site}, work through it, then use the notes below to mark and learn from it. ${parts.length ? `${parts.length} parts · ${total} marks.` : ""}</p>
       <div class="ext-btns"><a class="btn" href=${S.ext.qp} target="_blank" rel="noopener noreferrer">Open question paper ↗</a><a class="btn ghost" href=${S.ext.ms} target="_blank" rel="noopener noreferrer">Open mark scheme ↗</a></div>
@@ -1660,7 +1717,7 @@ function QBench({ data, sel }) {
   const [practice, setPractice] = useState(() => store.get("practice", true));
   const [shown, setShown] = useState({});
   const mainRef = useRef(null); const lenis = useLenis(mainRef);
-  const qpUrl = `pdf/p${paper}-${slug}-qp.pdf`, msUrl = `pdf/p${paper}-${slug}-ms.pdf`;
+  const qpUrl = `${PDF}p${paper}-${slug}-qp.pdf`, msUrl = `${PDF}p${paper}-${slug}-ms.pdf`;
   useEffect(() => { store.set("practice", practice); }, [practice]);
   useEffect(() => { setCur(0); setShown({}); }, [paper, slug]);
   useEffect(() => {
@@ -1752,7 +1809,7 @@ function QBench({ data, sel }) {
 }
 
 /* ---------- Specification coverage ---------- */
-const MODULES = { "1": "Development of practical skills in physics", "2": "Foundations of physics", "3": "Forces and motion", "4": "Electrons, waves and photons" };
+const MODULES = { "1": "Development of practical skills in physics", "2": "Foundations of physics", "3": "Forces and motion", "4": "Electrons, waves and photons" , ...(AL ? { "5": "Newtonian world and astrophysics", "6": "Particles and medical physics" } : {}) };
 function SpecView({ data, open, query }) {
   const ref = useRef(null); useLenis(ref);
   const spec = data.spec || { sections: {}, outcomes: [] };
@@ -1812,7 +1869,7 @@ function SpecView({ data, open, query }) {
   if (!spec.outcomes.length) return html`<div class="ins" ref=${ref}><div class="ins-inner"><div class="hero"><h2>Specification not loaded</h2></div></div></div>`;
   return html`<div class="ins" ref=${ref}><div class="ins-inner">
     <div class="hero">
-      <span class="eyebrow">OCR A · H156 specification · ${leafs.length} learning outcomes</span>
+      <span class="eyebrow">OCR A · ${AL ? "H556" : "H156"} specification · ${leafs.length} learning outcomes</span>
       <h2>What the papers <em>cover</em>, and what they don't</h2>
       <p>Every past-paper question part (like 3(b)(ii)) is labelled with the learning outcomes it tests: the individual points in the OCR specification. Click any outcome to list every question on it, then open one to see it beside its mark scheme.</p>
       <div class="stats">
@@ -2666,7 +2723,7 @@ function MockExam({ data, onSaved }) {
   useEffect(() => { if (!running) return; const id = setInterval(() => setElapsed(e => e + 1), 1000); return () => clearInterval(id); }, [running]);
   const max = parts.filter(p => !p.withdrawn).reduce((t, p) => t + (+p.marks || 0), 0); const got = Object.values(scores).reduce((a, b) => a + b, 0);
   const mm = String(Math.floor(elapsed / 60)).padStart(2, "0"), ss = String(elapsed % 60).padStart(2, "0"); const limitMin = ["supp", "defs", "units", "graphs"].includes(slug) ? Math.round(max * 1.25) : 90; const over = elapsed > limitMin * 60;
-  const qpUrl = `pdf/p${paper}-${slug}-qp.pdf`, msUrl = `pdf/p${paper}-${slug}-ms.pdf`;
+  const qpUrl = `${PDF}p${paper}-${slug}-qp.pdf`, msUrl = `${PDF}p${paper}-${slug}-ms.pdf`;
   if (phase === "setup") return html`<div class="lesson">
     <h3>Mock exam</h3><p class="lead">Sit a full paper against the clock, then mark yourself part by part against the real mark scheme. Your score, the grade it would have earned that year and every mark you drop feed the progress dashboard.</p>
     <div class="dd-tools"><div class="seg">${[1, 2].map(p => html`<button key=${p} aria-pressed=${paper === p} onClick=${() => { setPaper(p); if (p !== 1 && ["supp", "defs", "units", "graphs"].includes(slug)) setSlug("cover"); }}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}</div>
@@ -3012,7 +3069,7 @@ function DefDrill({ data, open }) {
           return html`<div class="blk"><span class="h">As the mark schemes word it (${refs.length} past question${refs.length === 1 ? "" : "s"})</span>
             ${refs.slice(0, 2).map(q => { const reg = data.regions[`p${q.paper}-${q.slug}`]; const u = msUnitFor(reg, q.q); return html`<div class="dd-ref" key=${q.paper + q.slug + q.q}>
               <button class="link" onClick=${() => open(q.paper, q.slug, q)}>P${q.paper} ${SLABEL[q.slug]} Q${q.q} · ${q.marks} mark${q.marks == 1 ? "" : "s"} →</button>
-              ${u ? u.segs.map((sg, j) => html`<${Crop} key=${j} url=${`pdf/p${q.paper}-${q.slug}-ms.pdf`} seg=${sg} box=${reg.ms} side="ms" />`) : html`<span class="shared">Mark scheme row not located; open the question to see it.</span>`}
+              ${u ? u.segs.map((sg, j) => html`<${Crop} key=${j} url=${`${PDF}p${q.paper}-${q.slug}-ms.pdf`} seg=${sg} box=${reg.ms} side="ms" />`) : html`<span class="shared">Mark scheme row not located; open the question to see it.</span>`}
             </div>`; })}
             ${refs.length > 2 ? html`<div style=${{ display: "flex", flexWrap: "wrap", gap: "4px 10px" }}><span class="shared">Also asked:</span>${refs.slice(2).map(q => html`<button key=${q.paper + q.slug + q.q} class="link" style=${{ font: "500 12px/1.4 var(--f-mono)" }} onClick=${() => open(q.paper, q.slug, q)}>P${q.paper} ${SLABEL[q.slug]} Q${q.q}</button>`)}</div>` : null}
           </div>`; })()}
@@ -3297,6 +3354,7 @@ function Insights({ data, open }) {
             </button>
             ${on && html`<div class="qdetail">
               <div class="blk"><span class="h">Answer</span><span class="ans">${q.answer || "—"}</span>
+                ${q.ms_note ? html`<div class="msnote"><b>${q.ms_note.verdict === "error" ? "Mark scheme error" : "Mark scheme quirk"}</b> ${q.ms_note.note}</div>` : null}
                 ${q.equations?.length ? html`<span class="h" style=${{ marginTop: "8px" }}>Equations</span><span class="ans">${q.equations.join("  ·  ")}</span>` : null}
                 <button class="link" style=${{ marginTop: "8px" }} onClick=${() => open(q.paper, q.slug, q)}>Open in the viewer →</button></div>
               <div class="blk"><span class="h">Marking points</span>${L(q.marking_points)}</div>
@@ -3490,7 +3548,12 @@ const ICONS = {
 function Icon({ n, size = 18 }) {
   return html`<svg class="ico" width=${size} height=${size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d=${ICONS[n]} /></svg>`;
 }
-const NAV = [
+const NAV = AL ? [
+  { group: null, items: [["home", "Today"]] },
+  { group: "Learn", items: [["spec", "Specification"], ["knowledge", "Knowledge checklist"], ["skills", "Maths and practical skills"]] },
+  { group: "Practise", items: [["questions", "Past questions"]] },
+  { group: "Reference", items: [["papers", "Full papers"], ["analysis", "Paper analysis"]] },
+] : [
   { group: null, items: [["home", "Study plan"]] },
   { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["words", "Words explained"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["givens", "The Givens"], ["gaps", "Final gap check"]] },
   { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["practice", "Practice set"], ["progress", "My progress"]] },
@@ -3736,6 +3799,95 @@ function Home({ data, nav, openSpec }) {
 }
 
 /* ---------- App ---------- */
+
+const EXAMS_AL = [{ p: 1, d: "2027-05-21T09:00:00", when: "Friday 21 May 2027, morning" }, { p: 2, d: "2027-05-27T13:30:00", when: "Thursday 27 May 2027, afternoon" }, { p: 3, d: "2027-06-08T09:00:00", when: "Tuesday 8 June 2027, morning" }];
+function CourseChooser({ combined }) {
+  const days = Math.max(0, Math.ceil((new Date(EXAMS_AL[0].d) - new Date()) / 864e5));
+  const opts = [
+    { id: "as", code: "H156", title: "AS level", text: "Modules 1 to 4. Two papers of 70 marks. Everything built so far: questions, concepts, Claude Papers, mock exams and progress.", meta: "22 papers · 825 question parts" },
+    { id: "al", code: "H556", title: "A level", text: "Modules 1 to 6. Papers 1 and 2 (100 marks each) and Paper 3 (70 marks). Your exams: 21 May, 27 May and 8 June 2027.", meta: days + " days to Paper 1" },
+    { id: "combined", code: "1–6", title: "Combined", text: "Where AS and A level overlap. We are still designing this one together, so it is a placeholder for now.", meta: "Being designed" },
+  ];
+  return html`<div class="chooser"><div class="chooser-in">
+    <header><p class="eyebrow">OCR A Physics</p><h1>What are you studying today?</h1><p>You can switch at any time from the top bar. Your progress is kept separately for each course.</p></header>
+    ${combined ? html`<div class="panel chooser-note"><b>Combined isn't built yet.</b> We'll design it together. Pick AS level or A level for now.</div>` : null}
+    <div class="chooser-grid">${opts.map(o => html`<button key=${o.id} class=${"choice" + (o.id === "combined" ? " soon" : "")} onClick=${() => setCourse(o.id)} disabled=${o.id === "combined"}>
+      <span class="code">${o.code}</span><b>${o.title}</b><span class="txt">${o.text}</span><small>${o.meta}</small></button>`)}</div>
+  </div></div>`;
+}
+function ALHome({ data, nav }) {
+  const now = new Date();
+  const left = EXAMS_AL.map(e => ({ ...e, days: Math.ceil((new Date(e.d) - now) / 864e5) }));
+  const weeks = Math.max(0, Math.floor(left[0].days / 7));
+  const parts = data.all.filter(q => !q.withdrawn);
+  const byP = PAPER_IDS.map(p => ({ p, n: parts.filter(q => q.paper === p).length, sess: new Set(parts.filter(q => q.paper === p).map(q => q.slug)).size }));
+  const phases = [
+    { w: "Now to mid February", t: "Module 5", d: "Thermal physics and ideal gases first (least AS background needed), then circular motion, gravitational fields, oscillations and astrophysics. Repair the Module 1 to 4 topics each one builds on just before it." },
+    { w: "Mid February to late March", t: "Module 6", d: "Electric fields side by side with your Module 5 gravitational fields notes (the equations have the same shape), then electromagnetism, then the three exponential topics as one block: capacitors, radioactive decay, X-ray attenuation. Particle physics and medical imaging on lighter days." },
+    { w: "April to the exams", t: "Full papers", d: "Timed A level papers, marked against the real mark schemes, then fix the weakest topics. Paper 3 practice last, since it mixes everything." },
+  ];
+  return html`<div class="ins"><div class="ins-inner pg">
+    <header class="page-head"><h1>A level Physics</h1><p>OCR A (H556). ${weeks} weeks until Paper 1.</p></header>
+    <section class="al-exams">${left.map(e => html`<div class="panel al-exam" key=${e.p}><small>${PAPERS[e.p].name} · ${PAPERS[e.p].sub}</small><b>${e.days} days</b><span>${e.when}</span><span class="muted">${PAPERS[e.p].total} marks · ${PAPERS[e.p].mins === 135 ? "2 h 15" : "1 h 30"}</span></div>`)}</section>
+    <section><h2 class="al-h">Plan</h2><ol class="al-phases">${phases.map((ph, i) => html`<li key=${i} class="panel"><small>${ph.w}</small><b>${ph.t}</b><p>${ph.d}</p></li>`)}</ol></section>
+    <section><h2 class="al-h">In the app so far</h2>
+      <div class="al-built">${byP.map(x => html`<button class="panel" key=${x.p} onClick=${() => { dispatchEvent(new CustomEvent("h156-open", { detail: { paper: x.p, slug: SESSIONS[SESSIONS.length - 1].slug, q: null } })); }}><b>${PAPERS[x.p].name}</b><span>${x.n ? `${x.n} question parts from ${x.sess} exam series` : "Being analysed"}</span></button>`)}</div>
+      <p class="muted">Past questions, full papers, the specification and the paper analysis work now. Topics, definitions, Claude Papers, mock exams and progress tracking for A level are on the way.</p>
+    </section>
+  </div></div>`;
+}
+const MODS_AL = { M1: "Practical skills", M2: "Foundations", M3: "Forces and motion", M4: "Electrons, waves and photons", M5: "Newtonian world and astrophysics", M6: "Particles and medical physics" };
+const pctOf = (v, t) => t ? Math.round(v / t * 100) : 0;
+function ALBars({ rows, total, fmt }) {
+  const max = Math.max(1, ...rows.map(r => r.v));
+  return html`<div class="bars">${rows.map(r => html`<div class="bar" key=${r.k} title=${r.title || ""}><span>${r.label}</span><span class="track"><i style=${{ width: (r.v / max * 100) + "%" }}></i></span><span class="v">${fmt ? fmt(r) : pctOf(r.v, total) + "%"}</span></div>`)}</div>`;
+}
+function ALAnalysis({ data, open, openSpec }) {
+  const all = useMemo(() => data.all.filter(q => !q.withdrawn), [data.all]);
+  const [fp, setFp] = useState("all");
+  const src = useMemo(() => fp === "all" ? all : all.filter(q => String(q.paper) === fp), [all, fp]);
+  const T = src.reduce((s, q) => s + (+q.marks || 0), 0);
+  const sessions = useMemo(() => SESSIONS.filter(s => all.some(q => q.slug === s.slug)), [all]);
+  const sum = (arr, f) => { const m = {}; for (const q of arr) { const ks = f(q); const list = Array.isArray(ks) ? ks : [ks]; for (const k of list) if (k) m[k] = (m[k] || 0) + (+q.marks || 0) / (Array.isArray(ks) ? 1 : 1); } return m; };
+  const mod = useMemo(() => sum(src, q => (q.topic_module || "").slice(0, 2)), [src]);
+  const asShare = pctOf(["M1", "M2", "M3", "M4"].reduce((s, k) => s + (mod[k] || 0), 0), T);
+  const types = useMemo(() => Object.entries(sum(src, q => q.type)).sort((a, b) => b[1] - a[1]), [src]);
+  const diff = useMemo(() => sum(src, q => "d" + q.difficulty), [src]);
+  const codes = useMemo(() => { const m = { B: 0, C: 0, M: 0, A: 0 }; for (const q of src) for (const mp of q.marking_points || []) { const c = /^([BCMA])\d/.exec(String(mp).trim()); if (c) m[c[1]]++; } return m; }, [src]);
+  const codeT = Object.values(codes).reduce((a, b) => a + b, 0);
+  const moves = useMemo(() => Object.entries(sum(src, q => [...new Set(q.moves || [])])).sort((a, b) => b[1] - a[1]), [src]);
+  const topics = useMemo(() => { const m = {}; for (const q of src) { const t = (q.topic || "").trim(); if (!t) continue; const code = t.split(" ")[0]; const o = m[code] ||= { code, name: t.slice(code.length).trim(), marks: 0, sess: new Set(), n: 0 }; o.marks += +q.marks || 0; o.sess.add(q.slug); o.n++; } return Object.values(m).sort((a, b) => b.marks - a.marks); }, [src]);
+  const nSess = new Set(src.map(q => q.slug)).size || 1;
+  const perSess = useMemo(() => sessions.map(s => { const qs = src.filter(q => q.slug === s.slug); const t = qs.reduce((a, q) => a + (+q.marks || 0), 0); const m = sum(qs, q => (q.topic_module || "").slice(0, 2)); return { s, t, m }; }), [src, sessions]);
+  const gb = data.playbook?.boundaries || {};
+  const gbRows = Object.entries(gb).sort((a, b) => { const y = k => +(k.slice(-4)) + (k.startsWith("nov") ? .5 : 0); return y(a[0]) - y(b[0]); });
+  const label = k => SLABEL[k] || (k === "jun2026" ? "June 2026" : k);
+  const topicN = topics.length;
+  return html`<div class="ins"><div class="ins-inner pg al-an">
+    <header class="page-head"><h1>Paper analysis</h1><p>Built from ${new Set(all.map(q => q.paper + q.slug)).size} A level papers (${sessions.length} exam series), ${all.length} question parts. Every figure is worked out from the tagged papers, so it updates as more series are added.</p></header>
+    <div class="seg" role="group" aria-label="Paper filter">${["all", "1", "2", "3"].map(k => html`<button key=${k} aria-pressed=${fp === k} onClick=${() => setFp(k)}><b>${k === "all" ? "All papers" : PAPERS[k].name}</b><small>${k === "all" ? "H556" : PAPERS[k].sub}</small></button>`)}</div>
+    <div class="stats"><div class="stat"><b>${src.length}</b><span>question parts</span></div><div class="stat"><b>${T}</b><span>marks</span></div><div class="stat"><b>${asShare}%</b><span>of marks on AS content (Modules 1–4)</span></div><div class="stat"><b>${pctOf(diff.d3 || 0, T)}%</b><span>hard marks (difficulty 3)</span></div></div>
+    <section class="cols2">
+      <div class="panel"><h4>Marks by module</h4><${ALBars} total=${T} rows=${Object.keys(MODS_AL).map(k => ({ k, label: k + " " + MODS_AL[k], v: mod[k] || 0 }))} /></div>
+      <div class="panel"><h4>Marks by difficulty</h4><${ALBars} total=${T} rows=${[["d1", "1 · one step or recall"], ["d2", "2 · two or three steps"], ["d3", "3 · unguided or synoptic"]].map(([k, l]) => ({ k, label: l, v: diff[k] || 0 }))} />
+        <h4 style=${{ marginTop: "18px" }}>Mark codes</h4><${ALBars} total=${codeT} rows=${[["B", "B1 · independent mark"], ["C", "C1 · compensatory (working)"], ["M", "M1 · method"], ["A", "A1 · accuracy (answer)"]].map(([k, l]) => ({ k, label: l, v: codes[k] }))} /></div>
+    </section>
+    <section class="cols2">
+      <div class="panel"><h4>Marks by question type</h4><${ALBars} total=${T} rows=${types.map(([k, v]) => ({ k, label: tl(k), v }))} /></div>
+      <div class="panel"><h4>Moves (share of marks needing each)</h4><${ALBars} total=${T} rows=${moves.map(([k, v]) => ({ k, label: k, v }))} /></div>
+    </section>
+    <section class="panel"><h4>Topics by marks</h4><p class="muted" style=${{ margin: "0 0 10px" }}>Each spec sub-section, with the share of marks and how many of the ${nSess} series asked it. Tap one to open it in the specification.</p>
+      <div class="xtw"><table class="al-tbl"><thead><tr><th>Topic</th><th>Marks</th><th>Share</th><th>Series</th></tr></thead><tbody>
+        ${topics.slice(0, topicN).map(t => html`<tr key=${t.code}><td><button class="link" onClick=${() => openSpec(t.code)}>${t.code}</button> ${t.name}</td><td>${t.marks}</td><td>${pctOf(t.marks, T)}%</td><td>${t.sess.size}/${nSess}</td></tr>`)}
+      </tbody></table></div></section>
+    <section class="panel"><h4>Module mix, series by series</h4><div class="xtw"><table class="al-tbl"><thead><tr><th>Series</th>${Object.keys(MODS_AL).map(k => html`<th key=${k}>${k}</th>`)}<th>Marks</th></tr></thead><tbody>
+      ${perSess.filter(r => r.t).map(r => html`<tr key=${r.s.slug}><td>${r.s.label}</td>${Object.keys(MODS_AL).map(k => html`<td key=${k}>${pctOf(r.m[k] || 0, r.t)}%</td>`)}<td>${r.t}</td></tr>`)}
+    </tbody></table></div></section>
+    <section class="panel"><h4>Grade boundaries (raw marks)</h4><p class="muted" style=${{ margin: "0 0 10px" }}>A* and A for each paper and overall, out of 100, 100, 70 and 270.</p><div class="xtw"><table class="al-tbl"><thead><tr><th>Series</th><th>P1 A*</th><th>P1 A</th><th>P2 A*</th><th>P2 A</th><th>P3 A*</th><th>P3 A</th><th>Overall A*</th><th>Overall A</th></tr></thead><tbody>
+      ${gbRows.map(([k, r]) => html`<tr key=${k}><td>${label(k)}</td>${[0, 1, 2, 3].map(i => html`<${React.Fragment} key=${i}><td>${r[i][0]}</td><td>${r[i][1]}</td></${React.Fragment}>`)}</tr>`)}
+    </tbody></table></div></section>
+  </div></div>`;
+}
 function App() {
   const [data, setData] = useState({ all: [], byPaper: {}, ins: {}, regions: {}, ready: false });
   const init = store.get("sel", { paper: 1, slug: "jun2024" });
@@ -3772,7 +3924,7 @@ function App() {
   }, [route.page, route.item, data.ready]);
   useEffect(() => {
     Promise.all(["questions", "insights", "regions", "spec", "playbook", "nearmiss", "examiners", "techniques", "rootcause", "definitions", "knowledge", "subskills", "gaps", "skill-lessons", "textbook", "concepts", "practice", "coverage", "jun2026", "jun2026-p2"]
-      .map((n, i) => fetch(`data/${n}.json`).then(r => r.ok ? r.json() : (i < 3 ? (i ? {} : []) : null)).catch(() => (i < 3 ? (i ? {} : []) : null))))
+      .map((n, i) => (AL && !AL_HAVE.has(n)) ? Promise.resolve(i < 3 ? (i ? {} : []) : null) : fetch(`${DATA}${n}.json`).then(r => r.ok ? r.json() : (i < 3 ? (i ? {} : []) : null)).catch(() => (i < 3 ? (i ? {} : []) : null))))
     .then(([all, ins, regions, spec, playbook, nearmiss, examiners, techniques, rootcause, definitions, knowledge, subskills, gaps, skillLessons, textbook, concepts, practice, coverage, jun2026, jun2026p2]) => {
       KNOW = Object.fromEntries((knowledge?.items || []).map(i => [i.id, i]));
       const rcIndex = {}; for (const r of rootcause?.parts || []) rcIndex[`${r.paper}:${r.slug}:${r.q}`] = r;
@@ -3798,7 +3950,7 @@ function App() {
   const loading = html`<div class="ins"><div class="ins-inner pg"><div class="skel" aria-busy="true" aria-label="Loading"><i></i><i></i><i></i></div></div></div>`;
   const rail = html`<div class="rail">
     <div class="seg" role="group" aria-label="Paper">
-      ${[1, 2].map(p => html`<button key=${p} aria-pressed=${sel.paper === p} onClick=${() => setSel(s => ({ ...s, paper: p, slug: ["supp", "defs", "units", "graphs"].includes(s.slug) && p !== 1 ? "cover" : s.slug, q: null }))}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}
+      ${PAPER_IDS.map(p => html`<button key=${p} aria-pressed=${sel.paper === p} onClick=${() => setSel(s => ({ ...s, paper: p, slug: ["supp", "defs", "units", "graphs"].includes(s.slug) && p !== 1 ? "cover" : s.slug, q: null }))}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}
     </div>
     <div class="sessions" role="group" aria-label="Exam session">
       ${railFor(sel.paper).map(s => { const h = !isReal(s.slug) ? null : hardMarks[`${sel.paper}:${s.slug}`]; const lvl = h == null ? 0 : h >= 16 ? 3 : h >= 9 ? 2 : 1;
@@ -3811,7 +3963,7 @@ function App() {
   const back = v !== "home" && v !== "hub" ? (hubOf(v) || "learn") : null;
   const body = v === "hub" ? html`<${Hub} which=${route.item || "learn"} nav=${nav} counts=${counts} />`
     : !data.ready && v !== "papers" ? loading
-    : v === "home" ? html`<${Home} data=${data} nav=${nav} openSpec=${openSpec} />`
+    : v === "home" ? (AL ? html`<${ALHome} data=${data} nav=${nav} />` : html`<${Home} data=${data} nav=${nav} openSpec=${openSpec} />`)
     : v === "questions" ? html`<div class="with-rail">${rail}<${QBench} data=${data} sel=${sel} /></div>`
     : v === "papers" ? html`<div class="with-rail">${rail}<${Bench} data=${data} sel=${sel} setSel=${setSel} /></div>`
     : v === "concepts" ? html`<${ConceptsView} data=${data} open=${open} goTech=${goTech} item=${route.item} setItem=${id => nav("concepts", id)} />`
@@ -3831,12 +3983,12 @@ function App() {
     : v === "spec" ? html`<${SpecView} data=${data} open=${open} query=${specQ} />`
     : v === "strategy" ? html`<${Playbook} data=${data} open=${open} openSpec=${openSpec} />`
     : v === "textbook" ? html`<${TextbookView} data=${data} open=${open} />`
-    : html`<${Insights} data=${data} open=${open} />`;
+    : AL ? html`<${ALAnalysis} data=${data} open=${open} openSpec=${openSpec} />` : html`<${Insights} data=${data} open=${open} />`;
   return html`
     <div class=${"shell" + (drawer ? " drawer-open" : "")} data-group=${v === "hub" ? (route.item === "library" ? "reference" : route.item) : (P.group || "home").toLowerCase()}>
       <a class="skip" href="#main" onClick=${e => { e.preventDefault(); document.querySelector("main.main")?.focus(); }}>Skip to content</a>
       <aside class="sidenav" aria-label="Sections">
-        <a class="brand" href="#home" onClick=${e => { e.preventDefault(); nav("home"); }}><span class="code">H156</span><span class="name">Physics</span></a>
+        <a class="brand" href="#home" onClick=${e => { e.preventDefault(); nav("home"); }}><span class="code">${AL ? "H556" : "H156"}</span><span class="name">Physics</span></a>
         <button class="side-search" onClick=${() => setPal(true)}><${Icon} n="search" size=${16} /><span>Search</span><kbd>⌘K</kbd></button>
         <nav class="navlist">
           ${NAV.map(g => html`<div class="navgroup" key=${g.group || "top"}>
@@ -3845,7 +3997,8 @@ function App() {
               <${Icon} n=${id} /><span>${label}</span>${counts[id] ? html`<small>${counts[id]}</small>` : null}</a>`)}
           </div>`)}
         </nav>
-        <p class="side-foot">OCR A · AS Physics (H156) · ${SESSIONS.length * 2} papers</p>
+        <p class="side-foot">${AL ? html`OCR A · A level Physics (H556) · ${SESSIONS.length * 3} papers` : html`OCR A · AS Physics (H156) · ${SESSIONS.length * 2} papers`}</p>
+        <button class="course-sw" onClick=${() => setCourse(null)}>Switch course<small>${AL ? "A level" : "AS level"} · change</small></button>
       </aside>
       <div class="scrim" onClick=${() => setDrawer(false)} aria-hidden="true"></div>
       <div class="mainwrap" inert=${drawer ? "" : undefined}>
@@ -3853,6 +4006,7 @@ function App() {
           ${back ? html`<button class="backbtn" onClick=${() => nav("hub", back)} aria-label=${"Back to " + (back === "library" ? "Library" : HUBS[back])}><svg width="11" height="19" viewBox="0 0 11 19" aria-hidden="true"><path d="M9.5 1.5l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${back === "library" ? "Library" : HUBS[back]}</span></button>` : null}
           <div class="crumb">${P.group ? html`<span>${P.group}</span><span aria-hidden="true">/</span>` : null}<b>${v === "hub" ? (route.item === "library" ? "Library" : HUBS[route.item] || "Sections") : P.label}</b></div>
           ${v !== "words" ? html`<a class="wordsbtn" href="#words" onClick=${e => { e.preventDefault(); nav("words"); }} title="Plain meanings of the jargon"><${Icon} n="words" size=${16} /><span>Words explained</span></a>` : null}
+          <button class="coursepill" onClick=${() => setCourse(null)} title="Switch between AS level and A level">${AL ? "A level" : "AS"}</button>
           <button class="searchbtn" onClick=${() => setPal(true)} aria-label="Search"><${Icon} n="search" size=${16} /><span>Search questions, concepts, spec…</span><kbd>⌘K</kbd></button>
         </header>
         <main class="main" id="main" tabindex="-1">${body}</main>
@@ -3865,7 +4019,7 @@ function App() {
     </div>`;
 }
 
-ReactDOM.createRoot(document.getElementById("root")).render(html`<${App} />`);
+ReactDOM.createRoot(document.getElementById("root")).render(COURSE === "as" || COURSE === "al" ? html`<${App} />` : html`<${CourseChooser} combined=${COURSE === "combined"} />`);
 })();
 </script>
 

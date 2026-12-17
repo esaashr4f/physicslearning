@@ -1,0 +1,1075 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "November 2020",
+ "slug": "nov2020",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark that must be seen and that later A marks depend on; A = accuracy/answer mark; C = compensatory method mark that can be credited when later working implies it; B = independent mark that must be seen explicitly.",
+  "Error carried forward (ECF) is given in numerical work for arithmetic (AE), transcription (TE) and power-of-ten (POT) slips within a question, but never for wrong physics or a wrong equation (XP), even if it happens to give the right number.",
+  "Significant figures: if data are to 2 s.f., answers to 2 or more s.f. are accepted; too many s.f. is not penalised; an answer to fewer than 2 s.f. is penalised once only in the whole paper, unless the guidance says otherwise (e.g. 'give your answer to 2 s.f.').",
+  "General rule for Section B / structured questions: when substituting into an equation, any subject of the equation is allowed unless the guidance says otherwise.",
+  "Level-of-response questions (marked *): 6 marks in three levels (L1 = 1-2, L2 = 3-4, L3 = 5-6); the examiner chooses the level from the descriptor and then the mark within it from how well the line of reasoning is communicated; indicative points are a guide, not a checklist.",
+  "Conventions: '/' separates acceptable alternatives; Not/Reject = no credit; Ignore = irrelevant; Allow = acceptable; words in brackets are not essential; underlined words must appear; AW = alternative wording; ORA = or reverse argument; CON = a contradiction loses the mark; BOD = benefit of doubt.",
+  "Paper 3 has no sections; all questions are structured, with two level-of-response items (3(b), 5(d)).",
+  "Show-that questions carry A0 for the given value: the marks are for the visible working; working backwards from the given value is not credited.",
+  "For worst-fit line uncertainty questions, the final uncertainty must be quoted to the same number of decimal places as the value."
+ ],
+ "questions": [
+  {
+   "q": "1(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "force on charge between parallel plates",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the electric force on a 9.0 nC ball between plates 8.0 cm apart at 4.0 kV is 4.5 × 10⁻⁴ N.",
+   "answer": "E = 4000/0.080 = 5.0 × 10⁴ V m⁻¹; F = QE = 4.5 × 10⁻⁴ N",
+   "marking_points": [
+    "C1: F = QE with E = V/d (or E = 5.0 × 10⁴ V m⁻¹)",
+    "A1: 9.0 × 10⁻⁹ × 4000 / 0.080 shown giving 4.5 × 10⁻⁴ N"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 8.0 instead of 0.080 m",
+    "Using 4.0 instead of 4000 V"
+   ],
+   "equations": [
+    "E = V/d",
+    "F = QE"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "chain",
+    "show-that",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "E from V/d feeds F = QE; given value to reach."
+  },
+  {
+   "q": "1(a)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.3 Equilibrium",
+   "subtopic": "forces on a charged pendulum bob",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw and label the three forces on the charged ball hanging in equilibrium between the plates.",
+   "answer": "Weight down, tension along thread, electric force horizontal away from positive plate",
+   "marking_points": [
+    "B1 ×2: weight vertically down; tension along the string; electric force horizontal (towards the negative plate) — all three for 2, two for 1"
+   ],
+   "allow_reject_ignore": [
+    "Max 1 mark if more than three arrows",
+    "Ignore positions of arrows",
+    "Not 'gravity', 'electric field' or 'electromagnetic'"
+   ],
+   "pitfalls": [
+    "Labelling 'gravity' or 'electric field' instead of the forces",
+    "Drawing an extra 'repulsion' arrow"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Correct directions of three forces in equilibrium."
+  },
+  {
+   "q": "1(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 6,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.3 Equilibrium",
+   "subtopic": "moments for deflected charged pendulum",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Take moments about the pivot (or otherwise) to show the ball's sideways displacement is 1.8 cm.",
+   "answer": "0.030 × x = 4.5 × 10⁻⁴ × 120 gives x = 1.8 cm",
+   "marking_points": [
+    "M1: weight × x as one side of the moments equation",
+    "M1: electric force × 120 cm as the other side",
+    "A0: x = 1.8 cm"
+   ],
+   "allow_reject_ignore": [
+    "Alternative: angle ≈ 1° then x = 120 sin θ"
+   ],
+   "pitfalls": [
+    "Using the wrong perpendicular distances",
+    "Mixing cm and m on the two sides"
+   ],
+   "equations": [
+    "Wx = Fl",
+    "tan θ = F/W"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Perpendicular distances for each moment to reach given value."
+  },
+  {
+   "q": "1(b)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 3,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "charge shuttle oscillating between plates",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain the effect of moving the plates closer on the ball's deflection and why it then shuttles between plates.",
+   "answer": "Field and force increase, ball deflects further until touching negative plate, gains negative charge, is repelled; repeats",
+   "marking_points": [
+    "B1: electric field strength / force increases",
+    "B1: ball deflected further and touches the negative plate",
+    "B1: ball takes on the plate's (negative) charge when it touches",
+    "B1: it is then repelled from that plate and attracted to the other, so the cycle repeats"
+   ],
+   "allow_reject_ignore": [
+    "Must be clear which force increases",
+    "Must convey a repeating cycle"
+   ],
+   "pitfalls": [
+    "Saying the force decreases",
+    "Not explaining the change of charge on contact"
+   ],
+   "equations": [
+    "E = V/d"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Linked chain: smaller d → bigger E → contact → charge transfer → repulsion."
+  },
+  {
+   "q": "1(c)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.1.1 Charge",
+   "subtopic": "oscillation frequency from current and charge per cycle",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the shuttle frequency when 9.0 nC crosses per oscillation and the circuit current is 3.2 × 10⁻⁸ A.",
+   "answer": "3.6 Hz",
+   "marking_points": [
+    "C1: I = Qf (or Q = It)",
+    "A1: f = 3.2 × 10⁻⁸ / 9.0 × 10⁻⁹ = 3.6 Hz"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Doubling or halving the charge per cycle"
+   ],
+   "equations": [
+    "I = Qf"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Relate current to charge per cycle times frequency."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.1 Capacitors",
+   "subtopic": "charge sharing between capacitors",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show",
+   "context": "Show the final p.d. when a charged capacitor shares its charge with an uncharged one.",
+   "answer": "EC₀ = V(C + C₀), so V = C₀E/(C + C₀)",
+   "marking_points": [
+    "M1: Q = EC₀ initially or Q = V(C + C₀) finally (parallel)",
+    "A1: the two equated to give V = C₀E/(C + C₀)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Treating the capacitors as in series",
+    "Not using charge conservation"
+   ],
+   "equations": [
+    "Q = CV",
+    "C_total = C₁ + C₂"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Charge conservation combined algebraically with parallel capacitance."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "linearising a capacitor relation",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that 1/V against C gives a straight line with gradient 1/(C₀E) and intercept 1/E.",
+   "answer": "1/V = 1/E + C/(EC₀), compare with y = c + mx",
+   "marking_points": [
+    "B1: rearrangement to 1/V = 1/E + C/(EC₀) compared with y = mx + c"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [],
+   "equations": [
+    "1/V = C/(C₀E) + 1/E"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "linearise",
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Rearrange to straight-line form and identify gradient and intercept."
+  },
+  {
+   "q": "2(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "capacitance from gradient",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Use the given gradient and E to find C₀ in mF to 2 significant figures.",
+   "answer": "2.2 mF",
+   "marking_points": [
+    "B1: C₀ = 1/(51 × 9.1) correctly evaluated and given in mF (2.2)",
+    "B1: answer to 2 s.f."
+   ],
+   "allow_reject_ignore": [
+    "C₀ = 2.1547 × 10⁻³ F before rounding"
+   ],
+   "pitfalls": [
+    "Leaving answer in F",
+    "Rounding to 2.1 or giving 3 s.f."
+   ],
+   "equations": [
+    "gradient = 1/(C₀E)"
+   ],
+   "skills": [
+    "units",
+    "sig-figs"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "linearise",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Interpret gradient physically and convert F to mF."
+  },
+  {
+   "q": "2(b)(iii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "worst-fit line uncertainty in C₀",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "graph-gradient"
+   ],
+   "command_word": "Draw / Determine",
+   "context": "Draw a worst-fit line and use it to find the absolute uncertainty in C₀ to sensible precision.",
+   "answer": "Worst-fit gradient ≈ 59 or 44 V⁻¹ F⁻¹; uncertainty up to about 0.4 mF, to same decimal places as C₀",
+   "marking_points": [
+    "B1: worst-fit line through opposite extremes of the error bars",
+    "B1: its gradient found with a large triangle (≈ 59 or 44)",
+    "B1: uncertainty = C₀ − 1/(worst gradient × 9.1)",
+    "B1: uncertainty quoted to same decimal places as C₀"
+   ],
+   "allow_reject_ignore": [
+    "Δx ≥ 1.5 × 10⁻³ F for the triangle; readings within half a small square",
+    "ECF from (b)(ii) and from a poorly drawn line",
+    "If no C₀ given, accept any answer to 1 d.p."
+   ],
+   "pitfalls": [
+    "Worst-fit line not through the extreme ends of the error bars",
+    "Small gradient triangle",
+    "Quoting uncertainty to more decimal places than the value"
+   ],
+   "equations": [
+    "ΔC₀ = |C₀ − C₀,worst|"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty",
+    "sig-figs"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-draw",
+    "graph-read",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Draw worst line, read gradient, convert to C₀ and compare."
+  },
+  {
+   "q": "2(c)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "effect of series resistor on charge sharing",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State, with a reason, how adding a 10 kΩ series resistor would affect the experiment.",
+   "answer": "Only slows charging; final charges and V readings unchanged",
+   "marking_points": [
+    "B1: resistor only slows charging/discharging, so final p.d.s (and graph) are unchanged"
+   ],
+   "allow_reject_ignore": [
+    "Allow 'the experiment takes longer'"
+   ],
+   "pitfalls": [
+    "Thinking the final voltage is reduced by the resistor"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Time constant changes but final steady state does not."
+  },
+  {
+   "q": "3(a)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "luminosity of the Sun",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Use the Sun's radius and surface temperature to show its luminosity is about 4 × 10²⁶ W.",
+   "answer": "L = 4π(7.0 × 10⁸)² × 5.67 × 10⁻⁸ × 5800⁴ ≈ 3.95 × 10²⁶ W",
+   "marking_points": [
+    "M1: correct substitution into L = 4πr²σT⁴",
+    "A0: about 4 × 10²⁶ W"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [],
+   "equations": [
+    "L = 4πr²σT⁴"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single substitution to reach given value."
+  },
+  {
+   "q": "3(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 8,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "surface temperature of Sirius by ratios",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find Sirius's surface temperature given it is 25 times more luminous and 1.7 times wider than the Sun.",
+   "answer": "≈ 9950 K (about 10 000 K)",
+   "marking_points": [
+    "C1: 25 = 1.7² × (T/5800)⁴ (or full Stefan substitution)",
+    "C1: T⁴ ≈ 9.8 × 10¹⁵ K⁴",
+    "A1: T ≈ 9950 K"
+   ],
+   "allow_reject_ignore": [
+    "Allow 9.9 × 10¹⁵ using 4 × 10²⁶ W",
+    "ECF from (a)(i) only if L = 4 × 10²⁶ W used",
+    "Allow 10 000 K"
+   ],
+   "pitfalls": [
+    "Squaring T instead of fourth power",
+    "Not squaring the radius ratio"
+   ],
+   "equations": [
+    "L = 4πr²σT⁴",
+    "L₁/L₂ = (r₁/r₂)²(T₁/T₂)⁴"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Ratio of Stefan's law then fourth root."
+  },
+  {
+   "q": "3(b)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 9,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "mass loss, fusion temperature and stellar lifetime",
+   "type": "level-of-response",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Explain",
+   "context": "Explain the physics behind three lecture notes on the Sun's mass loss, fusion temperature and long lifetime.",
+   "answer": "Δm = L/c² from fusion; ⅔kT ≈ energy to overcome Coulomb barrier; Maxwell–Boltzmann tail and tunnelling allow rare fusion",
+   "marking_points": [
+    "Level 3 (5–6): clear expansion of all three statements",
+    "Level 2 (3–4): clear expansion of two statements, or a limited attempt at all three",
+    "Level 1 (1–2): limited attempt at one or two statements",
+    "Indicative 1: fusion converts hydrogen to helium; mass lost releases energy E = Δmc²; mass loss per second = L/c²",
+    "Indicative 2: mean KE of a proton = (3/2)kT; high T means fast protons that can overcome Coulomb repulsion (e²/4πε₀r, r ≈ 3 fm) and get close enough to fuse",
+    "Indicative 3: at 10⁷ K mean KE is ~1/1000 of that needed; Maxwell–Boltzmann tail gives a few energetic protons; quantum tunnelling; many protons so total rate still large; higher probability would shorten lifetime"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Only restating the notes without principles or formulae",
+    "Ignoring the energy distribution of particles",
+    "Doing numerical calculations, which were not required"
+   ],
+   "equations": [
+    "ΔE = Δmc²",
+    "E_k = (3/2)kT",
+    "E_p = e²/4πε₀r"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "energy",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Three linked explanations bringing nuclear, thermal and electric ideas together."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "apparent weightlessness in free fall",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why free fall makes astronauts on the space station feel weightless.",
+   "answer": "No contact force from the floor, since station and astronaut accelerate together",
+   "marking_points": [
+    "B1: no contact (normal) force between astronaut and station floor"
+   ],
+   "allow_reject_ignore": [
+    "Allow astronaut and station have the same acceleration / floor falling away beneath them"
+   ],
+   "pitfalls": [
+    "Saying there is no gravity at that height"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single idea: absence of a reaction force."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.1 Point and spherical masses",
+   "subtopic": "field strength at orbital height",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the gravitational field strength at the ISS's height using the surface value 9.81 N/kg.",
+   "answer": "≈ 8.66 N kg⁻¹",
+   "marking_points": [
+    "C1: orbital radius 6.78 × 10⁶ m (or M = 5.97 × 10²⁴ kg, or g ∝ 1/r²)",
+    "C1: g × (6.78 × 10⁶)² = 9.81 × (6.37 × 10⁶)² (or GM/R²)",
+    "A1: g ≈ 8.66 N kg⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Allow 8.7 N kg⁻¹"
+   ],
+   "pitfalls": [
+    "Using the height instead of the orbital radius",
+    "Using inverse rather than inverse square"
+   ],
+   "equations": [
+    "g = GM/r²",
+    "g ∝ 1/r²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Add radius and height then inverse-square scaling."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 11,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.1 Kinematics of circular motion",
+   "subtopic": "orbital period from speed",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the ISS orbital period is about 90 minutes given its 7.7 km/s speed.",
+   "answer": "T = 2π × 6.78 × 10⁶ / 7.7 × 10³ ≈ 5.5 × 10³ s ≈ 92 min",
+   "marking_points": [
+    "M1: v = 2πr/T with values substituted",
+    "A1: T ≈ 5.5 × 10³ s (92 min)"
+   ],
+   "allow_reject_ignore": [
+    "ECF incorrect radius from (b)(i)"
+   ],
+   "pitfalls": [
+    "Using Earth's radius only",
+    "Not converting km/s to m/s"
+   ],
+   "equations": [
+    "v = 2πr/T"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "show-that",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange v = 2πr/T and convert seconds to minutes."
+  },
+  {
+   "q": "4(c)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 12,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "r.m.s. speed of air molecules",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show the r.m.s. speed of air molecules in the ISS at 20 °C is about one fifteenth of its orbital speed.",
+   "answer": "c_rms = √(3RT/M) ≈ 500 m s⁻¹ ≈ 7700/15",
+   "marking_points": [
+    "C1: ½Mc² = (3/2)RT (or ½mc² = (3/2)kT)",
+    "C1: c² = 3 × 8.31 × 293 / 2.9 × 10⁻² ≈ 2.52 × 10⁵",
+    "A1: c_rms ≈ 500 m s⁻¹",
+    "A0: comparison with 7.7 × 10³/15"
+   ],
+   "allow_reject_ignore": [
+    "Not working backwards from 7.7 × 10³/15 = 510 m s⁻¹"
+   ],
+   "pitfalls": [
+    "Using 20 instead of 293 K",
+    "Using molar mass with Boltzmann constant (mixing per-mole and per-molecule)"
+   ],
+   "equations": [
+    "½mc² = (3/2)kT",
+    "c_rms = √(3RT/M)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that",
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Rearrange kinetic theory for c_rms then compare with orbital speed."
+  },
+  {
+   "q": "4(d)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 13,
+   "ms_page": 11,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.3 Power",
+   "subtopic": "average power from solar arrays with eclipse",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find average power stored from solar cells of known area and efficiency, given time in Earth's shadow each orbit.",
+   "answer": "≈ 1.5 × 10⁵ W",
+   "marking_points": [
+    "C1: incident power = 1.4 × 10³ × 2500 = 3.5 × 10⁶ W",
+    "C1: stored power = 0.07 × 3.5 × 10⁶ = 2.45 × 10⁵ W",
+    "C1: in sunlight for 92 − 35 = 57 min",
+    "A1: average = (57/92) × 2.45 × 10⁵ ≈ 1.5 × 10⁵ W"
+   ],
+   "allow_reject_ignore": [
+    "Using T = 90 min (55/90) also gives 1.5 × 10⁵ W",
+    "ECF for T from (b)(ii)",
+    "Multiplying by 0.07 may be at any stage"
+   ],
+   "pitfalls": [
+    "Not averaging over the whole orbit",
+    "Using 35 min as the sunlit time",
+    "Using 7 instead of 0.07"
+   ],
+   "equations": [
+    "P = IA",
+    "efficiency = useful/total",
+    "P_avg = P × t_sun / T"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "ratio",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Intensity × area, efficiency, then time-fraction averaging."
+  },
+  {
+   "q": "5(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.2 Electromagnetic waves",
+   "subtopic": "frequency of radio wave",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the frequency of an electromagnetic wave of wavelength 0.60 m.",
+   "answer": "5.0 × 10⁸ Hz",
+   "marking_points": [
+    "C1: c = fλ, f = 3.0 × 10⁸ / 0.60",
+    "A1: 5.0 × 10⁸ Hz"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [],
+   "equations": [
+    "c = fλ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single equation, simple division."
+  },
+  {
+   "q": "5(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 14,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "maximum acceleration of oscillating electron",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the maximum acceleration of an electron oscillating in SHM at the wave frequency with 4.0 µm amplitude.",
+   "answer": "≈ 3.9 × 10¹³ m s⁻²",
+   "marking_points": [
+    "C1: a_max = (2πf)²A",
+    "C1: ω = 2π × 5.0 × 10⁸ ≈ 3.1 × 10⁹ rad s⁻¹",
+    "A1: a_max ≈ 3.9 × 10¹³ m s⁻²"
+   ],
+   "allow_reject_ignore": [
+    "Allow without minus sign",
+    "ECF from (a)",
+    "Not 4.0 × 10¹² π² left unevaluated"
+   ],
+   "pitfalls": [
+    "Forgetting to square ω",
+    "Using f instead of ω"
+   ],
+   "equations": [
+    "a_max = ω²A",
+    "ω = 2πf"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "ω from f feeds a = ω²A; brings waves and SHM together."
+  },
+  {
+   "q": "5(c)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 15,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.1 Circuit symbols",
+   "subtopic": "diode rectifies alternating aerial current",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why a diode is needed for the ammeter to register the received signal.",
+   "answer": "Aerial current is high-frequency a.c.; diode rectifies it so the meter reads non-zero",
+   "marking_points": [
+    "B1: induced current alternates (so a d.c. meter would read zero); diode rectifies it / lets current flow one way"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying the diode amplifies the signal"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Alternating current averages to zero; diode makes it one-way."
+  },
+  {
+   "q": "5(d)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 15,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "polarisation and reflection interference of radio waves",
+   "type": "level-of-response",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Explain / State",
+   "context": "Explain maximum and zero meter readings when rotating the receiver aerial and when moving a reflecting metal sheet, giving orientations and positions.",
+   "answer": "Aerial vertical gives max, horizontal (90°/270°) gives zero; sheet at multiples of λ/2 (30, 60 cm) max and odd λ/4 (15, 45 cm) zero (or swapped with phase change on reflection)",
+   "marking_points": [
+    "Level 3 (5–6): clear distinction between investigations, correct reasoning for max and min in both with correct values",
+    "Level 2 (3–4): both investigations addressed with some reasoning and some values",
+    "Level 1 (1–2): limited reasoning for max/min in either investigation",
+    "Indicative 1: vertical E-field drives electrons along a vertical aerial for maximum current; horizontal aerial gives no current; zero at ±90° rotation",
+    "Indicative 2: reflected wave superposes with incident wave; coherent as from same source; constructive when extra path nλ, so sheet at λ/2 multiples (30, 60 cm); destructive when extra path (n + ½)λ, so λ/4 odd multiples (15, 45 cm)",
+    "Indicative 2: reflected signal weakens with distance so cancellation becomes incomplete",
+    "Full credit if the 180° phase change on reflection is included, which swaps the max and zero positions"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Confusing the extra path (twice the sheet distance) with the sheet distance",
+    "Not giving numerical positions",
+    "Treating the polarisation investigation as interference"
+   ],
+   "equations": [
+    "path difference = 2d",
+    "nλ for constructive",
+    "(n + ½)λ for destructive"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "ratio",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Polarisation and interference reasoning, with positions from fractions of wavelength."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.1 The nuclear atom",
+   "subtopic": "alpha scattering path with larger impact parameter",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch the path of an alpha particle deflected by 30° by the same gold nucleus.",
+   "answer": "Path starts parallel but further from the nucleus and leaves at 30° to the horizontal",
+   "marking_points": [
+    "B1: path initially horizontal and further from the nucleus than the original",
+    "B1: path ends at 30° to the horizontal (angle labelled) in the correct sense"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Starting the path at the same height as the original",
+    "Deflecting towards the nucleus",
+    "Not labelling the angle"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Sketch a trajectory with correct impact parameter and deflection angle."
+  },
+  {
+   "q": "6(b)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 17,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.2 Coulomb's law",
+   "subtopic": "Coulomb force at closest approach",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the electrostatic force between alpha particle and gold nucleus at 6.8 × 10⁻¹⁴ m separation.",
+   "answer": "≈ 7.9 N",
+   "marking_points": [
+    "C1: Q = 79e and q = 2e",
+    "C1: F = Qq/4πε₀r²",
+    "C1: correct substitution",
+    "A1: F ≈ 7.9 N"
+   ],
+   "allow_reject_ignore": [
+    "ECF for wrong charges (e.g. e, or 79 and 2 without e)"
+   ],
+   "pitfalls": [
+    "Using nucleon number 197 or 4 for charge",
+    "Forgetting to square r"
+   ],
+   "equations": [
+    "F = Qq/4πε₀r²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Charges from proton numbers then direct substitution into Coulomb's law; no chaining."
+  },
+  {
+   "q": "6(c)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 14,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.2 Collisions",
+   "subtopic": "momentum from kinetic energy in MeV",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show a 5.0 MeV alpha particle's momentum is about 10⁻¹⁹ kg m s⁻¹.",
+   "answer": "E = 8.0 × 10⁻¹³ J; v ≈ 1.6 × 10⁷ m s⁻¹; p ≈ 1.0–1.1 × 10⁻¹⁹ kg m s⁻¹",
+   "marking_points": [
+    "C1: E = 5.0 × 10⁶ × 1.6 × 10⁻¹⁹ = 8.0 × 10⁻¹³ J",
+    "C1: v = √(2E/m) ≈ 1.6 × 10⁷ m s⁻¹ (or p = √(2mE))",
+    "A1: p = mv ≈ 1.1 × 10⁻¹⁹ (or 1.0 × 10⁻¹⁹) kg m s⁻¹ with full substitution shown"
+   ],
+   "allow_reject_ignore": [
+    "Stating v = 1.6 × 10⁷ m s⁻¹ scores both C1 marks",
+    "Full substitution must be shown"
+   ],
+   "pitfalls": [
+    "Not converting MeV to J",
+    "Using p = E/c (photon formula)"
+   ],
+   "equations": [
+    "E = ½mv²",
+    "p = mv",
+    "p = √(2mE)"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "MeV to J, KE to speed, speed to momentum."
+  },
+  {
+   "q": "6(d)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 15,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.2 Collisions",
+   "subtopic": "initial and final momentum vectors",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw vectors for the alpha particle's momentum at A and at B, labelling angles.",
+   "answer": "Horizontal arrow for A; equal-length arrow at 60° to horizontal for B",
+   "marking_points": [
+    "B1: horizontal arrow in direction of motion for initial momentum",
+    "B1: arrow at 60° to the horizontal (angle shown) for final momentum"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not labelling the 60° angle",
+    "Arrows of different lengths"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Represent momentum directions as vectors with angles."
+  },
+  {
+   "q": "6(d)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 15,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.2 Collisions",
+   "subtopic": "recoil momentum of nucleus by vector subtraction",
+   "type": "explain",
+   "secondary_types": [
+    "sketch-draw"
+   ],
+   "command_word": "Draw / Explain",
+   "context": "Draw the gold nucleus's momentum after the alpha passes and explain how you found it.",
+   "answer": "Vector at 60° to horizontal (closing the momentum triangle); from conservation of momentum",
+   "marking_points": [
+    "B1: arrow at 60° to horizontal (angle shown) in correct direction",
+    "B1: conservation of momentum (no external forces)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying the nucleus stays at rest",
+    "Drawing the nucleus momentum in the alpha's final direction"
+   ],
+   "equations": [
+    "p_A = p_B + p_N"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "vectors",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Vector subtraction via momentum conservation; equilateral triangle gives 60°."
+  }
+ ]
+}

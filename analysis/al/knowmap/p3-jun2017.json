@@ -1,0 +1,285 @@
+{
+ "1(a)": {
+  "needs": [
+   "F-radiations",
+   "P-nuclear-conservation",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An alpha particle is a helium-4 nucleus; nucleon and proton numbers balance in a decay equation.",
+  "derivable": false
+ },
+ "1(b)": {
+  "needs": [
+   "P-momentum",
+   "E-p=mv",
+   "E-Ek",
+   "E-eV-joule",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A nucleus at rest splits so the two products have equal and opposite momenta; joules convert to MeV.",
+  "derivable": false
+ },
+ "1(c)": {
+  "needs": [
+   "P-nuclear-conservation",
+   "F-radiations",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alpha decay lowers A by 4 and Z by 2; beta-minus decay raises Z by 1 leaving A unchanged.",
+  "derivable": false
+ },
+ "2(a)": {
+  "needs": [
+   "E-BQv",
+   "E-E=F/Q",
+   "E-E=V/d",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In the steady state the electric force from the Hall field balances the magnetic force on each electron.",
+  "derivable": true
+ },
+ "2(b)(i)": {
+  "needs": [
+   "E-Anev",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current equals number density times area times charge times drift velocity, with all lengths in metres.",
+  "derivable": true
+ },
+ "2(b)(ii)": {
+  "needs": [
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Substituting into the Hall voltage expression derived earlier.",
+  "derivable": true
+ },
+ "2(c)(i)": {
+  "needs": [
+   "K-evaluate",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A very small output voltage is hard to measure precisely; an uncalibrated probe only compares fields.",
+  "derivable": true
+ },
+ "2(c)(ii)": {
+  "needs": [
+   "K-B-balance",
+   "E-BIL",
+   "K-linearise",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force on a wire in a field can be read as a change on a balance; F against I has gradient BL.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "M-ln-exp",
+   "M-straight-line"
+  ],
+  "given": [
+   "E-cap-exp"
+  ],
+  "new": [],
+  "assumed": "Taking natural logs turns an exponential into a linear form; compare with y = mx + c.",
+  "derivable": true
+ },
+ "3(b)(i)": {
+  "needs": [
+   "M-ln-exp",
+   "K-uncertainty",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The uncertainty in ln V is found from ln of the extreme values, or ΔV/V.",
+  "derivable": true
+ },
+ "3(b)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Points with error bars are plotted to within half a small square and a best-fit line drawn.",
+  "derivable": true
+ },
+ "3(b)(iii)": {
+  "needs": [
+   "K-graph",
+   "K-uncertainty",
+   "K-linearise",
+   "D-capacitance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient from a large triangle; a worst acceptable line gives the uncertainty; capacitance is in farads.",
+  "derivable": true
+ },
+ "3(c)": {
+  "needs": [
+   "E-cap-exp",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Falling to 10 % means V/V₀ = 0.10, so ln 0.10 = −t/CR.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "P-resistance",
+   "E-series-parallel",
+   "F-circuit-symbols",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A series resistor protects the supply when testing across a wire; current falls as series resistance rises.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The LDR symbol is a resistor box with two arrows pointing inwards.",
+  "derivable": false
+ },
+ "4(b)(ii)1": {
+  "needs": [
+   "E-divider",
+   "P-resistance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Series resistors share the supply p.d. in the ratio of their resistances.",
+  "derivable": true
+ },
+ "4(b)(ii)2": {
+  "needs": [
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "With R fixed, the LDR resistance for a 2.4 V share fixes the light intensity from the graph.",
+  "derivable": true
+ },
+ "5(a)(i)": {
+  "needs": [
+   "E-v=fλ",
+   "D-wave-terms",
+   "F-shm-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Particles move fastest at zero displacement; adjacent zero crossings move in opposite directions.",
+  "derivable": true
+ },
+ "5(a)(ii)1": {
+  "needs": [
+   "E-vmax",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each air particle moves with simple harmonic motion, so its top speed is angular frequency times amplitude.",
+  "derivable": true
+ },
+ "5(a)(ii)2": {
+  "needs": [
+   "E-mean-ke",
+   "E-kelvin",
+   "D-mole",
+   "D-rms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean molecular kinetic energy is (3/2)kT with T in kelvin; molecular mass is molar mass over the Avogadro constant.",
+  "derivable": false
+ },
+ "5(b)": {
+  "needs": [
+   "K-pag",
+   "D-coherence",
+   "E-pathdiff",
+   "E-nodes",
+   "E-v=fλ",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Coherent sources give fixed maxima and minima; a reflector forms nodes half a wavelength apart; v = fλ.",
+  "derivable": false
+ },
+ "6(a)": {
+  "needs": [
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Besides tension, the only force on the swinging ball is its weight acting vertically down.",
+  "derivable": false
+ },
+ "6(b)(i)": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "M-trig",
+   "P-centripetal",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vertical tension component balances weight; horizontal component supplies the centripetal force.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "E-hooke",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Spring constant comes from the static stretch; tension when rotating is weight divided by cos θ.",
+  "derivable": true
+ },
+ "6(c)": {
+  "needs": [
+   "P-vectors",
+   "E-suvat",
+   "M-trig",
+   "E-v=ωr"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A released ball moves off along the tangent while falling freely; horizontal and vertical motions are independent.",
+  "derivable": true
+ },
+ "6(d)": {
+  "needs": [
+   "P-centripetal",
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faster rotation needs a larger centripetal force, which only the string tension can supply.",
+  "derivable": true
+ }
+}

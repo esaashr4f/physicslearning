@@ -1,0 +1,291 @@
+{
+ "1(a)(i)": {
+  "needs": [
+   "E-density",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass passing per second equals density × cross-sectional area × flow speed.",
+  "derivable": true
+ },
+ "1(a)(ii)": {
+  "needs": [
+   "E-density",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The same mass flows per second everywhere, so speed rises as the area falls.",
+  "derivable": true
+ },
+ "1(a)(iii)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force equals rate of change of momentum: mass flow rate × change in speed.",
+  "derivable": true
+ },
+ "1(a)(iv)": {
+  "needs": [
+   "P-newton3"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The head pushes the water out, so the water pushes back on the head in the opposite direction.",
+  "derivable": true
+ },
+ "1(b)": {
+  "needs": [
+   "E-shc",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Heating rate equals mass per second × specific heat capacity × temperature rise; the watt is J s⁻¹.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "F-stopping",
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stopping distance is thinking distance (constant speed) plus braking distance (uniform deceleration).",
+  "derivable": true
+ },
+ "2(b)": {
+  "needs": [
+   "K-linearise",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An equation rearranged into y = mx + c with constant m and c gives a straight-line graph.",
+  "derivable": true
+ },
+ "2(c)(i)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties add for a quotient; error bars, best-fit and worst-fit lines on a graph.",
+  "derivable": true
+ },
+ "2(c)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient and intercept give the constants; the worst line gives their uncertainties.",
+  "derivable": true
+ },
+ "2(d)": {
+  "needs": [
+   "D-errors",
+   "K-evaluate",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A zero error shifts every value the same way, which moves the intercept of the graph.",
+  "derivable": true
+ },
+ "3(a)(i)": {
+  "needs": [
+   "P-superposition",
+   "E-pathdiff",
+   "E-phase",
+   "E-intensity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Two reflected waves superpose; their phase difference sets the resultant; unequal amplitudes reduce contrast.",
+  "derivable": true
+ },
+ "3(a)(ii)": {
+  "needs": [
+   "E-pathdiff",
+   "E-v=fλ",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Moving a reflector changes the path by twice its movement; max to min needs λ/2 path change.",
+  "derivable": true
+ },
+ "3(b)": {
+  "needs": [
+   "E-speed",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Microwaves travel at c; a reflected pulse's path changes by twice the target's movement.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "E-upthrust",
+   "E-W=mg",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A floating object displaces fluid whose weight equals its own weight (Archimedes).",
+  "derivable": false
+ },
+ "4(b)(i)": {
+  "needs": [
+   "F-resonance-curves",
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At very low driving frequency the system just follows the driver, so its amplitude equals the driver's.",
+  "derivable": false
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "D-resonance",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resonance peak occurs at the natural frequency, which is 1/period.",
+  "derivable": false
+ },
+ "4(b)(iii)": {
+  "needs": [
+   "F-resonance-curves",
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Heavier damping lowers and broadens the resonance peak and shifts it slightly lower.",
+  "derivable": false
+ },
+ "5(a)": {
+  "needs": [
+   "E-faraday",
+   "F-generator-transformer",
+   "K-instruments",
+   "K-method",
+   "K-graph",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Using an oscilloscope's Y-gain and time-base; a proportional relationship plots as a line through the origin.",
+  "derivable": false
+ },
+ "5(b)(i)": {
+  "needs": [
+   "E-flux",
+   "E-faraday"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Flux is field × area; average e.m.f. is turns × change in flux divided by time.",
+  "derivable": true
+ },
+ "5(b)(ii)": {
+  "needs": [
+   "P-flux-linkage",
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Lenz's law: the induced current opposes the change, so it tries to keep the collapsing field.",
+  "derivable": false
+ },
+ "6(a)": {
+  "needs": [
+   "E-grating",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Grating spacing found from a known line's angle then used for the unknown line.",
+  "derivable": true
+ },
+ "6(b)(i)": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A fixed absolute uncertainty is a smaller percentage of a larger measured value.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "E-grating"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Since sin θ cannot exceed 1, the highest order is the whole-number part of d/λ.",
+  "derivable": true
+ },
+ "6(c)(i)": {
+  "needs": [
+   "P-energy-levels",
+   "E-hf=dE"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Emission lines come from downward transitions; a bigger energy gap means a shorter wavelength.",
+  "derivable": true
+ },
+ "6(c)(ii)": {
+  "needs": [
+   "E-hf=dE",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon wavelength is hc/ΔE; wavelength ranges of the EM spectrum.",
+  "derivable": false
+ },
+ "7(a)": {
+  "needs": [
+   "D-fission-fusion",
+   "F-reactor",
+   "F-fusion",
+   "P-mass-energy",
+   "F-be-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fission splits heavy nuclei after neutron capture; fusion joins light nuclei at very high temperature and density.",
+  "derivable": false
+ },
+ "7(b)(i)": {
+  "needs": [
+   "F-reactor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fission reactors produce long-lived radioactive waste.",
+  "derivable": false
+ },
+ "7(b)(ii)": {
+  "needs": [
+   "D-mole",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Number of nuclei in a mass = (mass ÷ molar mass) × N_A; total energy = reactions × energy each.",
+  "derivable": true
+ }
+}

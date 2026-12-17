@@ -1,0 +1,552 @@
+{
+ "1": {
+  "needs": [
+   "P-vectors",
+   "D-kinematics",
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [
+   "scalar vs vector classification of common quantities"
+  ],
+  "assumed": "Which quantities have direction (moment, momentum, displacement) and which are scalar (mass, energy, potential).",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-couple",
+   "E-moment"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A couple is two equal, opposite, parallel forces; its torque is one force times their perpendicular separation.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "P-newton1",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Zero resultant force means constant velocity; on a displacement–time graph that is a straight sloping line.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "F-material-graphs",
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Where elastic limit, UTS (highest stress) and breaking point sit on a ductile stress–strain curve.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "E-stress-strain",
+   "M-sigfigs",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stress = F/A, Young modulus = stress/strain, a percentage strain must be turned into a decimal, and answers match data s.f.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "D-impulse",
+   "D-graph-meaning",
+   "M-area-curve",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a force–time graph is the impulse, equal to the change in momentum; ms must be converted to s.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-newton-grav"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's law of gravitation for two masses treated as points at their centres.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "P-momentum",
+   "D-collisions",
+   "M-trig",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is conserved separately in two perpendicular directions; in an elastic collision total kinetic energy is unchanged.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "F-phase-change",
+   "D-internal-energy",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "During melting at constant temperature, mean kinetic energy of particles is unchanged while potential energy rises.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "K-gas-laws",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Estimating absolute zero from pressure against temperature needs a fixed volume (and mass) of gas.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "D-geostationary",
+   "E-v=ωr",
+   "E-omega",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A geostationary satellite has a 24 hour period; orbital radius is Earth's radius plus altitude; v = 2πr/T.",
+  "derivable": false
+ },
+ "12": {
+  "needs": [
+   "F-resonance-curves",
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "More damping lowers the resonance peak, broadens it and shifts it slightly to lower frequency.",
+  "derivable": false
+ },
+ "13": {
+  "needs": [
+   "F-universe-timeline"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The sequence of events after the Big Bang, including when fundamental particles first formed.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "E-doppler-em",
+   "D-spectra",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absorption spectra show dark lines on a continuous background; recession increases wavelengths by the fraction v/c.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "D-hubble-constant",
+   "E-ly-pc",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Convert km to m and megaparsecs to metres using the parsec value to express H₀ in s⁻¹.",
+  "derivable": true
+ },
+ "16(a)(i)": {
+  "needs": [
+   "M-units",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "1 km = 1000 m and 1 hour = 3600 s; SI unit of speed is m s⁻¹.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time equals distance divided by speed at constant speed.",
+  "derivable": true
+ },
+ "16(a)(iii)": {
+  "needs": [
+   "F-stopping",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stopping distance is thinking plus braking distance; thinking time is thinking distance over speed.",
+  "derivable": false
+ },
+ "16(b)(i)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-F=ma",
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Average resultant force equals mass times average deceleration, or change in momentum over time.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "P-energy",
+   "E-work",
+   "P-newton2",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "On a slope a weight component acts along it; work done by forces removes kinetic energy over a distance.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Tension in a rod acts along the rod, pulling on the object it is attached to.",
+  "derivable": false
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal component of a length at an angle to the vertical uses sine; radius adds disc half-diameter.",
+  "derivable": true
+ },
+ "17(a)(iii)": {
+  "needs": [
+   "P-newton1",
+   "M-trig",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "No vertical acceleration, so the vertical component of tension balances the weight.",
+  "derivable": true
+ },
+ "17(a)(iv)": {
+  "needs": [
+   "P-centripetal",
+   "E-centripetal",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal component of tension provides the centripetal force mω²r.",
+  "derivable": true
+ },
+ "17(b)(i)": {
+  "needs": [
+   "E-suvat",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Released object has zero initial vertical velocity and falls with acceleration g.",
+  "derivable": true
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "E-v=ωr",
+   "E-speed",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal velocity at release equals rω and stays constant during the fall.",
+  "derivable": true
+ },
+ "17(b)(iii)": {
+  "needs": [
+   "P-vectors",
+   "E-v=ωr",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Projectile motion does not depend on mass; release speed depends on rω; drag and height change range.",
+  "derivable": true
+ },
+ "18": {
+  "needs": [
+   "K-uncertainty",
+   "K-linearise",
+   "K-graph",
+   "E-suvat",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How resolution and reaction time set uncertainties, doubling for t², and plotting linear graphs whose gradient gives g.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "D-centre-gravity",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A freely suspended object hangs with its centre of mass vertically below the pivot.",
+  "derivable": false
+ },
+ "19(b)(i)": {
+  "needs": [
+   "E-power",
+   "E-Ep",
+   "D-centre-gravity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work to lift equals weight times rise of centre of mass; power is work divided by time.",
+  "derivable": true
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "E-efficiency",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Real motors waste energy and power demand varies over the lift.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-density",
+   "D-mole",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [
+   "molar mass (mass = moles × molar mass)"
+  ],
+  "assumed": "Ideal gas equation, density as mass over volume, and mass of gas equals number of moles times molar mass.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "E-kelvin"
+  ],
+  "given": [
+   "E-density"
+  ],
+  "new": [],
+  "assumed": "Temperatures in gas equations must be in kelvin.",
+  "derivable": false
+ },
+ "20(b)(ii)": {
+  "needs": [
+   "E-density",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass is density times volume; weight is mass times g.",
+  "derivable": true
+ },
+ "20(b)(iii)": {
+  "needs": [
+   "E-upthrust",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Upthrust equals weight of fluid displaced; a floating stationary object has zero resultant force.",
+  "derivable": false
+ },
+ "20(b)(iv)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-upthrust",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "More gas in a fixed volume raises pressure and mass but not upthrust; higher pressure stresses the bag.",
+  "derivable": true
+ },
+ "20(c)": {
+  "needs": [
+   "E-F=dp/dt",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Thrust equals rate of change of momentum: mass flow rate times speed change.",
+  "derivable": true
+ },
+ "20(d)": {
+  "needs": [
+   "E-F=dp/dt",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Air density falls with altitude; thrust depends on mass flow rate and drag on fluid density.",
+  "derivable": false
+ },
+ "21(a)(i)": {
+  "needs": [
+   "D-si",
+   "E-hooke",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Express newtons as kg m s⁻²; spring constant k is in N m⁻¹.",
+  "derivable": true
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "E-hooke",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each spring force is k times its extension; displacing changes one extension by +x and the other by −x.",
+  "derivable": true
+ },
+ "21(a)(iii)": {
+  "needs": [
+   "P-shm",
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Initial displacement is the amplitude; the period of SHM does not depend on amplitude.",
+  "derivable": true
+ },
+ "21(b)(i)": {
+  "needs": [
+   "M-sigfigs",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [
+   "table conventions: units in column headings"
+  ],
+  "assumed": "Table columns need quantity and unit headings, and consistent precision matching the raw data.",
+  "derivable": false
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plot accurately and draw a straight line with points evenly spread either side.",
+  "derivable": true
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "K-graph",
+   "K-linearise",
+   "M-straight-line",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For T² against m from T² = (2π²/k)m, gradient equals 2π²/k.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "E-elastic",
+   "F-shm-energy",
+   "P-energy",
+   "E-vmax"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy is ½kx², so stretching gains more than relaxing loses; kinetic energy is greatest where elastic energy is least.",
+  "derivable": true
+ },
+ "22": {
+  "needs": [
+   "F-hr-diagram",
+   "F-low-mass-star",
+   "E-wien",
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Life of a Sun-like star and its H-R path; Wien's law links peak wavelength to temperature; luminosity needs more than a spectrum.",
+  "derivable": false
+ },
+ "23(a)(i)": {
+  "needs": [
+   "E-parallax"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance in parsecs is the reciprocal of parallax in arcseconds.",
+  "derivable": true
+ },
+ "23(a)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "E-parallax"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainty is absolute over value; for a reciprocal the percentage uncertainty stays the same.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-mean-ke"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean kinetic energy of a particle in a gas is (3/2)kT.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "P-energy",
+   "E-Vg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total energy is conserved: at the furthest point kinetic energy is zero, so potential energy rises by the initial KE.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "E-Vg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational potential energy of mass m at distance r is −GMm/r.",
+  "derivable": true
+ },
+ "23(b)(iv)": {
+  "needs": [
+   "F-maxwell-boltzmann",
+   "E-mean-ke"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Particles in a gas have a spread of speeds, so some have far more than the mean energy.",
+  "derivable": false
+ }
+}

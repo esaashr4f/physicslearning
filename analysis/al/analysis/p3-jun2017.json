@@ -1,0 +1,1059 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2017",
+ "slug": "jun2017",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark categories: B = independent mark that must be seen; M = method mark on which later A marks depend; C = compensatory method mark that can be inferred from correct later working; A = accuracy/answer mark dependent on an M or C mark.",
+  "Significant figures: if data are given to 2 s.f., answers to 2 or more s.f. are allowed; an answer to fewer than 2 s.f. is penalised once only in the whole paper unless the guidance says otherwise.",
+  "Symbols used: / separates alternative acceptable answers; 'reject'/'not' mark answers that earn no credit; 'ignore' marks irrelevant statements; 'allow' marks acceptable answers; words in brackets are not essential; underlined words must appear.",
+  "ECF = error carried forward from an earlier part; AW = alternative wording accepted; ORA = or reverse argument.",
+  "Annotations used by examiners include benefit of doubt, contradiction, transcription error, power-of-ten error, significant-figure error and wrong physics/equation (XP).",
+  "Level-of-response (*) questions are marked holistically using Level 3 (5–6), Level 2 (3–4) and Level 1 (1–2) descriptors that combine scientific content with the quality of the line of reasoning; indicative points are listed but not all are needed.",
+  "Level-of-response annotations distinguish marks within a level (L2 = 4 marks, L2^ = 3 marks). The level-of-response schemes for 4(a) and 5(b) are printed on separate pages after the rest of their questions.",
+  "Where a correct final answer automatically earns all marks this is stated (e.g. 1(b)); for 'show that' parts the final given value carries no mark (A0) and enough working must be shown to prove the candidate did not work backwards."
+ ],
+ "questions": [
+  {
+   "q": "1(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "alpha decay equation",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Write",
+   "context": "Write the nuclear equation for uranium-238 decaying to thorium-234 by alpha emission.",
+   "answer": "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He",
+   "marking_points": [
+    "B1: thorium nucleus with 234 and 90 correctly shown",
+    "B1: alpha particle as ⁴₂He or ⁴₂α"
+   ],
+   "allow_reject_ignore": [
+    "Numbers may be written to the right of the symbol",
+    "A gamma photon may be added; any other extra particle scores zero"
+   ],
+   "pitfalls": [
+    "Unbalanced proton numbers",
+    "Adding extra particles such as neutrinos"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Conserve nucleon and proton numbers."
+  },
+  {
+   "q": "1(b)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.2 Collisions",
+   "subtopic": "recoil and alpha-particle kinetic energy",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "From thorium recoil speed and uranium mass, find the alpha particle's kinetic energy in MeV.",
+   "answer": "≈ 4.2 MeV (6.7 × 10⁻¹³ J)",
+   "marking_points": [
+    "C1: thorium momentum = (4.00 − 0.0665)×10⁻²⁵ × 2.40×10⁵ ≈ 9.44×10⁻²⁰ kg m s⁻¹",
+    "C1: alpha speed = 9.44×10⁻²⁰ / 6.65×10⁻²⁷ ≈ 1.42×10⁷ m s⁻¹",
+    "A1: KE = ½mv² ≈ 6.70×10⁻¹³ J",
+    "B1: convert to MeV ≈ 4.19 MeV"
+   ],
+   "allow_reject_ignore": [
+    "A correct final answer scores all 4",
+    "Max 3 if 4.00×10⁻²⁵ is used as the thorium mass",
+    "Mass ratio 234:4 or u-based calculations allowed",
+    "p²/2m route allowed",
+    "Accept 4.0–4.2 MeV; ECF on the joules value"
+   ],
+   "pitfalls": [
+    "Using the uranium mass for thorium",
+    "Forgetting momentum is conserved from rest",
+    "Dividing by 1.6×10⁻¹⁹ only (eV not MeV)"
+   ],
+   "equations": [
+    "m₁v₁ = m₂v₂",
+    "Ek = ½mv²",
+    "1 MeV = 1.60 × 10⁻¹³ J"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "vectors",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Momentum conservation gives alpha speed, then KE, then unit conversion."
+  },
+  {
+   "q": "1(c)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 2,
+   "ms_page": 6,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "decay chain particle count",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that 14 particles are emitted as U-238 decays to Pb-206, explaining the reasoning.",
+   "answer": "8 alpha + 6 beta-minus = 14",
+   "marking_points": [
+    "B1: nucleon number drops 32 so 8 alpha decays",
+    "B1: proton number drops 10, so 2×8 − 10 = 6 beta-minus decays",
+    "B1: reasoning for both numbers (A changes only through alpha; Z through both)"
+   ],
+   "allow_reject_ignore": [
+    "Allow '8 decays' without naming alpha",
+    "Not 14 − 8 = 6; must say beta-minus"
+   ],
+   "pitfalls": [
+    "Working back from 14",
+    "Forgetting each beta-minus raises Z by 1"
+   ],
+   "equations": [],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "show-that",
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Two simultaneous conservation equations for numbers of alpha and beta decays."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.2 Motion of charged particles",
+   "subtopic": "Hall voltage derivation",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Write the electric and magnetic forces on an electron in the slice and show the Hall p.d. is V = Bva.",
+   "answer": "V = Bva",
+   "marking_points": [
+    "B1: F = Bev and F = eE",
+    "B1: E = V/a (F = eV/a)",
+    "B1: equate Bev = eV/a to give V = Bva"
+   ],
+   "allow_reject_ignore": [
+    "Allow Q or q for e"
+   ],
+   "pitfalls": [
+    "Using thickness b instead of width a"
+   ],
+   "equations": [
+    "F = BQv",
+    "F = EQ",
+    "E = V/d"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Balance magnetic and electric forces and substitute E = V/a."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.1.2 Mean drift velocity",
+   "subtopic": "drift velocity in semiconductor",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the electrons' mean drift velocity from current, carrier density and slice dimensions.",
+   "answer": "3.1 m s⁻¹",
+   "marking_points": [
+    "C1: I = nAev",
+    "C1: v = 60×10⁻³ / (1.2×10²³ × 1.6×10⁻¹⁹ × 5.0×0.20×10⁻⁶)",
+    "A1: 3.1 m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Unit conversions for mm and mA",
+    "Using the wrong area (a × b needed)"
+   ],
+   "equations": [
+    "I = nAev"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Rearrange I = nAev with area from two dimensions."
+  },
+  {
+   "q": "2(b)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.2 Motion of charged particles",
+   "subtopic": "Hall voltage value",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the Hall p.d. between the shaded faces.",
+   "answer": "1.2 × 10⁻³ V",
+   "marking_points": [
+    "A1: V = 0.080 × 3.1 × 5.0×10⁻³ ≈ 1.2×10⁻³ V (ECF from (i))"
+   ],
+   "allow_reject_ignore": [
+    "Allow 1.2 mV or 1.3×10⁻³ V"
+   ],
+   "pitfalls": [],
+   "equations": [
+    "V = Bva"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Direct substitution into given result."
+  },
+  {
+   "q": "2(c)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 7,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "limitation of Hall probe",
+   "type": "practical-evaluate",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest why this Hall probe is unsuitable for measuring the field between the magnets.",
+   "answer": "Hall voltage would be too small (<1 mV) / probe only compares fields",
+   "marking_points": [
+    "B1: e.g. probe only compares fields (needs calibration) or the p.d. would be under 1 mV and hard to measure"
+   ],
+   "allow_reject_ignore": [
+    "Any sensible comment, e.g. no way to convert V to B"
+   ],
+   "pitfalls": [
+    "Vague answers about accuracy"
+   ],
+   "equations": [],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "evaluate",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Scale Hall voltage to smaller B and judge measurability."
+  },
+  {
+   "q": "2(c)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 5,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.1 Magnetic fields",
+   "subtopic": "measuring B with current balance",
+   "type": "practical-method",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how a current-carrying wire can be used to find B between the magnets and identify the biggest uncertainty.",
+   "answer": "F = BIL via top-pan balance; gradient of F–I; length of wire in field most uncertain",
+   "marking_points": [
+    "B1 (max 4 of 5): use F = BIL",
+    "B1: measure F by weighing magnets on a top-pan balance (or balancing with small masses)",
+    "B1: plot F against I so gradient gives BL (or average F/I)",
+    "B1: greatest uncertainty is the length of wire in the field (or small masses)",
+    "B1: justification, e.g. large % uncertainty from small l or unclear field edge"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not explaining how F is measured",
+    "Picking current as the main uncertainty without justification"
+   ],
+   "equations": [
+    "F = BIL"
+   ],
+   "skills": [
+    "practical",
+    "uncertainty"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "uncertainty",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Design measurement of F, choose graph, and judge dominant uncertainty."
+  },
+  {
+   "q": "3(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "linearising capacitor discharge",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that ln V against 1/R gives a straight line with gradient magnitude 15/C.",
+   "answer": "ln V = −(t/C)(1/R) + ln V0",
+   "marking_points": [
+    "M1: take logs: ln V = −(t/C)(1/R) + ln V0",
+    "A1: gradient magnitude t/C with t = 15 s"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Confusing which variable is on x-axis"
+   ],
+   "equations": [
+    "V = V0 e^(−t/CR)",
+    "ln V = ln V0 − t/(CR)"
+   ],
+   "skills": [
+    "derivation",
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "linearise",
+    "exponential",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Take logs to put exponential into y = mx + c form."
+  },
+  {
+   "q": "3(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "log value with uncertainty",
+   "type": "uncertainty-error",
+   "secondary_types": [],
+   "command_word": "Complete",
+   "context": "Complete the table with ln V and its absolute uncertainty for the first row.",
+   "answer": "1.10 ± 0.07",
+   "marking_points": [
+    "B1: 1.10 ± 0.07 (both needed)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Omitting the uncertainty",
+    "Using log₁₀"
+   ],
+   "equations": [
+    "Δ(ln V) ≈ ΔV/V"
+   ],
+   "skills": [
+    "uncertainty",
+    "sig-figs"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Compute ln and propagate uncertainty through a logarithm."
+  },
+  {
+   "q": "3(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "plotting points and best-fit line",
+   "type": "graph-plot",
+   "secondary_types": [],
+   "command_word": "Plot",
+   "context": "Plot the two remaining points with error bars and complete the graph.",
+   "answer": "Points correct; best-fit line drawn",
+   "marking_points": [
+    "B1: two points plotted within half a small square",
+    "B1: best-fit line (or both worst acceptable lines) drawn"
+   ],
+   "allow_reject_ignore": [
+    "Error bar length not judged; ECF from (b)(i)"
+   ],
+   "pitfalls": [
+    "Misreading the 1/R scale"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Plot points and draw line."
+  },
+  {
+   "q": "3(b)(iii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "capacitance from gradient with uncertainty",
+   "type": "graph-gradient",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Determine",
+   "context": "Use the graph to find C with absolute uncertainty and unit.",
+   "answer": "C = (2.3 ± 0.3) × 10⁻⁴ F",
+   "marking_points": [
+    "C1: gradient (15/C) ≈ 6.6×10⁴ (6.4–6.8)",
+    "A1: C = 15/6.6×10⁴ ≈ 2.3×10⁻⁴ F",
+    "B1: worst acceptable line drawn through all error bars",
+    "B1: uncertainty ≈ ±0.3×10⁻⁴ F (same decimal places as C)"
+   ],
+   "allow_reject_ignore": [
+    "Power of ten ignored in gradient mark",
+    "Accept ±0.2×10⁻⁴; 230 ± 30 μF; equivalent units such as s Ω⁻¹ or C V⁻¹"
+   ],
+   "pitfalls": [
+    "Ignoring the 10⁻⁶ on the 1/R axis",
+    "Uncertainty and value given to different decimal places",
+    "Missing or wrong unit"
+   ],
+   "equations": [
+    "gradient = t/C"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty",
+    "units",
+    "data-analysis"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "linearise",
+    "uncertainty",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Read gradient, interpret as 15/C, worst-fit line for uncertainty, unit."
+  },
+  {
+   "q": "3(c)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "resistance for 10 % discharge",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Determine",
+   "context": "Find R in kΩ so the capacitor falls to 10 % of its p.d. in 15.0 s.",
+   "answer": "28 kΩ",
+   "marking_points": [
+    "C1: ln(0.1) = −15/(RC) giving R = 0.65/C",
+    "A1: R ≈ 28 kΩ (ECF from (b)(iii))"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 0.9 instead of 0.1",
+    "Using log₁₀"
+   ],
+   "equations": [
+    "V = V0 e^(−t/CR)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "exponential",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Invert exponential with ln and rearrange for R."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 10,
+   "ms_page": 10,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.1 Series and parallel circuits",
+   "subtopic": "identifying hidden box components",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Plan",
+   "context": "Plan how to use a 6.0 V supply, 100 Ω resistor and ammeter to identify the box's terminals and components.",
+   "answer": "Test each terminal pair; wire gives largest current (CD), 220 Ω and 470 Ω pairs identified by currents",
+   "marking_points": [
+    "L3 (5–6): clear plan with correct identification of terminals and component positions",
+    "L2 (3–4): clear plan with correct identification of some components/terminals",
+    "L1 (1–2): some planning and/or attempt to identify",
+    "Indicative planning: workable circuit diagrams across terminal pairs; R limits current (e.g. across wire); test each pair in turn; CD = largest current; A and B from remaining currents",
+    "Indicative identification: V = IR; with 6.0 V, 220 Ω gives about 27 mA (19 mA with R); 470 Ω about 13 mA (11 mA with R); both in series about 8.7 mA (7.6 mA with R); wire 0.060 A with R"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Starred question",
+    "Connecting the supply directly across the wire without R (short circuit)",
+    "Not computing expected currents"
+   ],
+   "equations": [
+    "V = IR",
+    "R = R1 + R2"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "chain",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Design test circuits, predict currents with V = IR, deduce layout."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.1 Circuit symbols",
+   "subtopic": "LDR symbol",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw the LDR symbol between X and Y.",
+   "answer": "Resistor with two inward arrows",
+   "marking_points": [
+    "B1: correct LDR symbol with two arrows pointing in, not across the resistor"
+   ],
+   "allow_reject_ignore": [
+    "Allow surrounding circle with arrows outside"
+   ],
+   "pitfalls": [
+    "Arrows pointing outward (LED-like)"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall symbol."
+  },
+  {
+   "q": "4(b)(ii)1",
+   "section": "",
+   "marks": 3,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.3 Potential dividers",
+   "subtopic": "series resistor for switching",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find R so the lamp switches on at 0.80 W m⁻² when XY p.d. is 4.0 V.",
+   "answer": "1.5 kΩ",
+   "marking_points": [
+    "B1: from graph R_LDR = 3.0 kΩ",
+    "C1: I = 4.0/3.0 kΩ ≈ 1.33 mA (or potential divider ratio)",
+    "A1: R = 2.0/1.33×10⁻³ ≈ 1.5 kΩ"
+   ],
+   "allow_reject_ignore": [
+    "Allow 3.1 ± 0.1 kΩ read",
+    "Special case: using 2.4 V gives 4.5 kΩ for 1 mark"
+   ],
+   "pitfalls": [
+    "Using 2.4 V instead of 4.0 V",
+    "Misreading graph"
+   ],
+   "equations": [
+    "V_out = V_in R2/(R1 + R2)",
+    "V = IR"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Read LDR resistance, then potential divider for R."
+  },
+  {
+   "q": "4(b)(ii)2",
+   "section": "",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.3 Potential dividers",
+   "subtopic": "switch-off light intensity",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the light intensity at which the lamp switches off (switch opens at 2.4 V).",
+   "answer": "2.5 W m⁻²",
+   "marking_points": [
+    "M1: at 2.4 V R_LDR = 1.0 kΩ (ECF)",
+    "A1: intensity ≈ 2.5 W m⁻²"
+   ],
+   "allow_reject_ignore": [
+    "Accept 2.4–2.6 W m⁻²",
+    "Special case continuing from 4.5 kΩ: R_LDR = 9.0 kΩ for 1 mark"
+   ],
+   "pitfalls": [
+    "Forgetting to read back from the graph"
+   ],
+   "equations": [
+    "V_out = V_in R2/(R1 + R2)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "graph-read"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Potential divider for LDR resistance, then read intensity from graph."
+  },
+  {
+   "q": "5(a)(i)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.1 Wave motion",
+   "subtopic": "displacement–distance graph of a sound wave",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch displacement against distance between C and R with scales, marking points of maximum speed in opposite directions.",
+   "answer": "1.5 wavelengths, amplitude 2.0 × 10⁻⁶ m, λ = 0.20 m; X and Y at adjacent zero crossings",
+   "marking_points": [
+    "B1: sinusoid with 1.5 wavelengths between C and R",
+    "B1: y-axis scale showing amplitude 2.0×10⁻⁶ m with unit",
+    "B1: x-axis scale showing λ = 0.2 m",
+    "B1: X and Y at adjacent intercepts on the distance axis"
+   ],
+   "allow_reject_ignore": [
+    "Not if the x-axis is labelled time"
+   ],
+   "pitfalls": [
+    "Labelling x-axis as time",
+    "Placing X at a peak (zero speed)",
+    "Omitting unit on displacement axis"
+   ],
+   "equations": [
+    "v = fλ"
+   ],
+   "skills": [
+    "graph",
+    "units"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-draw",
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Compute λ, count wavelengths from figure, sketch with scales, locate max-speed points."
+  },
+  {
+   "q": "5(a)(ii)1",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "maximum speed in SHM",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the maximum speed of air particles oscillating in the sound wave.",
+   "answer": "2.1 × 10⁻² m s⁻¹",
+   "marking_points": [
+    "C1: v = Aω = 2πfA",
+    "A1: ≈ 2.1×10⁻² m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Giving the wave speed 340 m s⁻¹",
+    "Not converting kHz"
+   ],
+   "equations": [
+    "vmax = ωA",
+    "ω = 2πf"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Angular frequency from f then vmax = ωA."
+  },
+  {
+   "q": "5(a)(ii)2",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "r.m.s. speed of air molecules",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the r.m.s. speed of air molecules in the room at 17 °C.",
+   "answer": "5.0 × 10² m s⁻¹",
+   "marking_points": [
+    "C1: ½Mc² = (3/2)RT with T = 290 K (or ½mc² = (3/2)kT)",
+    "A1: c = √(3 × 8.31 × 290 / 0.029) ≈ 500 m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 17 instead of 290 K",
+    "Using molar mass in g"
+   ],
+   "equations": [
+    "½m⟨c²⟩ = (3/2)kT",
+    "c_rms = √(3RT/M)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Kelvin conversion and rearranging the kinetic energy–temperature relation."
+  },
+  {
+   "q": "5(b)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 15,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "speed of sound by interference and stationary waves",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Describe and explain two loudspeaker–microphone methods to find the speed of sound, and how to reduce uncertainty in one.",
+   "answer": "(a) two-source interference max–min spacing gives λ; (b) stationary wave node spacing λ/2; v = fλ; measure many λ",
+   "marking_points": [
+    "L3 (5–6): clear description and explanation for both experiments plus some discussion of uncertainty",
+    "L2 (3–4): some description and explanation for both, or clear for one plus uncertainty",
+    "L1 (1–2): limited description and explanation for one experiment",
+    "Indicative (a): coherent sources; interference/superposition; maxima and minima; λ from spacing of adjacent maxima; v = fλ",
+    "Indicative (b): stationary wave from waves travelling in opposite directions; nodes and antinodes; adjacent nodes λ/2 apart; v = fλ",
+    "Indicative uncertainty: measure across many wavelengths; use minima (sharper) with higher scope sensitivity or louder speaker; lower frequency for longer λ; work outdoors to avoid reflections"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Starred question",
+    "Confusing node spacing (λ/2) with λ",
+    "Not explaining why measuring many wavelengths reduces % uncertainty"
+   ],
+   "equations": [
+    "v = fλ"
+   ],
+   "skills": [
+    "practical",
+    "uncertainty",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "explain-chain",
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Explain two wave methods, link distances to λ, propose uncertainty reductions."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 18,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.1 Dynamics",
+   "subtopic": "weight on a conical pendulum",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw and label one other force on the ball moving in a horizontal circle.",
+   "answer": "Weight vertically down",
+   "marking_points": [
+    "B1: downward arrow through ball's centre labelled weight / W / mg / 1.2 N"
+   ],
+   "allow_reject_ignore": [
+    "Zero if any extra forces (e.g. centripetal force) are drawn"
+   ],
+   "pitfalls": [
+    "Adding a centripetal force arrow"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Identify the only other real force and its direction."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 13,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "angle of conical pendulum",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Resolve tension and show that the string makes 22° with the vertical.",
+   "answer": "θ ≈ 22°",
+   "marking_points": [
+    "M1: T sin θ = mv²/r (or mrω²) and T cos θ = mg",
+    "A1: tan θ = rω²/g = 0.48/1.2 ≈ 0.40 so θ ≈ 22°"
+   ],
+   "allow_reject_ignore": [
+    "Numbers in place of algebra accepted (v ≈ 0.42 m s⁻¹, ω ≈ 3π rad s⁻¹)",
+    "Triangle of forces accepted",
+    "Enough working to show not reverse-engineered"
+   ],
+   "pitfalls": [
+    "Swapping sin and cos",
+    "Using period directly as ω"
+   ],
+   "equations": [
+    "ω = 2π/T",
+    "F = mrω²",
+    "tan θ = rω²/g"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "vectors",
+    "chain",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Resolve forces, find ω from period and centripetal force, combine to tan θ."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.1 Springs",
+   "subtopic": "extension of elastic string",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the extension of the string in the rotating case using Hooke's law.",
+   "answer": "0.054 m",
+   "marking_points": [
+    "C1: k = 1.2/0.050 = 24 N m⁻¹",
+    "C1: x = 1.2/(24 cos 22°)",
+    "A1: 0.054 m"
+   ],
+   "allow_reject_ignore": [
+    "Solution by ratios accepted"
+   ],
+   "pitfalls": [
+    "Using the weight as tension"
+   ],
+   "equations": [
+    "F = kx",
+    "T = mg/cos θ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Spring constant from static case; tension from angle; extension."
+  },
+  {
+   "q": "6(c)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 19,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.1.3 Projectile motion",
+   "subtopic": "landing point of released ball",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "After the ball detaches, find its horizontal landing distance from the point below P.",
+   "answer": "0.092 m",
+   "marking_points": [
+    "C1: 0.18 = ½ × 9.81 × t²",
+    "C1: t ≈ 0.19 s",
+    "C1: horizontal distance = 0.42 × 0.19 ≈ 0.08 m (ECF for v)",
+    "A1: R = √(0.045² + 0.08²) ≈ 0.092 m"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Adding radius and travel distance instead of using Pythagoras",
+    "Forgetting the ball leaves tangentially"
+   ],
+   "equations": [
+    "s = ½gt²",
+    "x = vt",
+    "R = √(r² + x²)"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Fall time feeds horizontal distance; tangential launch combined with radius by Pythagoras."
+  },
+  {
+   "q": "6(d)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 13,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "increasing rotation rate",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State and explain what happens when the ball rotates faster.",
+   "answer": "Tension/extension and angle increase to supply larger centripetal force",
+   "marking_points": [
+    "M1: tension rises / string stretches / θ increases",
+    "A1: to provide a larger centripetal force (causal link needed)"
+   ],
+   "allow_reject_ignore": [
+    "Allow mv²/r or mrω² for centripetal force"
+   ],
+   "pitfalls": [
+    "No causal link"
+   ],
+   "equations": [
+    "F = mrω²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Faster rotation needs more centripetal force, so tension and angle grow."
+  }
+ ]
+}

@@ -1,0 +1,1982 @@
+{
+ "course": "al",
+ "paper": 1,
+ "session": "June 2024",
+ "slug": "jun2024",
+ "total_marks": 100,
+ "general_conventions": [
+  "Mark codes: M = method mark that later A marks depend on; A = accuracy mark dependent on M/C; C = compensatory method mark awarded if later working implies it; B = independent mark that must be seen.",
+  "Error carried forward (ECF) applies to arithmetic, transcription and power-of-ten slips within a question, but not to wrong physics (XP).",
+  "Answers with too many significant figures are not penalised; answers to fewer than 2 s.f. are penalised once only in the paper (and only if a more precise answer is not seen).",
+  "For substitution into an equation, any subject is allowed unless the guidance says otherwise.",
+  "Level-of-response (*) questions: start at Level 3 and work down; marks within a level depend on how consistently the descriptor is met; L1 = 1–2, L2 = 3–4, L3 = 5–6 marks.",
+  "AW = alternative wording, ORA = or reverse argument, underlined words must appear; for list answers only the requested number of responses is marked, left to right.",
+  "Multiple-choice: two answers in a box score zero; contradictory responses score zero.",
+  "Erratum: the June 2024 paper had an erratum for Q18(a)(i); the mark was awarded to all candidates."
+ ],
+ "questions": [
+  {
+   "q": "1",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 10,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.1.2 S.I. units",
+   "subtopic": "equivalent quantities and unit prefixes",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Pick the table row where the two quantities given are genuinely equal in size.",
+   "answer": "D (1.0 mPa equals 0.0010 N m⁻²)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Confusing momentum units with impulse magnitudes (1 kg m s⁻¹ is 1 N s, not 1000)",
+    "Forgetting 0 °C is +273.15 K",
+    "Treating kW (power) as equivalent to N m (energy)"
+   ],
+   "equations": [
+    "1 Pa = 1 N m⁻²",
+    "T(K) = θ(°C) + 273.15"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Requires checking prefixes and unit equivalences for each row."
+  },
+  {
+   "q": "2",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 10,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.1.2 S.I. units",
+   "subtopic": "base units of Boltzmann constant",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Identify the SI base units of the Boltzmann constant.",
+   "answer": "C (kg m² s⁻² K⁻¹)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Choosing J K⁻¹ or N m K⁻¹, which are not base units",
+    "Dropping a factor of m when converting the joule"
+   ],
+   "equations": [
+    "E = (3/2)kT",
+    "1 J = 1 kg m² s⁻²"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Convert J K⁻¹ into base units."
+  },
+  {
+   "q": "3",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 3,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "period vs radius at constant tension",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Whirling bung at constant string tension: find the proportionality between period and radius.",
+   "answer": "B or D (T² ∝ r, equivalently T ∝ √r)",
+   "marking_points": [
+    "B1: B or D both credited (they are equivalent statements)"
+   ],
+   "allow_reject_ignore": [
+    "Both B and D accepted by the mark scheme"
+   ],
+   "pitfalls": [
+    "Assuming T ∝ r by treating speed as constant"
+   ],
+   "equations": [
+    "F = mω²r",
+    "ω = 2π/T"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Combine F = m(2π/T)²r with constant F to get the scaling of T with r."
+  },
+  {
+   "q": "4",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 4,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.1.2 Linear motion",
+   "subtopic": "g from light gate timing",
+   "type": "mcq",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Which/What",
+   "context": "Ball dropped from rest blocks a light gate between two times; deduce g from diameter and timings.",
+   "answer": "C (10.4 m s⁻²)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Dividing the speed by 0.14 s or 0.10 s instead of the midpoint time 0.12 s",
+    "Choosing 9.81 from memory"
+   ],
+   "equations": [
+    "v = d/Δt",
+    "g = v/t"
+   ],
+   "skills": [
+    "practical",
+    "data-analysis"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Read times from the output graph, find average speed, then divide by midpoint time."
+  },
+  {
+   "q": "5",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "flotation and upthrust",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Floating wood of known density in water: what percentage of its volume lies above the surface?",
+   "answer": "A (30%)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Giving the submerged fraction (70%) instead of the fraction above"
+   ],
+   "equations": [
+    "upthrust = weight of fluid displaced",
+    "ρ_wood V g = ρ_water V_sub g"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Submerged fraction equals density ratio; subtract from 100%."
+  },
+  {
+   "q": "6",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.3 Equilibrium",
+   "subtopic": "moments on a supported beam",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Uniform beam supported at both ends with an extra load near one end; find both support reactions.",
+   "answer": "B (N1 = W, N2 = 2W)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting the beam's own weight acts at its centre",
+    "Swapping which reaction is larger"
+   ],
+   "equations": [
+    "Σ clockwise moments = Σ anticlockwise moments",
+    "ΣF = 0"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Take moments about one support then use vertical force balance."
+  },
+  {
+   "q": "7",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.1.2 Linear motion",
+   "subtopic": "stopping v–t graph with doubled speed",
+   "type": "mcq",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Which/What",
+   "context": "Vehicle v–t graph with reaction then braking; choose the graph when initial speed is doubled.",
+   "answer": "A (same reaction time, braking time doubled)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Doubling the reaction time as well",
+    "Changing the braking gradient despite the force being constant"
+   ],
+   "equations": [
+    "a = F/m",
+    "t_brake = u/a"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Interpret gradient and flat section; scale braking time with initial speed."
+  },
+  {
+   "q": "8",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 7,
+   "ms_page": 10,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.3.1 Scalars and vectors",
+   "subtopic": "small-angle approximation of components",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Pendulum string at a small angle: which pairs of trig expressions give nearly equal horizontal tension component?",
+   "answer": "C (3 only: T sinθ ≈ T tanθ)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Thinking cosθ ≈ sinθ for small angles",
+    "Using cos for the horizontal component"
+   ],
+   "equations": [
+    "sinθ ≈ tanθ ≈ θ (rad)",
+    "cosθ ≈ 1"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Resolve tension and apply small-angle approximations."
+  },
+  {
+   "q": "9",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "subtopic": "displacement equation with t = 0 at equilibrium",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Mass–spring SHM with given amplitude and frequency, passing equilibrium at t = 0: choose displacement expression.",
+   "answer": "D (0.05 sin 4πt)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using cos when the motion starts at equilibrium",
+    "Using f instead of ω = 2πf"
+   ],
+   "equations": [
+    "x = A sin ωt",
+    "ω = 2πf"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Choose sine form and convert frequency to angular frequency."
+  },
+  {
+   "q": "10",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.3 Damping",
+   "subtopic": "natural frequency and resonance",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Oscillator with a given natural frequency: choose the correct statement about period and resonance.",
+   "answer": "B (max amplitude when forced near 20 Hz)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Computing period as 5.0 ms instead of 50 ms",
+    "Thinking resonance occurs at double the natural frequency",
+    "Believing period depends on amplitude"
+   ],
+   "equations": [
+    "T = 1/f"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall resonance condition and check period arithmetic."
+  },
+  {
+   "q": "11",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "apparent weightlessness over a hump",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Car over a circular bridge top with driver feeling weightless; pick the correct condition.",
+   "answer": "C (v² = gr)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Thinking weight becomes zero (mg = 0)",
+    "Not cancelling mass"
+   ],
+   "equations": [
+    "mg = mv²/r"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Set weight equal to required centripetal force and cancel m."
+  },
+  {
+   "q": "12",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.2 Energy of a simple harmonic oscillator",
+   "subtopic": "max KE scaling with amplitude",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "SHM object: how does maximum KE change when the initial displacement is doubled?",
+   "answer": "D (4U)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Assuming linear scaling (2U)",
+    "Taking square root (1.4U)"
+   ],
+   "equations": [
+    "v_max = ωA",
+    "E_k,max = ½mω²A²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Max KE scales as amplitude squared at fixed ω."
+  },
+  {
+   "q": "13",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.2 Collisions",
+   "subtopic": "perpendicular inelastic collision",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Two equal masses at equal speeds collide at right angles and stick; find combined speed.",
+   "answer": "A (7.1 m s⁻¹)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Adding momenta as scalars (gives 10)",
+    "Forgetting to divide by combined mass (gives 14)"
+   ],
+   "equations": [
+    "p = mv",
+    "p_total = √(p₁² + p₂²)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Vector-add perpendicular momenta, then divide by 2 kg."
+  },
+  {
+   "q": "14",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 10,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "escape velocity in terms of g and r",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Express escape velocity at a planet's surface using surface field strength and radius.",
+   "answer": "C (√(2rg))",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Omitting the factor of 2 (gives orbital speed)",
+    "Not substituting GM = gr²"
+   ],
+   "equations": [
+    "v = √(2GM/r)",
+    "g = GM/r²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Combine escape velocity with g = GM/r² to eliminate GM."
+  },
+  {
+   "q": "15",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 10,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "galaxy rotation curves",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Name the current explanation for unexpectedly fast-moving stars at galaxy edges.",
+   "answer": "B (dark matter)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Confusing with the cosmological principle"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Pure recall of dark matter evidence."
+  },
+  {
+   "q": "16(a)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 11,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.2 Motion with non-uniform acceleration",
+   "subtopic": "terminal speed on a slope",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch speed against time for a car rolling down a slope with drag ∝ v², labelling the speed axis.",
+   "answer": "Curve from origin, gradient decreasing, levelling off at 30 m s⁻¹",
+   "marking_points": [
+    "B1: curve from origin with gradient decreasing to a maximum",
+    "B1: 30 marked on the speed axis at the line's highest level"
+   ],
+   "allow_reject_ignore": [
+    "Accept a horizontal asymptote",
+    "Ignore what the line does after it reaches 30"
+   ],
+   "pitfalls": [
+    "Drawing a straight line or a curve that overshoots",
+    "Not labelling 30 on the axis"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Sketch qualitative terminal-velocity curve with value."
+  },
+  {
+   "q": "16(a)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 11,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.2 Motion with non-uniform acceleration",
+   "subtopic": "terminal speed explanation",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the freewheeling car on the slope reaches a top speed.",
+   "answer": "Drag rises with speed until resultant force is zero",
+   "marking_points": [
+    "B1: resistive force increases as speed increases",
+    "B1: resultant force becomes zero (drag equals weight component down slope)"
+   ],
+   "allow_reject_ignore": [
+    "Allow drag/air resistance/friction for resistive force",
+    "Not just 'resistive force equals weight'"
+   ],
+   "pitfalls": [
+    "Equating drag to the full weight rather than its component along the slope"
+   ],
+   "equations": [
+    "F = kv²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Speed increases → drag increases → net force zero → constant speed."
+  },
+  {
+   "q": "16(a)(iii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 13,
+   "ms_page": 11,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.2 Motion with non-uniform acceleration",
+   "subtopic": "drag constant from terminal speed",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Use terminal speed on the slope to show the drag constant k is roughly 1.",
+   "answer": "k ≈ 0.9 (kg m⁻¹)",
+   "marking_points": [
+    "M1: weight component along slope = 9300 sin 5° (≈ 810 N)",
+    "M1: rearrange to k = F/v²",
+    "A1: 810/900 giving about 0.9 shown"
+   ],
+   "allow_reject_ignore": [
+    "Allow 810 or 811 seen",
+    "Final mark needs substitution and the candidate's value shown"
+   ],
+   "pitfalls": [
+    "Using cos 5° instead of sin 5°",
+    "Using the full weight"
+   ],
+   "equations": [
+    "F = W sinθ",
+    "F = kv²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors",
+    "show-that",
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Resolve weight along slope, set equal to kv², then evaluate k."
+  },
+  {
+   "q": "16(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 13,
+   "ms_page": 11,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.3 Power",
+   "subtopic": "maximum speed from power and drag",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the top speed on level ground given maximum engine power and the drag law.",
+   "answer": "≈ 44 m s⁻¹",
+   "marking_points": [
+    "C1: substitute F = kv² into P = Fv to get P = kv³",
+    "C1: v = (P/k)^(1/3)",
+    "A1: 44 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Using k = 1 gives 42, allowed",
+    "Accept answers from 36 to 53"
+   ],
+   "pitfalls": [
+    "Using P = Fv with a fixed force",
+    "Taking a square root instead of cube root"
+   ],
+   "equations": [
+    "P = Fv",
+    "F = kv²",
+    "v = (P/k)^(1/3)"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "rearrange",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Combine P = Fv with F = kv² and solve the cubic for v."
+  },
+  {
+   "q": "16(c)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 13,
+   "ms_page": 12,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.3 Power",
+   "subtopic": "scaling of top speed with power",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why doubling engine power does not double top speed.",
+   "answer": "P ∝ v³ so speed rises by only ∛2 ≈ 1.26",
+   "marking_points": [
+    "B1: power proportional to speed cubed (or speed ∝ cube root of power)",
+    "B1: doubling power raises speed by factor ∛2 (≈ 1.26, e.g. ~55 m s⁻¹), or doubling speed needs 8× power"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Stating only that drag increases without the cubic relation"
+   ],
+   "equations": [
+    "P = kv³"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio",
+    "explain-chain"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Use P ∝ v³ to scale speed by cube root of 2."
+  },
+  {
+   "q": "17(a)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 14,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "Newton's second law",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State Newton's second law of motion.",
+   "answer": "Resultant force ∝ rate of change of momentum",
+   "marking_points": [
+    "B1: resultant force proportional to (or equal to) the rate at which momentum changes"
+   ],
+   "allow_reject_ignore": [
+    "Allow equal to; allow resultant or total for net",
+    "Symbols allowed if defined",
+    "Not F = ma"
+   ],
+   "pitfalls": [
+    "Giving F = ma, which is not accepted"
+   ],
+   "equations": [
+    "F = Δp/Δt"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Precise statement of a law."
+  },
+  {
+   "q": "17(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 13,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.3.1 Scalars and vectors",
+   "subtopic": "resolving velocity",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Resolve the deflected airflow velocity at 30° below horizontal into components.",
+   "answer": "horizontal 43 m s⁻¹, vertical 25 m s⁻¹",
+   "marking_points": [
+    "B1: horizontal 43(.3) m s⁻¹",
+    "B1: vertical 25 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Ignore sign",
+    "Components swapped: 1 mark max",
+    "Calculator in radians (7.7 and 49.4): 1 mark max"
+   ],
+   "pitfalls": [
+    "Calculator in radian mode",
+    "Swapping sin and cos"
+   ],
+   "equations": [
+    "v_x = v cosθ",
+    "v_y = v sinθ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Trig resolution of a velocity vector."
+  },
+  {
+   "q": "17(b)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "force from deflected airflow",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how deflection of the air around the model produces a force on it.",
+   "answer": "Air's momentum changes so model exerts force on air; by N3L air pushes model",
+   "marking_points": [
+    "B1: Newton's third law – force on air equal and opposite to force on model",
+    "B1: either the air’s momentum/flow direction changes, or the model pushes on the air"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not linking the change of momentum to a force pair"
+   ],
+   "equations": [
+    "F = Δp/Δt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Momentum change → force on air → third-law reaction on model."
+  },
+  {
+   "q": "17(b)(iii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 14,
+   "ms_page": 13,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "lift from rate of change of momentum",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the vertical lift force on the model from the mass flow rate and vertical velocity gained.",
+   "answer": "≈ 880 N",
+   "marking_points": [
+    "C1: F = Δp/Δt",
+    "C1: F = 35 × 25 (per 1 s)",
+    "A1: 880 N"
+   ],
+   "allow_reject_ignore": [
+    "ECF on vertical velocity from (i)",
+    "Allow 875 or 870"
+   ],
+   "pitfalls": [
+    "Using the full 50 m s⁻¹ instead of the vertical component",
+    "Including horizontal change"
+   ],
+   "equations": [
+    "F = Δ(mv)/Δt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Vertical velocity from (i) feeds rate of momentum change."
+  },
+  {
+   "q": "18(a)(i)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 14,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "extension from height data",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Complete",
+   "context": "Fill in the missing extension in the loading/unloading table for the largest load.",
+   "answer": "0.99 m",
+   "marking_points": [
+    "A1: 0.99 (m); mark awarded to all candidates because of an erratum to the table"
+   ],
+   "allow_reject_ignore": [
+    "Credited to every candidate because not all centres may have received the erratum"
+   ],
+   "pitfalls": [
+    "Subtracting from the wrong reference height"
+   ],
+   "equations": [
+    "x = h₀ − h"
+   ],
+   "skills": [
+    "data-analysis",
+    "practical"
+   ],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single subtraction; no listed move required."
+  },
+  {
+   "q": "18(a)(ii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 17,
+   "ms_page": 14,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "loading and unloading curves for rubber",
+   "type": "graph-plot",
+   "secondary_types": [
+    "sketch-draw"
+   ],
+   "command_word": "Plot",
+   "context": "Plot the final point and draw labelled loading and unloading curves for the rubber cord.",
+   "answer": "Point at (0.99, 6.0); two smooth curves forming hysteresis loop, loading above unloading",
+   "marking_points": [
+    "B1: point plotted within half a small square",
+    "B1: two smooth trend curves drawn",
+    "B1: upper curve identified as loading and lower as unloading"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (a)(i); using 0.81 treated as ECF if (i) left blank",
+    "Not dot-to-dot straight segments; not straight best-fit lines"
+   ],
+   "pitfalls": [
+    "Joining points with straight segments",
+    "Labelling curves the wrong way round"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Plot point and draw two best-fit curves with labels."
+  },
+  {
+   "q": "18(a)(iii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 14,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.1 Springs",
+   "subtopic": "Hooke's law applicability",
+   "type": "explain",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Discuss",
+   "context": "Decide from the graph whether the rubber cord obeys Hooke's law.",
+   "answer": "No – graph not straight, so extension not proportional to force",
+   "marking_points": [
+    "B1: line is not straight",
+    "B1: hence force and extension not directly proportional (k not constant)",
+    "B1 (alternative): plastic deformation seen on unloading / unloading line misses origin"
+   ],
+   "allow_reject_ignore": [
+    "Any two of the three points",
+    "Allow 'spring constant not constant'"
+   ],
+   "pitfalls": [
+    "Stating it does/doesn't obey without referring to the shape"
+   ],
+   "equations": [
+    "F = kx"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Inspect curve shape and judge proportionality."
+  },
+  {
+   "q": "18(a)(iv)1",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 17,
+   "ms_page": 15,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.1.2 S.I. units",
+   "subtopic": "unit of area under F–x graph",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "Name the derived SI unit of the area between the two force–extension curves.",
+   "answer": "joule",
+   "marking_points": [
+    "B1: joule (the name)"
+   ],
+   "allow_reject_ignore": [
+    "Not 'J' as the name is asked for",
+    "Allow joules; first answer marked if several given"
+   ],
+   "pitfalls": [
+    "Writing the symbol J rather than the name"
+   ],
+   "equations": [
+    "W = Fx"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Identify N × m as joule."
+  },
+  {
+   "q": "18(a)(iv)2",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 15,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "hysteresis energy and protective mats",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the area between loading and unloading curves matters for rubber safety mats.",
+   "answer": "Area = energy transferred to internal energy of rubber, so less energy returned to dropped object",
+   "marking_points": [
+    "B1: area is energy converted to thermal/internal energy of the rubber",
+    "B1: so less energy returned to the object / smaller force on object or floor / less bounce or damage"
+   ],
+   "allow_reject_ignore": [
+    "Ignore unqualified 'energy' or 'work done'",
+    "Allow difference in work done between loading and unloading"
+   ],
+   "pitfalls": [
+    "Just saying 'energy' without specifying where it goes"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Area → energy dissipated in rubber → less returned to object."
+  },
+  {
+   "q": "18(b)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 16,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "accuracy with pulley arrangement",
+   "type": "practical-evaluate",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "Give two factors affecting accuracy when the cord runs over a pulley to the ground.",
+   "answer": "Pulley friction changes tension; non-vertical ruler/parallax over large h; etc.",
+   "marking_points": [
+    "B1 each, any two: pulley friction so tension ≠ weight",
+    "longer lengths reduce percentage uncertainty",
+    "pulley's support rope stretches, changing h",
+    "large range of h makes eye-level reading harder",
+    "effect of a non-vertical ruler is larger"
+   ],
+   "allow_reject_ignore": [
+    "Ignore plastic deformation"
+   ],
+   "pitfalls": [
+    "Giving generic safety points rather than accuracy factors"
+   ],
+   "equations": [],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Judge sources of systematic error in the setup."
+  },
+  {
+   "q": "19",
+   "section": "B",
+   "marks": 6,
+   "qp_page": 20,
+   "ms_page": 17,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "diffraction grating wavelength measurement",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method",
+    "graph-gradient"
+   ],
+   "command_word": "Describe",
+   "context": "Describe finding a laser's wavelength with a grating, including graphical analysis and improving accuracy.",
+   "answer": "Measure angles/distances to orders; plot d sinθ vs n, gradient = λ; large distances, both sides, darken room",
+   "marking_points": [
+    "Level 3 (5–6): description and graphical analysis with a sound accuracy comment",
+    "Level 2 (3–4): description, some graphical analysis and some accuracy comment",
+    "Level 1 (1–2): incomplete description or analysis, or an accuracy comment",
+    "Indicative description: measure angles/distances from central maximum; protractor or grating–screen and spot separation; white screen; eye safety",
+    "Indicative analysis: d from lines per mm; graph of d sinθ against n (gradient λ) or workable alternative",
+    "Indicative accuracy: large room/distance reduces relative uncertainty; measure between symmetric orders and halve; trig to convert to angles; choose grating spacing to spread maxima or give more orders; darken room"
+   ],
+   "allow_reject_ignore": [
+    "Using the two-slit formula is wrong physics: description treated as incomplete"
+   ],
+   "pitfalls": [
+    "Using λ = ax/D instead of d sinθ = nλ",
+    "Omitting conversion of lines per mm to d",
+    "No graph described"
+   ],
+   "equations": [
+    "d sinθ = nλ",
+    "d = 1/(lines per metre)",
+    "tanθ = x/L"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "linearise",
+    "uncertainty",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Design method, choose straight-line plot, reduce uncertainty, use trig to find angles."
+  },
+  {
+   "q": "20(a)(i)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 22,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "internal energy of ideal gas",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Define the internal energy of an ideal gas.",
+   "answer": "Sum of the random kinetic energies of the particles",
+   "marking_points": [
+    "B1: sum of (randomly distributed) kinetic energies of the particles"
+   ],
+   "allow_reject_ignore": [
+    "Ignore mention of potential energy"
+   ],
+   "pitfalls": [
+    "Saying 'average' KE instead of total"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Precise definition recall."
+  },
+  {
+   "q": "20(a)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 22,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "mean KE proportional to T",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show",
+   "context": "Combine the two gas equations given to show mean particle KE is proportional to absolute temperature.",
+   "answer": "½m⟨c²⟩ = (3/2)kT",
+   "marking_points": [
+    "M1: equate NkT with ⅓Nm⟨c²⟩",
+    "A1: manipulate to ½m⟨c²⟩ = (3/2)kT"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not introducing the factor of ½ to form kinetic energy"
+   ],
+   "equations": [
+    "pV = ⅓Nm⟨c²⟩",
+    "pV = NkT",
+    "½m⟨c²⟩ = (3/2)kT"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Algebraically combine two given equations."
+  },
+  {
+   "q": "20(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 22,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "r.m.s. speed",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Show",
+   "context": "Show that the r.m.s. speed of four listed particle speeds is about 430 m s⁻¹.",
+   "answer": "427 m s⁻¹",
+   "marking_points": [
+    "M1: square, average and square-root the four speeds",
+    "A1: 427 m s⁻¹ evaluated"
+   ],
+   "allow_reject_ignore": [
+    "Arithmetic mean (418) is wrong physics",
+    "Allow sum of squares 729100 or mean square 182275 as evidence"
+   ],
+   "pitfalls": [
+    "Taking the arithmetic mean instead of r.m.s."
+   ],
+   "equations": [
+    "c_rms = √(Σc²/N)"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Compute r.m.s. to reach the given value."
+  },
+  {
+   "q": "20(b)(ii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 22,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "molar mass from r.m.s. speed",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the gas's molar mass from its temperature and r.m.s. speed.",
+   "answer": "≈ 0.039 kg mol⁻¹",
+   "marking_points": [
+    "C1: ½m⟨c²⟩ = (3/2)kT (or molar form with R)",
+    "C1: correct substitution giving m ≈ 6.5 × 10⁻²⁶ kg",
+    "A1: molar mass = N_A × m ≈ 0.039 kg mol⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Allow ½Mc² = (3/2)RT route",
+    "Using 427 gives 0.040"
+   ],
+   "pitfalls": [
+    "Forgetting to multiply by Avogadro's number",
+    "Leaving answer in g mol⁻¹"
+   ],
+   "equations": [
+    "½mc² = (3/2)kT",
+    "M = N_A m"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Rearrange for molecular mass, then multiply by N_A."
+  },
+  {
+   "q": "20(c)(i)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 23,
+   "ms_page": 19,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "thermal equilibrium of filament",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain in energy terms why a lamp filament settles at a constant temperature.",
+   "answer": "Electrical energy in equals rate of energy lost to gas/surroundings",
+   "marking_points": [
+    "B1: electrical energy transferred to internal/thermal energy of filament",
+    "B1: energy transferred from filament to gas (conduction/radiation)",
+    "B1: rate of energy lost equals rate of energy gained"
+   ],
+   "allow_reject_ignore": [
+    "Allow Newton's law of cooling description",
+    "Allow thermal equilibrium of the lamp structure"
+   ],
+   "pitfalls": [
+    "Referring to resistance changes, which the question excludes",
+    "Not stating rates are equal"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Energy input → losses rise with temperature → balance gives steady temperature."
+  },
+  {
+   "q": "20(c)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 23,
+   "ms_page": 20,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "pressure law",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the gas pressure at manufacture temperature from the hot-lamp pressure and temperature.",
+   "answer": "≈ 14.5 kPa",
+   "marking_points": [
+    "C1: p/T constant with 2400 K and 290 K",
+    "A1: 14.5 kPa"
+   ],
+   "allow_reject_ignore": [
+    "Allow 15 or 14"
+   ],
+   "pitfalls": [
+    "Inverting the ratio",
+    "Using Celsius"
+   ],
+   "equations": [
+    "p₁/T₁ = p₂/T₂"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Direct proportional scaling of pressure with temperature."
+  },
+  {
+   "q": "21(a)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 24,
+   "ms_page": 21,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "Wien's law from spectrum",
+   "type": "show-that",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Show",
+   "context": "Read peak wavelength from the star's spectrum and use Wien's law with Sun data to show T ≈ 6300 K.",
+   "answer": "λmax ≈ 460 nm gives ≈ 6300 K",
+   "marking_points": [
+    "M1: peak wavelength read between 440 and 470 nm",
+    "A1: T = 5800 × 500/λmax ≈ 6300 K"
+   ],
+   "allow_reject_ignore": [
+    "Allow assuming 6300 K, finding λ and confirming on graph for 2 marks"
+   ],
+   "pitfalls": [
+    "Misreading the peak",
+    "Using T ∝ λ instead of inverse"
+   ],
+   "equations": [
+    "λmax T = constant"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "ratio",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read peak from graph then scale Sun's values inversely."
+  },
+  {
+   "q": "21(a)(ii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 24,
+   "ms_page": 21,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "Stefan's law for stellar radius",
+   "type": "calculation-multi-step",
+   "secondary_types": [
+    "estimate"
+   ],
+   "command_word": "Estimate",
+   "context": "Estimate the star's radius from its luminosity and surface temperature.",
+   "answer": "≈ 1.4 × 10¹⁰ m",
+   "marking_points": [
+    "C1: L = 4πr²σT⁴",
+    "C1: correct substitution with 6300 K",
+    "A1: 1.4(3) × 10¹⁰ m"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting to square-root",
+    "Not raising T to the fourth power"
+   ],
+   "equations": [
+    "L = 4πr²σT⁴"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange Stefan's law for r."
+  },
+  {
+   "q": "21(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 25,
+   "ms_page": 21,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "intensity at detector with efficiency",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Use sensor efficiency, area and collected power to show the arriving intensity is about 6 × 10⁻¹⁰ W m⁻².",
+   "answer": "6.4 × 10⁻¹⁰ W m⁻²",
+   "marking_points": [
+    "M1: incident power = 7.0 × 10⁻¹⁵ ÷ 0.11",
+    "A1: divide by area to get 6.4 × 10⁻¹⁰ W m⁻²"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Multiplying by efficiency instead of dividing"
+   ],
+   "equations": [
+    "efficiency = useful/total",
+    "I = P/A"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Correct power for efficiency, then divide by area."
+  },
+  {
+   "q": "21(b)(ii)",
+   "section": "B",
+   "marks": 4,
+   "qp_page": 25,
+   "ms_page": 21,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "inverse square law distance",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the star's distance in light years from luminosity and intensity received at Earth.",
+   "answer": "≈ 560 light years",
+   "marking_points": [
+    "C1: L/(4πd²) = 6.4 × 10⁻¹⁰",
+    "C1: rearrange d = √(L/(4π I))",
+    "C1: d ≈ 5.4 × 10¹⁸ m",
+    "A1: ÷ 9.5 × 10¹⁵ m gives ≈ 560 ly"
+   ],
+   "allow_reject_ignore": [
+    "Allow use of 6 × 10⁻¹⁰ (gives 580 ly)",
+    "Alternative: compare intensity at star surface using ratio of radii squared"
+   ],
+   "pitfalls": [
+    "Forgetting the light-year conversion",
+    "Using 2πd² or omitting the square root"
+   ],
+   "equations": [
+    "I = L/(4πd²)",
+    "1 ly ≈ 9.5 × 10¹⁵ m"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Rearrange inverse square law then convert metres to light years."
+  },
+  {
+   "q": "21(c)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 26,
+   "ms_page": 22,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.1 Stars",
+   "subtopic": "HR diagram luminosity uncertainty",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Comment",
+   "context": "Use the HR diagram to comment on uncertainty in the calculated distance.",
+   "answer": "Main-sequence band spans ~L☉ to 10L☉ at 6300 K; distance ∝ √L so its uncertainty is half that of L",
+   "marking_points": [
+    "B1 each, any three: a band/range of luminosities at 6300 K",
+    "range is about L☉ to roughly 10 L☉",
+    "percentage uncertainty in distance is half that in luminosity",
+    "star may not be on the main sequence"
+   ],
+   "allow_reject_ignore": [
+    "Check annotations on the diagram for credit"
+   ],
+   "pitfalls": [
+    "Ignoring the square-root dependence",
+    "Treating the luminosity as exact"
+   ],
+   "equations": [
+    "d ∝ √L"
+   ],
+   "skills": [
+    "uncertainty",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "uncertainty",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Read luminosity spread from log graph, propagate through square root, judge reliability."
+  },
+  {
+   "q": "22(a)(i)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 28,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "geostationary conditions",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "Give one condition for a geostationary orbit.",
+   "answer": "Period 24 h (or equatorial, same rotation direction)",
+   "marking_points": [
+    "B1: one of period equal to one day; same direction as Earth's rotation; equatorial orbit; radius ≈ 42 000 km; height ≈ 36 000 km; zero velocity relative to surface"
+   ],
+   "allow_reject_ignore": [
+    "Not 'stays in the same place in the sky'"
+   ],
+   "pitfalls": [
+    "Restating the stem"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall a geostationary property."
+  },
+  {
+   "q": "22(a)(ii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 28,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "geostationary orbital radius",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Calculate the orbital radius of a geostationary satellite given Earth's mass.",
+   "answer": "≈ 4.2 × 10⁷ m",
+   "marking_points": [
+    "C1: T = 86 400 s",
+    "C1: substitute into T² = (4π²/GM) r³",
+    "A1: r = 4.2 × 10⁷ m"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using T in hours",
+    "Forgetting the cube root",
+    "Subtracting Earth's radius (that gives height, not radius)"
+   ],
+   "equations": [
+    "T² = 4π²r³/(GM)"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Convert period to seconds, rearrange Kepler's third law for r."
+  },
+  {
+   "q": "22(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 28,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "KE = half |GPE| in orbit",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show",
+   "context": "Use gravity as the centripetal force to show orbital KE is half the magnitude of GPE.",
+   "answer": "½mv² = ½ GMm/r",
+   "marking_points": [
+    "M1: GMm/r² = mv²/r",
+    "A1: rearrange to ½mv² = ½(GMm/r) and identify GMm/r as |GPE|"
+   ],
+   "allow_reject_ignore": [
+    "Allow m omitted both sides"
+   ],
+   "pitfalls": [
+    "Not identifying GMm/r as the GPE magnitude"
+   ],
+   "equations": [
+    "GMm/r² = mv²/r",
+    "E_p = −GMm/r"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Equate forces and manipulate to compare with GPE."
+  },
+  {
+   "q": "22(b)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 29,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "energy to reach low Earth orbit",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show a 1 kg satellite needs over 30 MJ to reach and stay in a given low orbit.",
+   "answer": "7 MJ GPE + 28 MJ KE = 35 MJ",
+   "marking_points": [
+    "M1: GPE gain = 7 MJ or KE in orbit = 0.5 × 56 = 28 MJ",
+    "A1: sensible conclusion e.g. 7 + 28 > 30 MJ"
+   ],
+   "allow_reject_ignore": [
+    "Allow total of 35 MJ evaluated"
+   ],
+   "pitfalls": [
+    "Forgetting orbital KE",
+    "Using magnitudes of potentials incorrectly"
+   ],
+   "equations": [
+    "ΔE_p = mΔV_g",
+    "E_k = ½|E_p|"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "energy",
+    "chain",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Combine potential change and orbital KE from (b)(i)."
+  },
+  {
+   "q": "22(c)",
+   "section": "B",
+   "marks": 6,
+   "qp_page": 29,
+   "ms_page": 24,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "air-launch vs equatorial launch energy",
+   "type": "level-of-response",
+   "secondary_types": [
+    "compare-suggest",
+    "calculation-multi-step"
+   ],
+   "command_word": "Evaluate",
+   "context": "Evaluate launching satellites from a high aircraft versus the equator, using calculations of energy contributions.",
+   "answer": "Aircraft gives ~26 kJ KE + ~100 kJ GPE per kg vs ~110 kJ at equator; both tiny vs 35 MJ",
+   "marking_points": [
+    "Level 3 (5–6): correct calculations with advantages and limitations discussed",
+    "Level 2 (3–4): correct calculations plus an advantage or a limitation",
+    "Level 1 (1–2): attempted or one correct calculation, or incomplete discussion",
+    "Indicative calculations: aircraft KE ≈ 26 kJ/kg; aircraft GPE ≈ 100 kJ/kg (mgh acceptable); equatorial KE ≈ 110 kJ/kg; equator KE ≈ 4× aircraft KE",
+    "Indicative advantages: aircraft gives both KE and GPE; less fuel; similar or slightly more energy than equatorial; can launch almost anywhere",
+    "Indicative limitations: only small satellites; benefits only significant for low orbits; both provide under 1% of energy needed"
+   ],
+   "allow_reject_ignore": [
+    "Ignore general points like cost, accidents, politics",
+    "Energy, energy per kg and potential treated interchangeably",
+    "ECF from 35 MJ in (b)(ii) or use of 30 MJ"
+   ],
+   "pitfalls": [
+    "No supporting numbers",
+    "Not comparing to the total energy required",
+    "Forgetting GPE contribution of altitude"
+   ],
+   "equations": [
+    "E_k = ½mv²",
+    "ΔE_p = mgh"
+   ],
+   "skills": [
+    "extended-writing",
+    "estimate"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "energy",
+    "evaluate",
+    "estimate"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Compute KE/GPE contributions, compare with orbit energy, judge strategy."
+  },
+  {
+   "q": "23(a)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 31,
+   "ms_page": 26,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "photon wavelength from level gap",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show",
+   "context": "Show the photon from the X-to-Y transition in hydrogen has wavelength about 410 nm.",
+   "answer": "ΔE = 4.84 × 10⁻¹⁹ J, λ ≈ 411 nm",
+   "marking_points": [
+    "M1: energy difference 4.84 × 10⁻¹⁹ J",
+    "A1: λ = hc/ΔE with 4.11 × 10⁻⁷ m seen"
+   ],
+   "allow_reject_ignore": [
+    "Accept E = hf then λ = c/f",
+    "Allow 4.104 × 10⁻⁷ m"
+   ],
+   "pitfalls": [
+    "Using a single level energy instead of the difference"
+   ],
+   "equations": [
+    "ΔE = hc/λ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Subtract levels then rearrange E = hc/λ."
+  },
+  {
+   "q": "23(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 31,
+   "ms_page": 26,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "absorption spectra",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how dark lines arise in the observed galaxy spectrum.",
+   "answer": "Photons absorbed by cooler gas, exciting electrons to higher levels",
+   "marking_points": [
+    "B1: lines are absorption – photons absorbed / electrons excited to higher levels",
+    "B1: as light passes through cooler stellar (or Earth's) atmosphere / gas"
+   ],
+   "allow_reject_ignore": [
+    "Allow cooler gas or hydrogen"
+   ],
+   "pitfalls": [
+    "Describing emission instead of absorption"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Light through gas → specific photons absorbed → missing wavelengths."
+  },
+  {
+   "q": "23(b)(ii)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 31,
+   "ms_page": 26,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "Doppler redshift recession velocity",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the galaxy's recession speed from the shift of the identified line.",
+   "answer": "≈ 1.6 × 10⁷ m s⁻¹",
+   "marking_points": [
+    "C1: Δλ/λ = 22/410 (or 21/411)",
+    "A1: v ≈ 0.054c = 1.6 × 10⁷ m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "21/411 giving 1.5 × 10⁷ accepted",
+    "Using 432 nm as denominator is wrong physics, zero"
+   ],
+   "pitfalls": [
+    "Dividing by the observed wavelength rather than the emitted one"
+   ],
+   "equations": [
+    "Δλ/λ = v/c"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Compute fractional shift and multiply by c."
+  },
+  {
+   "q": "23(b)(iii)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 31,
+   "ms_page": 26,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.3 Cosmology",
+   "subtopic": "evidence for Big Bang",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "Name the theory supported by measured galaxy recession velocities.",
+   "answer": "Big Bang (expanding universe)",
+   "marking_points": [
+    "B1: Big Bang / expanding universe / Hubble's law"
+   ],
+   "allow_reject_ignore": [
+    "Ignore redshift and Doppler"
+   ],
+   "pitfalls": [
+    "Answering 'redshift' which is the evidence, not the theory"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall."
+  }
+ ]
+}

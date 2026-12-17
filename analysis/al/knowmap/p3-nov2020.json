@@ -1,0 +1,287 @@
+{
+ "1(a)(i)": {
+  "needs": [
+   "E-E=V/d",
+   "E-E=F/Q"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field between parallel plates is uniform, E = V/d; force on a charge is QE.",
+  "derivable": true
+ },
+ "1(a)(ii)": {
+  "needs": [
+   "D-forces",
+   "F-field-patterns",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Weight acts down, tension along the thread, and a uniform field's force is perpendicular to the plates.",
+  "derivable": false
+ },
+ "1(a)(iii)": {
+  "needs": [
+   "P-moments",
+   "E-moment"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Clockwise and anticlockwise moments about the pivot balance; moment is force times perpendicular distance.",
+  "derivable": true
+ },
+ "1(b)": {
+  "needs": [
+   "E-E=V/d",
+   "P-field-model",
+   "P-charge"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength rises as plate gap falls; a conductor touching a plate picks up its charge; like charges repel.",
+  "derivable": true
+ },
+ "1(c)": {
+  "needs": [
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current is charge per second, so charge per cycle times cycles per second gives current.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "E-C=Q/V",
+   "E-cap-combos",
+   "P-charge"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Q = CV; connected capacitors are in parallel so capacitances add; charge is conserved.",
+  "derivable": true
+ },
+ "2(b)(i)": {
+  "needs": [
+   "M-straight-line",
+   "K-linearise",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Invert both sides and split the fraction to match y = mx + c.",
+  "derivable": true
+ },
+ "2(b)(ii)": {
+  "needs": [
+   "K-linearise",
+   "M-sigfigs",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient equals 1/(C₀E); convert farads to millifarads; give two significant figures.",
+  "derivable": true
+ },
+ "2(b)(iii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A worst-fit line joins opposite error-bar extremes; uncertainty is difference between best and worst values.",
+  "derivable": true
+ },
+ "2(c)": {
+  "needs": [
+   "F-capacitor-charging",
+   "D-time-constant"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A series resistor slows charge flow but does not change final charges or p.d.s.",
+  "derivable": true
+ },
+ "3(a)(i)": {
+  "needs": [
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stefan's law L = 4πr²σT⁴.",
+  "derivable": true
+ },
+ "3(a)(ii)": {
+  "needs": [
+   "E-stefan",
+   "M-ratio",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Luminosity scales with radius squared and temperature to the fourth power.",
+  "derivable": true
+ },
+ "3(b)": {
+  "needs": [
+   "E-mass-energy",
+   "E-mean-ke",
+   "E-V-point",
+   "F-maxwell-boltzmann",
+   "F-fusion"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fusion converts mass to energy; mean kinetic energy is (3/2)kT; protons must overcome Coulomb repulsion; speeds are spread out.",
+  "derivable": false
+ },
+ "4(a)": {
+  "needs": [
+   "D-forces",
+   "P-newton2",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Feeling weight comes from contact forces; astronaut and station share the same acceleration.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "E-g-point",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength falls as one over distance squared from Earth's centre; orbit radius is Earth radius plus height.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Orbital speed is circumference divided by period.",
+  "derivable": true
+ },
+ "4(c)": {
+  "needs": [
+   "E-mean-ke",
+   "E-boltzmann",
+   "E-kelvin",
+   "D-mole"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean molecular kinetic energy is (3/2)kT, with m for one molecule, or use molar form with R and kelvin.",
+  "derivable": false
+ },
+ "4(d)": {
+  "needs": [
+   "E-intensity",
+   "E-efficiency",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is intensity times area; efficiency scales input to output; average over the orbit uses the sunlit fraction.",
+  "derivable": true
+ },
+ "5(a)": {
+  "needs": [
+   "E-v=fλ",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "All electromagnetic waves travel at c in a vacuum; v = fλ.",
+  "derivable": true
+ },
+ "5(b)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum acceleration in SHM is ω² times amplitude, with ω = 2πf.",
+  "derivable": true
+ },
+ "5(c)": {
+  "needs": [
+   "F-iv-curves"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A diode conducts in one direction only; alternating current averages to zero on a d.c. meter.",
+  "derivable": false
+ },
+ "5(d)": {
+  "needs": [
+   "P-superposition",
+   "D-polarisation",
+   "E-pathdiff",
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "EM waves are polarised; an aerial responds to the electric field along it; coherent waves interfere by path difference.",
+  "derivable": true
+ },
+ "6(a)": {
+  "needs": [
+   "F-rutherford",
+   "P-field-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Repulsion weakens with distance, so a particle passing further from the nucleus is deflected less.",
+  "derivable": true
+ },
+ "6(b)": {
+  "needs": [
+   "E-coulomb",
+   "F-radiations",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An alpha particle has charge +2e; nuclear charge is proton number times e; Coulomb's law.",
+  "derivable": false
+ },
+ "6(c)": {
+  "needs": [
+   "E-Ek",
+   "E-p=mv",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy is ½mv²; momentum is mv; MeV converts to joules using e.",
+  "derivable": false
+ },
+ "6(d)(i)": {
+  "needs": [
+   "E-p=mv",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is a vector along the velocity; speed is unchanged far from the nucleus.",
+  "derivable": true
+ },
+ "6(d)(ii)": {
+  "needs": [
+   "P-momentum",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total momentum is conserved with no external force; vector subtraction closes the momentum triangle.",
+  "derivable": true
+ }
+}

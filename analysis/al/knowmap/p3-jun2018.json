@@ -1,0 +1,287 @@
+{
+ "1(a)": {
+  "needs": [
+   "K-method",
+   "K-linearise",
+   "E-R=V/I",
+   "K-instruments",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "R from V/I; stir and wait for equilibrium; small current avoids self-heating; R–θ line has intercept R₀ and gradient R₀k.",
+  "derivable": true
+ },
+ "1(b)(i)": {
+  "needs": [
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power rating and supply p.d. give resistance through P = V²/R.",
+  "derivable": true
+ },
+ "1(b)(ii)": {
+  "needs": [
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Number of turns = coil length ÷ wire spacing; each turn's length is the circumference πd.",
+  "derivable": true
+ },
+ "1(b)(iii)": {
+  "needs": [
+   "E-resistivity",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearrange R = ρL/A for area, then compare area or diameter with the gauge table.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum acceleration in SHM is ω²A, with ω = 2πf.",
+  "derivable": true
+ },
+ "2(b)": {
+  "needs": [
+   "D-resonance",
+   "F-resonance-curves",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A driven oscillator absorbs most energy and has largest amplitude when driven at its natural frequency.",
+  "derivable": false
+ },
+ "2(c)(i)": {
+  "needs": [
+   "E-shm-a",
+   "E-hooke",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For a mass on springs a = −(k/m)x, so ω² = k/m.",
+  "derivable": true
+ },
+ "2(c)(ii)": {
+  "needs": [
+   "E-elastic"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy stored is ½kx² using the stated displacement.",
+  "derivable": true
+ },
+ "3(a)(i)": {
+  "needs": [
+   "P-centripetal",
+   "E-newton-grav",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravity between the stars acts along the line joining them and must point to the orbit's centre to be centripetal.",
+  "derivable": true
+ },
+ "3(a)(ii)": {
+  "needs": [
+   "M-units",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Convert days to seconds and substitute carefully into a supplied formula; compare with the solar mass.",
+  "derivable": true
+ },
+ "3(a)(iii)": {
+  "needs": [
+   "E-doppler-em",
+   "E-v=ωr"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Orbital speed = 2πR/T; the largest Doppler shift is when motion is along the line of sight.",
+  "derivable": true
+ },
+ "3(b)(i)": {
+  "needs": [
+   "D-centre-gravity",
+   "P-moments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Both stars orbit the common centre of mass, with radii inversely proportional to their masses.",
+  "derivable": true
+ },
+ "3(b)(ii)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stars stay on opposite sides so share one period; speed = 2πr/T grows with radius.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "P-energy",
+   "E-Ek",
+   "E-Ep"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "GPE lost by the falling mass becomes KE of both the falling mass and the trolley, which move together.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Squaring a quantity doubles its percentage uncertainty; quote uncertainty to matching decimal places.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plot a point with its error bar accurately and draw a straight best-fit line through the bars.",
+  "derivable": true
+ },
+ "4(c)(i)": {
+  "needs": [
+   "M-straight-line",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Match a relation to y = mx + c, identifying y, x and the gradient.",
+  "derivable": true
+ },
+ "4(c)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A worst-fit line passes through the extremes of the error bars; uncertainty is the difference from the best value.",
+  "derivable": true
+ },
+ "4(d)": {
+  "needs": [
+   "K-evaluate",
+   "E-speed",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tilted card blocks the beam over a shorter length, so measured times shrink and calculated speeds rise.",
+  "derivable": true
+ },
+ "5(a)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A rotating magnet makes the coil's flux linkage vary; induced e.m.f. equals its rate of change.",
+  "derivable": true
+ },
+ "5(a)(ii)": {
+  "needs": [
+   "P-flux-linkage",
+   "M-sin-cos-time"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "e.m.f. is the gradient of flux linkage against time, so the two curves are a quarter-cycle apart.",
+  "derivable": true
+ },
+ "5(a)(iii)": {
+  "needs": [
+   "D-flux",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearrange a supplied relation for flux; the weber equals T m².",
+  "derivable": true
+ },
+ "5(b)": {
+  "needs": [
+   "K-search-coil",
+   "K-instruments",
+   "E-faraday",
+   "K-linearise",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A signal generator sets frequency; constant primary current keeps flux amplitude fixed; an oscilloscope reads peak voltage and period.",
+  "derivable": true
+ },
+ "6(a)(i)": {
+  "needs": [
+   "E-refraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Critical angle satisfies sin C = 1/n for light going from crystal to air.",
+  "derivable": true
+ },
+ "6(a)(ii)": {
+  "needs": [
+   "D-refraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total internal reflection happens when the angle of incidence inside the denser medium exceeds the critical angle.",
+  "derivable": false
+ },
+ "6(b)": {
+  "needs": [
+   "E-photon",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy hc/λ in joules, then divide by 1.60 × 10⁻¹⁹ for electronvolts; nm to m.",
+  "derivable": true
+ },
+ "6(c)(i)": {
+  "needs": [
+   "E-photoelectric"
+  ],
+  "given": [
+   "D-workfunction"
+  ],
+  "new": [],
+  "assumed": "Maximum KE of photoelectrons is photon energy minus work function.",
+  "derivable": true
+ },
+ "6(c)(ii)": {
+  "needs": [
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total charge = number of electrons × e; current is charge per unit time; ns to s.",
+  "derivable": true
+ }
+}

@@ -1,0 +1,507 @@
+{
+ "1": {
+  "needs": [
+   "F-ultrasound-scans",
+   "D-ultrasound"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Doppler ultrasound is the medical technique for measuring the speed of blood flow.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-current"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Insulators have very few free charge carriers, semiconductors more, metals the most.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "F-photoelectric-obs",
+   "E-photoelectric",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity changes the number of photons, not photon energy, so maximum kinetic energy is unchanged.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-BIL",
+   "M-trig",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "F = BIL sin θ; the tesla is the unit of flux density; column headings use quantity / unit.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-v=fλ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Period from horizontal divisions times time-base setting; frequency is the reciprocal of period.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "D-stationary",
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a stationary wave all points between adjacent nodes oscillate in phase, unlike a progressive wave.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "D-time-constant",
+   "E-cap-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The time constant is the time for an exponentially falling quantity to drop to about 37% of its start value.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "F-capacitor-charging",
+   "M-constant-ratio",
+   "E-cap-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Exponential discharge falls by equal fractions in equal times and only approaches zero.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "K-spreadsheet-model",
+   "E-activity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An iterative model subtracts the decays in each time step from N before the next step.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "E-mass-energy",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy released equals mass change times c squared; MeV to joule conversion.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tube open at both ends has antinodes at each end, so the fundamental has one node and λ = 2L.",
+  "derivable": false
+ },
+ "12": {
+  "needs": [
+   "F-quarks"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charges of up, down and strange quarks and their antiquarks as fractions of e.",
+  "derivable": false
+ },
+ "13": {
+  "needs": [
+   "E-V-point",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential is proportional to charge at a given distance and potentials add as scalars with sign.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "E-W=VQ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy transferred equals p.d. times current times time in seconds.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "F-electron-diffraction",
+   "P-duality"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electron diffraction by graphite is evidence that electrons behave as waves.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "D-acoustic-impedance",
+   "E-reflect-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Similar acoustic impedances give little reflection at a boundary; gel is used between probe and skin.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "F-ultrasound-scans",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An A-scan times echoes from boundaries; distance is speed times time, halved for the return trip.",
+  "derivable": false
+ },
+ "17(a)": {
+  "needs": [
+   "E-photon",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals hc/λ; convert eV to joules first.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "P-kirchhoff2",
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In series, p.d.s add to the supply p.d. and current is shared, so power ratio equals p.d. ratio.",
+  "derivable": true
+ },
+ "17(c)(i)": {
+  "needs": [
+   "F-ldr-thermistor",
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "LDR resistance rises in darkness, so it takes a bigger share of the divider's p.d.",
+  "derivable": false
+ },
+ "17(c)(ii)": {
+  "needs": [
+   "F-ldr-thermistor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light from the LED reaching the LDR causes the switching.",
+  "derivable": true
+ },
+ "18": {
+  "needs": [
+   "K-method",
+   "K-log-log",
+   "K-instruments",
+   "E-elec-power",
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power from voltmeter and ammeter readings; test a power law by plotting lg P against lg R.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "D-si",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Planck constant has units J s; the joule in base units is kg m² s⁻².",
+  "derivable": true
+ },
+ "19(b)(i)": {
+  "needs": [
+   "E-debroglie",
+   "E-eV",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy gained equals charge times p.d.; de Broglie wavelength is h over momentum.",
+  "derivable": true
+ },
+ "19(b)(ii)1": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainty of a square root is half that of the squared quantity.",
+  "derivable": true
+ },
+ "19(b)(ii)2": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A best-fit straight line should pass through every error bar.",
+  "derivable": true
+ },
+ "19(b)(ii)3": {
+  "needs": [
+   "K-linearise",
+   "K-graph",
+   "E-debroglie"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The gradient of λ² against 1/V equals h²/(2mq); charge 2e.",
+  "derivable": true
+ },
+ "20(a)(i)": {
+  "needs": [
+   "E-intensity",
+   "M-estimate",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power equals intensity times area; an ear canal is several millimetres across.",
+  "derivable": false
+ },
+ "20(a)(ii)": {
+  "needs": [
+   "E-intensity",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity is proportional to amplitude squared.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Superposition: where waves meet, the resultant displacement is the sum of individual displacements.",
+  "derivable": false
+ },
+ "20(c)(i)": {
+  "needs": [
+   "D-coherence",
+   "E-phase",
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Constructive interference when waves are in phase, destructive when in antiphase.",
+  "derivable": true
+ },
+ "20(c)(ii)": {
+  "needs": [
+   "E-young",
+   "E-v=fλ",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wavelength from c = fλ; fringe spacing from λ = ax/D; time is distance over speed.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "F-quarks",
+   "D-nuclide",
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrons and quarks are fundamental; nucleon and proton numbers give particle counts; proton uud, neutron udd.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-half-life"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay constant times half-life equals ln 2.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-decay-exp",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fraction remaining equals e to the minus λt; take natural logs to find t.",
+  "derivable": true
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "F-carbon-dating"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Carbon dating assumes the carbon-14 proportion in living matter has stayed constant.",
+  "derivable": false
+ },
+ "21(c)": {
+  "needs": [
+   "E-nuclear-radius",
+   "E-density",
+   "M-geometry",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nuclear radius grows as A to the one-third; density is mass over sphere volume; nucleon mass.",
+  "derivable": true
+ },
+ "22(a)": {
+  "needs": [
+   "P-motor-effect",
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A current makes a circular magnetic field; Fleming's left-hand rule gives the force direction.",
+  "derivable": false
+ },
+ "22(b)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faraday's law: induced e.m.f. is proportional to rate of change of flux linkage.",
+  "derivable": false
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "K-search-coil",
+   "E-transformer",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A transformer needs alternating primary current; an oscilloscope measures peak e.m.f.; proportionality gives a line through the origin.",
+  "derivable": true
+ },
+ "23(a)(i)": {
+  "needs": [
+   "E-coulomb",
+   "M-trig",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Coulomb's law for each pair; forces are vectors added by components.",
+  "derivable": true
+ },
+ "23(a)(ii)": {
+  "needs": [
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Symmetric repulsive forces have horizontal components that cancel.",
+  "derivable": true
+ },
+ "23(a)(iii)": {
+  "needs": [
+   "D-strong-force"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The strong nuclear force is attractive between nucleons at around a femtometre.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-V-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential of a charged sphere equals that of a point charge at its centre.",
+  "derivable": true
+ },
+ "23(b)(ii)1": {
+  "needs": [
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current is charge divided by time in seconds.",
+  "derivable": true
+ },
+ "23(b)(ii)2": {
+  "needs": [
+   "E-resistivity",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance is p.d. over current; resistivity equals RA/L.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "D-tracer",
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Technetium-99m emits only gamma rays, which leave the body, and has a half-life of hours.",
+  "derivable": false
+ },
+ "24(b)": {
+  "needs": [
+   "F-gamma-camera"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Roles of collimator, scintillator and photomultiplier tubes in a gamma camera.",
+  "derivable": false
+ },
+ "25(a)": {
+  "needs": [
+   "F-xray-attenuation",
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reading a logarithmic energy axis: 10⁵ eV corresponds to lg value 5.",
+  "derivable": true
+ },
+ "25(b)": {
+  "needs": [
+   "E-mass-energy",
+   "F-pair-annihilation",
+   "E-eV-joule",
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pair production needs photon energy at least equal to two electron rest energies.",
+  "derivable": true
+ }
+}

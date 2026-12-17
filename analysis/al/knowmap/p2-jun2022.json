@@ -1,0 +1,581 @@
+{
+ "1": {
+  "needs": [
+   "F-carriers"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current in metals is carried by electrons and in electrolytes by ions.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-half-life",
+   "M-constant-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each half-life halves the undecayed nuclei, so four half-lives leave one sixteenth.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "D-activity",
+   "E-eV-joule",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Activity is decays per second; power = activity × energy per decay in joules.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "P-random-decay"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay is random and spontaneous and can be modelled by throwing dice.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "E-mass-energy",
+   "E-photon",
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In pair production the photon energy becomes the rest energy of two particles.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-divider",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a potential divider the p.d. splits in the ratio of resistances.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-BQv",
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Magnetic force BQv provides the centripetal force, giving mv = BQr.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "F-field-patterns",
+   "P-motor-effect"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Right-hand grip rule for field around a wire; Fleming's left-hand rule for force; like currents attract.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "E-refraction",
+   "D-refraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "n sin θ is constant across boundaries, so ray leaving into air is parallel to incident ray.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "E-debroglie",
+   "E-p=mv",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "de Broglie wavelength depends only on momentum, so equal λ means equal mv.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-intensity",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity is proportional to amplitude squared.",
+  "derivable": false
+ },
+ "12": {
+  "needs": [
+   "E-Z",
+   "E-density",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acoustic impedance is density × speed of sound, with SI units for mass and volume.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-binding",
+   "D-nuclide",
+   "D-binding-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy is mass defect × c²; hydrogen-3 has one proton and two neutrons.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "D-emf-pd",
+   "P-resistance"
+  ],
+  "given": [],
+  "new": [
+   "Ohm's law"
+  ],
+  "assumed": "Ohm's law: current proportional to p.d. for a conductor at constant temperature.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "F-field-comparison",
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Both fields of a point object are radial, inverse square; gravitational attractive, electric depends on sign.",
+  "derivable": false
+ },
+ "16(a)(i)": {
+  "needs": [
+   "E-phase",
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Points half a wavelength apart differ in phase by π radians.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "D-wave-terms",
+   "F-shm-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each point on a progressive wave oscillates; after ¾T a point moves to a predictable position.",
+  "derivable": true
+ },
+ "16(b)": {
+  "needs": [
+   "E-pathdiff",
+   "D-coherence",
+   "E-phase"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Dark fringes occur at path difference (n + ½)λ; second dark fringe is 1.5λ.",
+  "derivable": true
+ },
+ "16(c)(i)": {
+  "needs": [
+   "D-stationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nodes are points of zero amplitude in a stationary wave.",
+  "derivable": false
+ },
+ "16(c)(ii)": {
+  "needs": [
+   "E-nodes",
+   "E-v=fλ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Adjacent nodes are λ/2 apart; v = fλ.",
+  "derivable": true
+ },
+ "16(c)(iii)": {
+  "needs": [
+   "E-nodes",
+   "F-stationary-patterns",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tube closed at one end has the fundamental with length λ/4.",
+  "derivable": false
+ },
+ "17(a)": {
+  "needs": [
+   "D-si",
+   "E-photon",
+   "E-Ek"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Base SI units and how to express the joule as kg m² s⁻².",
+  "derivable": false
+ },
+ "17(b)": {
+  "needs": [
+   "K-pag",
+   "E-photon",
+   "K-linearise",
+   "E-grating",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "LED just conducts when eV equals photon energy hc/λ; set up a circuit to vary and measure the LED p.d.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "D-emf-pd"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "e.m.f. transfers other energy to electrical; p.d. transfers electrical energy to other forms.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "E-resistivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance of a wire depends on its length, so a variable resistor changes length in circuit.",
+  "derivable": true
+ },
+ "18(c)(i)": {
+  "needs": [
+   "E-emf",
+   "M-rearrange",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "E = I(R + r) for a cell with internal resistance.",
+  "derivable": true
+ },
+ "18(c)(ii)1": {
+  "needs": [
+   "E-elec-power",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Read 1/I from the graph, invert to find I, then P = I²R.",
+  "derivable": true
+ },
+ "18(c)(ii)2": {
+  "needs": [
+   "K-linearise",
+   "E-emf",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The intercept of 1/I against R is r/E.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "E-photoelectric",
+   "E-photon",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Einstein's photoelectric equation; dividing joules by e gives eV.",
+  "derivable": true
+ },
+ "19(b)(i)": {
+  "needs": [
+   "E-E=V/d",
+   "E-E=F/Q",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field between plates is V/d, force on electron eE, and a = F/m.",
+  "derivable": false
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "E-Ek",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy ½mv² with the electron mass.",
+  "derivable": false
+ },
+ "19(b)(iii)": {
+  "needs": [
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform deceleration to rest: t = u/a.",
+  "derivable": true
+ },
+ "19(b)(iv)": {
+  "needs": [
+   "E-work",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a uniform field the force is constant so KE falls linearly with distance.",
+  "derivable": true
+ },
+ "19(c)": {
+  "needs": [
+   "P-photon",
+   "E-photoelectric"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Higher frequency gives higher photon energy and so higher maximum electron KE.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "D-strong-force",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Strong force: attractive to ~3 fm, repulsive below ~0.5 fm; gravity: attractive, infinite range.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "F-beta-decay",
+   "F-quarks",
+   "E-nuclear-radius",
+   "E-density",
+   "D-nuclide",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Quark make-up of p and n; β⁻ turns d into u; α removes 2p 2n; nuclear radius ∝ A^(1/3).",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "P-flux-linkage",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An e.m.f. is induced only while flux linkage changes.",
+  "derivable": true
+ },
+ "21(b)(i)": {
+  "needs": [
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An oscilloscope displays alternating voltages and shows the peak value.",
+  "derivable": false
+ },
+ "21(b)(ii)1": {
+  "needs": [
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faraday's law: e.m.f. depends on rate of change of flux linkage, linked to frequency.",
+  "derivable": true
+ },
+ "21(b)(ii)2": {
+  "needs": [
+   "D-flux",
+   "E-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Flux linkage through a coil depends on angle between coil and field.",
+  "derivable": true
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "K-uncertainty",
+   "M-rearrange",
+   "M-sigfigs",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties of multiplied quantities add; final uncertainty to one or two significant figures.",
+  "derivable": true
+ },
+ "22(a)(i)1": {
+  "needs": [
+   "E-C-plates",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallel-plate capacitance is inversely proportional to separation.",
+  "derivable": true
+ },
+ "22(a)(i)2": {
+  "needs": [
+   "E-C=Q/V",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "V = Q/C; fixed Q with halved C doubles V.",
+  "derivable": true
+ },
+ "22(a)(i)3": {
+  "needs": [
+   "E-cap-energy",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored is ½QV.",
+  "derivable": true
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "P-energy",
+   "E-work",
+   "E-coulomb"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Oppositely charged plates attract; separating them needs work which becomes stored energy.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "E-cap-exp",
+   "M-ln-exp",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Discharge V = V₀e^(−t/CR); taking ln at half voltage gives T = CR ln 2.",
+  "derivable": true
+ },
+ "22(b)(ii)1": {
+  "needs": [
+   "K-graph",
+   "K-linearise",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Best-fit line passes through all error bars; gradient from a large triangle with correct scale powers.",
+  "derivable": true
+ },
+ "22(b)(ii)2": {
+  "needs": [
+   "E-permittivity",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "C = εA/d for a parallel-plate capacitor with dielectric.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "F-gamma-camera"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The collimator's lead tubes only pass gamma photons travelling along their axis.",
+  "derivable": false
+ },
+ "23(b)": {
+  "needs": [
+   "F-gamma-camera"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A scintillator turns each gamma photon into many visible-light photons.",
+  "derivable": false
+ },
+ "23(c)": {
+  "needs": [
+   "E-Q=It",
+   "D-current",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge is current × time; number of electrons = charge ÷ e.",
+  "derivable": true
+ },
+ "23(d)": {
+  "needs": [
+   "F-gamma-camera",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gamma cameras image tracer uptake to diagnose problems such as tumours or organ function.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "F-xray-attenuation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In Compton scattering a photon hits an electron, ejecting it and scattering with less energy.",
+  "derivable": false
+ },
+ "24(b)(i)": {
+  "needs": [
+   "E-attenuation",
+   "M-ln-exp",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Take natural logs of I = I₀e^(−μx) using two graph readings.",
+  "derivable": true
+ },
+ "24(b)(ii)": {
+  "needs": [
+   "E-intensity",
+   "E-power",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy delivered = intensity × area × time, with area in m².",
+  "derivable": true
+ },
+ "24(b)(iii)": {
+  "needs": [
+   "E-attenuation",
+   "P-exponential-decay"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Larger attenuation coefficient gives faster exponential fall, never reaching zero.",
+  "derivable": true
+ }
+}

@@ -1,0 +1,553 @@
+{
+ "1": {
+  "needs": [
+   "D-si",
+   "E-ideal-gas",
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "SI base units, and how to build the unit of a constant from an equation that contains it.",
+  "derivable": true
+ },
+ "2": {
+  "needs": [
+   "E-shc",
+   "E-power",
+   "E-efficiency"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy from a heater is power times time; only the efficient fraction heats the block; E = mcΔθ.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "D-collisions",
+   "P-momentum",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In an inelastic collision momentum and total energy are conserved but kinetic energy is not.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-hooke",
+   "P-newton1"
+  ],
+  "given": [
+   "P-moments"
+  ],
+  "new": [],
+  "assumed": "Hooke's law F = kx; tensions in supports add to the load in equilibrium.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "F-states",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How particle spacing, order and mean kinetic energy change from solid to liquid to gas.",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum change on reversing is 2mv; force equals momentum change divided by time between hits.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-parallax",
+   "D-astro-distances"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance in parsecs is the reciprocal of parallax angle in arcseconds; 1° is 3600 arcseconds.",
+  "derivable": false
+ },
+ "8": {
+  "needs": [
+   "E-centripetal",
+   "P-centripetal",
+   "P-newton2",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Centripetal force mω²r is the resultant of contact force and weight at the bottom of the circle.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-newton-grav",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's law of gravitation uses centre-to-centre separation of spheres.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "F-massive-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Whether a massive star's remnant becomes a black hole depends on the core mass.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-grating",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Grating condition d sin θ = nλ; angle from half the separation of first-order maxima over screen distance.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "F-hr-diagram",
+   "F-low-mass-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The Sun goes main sequence → red giant → white dwarf; where these sit on an HR diagram.",
+  "derivable": false
+ },
+ "13": {
+  "needs": [
+   "E-wien",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wien's law: peak wavelength times temperature is constant; read the peak from a curve.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "P-shm",
+   "F-shm-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The period of a simple harmonic oscillator does not depend on its amplitude.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "D-cosmological-principle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The cosmological principle: on large scales the universe is homogeneous and isotropic with universal laws.",
+  "derivable": false
+ },
+ "16(a)(i)": {
+  "needs": [
+   "D-graph-meaning",
+   "M-area-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a velocity–time graph is displacement; estimate it from shapes or squares.",
+  "derivable": false
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "D-graph-meaning",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acceleration is the gradient of a v–t graph; draw a tangent on a curve.",
+  "derivable": true
+ },
+ "16(a)(iii)": {
+  "needs": [
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is mass times velocity, so change of momentum is mass times change of velocity.",
+  "derivable": true
+ },
+ "16(b)(i)": {
+  "needs": [
+   "F-drag-factors",
+   "P-newton2",
+   "D-terminal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag rises with speed, so resultant force falls towards zero when drag balances driving force.",
+  "derivable": false
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "D-impulse",
+   "E-F=dp/dt",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under force–time graph is impulse, which equals change of momentum.",
+  "derivable": false
+ },
+ "16(c)(i)": {
+  "needs": [
+   "P-newton3",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's third law pairs act on different bodies, are equal, opposite and the same type.",
+  "derivable": false
+ },
+ "16(c)(ii)": {
+  "needs": [
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resultant force equals mass times acceleration.",
+  "derivable": false
+ },
+ "16(c)(iii)": {
+  "needs": [
+   "P-newton2",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resultant force is driving force minus resistive force; scale arrows on free-body diagrams.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "P-vectors",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In projectile motion horizontal velocity is constant because no horizontal force acts.",
+  "derivable": false
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "E-suvat",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vertical motion starts from zero vertical velocity with acceleration g, independent of horizontal motion.",
+  "derivable": true
+ },
+ "17(a)(iii)": {
+  "needs": [
+   "E-suvat",
+   "P-vectors",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vertical speed from v = u + at; combine with horizontal speed by Pythagoras; angle by trig.",
+  "derivable": true
+ },
+ "17(a)(iv)": {
+  "needs": [
+   "D-forces",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Air resistance acts on a moving aircraft; zero horizontal resultant needs thrust equal to drag.",
+  "derivable": false
+ },
+ "17(b)(i)": {
+  "needs": [
+   "E-g-point",
+   "M-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength is inversely proportional to square of distance from Earth's centre.",
+  "derivable": true
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "D-forces",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Objects falling together share acceleration g, so no contact force between them.",
+  "derivable": false
+ },
+ "18(a)(i)": {
+  "needs": [
+   "E-upthrust",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Floating object in equilibrium: upthrust equals weight; upthrust is weight of fluid displaced.",
+  "derivable": false
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "E-density",
+   "E-upthrust",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Displaced water mass equals drum mass; volume = mass ÷ density; depth = volume ÷ base area.",
+  "derivable": true
+ },
+ "18(a)(iii)": {
+  "needs": [
+   "P-moments",
+   "P-newton1",
+   "D-couple"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Equilibrium needs zero resultant moment; forces along different lines produce a couple.",
+  "derivable": true
+ },
+ "18(b)(i)": {
+  "needs": [
+   "E-pressure",
+   "E-upthrust",
+   "E-hooke"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Extra upthrust equals weight of extra water displaced, Axρg; ratio of force to displacement gives k.",
+  "derivable": true
+ },
+ "18(b)(ii)": {
+  "needs": [
+   "D-shm",
+   "P-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "SHM requires acceleration proportional to displacement and directed towards equilibrium.",
+  "derivable": false
+ },
+ "18(b)(iii)": {
+  "needs": [
+   "E-omega",
+   "E-shm-a",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [
+   "ω² = k/m for a mass–spring system"
+  ],
+  "assumed": "For a mass–spring oscillator ω² = k/m; frequency f = ω/2π.",
+  "derivable": false
+ },
+ "18(c)": {
+  "needs": [
+   "D-resonance",
+   "D-damping",
+   "F-resonance-curves",
+   "K-method",
+   "K-instruments",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resonance curves, effect of damping on peak, and a practical way to measure oscillation amplitude.",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "D-thermal-equilibrium"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Thermal energy flows from higher to lower temperature.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "D-internal-energy",
+   "F-phase-change",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "During a phase change energy raises particle potential energy, mean kinetic energy unchanged.",
+  "derivable": false
+ },
+ "19(c)": {
+  "needs": [
+   "E-latent",
+   "E-power",
+   "E-density"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy = power × time; mass evaporated = energy ÷ latent heat; volume = mass ÷ density.",
+  "derivable": true
+ },
+ "19(d)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ideal gas equation with kelvin temperature and the gas volume enlarged by evaporated liquid.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "D-mole",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Particles per kilogram equals Avogadro constant divided by molar mass in kg.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to plot a point accurately and draw a balanced straight line of best fit.",
+  "derivable": true
+ },
+ "20(c)": {
+  "needs": [
+   "D-shc",
+   "E-mean-ke",
+   "M-straight-line",
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Straight line through origin means proportional; temperature rise needs energy per particle for KE.",
+  "derivable": false
+ },
+ "21": {
+  "needs": [
+   "D-spectra",
+   "P-energy-levels",
+   "E-hf=dE",
+   "F-low-mass-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absorption lines from cooler stellar atmospheres; photon energy equals level gap; stars fuse heavier elements as they age.",
+  "derivable": false
+ },
+ "22(a)(i)": {
+  "needs": [
+   "E-kepler3",
+   "P-kepler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's third law T² ∝ r³; in AU and years for the Sun, T² = r³.",
+  "derivable": true
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "E-arc",
+   "E-Ek",
+   "E-ly-pc"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Orbital speed is circumference over period; kinetic energy ½mv²; AU in metres and years in seconds.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "E-E=mVg",
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Change in gravitational potential energy equals mass times change in potential read from a graph.",
+  "derivable": false
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "P-kepler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's first law: orbits are ellipses with the Sun at one focus.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "E-doppler-em",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fractional wavelength shift equals v/c, using the rest wavelength as denominator.",
+  "derivable": true
+ },
+ "23(b)": {
+  "needs": [
+   "E-hubble",
+   "E-ly-pc"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hubble's law d = v/H₀ in SI units, then convert metres to light-years.",
+  "derivable": true
+ },
+ "23(c)": {
+  "needs": [
+   "K-uncertainty",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainty of distance equals that of the wavelength shift; take line width as uncertainty.",
+  "derivable": true
+ },
+ "23(d)": {
+  "needs": [
+   "E-hubble",
+   "P-doppler",
+   "D-astro-objects"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hubble's law predicts recession; blueshift means approach; nearby galaxies can be gravitationally bound.",
+  "derivable": false
+ },
+ "23(e)": {
+  "needs": [
+   "F-big-bang-evidence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Evidence for the Big Bang such as cosmic microwave background radiation.",
+  "derivable": false
+ }
+}

@@ -1,0 +1,296 @@
+{
+ "1(a)": {
+  "needs": [
+   "E-g-point",
+   "M-units",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength at a planet's surface is GM/r² with r in metres.",
+  "derivable": true
+ },
+ "1(b)(i)": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A point on the equator moves in a circle once per rotation; a = ω²r with ω = 2π/T.",
+  "derivable": true
+ },
+ "1(b)(ii)": {
+  "needs": [
+   "E-upthrust",
+   "E-density",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Upthrust equals the weight of fluid displaced, using the probe's volume and local g.",
+  "derivable": false
+ },
+ "1(b)(iii)": {
+  "needs": [
+   "P-centripetal",
+   "P-newton2",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the equator part of the weight provides centripetal force so the contact force is slightly smaller.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Timing many oscillations and dividing reduces the percentage uncertainty in the period.",
+  "derivable": true
+ },
+ "2(b)(i)": {
+  "needs": [
+   "E-v=fλ",
+   "M-rearrange",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "f = 1/T; squaring and rearranging a given formula into y = mx form.",
+  "derivable": true
+ },
+ "2(b)(ii)": {
+  "needs": [
+   "M-rearrange",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearrange gradient expression to find g, quoting to three significant figures.",
+  "derivable": true
+ },
+ "2(b)(iii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A worst-fit line is the steepest or shallowest line still passing through all error bars.",
+  "derivable": false
+ },
+ "2(b)(iv)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainty = difference between worst and best value divided by best value.",
+  "derivable": true
+ },
+ "2(b)(v)": {
+  "needs": [
+   "K-evaluate",
+   "K-uncertainty",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A result is accurate if the accepted value lies within its uncertainty range.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "F-beta-decay",
+   "P-nuclear-conservation",
+   "D-antiparticle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In β⁺ decay a proton becomes a neutron, emitting a positron and an electron neutrino.",
+  "derivable": false
+ },
+ "3(b)": {
+  "needs": [
+   "F-radiations",
+   "K-radiation-absorption",
+   "K-safety",
+   "F-charge-in-B",
+   "P-motor-effect"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Penetration and charge of γ and β; magnetic force on moving charges with Fleming's rule; safe handling and background count.",
+  "derivable": false
+ },
+ "4(a)": {
+  "needs": [
+   "F-big-bang-evidence",
+   "P-big-bang"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "CMB is radiation from the hot early universe whose wavelengths have been stretched by expansion.",
+  "derivable": false
+ },
+ "4(b)(i)": {
+  "needs": [
+   "E-wien",
+   "P-big-bang"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wien's law: peak wavelength inversely proportional to temperature; early universe was hotter.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "E-photon",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy hc/λ with wavelength in metres.",
+  "derivable": true
+ },
+ "4(b)(iii)": {
+  "needs": [
+   "E-intensity",
+   "E-photon-rate",
+   "M-estimate",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon rate = power ÷ photon energy, with power = intensity × area of a hand.",
+  "derivable": true
+ },
+ "4(b)(iv)": {
+  "needs": [
+   "E-shc",
+   "E-intensity",
+   "E-density",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "All absorbed power heats the water; mass = density × area × depth so the area cancels.",
+  "derivable": true
+ },
+ "5(a)(i)": {
+  "needs": [
+   "E-Anev",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "I = nAve rearranged for drift velocity.",
+  "derivable": true
+ },
+ "5(a)(ii)": {
+  "needs": [
+   "E-shm-v",
+   "E-omega",
+   "E-vmax"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum SHM speed is ωA, occurring at equilibrium.",
+  "derivable": true
+ },
+ "5(a)(iii)": {
+  "needs": [
+   "E-vmax",
+   "E-shm-a",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "a_max = ω²A and v_max = ωA, so a_max = ωv_max; constant current fixes v_max.",
+  "derivable": true
+ },
+ "5(b)(i)": {
+  "needs": [
+   "P-superposition",
+   "E-pathdiff",
+   "E-young",
+   "E-v=fλ",
+   "K-method",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Path difference conditions for maxima and minima; λ = ax/D with c = fλ; plan to vary f and measure x.",
+  "derivable": true
+ },
+ "5(b)(ii)": {
+  "needs": [
+   "D-polarisation",
+   "P-superposition",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Microwaves from the transmitter are plane polarised; only parallel components interfere.",
+  "derivable": true
+ },
+ "6(a)": {
+  "needs": [
+   "D-time-constant"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time constant: time for a discharging quantity to fall to 1/e of its initial value.",
+  "derivable": false
+ },
+ "6(b)(i)": {
+  "needs": [
+   "E-v=fλ",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Period from one full cycle of the graph; f = 1/T.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "D-time-constant",
+   "E-cap-exp",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time constant read where charge has fallen to 1/e of a chosen starting value.",
+  "derivable": true
+ },
+ "6(b)(iii)": {
+  "needs": [
+   "D-graph-meaning",
+   "E-Q=It",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current is gradient of charge–time graph; maximum current where the curve is steepest.",
+  "derivable": true
+ },
+ "6(b)(iv)": {
+  "needs": [
+   "F-capacitor-charging",
+   "E-cap-exp",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charging and discharging currents decay exponentially and flow in opposite directions.",
+  "derivable": true
+ }
+}

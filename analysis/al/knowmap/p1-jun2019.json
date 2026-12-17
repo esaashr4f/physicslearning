@@ -1,0 +1,548 @@
+{
+ "1": {
+  "needs": [
+   "F-prefixes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Powers of ten represented by micro, milli, centi and kilo.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "P-newton2",
+   "F-drag-factors",
+   "D-terminal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag grows with speed, so the downward resultant shrinks to zero at terminal velocity.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "K-uncertainty",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties add, and a squared quantity doubles its percentage uncertainty.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-vmax",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum speed in SHM equals angular frequency times amplitude.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-speed",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drops fall at equal time intervals, so equal spacing means equal distance per unit time.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "F-field-patterns",
+   "D-g"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field near Earth's surface is uniform; field lines show force direction on a mass.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "P-energy",
+   "E-Ep",
+   "E-Ek"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "GPE lost equals KE gained with no air resistance; mass cancels.",
+  "derivable": false
+ },
+ "8": {
+  "needs": [
+   "P-vectors",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Perpendicular forces combine by Pythagoras to give the resultant.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "F-phase-change",
+   "D-internal-energy",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "During melting temperature and mean molecular KE stay constant while potential energy rises.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "D-si",
+   "E-pressure",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force in base units comes from F = ma; pressure is force per area.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-kepler3",
+   "M-ratio",
+   "E-g-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Period rises with orbital radius as r^1.5; g, potential and speed do not rise.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-stress-strain",
+   "K-graph",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Young modulus is the gradient of the linear stress-strain region; percent strain must become a decimal.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "F-universe-timeline"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Sequence of events after the Big Bang: expansion, fundamental particles, hadrons, nuclei, atoms.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "D-white-dwarf-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A white dwarf cannot exceed the Chandrasekhar limit of about 1.4 solar masses.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "E-doppler-em"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fractional wavelength shift equals v/c, using the laboratory wavelength.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ultimate tensile strength is the maximum stress, not force, before breaking.",
+  "derivable": false
+ },
+ "16(b)(i)": {
+  "needs": [
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A micrometer measures small diameters; repeat at several places and orientations.",
+  "derivable": true
+ },
+ "16(b)(ii)1": {
+  "needs": [
+   "F-material-graphs",
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The straight initial section of a force-extension graph is the elastic region.",
+  "derivable": false
+ },
+ "16(b)(ii)2": {
+  "needs": [
+   "F-material-graphs",
+   "D-materials"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Beyond the elastic limit the curved section shows plastic behaviour.",
+  "derivable": false
+ },
+ "16(b)(iii)": {
+  "needs": [
+   "E-hooke",
+   "K-graph",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force constant is the gradient of the linear force-extension section.",
+  "derivable": true
+ },
+ "16(c)": {
+  "needs": [
+   "E-stress-strain",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stress is force over cross-sectional area found from the diameter.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "D-graph-meaning",
+   "E-work"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work done equals area under the force-extension graph, or average force times extension.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "D-graph-meaning",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acceleration is the gradient of a velocity-time graph, found from a tangent on a curve.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resultant force equals mass times acceleration.",
+  "derivable": true
+ },
+ "17(c)": {
+  "needs": [
+   "E-W=mg",
+   "P-newton2",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For a falling object resultant force is weight minus drag.",
+  "derivable": true
+ },
+ "17(d)(i)": {
+  "needs": [
+   "F-drag-factors",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag depends on speed and shape, not mass; heavier ball has larger weight.",
+  "derivable": false
+ },
+ "17(d)(ii)": {
+  "needs": [
+   "D-terminal",
+   "F-drag-factors",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At terminal velocity drag equals weight, and drag rises with speed.",
+  "derivable": false
+ },
+ "18(a)(i)": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In SHM acceleration equals −ω² times displacement; ω = 2πf.",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "E-shm-x",
+   "M-sin-cos-time",
+   "M-radians"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Released from maximum displacement, so x = A cos ωt with ωt in radians.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "P-energy",
+   "F-shm-energy",
+   "E-elastic"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vertical spring oscillator exchanges elastic, gravitational and kinetic energy; air damping removes energy.",
+  "derivable": true
+ },
+ "18(c)(i)": {
+  "needs": [
+   "F-resonance-curves",
+   "D-resonance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Amplitude peaks when driving frequency equals the natural frequency.",
+  "derivable": false
+ },
+ "18(c)(ii)": {
+  "needs": [
+   "F-resonance-curves",
+   "D-damping"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "More damping lowers amplitude everywhere and flattens the peak, shifting it slightly lower.",
+  "derivable": false
+ },
+ "18(c)(iii)": {
+  "needs": [
+   "D-resonance",
+   "F-resonance-curves"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Walkers or wind can drive a bridge at its natural frequency, giving large amplitudes.",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "F-stopping",
+   "E-suvat",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Car travels at constant speed during reaction time; braking distance is the rest.",
+  "derivable": true
+ },
+ "19(b)": {
+  "needs": [
+   "K-method",
+   "K-linearise",
+   "K-instruments",
+   "K-graph"
+  ],
+  "given": [
+   "E-Ek"
+  ],
+  "new": [],
+  "assumed": "Measuring speed with light gates and distance with a rule; linearising to extract a constant from a gradient.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "E-F=dp/dt",
+   "D-impulse",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Newton's second law: force equals rate of change of momentum, so FΔt is momentum change.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "D-graph-meaning",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under force-time graph gives impulse, equal to change in momentum.",
+  "derivable": true
+ },
+ "20(c)": {
+  "needs": [
+   "D-graph-meaning",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decreasing force means decreasing deceleration, i.e. decreasing gradient magnitude on a speed-time graph.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "F-states",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Particle arrangement and motion in solids and liquids, and how heating increases vibration or speed.",
+  "derivable": false
+ },
+ "21(b)": {
+  "needs": [
+   "E-shc",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant power, temperature rise rate is inversely related to specific heat capacity.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal energy is the sum of random kinetic and potential energies of the particles.",
+  "derivable": false
+ },
+ "21(d)(i)": {
+  "needs": [
+   "E-mean-ke",
+   "D-rms",
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean molecular KE equals 3/2 kT with T in kelvin; r.m.s. speed is the square root of mean square speed.",
+  "derivable": false
+ },
+ "21(d)(ii)": {
+  "needs": [
+   "E-mean-ke",
+   "D-internal-energy",
+   "D-mole",
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ideal gas internal energy is total molecular KE: number of molecules times mean KE.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "E-moment",
+   "D-couple"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Torque of a couple is one force times perpendicular separation.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "P-moments",
+   "E-moment",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Equilibrium about a pivot: clockwise moments equal anticlockwise moments.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "E-stefan",
+   "M-ratio",
+   "M-rearrange"
+  ],
+  "given": [
+   "E-kelvin"
+  ],
+  "new": [],
+  "assumed": "Stefan's law links luminosity, radius and temperature; a given constant relation can be calibrated with Earth data.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-kepler3"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's third law: period squared proportional to orbital radius cubed.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-kepler3",
+   "D-geostationary",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A geostationary satellite has a period of one day, 86 400 s.",
+  "derivable": false
+ },
+ "24(a)(i)": {
+  "needs": [
+   "D-astro-distances"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallax angle is half the angular shift seen over six months.",
+  "derivable": false
+ },
+ "24(a)(ii)": {
+  "needs": [
+   "E-parallax",
+   "E-ly-pc"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Distance in parsec is the reciprocal of parallax in arcseconds; convert parsec to light-years.",
+  "derivable": true
+ },
+ "24(b)(i)": {
+  "needs": [
+   "E-newton-grav",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Galaxy mass from number of stars times star mass, then Newton's law of gravitation.",
+  "derivable": true
+ },
+ "24(b)(ii)": {
+  "needs": [
+   "E-density"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Density is mass divided by volume.",
+  "derivable": true
+ },
+ "24(b)(iii)": {
+  "needs": [
+   "D-dark",
+   "P-big-bang"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The Universe contains dark matter and is expanding, which a simple average model ignores.",
+  "derivable": false
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "1(a)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-kelvin",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ideal gas equation with temperature in kelvin and volume in cubic metres.",
+  "derivable": false
+ },
+ "1(b)": {
+  "needs": [
+   "E-ideal-gas",
+   "P-ideal-gas-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At constant temperature and fixed amount of gas, pressure times volume is constant.",
+  "derivable": true
+ },
+ "1(c)(i)": {
+  "needs": [
+   "E-pressure"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Net force on a surface is pressure difference times area.",
+  "derivable": true
+ },
+ "1(c)(ii)": {
+  "needs": [
+   "P-newton2",
+   "E-W=mg",
+   "E-density",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acceleration comes from the resultant (thrust minus total weight) divided by total mass.",
+  "derivable": true
+ },
+ "1(d)": {
+  "needs": [
+   "P-newton2",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "More mass means more weight and less acceleration, but water expulsion lasts longer.",
+  "derivable": true
+ },
+ "2(a)": {
+  "needs": [
+   "P-nuclear-conservation",
+   "F-beta-decay"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nucleon and proton numbers balance; beta-minus decay also emits an electron antineutrino.",
+  "derivable": false
+ },
+ "2(b)(i)": {
+  "needs": [
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Beta particles are stopped by a few millimetres of metal, while gamma penetrates lead.",
+  "derivable": false
+ },
+ "2(b)(ii)1": {
+  "needs": [
+   "M-ln-exp",
+   "M-straight-line",
+   "K-ln-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Taking natural logs of an exponential gives a straight-line form.",
+  "derivable": true
+ },
+ "2(b)(ii)2": {
+  "needs": [
+   "K-uncertainty",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uncertainty in ln N from half the range of logs, or ΔN/N.",
+  "derivable": true
+ },
+ "2(b)(ii)3": {
+  "needs": [
+   "K-graph",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plotting with error bars; best and worst acceptable lines through all bars.",
+  "derivable": true
+ },
+ "2(b)(ii)4": {
+  "needs": [
+   "K-graph",
+   "K-uncertainty",
+   "K-ln-graph",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of ln N against d equals −μ; uncertainty from worst-fit line.",
+  "derivable": true
+ },
+ "2(b)(ii)5": {
+  "needs": [
+   "M-ln-exp",
+   "M-constant-ratio"
+  ],
+  "given": [
+   "E-attenuation"
+  ],
+  "new": [],
+  "assumed": "Exponential absorption: halving thickness satisfies μd = ln 2.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "P-flux-linkage",
+   "E-faraday",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Induced e.m.f. equals rate of change of flux linkage; Lenz's law gives its sign.",
+  "derivable": true
+ },
+ "3(b)(i)": {
+  "needs": [
+   "E-cap-energy",
+   "E-C=Q/V"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge accumulates on the capacitor; stored energy is Q²/2C.",
+  "derivable": true
+ },
+ "3(b)(ii)": {
+  "needs": [
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Time equals energy divided by power.",
+  "derivable": true
+ },
+ "3(c)": {
+  "needs": [
+   "K-method",
+   "E-efficiency",
+   "E-Ep",
+   "E-cap-energy",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Efficiency as useful output over input; input energy from n falls of the magnet; output from capacitor or LED.",
+  "derivable": false
+ },
+ "4(a)": {
+  "needs": [
+   "M-trig",
+   "P-newton1",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "On a slope, weight resolves into components along and perpendicular to the surface.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "E-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Centripetal force equals mv²/r.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "P-centripetal",
+   "P-newton2",
+   "P-newton1",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Circular motion needs a resultant towards the centre; vertical forces must still balance.",
+  "derivable": true
+ },
+ "5(a)": {
+  "needs": [
+   "E-grating",
+   "M-trig",
+   "K-uncertainty",
+   "K-pag"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Grating equation with first order, spacing from lines per mm, angle from distances; combining uncertainties.",
+  "derivable": true
+ },
+ "5(b)(i)": {
+  "needs": [
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals hc divided by wavelength.",
+  "derivable": true
+ },
+ "5(b)(ii)": {
+  "needs": [
+   "P-energy-levels",
+   "E-hf=dE"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon emission is a downward electron transition with gap equal to photon energy.",
+  "derivable": true
+ },
+ "6(a)": {
+  "needs": [
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Relative motion between source and observer changes the observed, not emitted, frequency.",
+  "derivable": false
+ },
+ "6(b)": {
+  "needs": [
+   "D-ultrasound",
+   "E-doppler-us",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ultrasound reflected off moving blood cells returns with shifted frequency related to their speed.",
+  "derivable": false
+ },
+ "6(c)(i)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Speed in a circle is circumference divided by period.",
+  "derivable": true
+ },
+ "6(c)(ii)": {
+  "needs": [
+   "E-doppler-em",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The Doppler ratio Δf/f ≈ v/c also applies to sound, using sound speed.",
+  "derivable": true
+ },
+ "6(c)(iii)": {
+  "needs": [
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Maximum and minimum observed frequencies lie symmetrically about the source frequency.",
+  "derivable": true
+ },
+ "6(c)(iv)": {
+  "needs": [
+   "P-doppler",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Lowest observed frequency occurs when the source moves directly away from the observer.",
+  "derivable": true
+ },
+ "6(d)": {
+  "needs": [
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Accuracy is closeness to the true value; precision is agreement of repeated readings.",
+  "derivable": false
+ }
+}

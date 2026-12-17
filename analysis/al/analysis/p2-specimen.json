@@ -1,0 +1,1692 @@
+{
+ "course": "al",
+ "paper": 2,
+ "session": "Specimen (sample assessment material)",
+ "slug": "specimen",
+ "total_marks": 100,
+ "general_conventions": [
+  "Mark codes (MACB): B = independent mark for a point that must be seen; M = method mark on which later A marks depend; C = compensatory method mark that is awarded if later correct working implies it even when not written; A = accuracy/answer mark depending on an M or C mark.",
+  "Significant figures: if the data are to 2 s.f., answers to 2 or more s.f. are accepted; an answer given to fewer than 2 s.f. is penalised once only in the whole paper unless the guidance says otherwise.",
+  "Annotations: ALLOW = acceptable answers; DO NOT ALLOW = not creditworthy; IGNORE = irrelevant statements; words in brackets are not essential; underlined words must be present; ECF = error carried forward; AW = alternative wording; ORA = or reverse argument.",
+  "Level-of-response (*) questions: read the whole answer, choose the level whose descriptor best fits (L1 = 1-2, L2 = 3-4, L3 = 5-6 marks), then take the higher mark in the level if both the science and the communication statement (quality of reasoning) are well matched, otherwise the lower mark.",
+  "No response (NR) is recorded for a blank or irrelevant answer; an attempt that earns no credit scores 0. Crossed-out work is not marked if an alternative is given.",
+  "This is OCR's sample (specimen) mark scheme, published with the 2014 specimen paper; it was never used in a live series, so there is no examiners' report or grade boundary data.",
+  "Level-of-response questions on this paper are 17(c) and 23(a).",
+  "Section A answers are single letters, one mark each (15 marks)."
+ ],
+ "questions": [
+  {
+   "q": "1",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "percentage uncertainty in density",
+   "type": "mcq",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Which/What",
+   "context": "Length, diameter and mass of a wire have uncertainties; find the percentage uncertainty in density from ρ = 4m/πd²l.",
+   "answer": "D (±5.5%)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting to double the diameter's percentage uncertainty because d is squared"
+   ],
+   "equations": [
+    "%Δρ = %Δm + 2 × %Δd + %Δl"
+   ],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty",
+    "given-formula"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Combine percentage uncertainties including power of 2 in given equation."
+  },
+  {
+   "q": "2",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.1.2 Mean drift velocity",
+   "subtopic": "conduction electrons in a metal",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Choose the correct statement about conduction electrons in a copper wire connected to a cell.",
+   "answer": "D (collide with vibrating ions)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Thinking electrons drift to the negative terminal",
+    "Confusing signal speed with electron speed",
+    "Thinking collisions are mainly with other electrons"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall of conduction model."
+  },
+  {
+   "q": "3",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 3,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.2 Internal resistance",
+   "subtopic": "internal resistance from open and closed circuit p.d.",
+   "type": "mcq",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Which/What",
+   "context": "Voltmeter reads 9.0 V open circuit and 6.0 V with 2.0 A current; find the internal resistance.",
+   "answer": "A (1.5 Ω)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 6.0/2.0 (external resistance) or 9.0/2.0"
+   ],
+   "equations": [
+    "E = V + Ir"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Lost volts divided by current; single relation."
+  },
+  {
+   "q": "4",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 3,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "properties of photons",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Select which statements about photon speed, charge and energy are true.",
+   "answer": "A (all three)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Doubting that photon energy depends only on frequency"
+   ],
+   "equations": [
+    "E = hf"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall of photon properties."
+  },
+  {
+   "q": "5",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.3 Wave–particle duality",
+   "subtopic": "electron diffraction",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Choose the correct statement about electrons diffracted by a thin polycrystalline metal film.",
+   "answer": "B (wavelength about 10⁻¹⁰ m)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Thinking diffraction is by holes rather than atomic spacing",
+    "Treating electrons as photons"
+   ],
+   "equations": [
+    "λ = h/p"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall that diffraction needs λ comparable with atomic spacing."
+  },
+  {
+   "q": "6",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 4,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon emission rate",
+   "type": "mcq",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Which/What",
+   "context": "A 40 W lamp emits 12% as light of given wavelength; find the photon emission rate.",
+   "answer": "A (1.4 × 10¹⁹ s⁻¹)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using the full 40 W",
+    "Errors in photon energy hc/λ"
+   ],
+   "equations": [
+    "E = hc/λ",
+    "N = P/E"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Photon energy then divided into useful power."
+  },
+  {
+   "q": "7",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 7,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "energy supplied while charging a battery",
+   "type": "mcq",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Which/What",
+   "context": "A 14 V supply charges a battery at 2.5 A for 6.0 h; find energy supplied by the charger.",
+   "answer": "D (760 kJ)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 12 V or 2 V instead of the supply e.m.f.",
+    "Forgetting to convert hours to seconds"
+   ],
+   "equations": [
+    "W = VIt"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single equation with hours-to-seconds conversion."
+  },
+  {
+   "q": "8",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.4 Electric potential and energy",
+   "subtopic": "superposition of potentials from two charges",
+   "type": "mcq",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Which/What",
+   "context": "Given an electron's potential at a point where an α-particle sits, find the potential at the midpoint between them.",
+   "answer": "B (+2.4 × 10⁻⁴ J C⁻¹)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting that potential is a scalar so signs add algebraically",
+    "Not doubling for the α-particle's charge of +2e",
+    "Not doubling for the halved distance"
+   ],
+   "equations": [
+    "V = Q/4πε₀r"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Scale potential by charge and 1/r for each, then add as scalars."
+  },
+  {
+   "q": "9",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "Faraday's law from flux-linkage graph",
+   "type": "mcq",
+   "secondary_types": [
+    "graph-gradient"
+   ],
+   "command_word": "Which/What",
+   "context": "From a flux linkage–time graph for a three-turn coil, find the induced e.m.f.",
+   "answer": "C (0.40 V)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Multiplying by three turns again when the graph already shows flux linkage"
+   ],
+   "equations": [
+    "ε = −Δ(NΦ)/Δt"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Gradient of flux-linkage graph."
+  },
+  {
+   "q": "10",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 6,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "total vs per-nucleon binding energy",
+   "type": "mcq",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Which/What",
+   "context": "From a binding energy per nucleon curve, choose the nucleus with the greatest total binding energy.",
+   "answer": "D (heaviest marked nucleus)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Choosing the peak (highest BE per nucleon) instead of the largest product with nucleon number"
+   ],
+   "equations": [
+    "total BE = BE per nucleon × A"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Read values and multiply by nucleon number."
+  },
+  {
+   "q": "11",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 7,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.1 Using X-rays",
+   "subtopic": "X-ray attenuation",
+   "type": "mcq",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Which/What",
+   "context": "Find the percentage of X-ray intensity transmitted through bone using the attenuation coefficient and thickness.",
+   "answer": "B (40%, as given in MS)",
+   "marking_points": [
+    "B1: B"
+   ],
+   "allow_reject_ignore": [
+    "Apparent error in the specimen: e^(−0.7 × 0.7) ≈ 0.61, i.e. about 60% transmitted (option D); 40% is the fraction absorbed. The mark scheme key is B."
+   ],
+   "pitfalls": [
+    "Confusing transmitted and absorbed fractions",
+    "Using a linear rather than exponential relation"
+   ],
+   "equations": [
+    "I = I₀e^(−μx)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Exponential attenuation."
+  },
+  {
+   "q": "12",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 7,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.1 The nuclear atom",
+   "subtopic": "balancing a fission equation",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "A U-238 fission equation with unknown product X; find the number of neutrons in X.",
+   "answer": "C (58)",
+   "marking_points": [
+    "B1: C"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Giving the nucleon number (100) or proton number (42) rather than the neutron number"
+   ],
+   "equations": [
+    "conservation of A and Z",
+    "N = A − Z"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Conservation bookkeeping only."
+  },
+  {
+   "q": "13",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.1 Using X-rays",
+   "subtopic": "minimum X-ray wavelength",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "Which statements about the minimum X-ray wavelength and tube voltage, cathode temperature and material are correct?",
+   "answer": "A (all three)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Thinking cathode temperature or material changes the minimum wavelength"
+   ],
+   "equations": [
+    "eV = hc/λ₀"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Inverse proportion from eV = hc/λ₀."
+  },
+  {
+   "q": "14",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.2 Fundamental particles",
+   "subtopic": "beta-minus decay at quark level",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "A down quark changes to an up quark emitting two leptons; choose the force and leptons.",
+   "answer": "D (weak; electron and antineutrino)",
+   "marking_points": [
+    "B1: D"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Choosing the strong force",
+    "Pairing electron with neutrino (lepton number not conserved)"
+   ],
+   "equations": [
+    "d → u + e⁻ + ν̄ₑ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall of β⁻ decay."
+  },
+  {
+   "q": "15",
+   "section": "A",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 7,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.1 Magnetic fields",
+   "subtopic": "force on a current-carrying loop",
+   "type": "mcq",
+   "secondary_types": [],
+   "command_word": "Which/What",
+   "context": "A thin rigid wire loop at 30° to a field carries a current; find the force on a 1.0 cm section of the loop.",
+   "answer": "A (0 N)",
+   "marking_points": [
+    "B1: A"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Computing BIL sin θ for one wire only, ignoring the opposite current in the return side of the thin loop (gives 2.0 × 10⁻⁴ N)"
+   ],
+   "equations": [
+    "F = BIL sin θ"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Opposite currents give equal and opposite forces."
+  },
+  {
+   "q": "16(a)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 8,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.3 Resistance",
+   "subtopic": "completing table and plotting point",
+   "type": "graph-plot",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Complete",
+   "context": "Calculate the resistance for the 0.400 m length and plot it on the R–L graph.",
+   "answer": "5.56 Ω, plotted",
+   "marking_points": [
+    "B1: 5.56 Ω and point plotted to within half a small square"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Wrong significant figures",
+    "Plotting carelessly"
+   ],
+   "equations": [
+    "R = V/I"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Compute R then plot."
+  },
+  {
+   "q": "16(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 8,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.4 Resistivity",
+   "subtopic": "resistivity from gradient of R–L graph",
+   "type": "graph-gradient",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Determine",
+   "context": "Use the R–L graph and cross-sectional area to determine the metal's resistivity.",
+   "answer": "(1.1 ± 0.1) × 10⁻⁶ Ω m",
+   "marking_points": [
+    "B1: best-fit straight line through the last four points (ignoring the hot short-wire point)",
+    "B1: gradient determined",
+    "B1: ρ = gradient × A ≈ 1.1 × 10⁻⁶ Ω m"
+   ],
+   "allow_reject_ignore": [
+    "Maximum 2 marks if line drawn through all five points"
+   ],
+   "pitfalls": [
+    "Including the anomalous 0.050 m point the student said was hot",
+    "Using a single data pair rather than the gradient"
+   ],
+   "equations": [
+    "R = ρL/A",
+    "gradient = ρ/A"
+   ],
+   "skills": [
+    "graph",
+    "data-analysis"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw",
+    "graph-read",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Draw best-fit line excluding anomaly and interpret gradient as ρ/A."
+  },
+  {
+   "q": "16(c)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 8,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "effect of a voltmeter zero error on resistivity",
+   "type": "practical-evaluate",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Discuss",
+   "context": "Discuss how a voltmeter zero error (readings too small) means the true resistivity differs from (b).",
+   "answer": "MS: actual R smaller, gradient lower, resistivity smaller",
+   "marking_points": [
+    "B1: actual resistance values smaller",
+    "B1: gradient of graph lower",
+    "B1: hence true resistivity smaller than in (b)"
+   ],
+   "allow_reject_ignore": [
+    "Note: as printed, recorded p.d. was smaller than true, which suggests true R and ρ would be larger; the specimen MS gives 'smaller'. Expect examiners to credit a consistent causal chain."
+   ],
+   "pitfalls": [
+    "Not following through to the gradient",
+    "Stating a direction without linking R to gradient to ρ"
+   ],
+   "equations": [
+    "R = V/I",
+    "ρ = gradient × A"
+   ],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Chain: p.d. error → R → gradient → resistivity."
+  },
+  {
+   "q": "17(a)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "power in a resistor–diode series circuit",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "A resistor and diode across a 1.50 V cell; given diode p.d., find total power dissipated.",
+   "answer": "1.1 × 10⁻² W",
+   "marking_points": [
+    "C1: resistor p.d. = 1.50 − 0.62 = 0.88 V",
+    "C1: I = 0.88/120 ≈ 7.33 × 10⁻³ A",
+    "A1: P = 1.50 × 7.33 × 10⁻³ ≈ 1.1 × 10⁻² W"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using the resistor power only",
+    "Using 1.50 V across the resistor"
+   ],
+   "equations": [
+    "V_total = V₁ + V₂",
+    "I = V/R",
+    "P = VI"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Kirchhoff p.d. then current then power."
+  },
+  {
+   "q": "17(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 12,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.1 Series and parallel circuits",
+   "subtopic": "voltmeter wrongly placed in series",
+   "type": "explain",
+   "secondary_types": [
+    "compare-suggest"
+   ],
+   "command_word": "Explain",
+   "context": "Explain why the lamp stays off as the slider moves and redesign the circuit so brightness varies.",
+   "answer": "Voltmeter in series has very high resistance, so lamp current ~0; move voltmeter across the lamp",
+   "marking_points": [
+    "B1: voltmeter has very large resistance",
+    "B1: so current in / p.d. across the lamp is negligible",
+    "B1: remove the voltmeter or connect it across the lamp"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Blaming the potentiometer",
+    "Redesign that still leaves the voltmeter in series"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "High resistance → tiny current → lamp unlit, then fix."
+  },
+  {
+   "q": "17(c)",
+   "section": "B",
+   "marks": 6,
+   "qp_page": 13,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.3 Potential dividers",
+   "subtopic": "thermistor potential divider for an oven (*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "calculation-multi-step",
+    "explain"
+   ],
+   "command_word": "Explain",
+   "context": "Explain how the thermistor potential divider responds to temperature and use calculations to discuss a key limitation.",
+   "answer": "R falls as T rises, so voltmeter reading changes; V ≈ 0.64 V at 200 °C and 0.29 V at 300 °C – change too small",
+   "marking_points": [
+    "Level 3 (5–6): E1–E3 complete; C3 (readings at both temperatures); at least two limitations",
+    "Level 2 (3–4): two explanation points; C1 or C2; at least one limitation",
+    "Level 1 (1–2): one explanation point; C1 and an attempt at C2",
+    "Explanation: total resistance falls as temperature rises; current increases (p.d.s share in ratio of resistances); p.d. across fixed resistor rises / across thermistor falls",
+    "Calculations: V₃₀₀ = 6.0 × 25/(25 + 500) ≈ 0.29 V; V₂₀₀ = 6.0 × 60/(60 + 500) ≈ 0.64 V",
+    "Limitations: small resistance change over range; small voltmeter change relative to 6 V f.s.d.; non-linear R–T"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Calculating at only one temperature",
+    "Not comparing the change with the meter's full-scale deflection"
+   ],
+   "equations": [
+    "V_out = V_in × R₂/(R₁ + R₂)"
+   ],
+   "skills": [
+    "graph",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "explain-chain",
+    "evaluate",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Read R values from graph, compute divider outputs, judge limitation. Asterisked LoR question."
+  },
+  {
+   "q": "18(a)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "formation of a stationary wave",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how a stationary wave forms on the string driven by the oscillator.",
+   "answer": "Reflection at pulley; superposition gives nodes and antinodes",
+   "marking_points": [
+    "B1: waves reflected at the pulley end",
+    "B1: (superposition) produces nodes and antinodes"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not mentioning reflection or superposition of waves travelling in opposite directions"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Reflection → superposition → nodes/antinodes."
+  },
+  {
+   "q": "18(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "wave speed from stationary wave pattern",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Use the figure's loop pattern and 60 Hz to calculate the wave speed on the string.",
+   "answer": "22 m s⁻¹ (21.6)",
+   "marking_points": [
+    "C1: half-wavelength = 0.54 m ÷ 3 = 0.18 m",
+    "C1: λ = 0.36 m",
+    "A1: v = 60 × 0.36 ≈ 22 m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Treating each loop as a full wavelength",
+    "Misreading the length from the figure"
+   ],
+   "equations": [
+    "node–node = λ/2",
+    "v = fλ"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Read length and loops, find λ, then v = fλ."
+  },
+  {
+   "q": "18(c)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 15,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "frequency change with tension",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Tension increases by 14% with the same pattern; find the percentage rise in frequency given v ∝ √T.",
+   "answer": "6.8%",
+   "marking_points": [
+    "C1: f ∝ v and v ∝ √T so f ∝ √T",
+    "A1: √1.14 ≈ 1.068 ⇒ 6.8% increase"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 14% directly",
+    "Using √14 or √0.14"
+   ],
+   "equations": [
+    "v = fλ",
+    "v ∝ √T (given)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio",
+    "given-formula"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Scaling via square root with constant λ."
+  },
+  {
+   "q": "19(a)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.2 The photoelectric effect",
+   "subtopic": "definition of the photoelectric effect",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State what is meant by the photoelectric effect.",
+   "answer": "Electrons emitted from a metal surface when EM radiation (above threshold frequency) falls on it",
+   "marking_points": [
+    "B1: emission of electrons from metal surface when electromagnetic radiation is incident"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying 'particles' instead of electrons"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Precise definition."
+  },
+  {
+   "q": "19(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.2 The photoelectric effect",
+   "subtopic": "photon model explains threshold frequency",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Discuss",
+   "context": "Discuss how the particle nature of light was used to validate the photon model via the photoelectric effect.",
+   "answer": "Wave model can't explain threshold frequency; one-to-one photon–electron interaction does",
+   "marking_points": [
+    "B1: wave model cannot explain threshold frequency",
+    "B1: photon model's one-to-one photon–electron interaction explains threshold",
+    "B1: any one further: hf ≥ work function; KE_max independent of intensity; correct use of hf = φ + KE_max"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Describing the effect without saying what the wave model fails to explain"
+   ],
+   "equations": [
+    "hf = φ + KE_max"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Linked argument from failure of wave model to photon explanation."
+  },
+  {
+   "q": "19(c)(i)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.2 The photoelectric effect",
+   "subtopic": "maximum speed of photoelectrons",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Light of 380 nm falls on metal of work function 1.1 eV; find photoelectrons' maximum speed.",
+   "answer": "8.7 × 10⁵ m s⁻¹",
+   "marking_points": [
+    "C1: photon energy hc/λ with 380 nm",
+    "C1: hc/λ = 1.1 × 1.6 × 10⁻¹⁹ + ½ × 9.11 × 10⁻³¹ v²",
+    "A1: v ≈ 8.7 × 10⁵ m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not converting eV to J",
+    "Forgetting the square root"
+   ],
+   "equations": [
+    "E = hc/λ",
+    "hf = φ + ½mv²"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Photon energy, subtract work function in J, rearrange for v."
+  },
+  {
+   "q": "19(c)(ii)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.2 The photoelectric effect",
+   "subtopic": "effect of intensity on max KE",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State the effect of doubling intensity on photoelectrons' maximum speed.",
+   "answer": "No change",
+   "marking_points": [
+    "B1: no change, because photon energy depends only on frequency/wavelength"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying speed increases with intensity",
+    "Omitting the reason"
+   ],
+   "equations": [
+    "E = hf"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall photon energy independent of intensity."
+  },
+  {
+   "q": "20(a)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 13,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.1 Capacitors",
+   "subtopic": "how capacitor plates become charged",
+   "type": "explain",
+   "secondary_types": [
+    "describe"
+   ],
+   "command_word": "Describe and explain",
+   "context": "Describe and explain how the two capacitor plates gain opposite charges when the switch closes.",
+   "answer": "Electrons flow onto B and an equal number leave A",
+   "marking_points": [
+    "B1: electrons move around circuit (clockwise) and accumulate on plate B",
+    "B1: equal number of electrons removed from A, leaving it equally positive"
+   ],
+   "allow_reject_ignore": [
+    "Allow conventional current anticlockwise"
+   ],
+   "pitfalls": [
+    "Saying charge flows across the gap between the plates"
+   ],
+   "equations": [
+    "Q = CV"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Electron flow onto one plate and off the other."
+  },
+  {
+   "q": "20(b)",
+   "section": "B",
+   "marks": 4,
+   "qp_page": 17,
+   "ms_page": 13,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.2 Energy",
+   "subtopic": "energy stored in a capacitor network",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find total energy stored by a series–parallel capacitor network on a 12 V battery.",
+   "answer": "4.1 × 10⁻² J",
+   "marking_points": [
+    "C1: series pair: (1/100 + 1/220)⁻¹ ≈ 68.75 μF",
+    "C1: total = 500 + 68.75 ≈ 568.75 μF",
+    "C1: E = ½ × 12² × 568.75 × 10⁻⁶",
+    "A1: ≈ 4.1 × 10⁻² J"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using series rule for parallel capacitors or vice versa",
+    "Forgetting μF conversion"
+   ],
+   "equations": [
+    "1/C = 1/C₁ + 1/C₂",
+    "C = C₁ + C₂",
+    "E = ½CV²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Combine capacitances in stages, then energy."
+  },
+  {
+   "q": "20(c)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 13,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "subtopic": "measuring time constant",
+   "type": "practical-method",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "Describe how to find the time constant of the capacitor–resistor circuit experimentally.",
+   "answer": "Measure p.d. or current as it decays; time to fall to 37% is CR",
+   "marking_points": [
+    "B1: voltmeter/data-logger/oscilloscope across R (or C) or ammeter in series",
+    "B1: start timing when switch opened and stop at 37% of initial value",
+    "B1: time constant = time to fall to 37%"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 50% (half-life) rather than 37%",
+    "Not stating what is measured"
+   ],
+   "equations": [
+    "V = V₀e^(−t/CR)",
+    "τ = CR"
+   ],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "plan",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Method using 1/e decay definition of time constant."
+  },
+  {
+   "q": "21(a)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 18,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.1 Point and spherical charges",
+   "subtopic": "comparing gravitational and electric fields",
+   "type": "compare-suggest",
+   "secondary_types": [
+    "describe"
+   ],
+   "command_word": "Describe",
+   "context": "Describe similarities and differences between a point mass's gravitational field and a point charge's electric field.",
+   "answer": "Both radial/inverse-square; mass vs charge; gravity only attractive",
+   "marking_points": [
+    "B1: similarity – inverse-square law or both radial",
+    "B1: difference – gravitational acts on mass, electric on charge",
+    "B1: difference – gravity always attractive, electric attractive or repulsive"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Giving only differences",
+    "Vague 'both are fields'"
+   ],
+   "equations": [
+    "g = GM/r²",
+    "E = Q/4πε₀r²"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Recall of field properties."
+  },
+  {
+   "q": "21(b)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.2 Coulomb's law",
+   "subtopic": "equilibrium of charged suspended spheres",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the two charged suspended spheres hang apart.",
+   "answer": "Like charges repel; each in equilibrium under weight, electric force and tension",
+   "marking_points": [
+    "B1: charges repel (like charges)",
+    "B1: each sphere in equilibrium under weight (down), horizontal electric force and tension along thread"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not identifying all three forces"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Repulsion plus three-force equilibrium."
+  },
+  {
+   "q": "21(b)(ii)",
+   "section": "B",
+   "marks": 4,
+   "qp_page": 19,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.2 Coulomb's law",
+   "subtopic": "angle of thread from Coulomb force and weight",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Calculate the angle each thread makes with the vertical.",
+   "answer": "31°",
+   "marking_points": [
+    "C1: F = (4.0 × 10⁻⁹)²/(4πε₀ × 0.02²) ≈ 3.6 × 10⁻⁴ N",
+    "C1: W = 6.0 × 10⁻⁵ × 9.81 ≈ 5.9 × 10⁻⁴ N",
+    "C1: tan θ = F/W",
+    "A1: θ ≈ 31°"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using tan θ = W/F",
+    "Using r = 1 cm or not squaring r"
+   ],
+   "equations": [
+    "F = Qq/4πε₀r²",
+    "W = mg",
+    "tan θ = F/W"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Coulomb force and weight resolved into angle."
+  },
+  {
+   "q": "21(c)(i)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 20,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "drawing a uniform field",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw five field lines between the parallel plates.",
+   "answer": "Parallel, equally spaced, perpendicular to plates, directed + to −",
+   "marking_points": [
+    "B1: parallel, equally spaced lines (perpendicular to plates)",
+    "B1: correct direction (left to right)"
+   ],
+   "allow_reject_ignore": [
+    "Lines must meet plates at right angles"
+   ],
+   "pitfalls": [
+    "Uneven spacing or wrong direction"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Field geometry and direction."
+  },
+  {
+   "q": "21(c)(ii)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 20,
+   "ms_page": 15,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.2.3 Uniform electric field",
+   "subtopic": "electron decelerated in uniform field",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "An electron enters the field at 5.0 × 10⁶ m s⁻¹; find its speed on leaving.",
+   "answer": "4.3 × 10⁶ m s⁻¹",
+   "marking_points": [
+    "C1: work done = 1500 × 1.6 × 10⁻¹⁹ × 1.2 × 10⁻² ≈ 2.9 × 10⁻¹⁸ J",
+    "C1: final KE = initial KE − work done",
+    "A1: v ≈ 4.3 × 10⁶ m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Adding the work done (electron is slowed)",
+    "Not converting cm to m"
+   ],
+   "equations": [
+    "W = EQd",
+    "KE = ½mv²"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "energy",
+    "chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Work by field changes KE; sign from field direction."
+  },
+  {
+   "q": "22(a)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 22,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.2 Motion of charged particles",
+   "subtopic": "magnetic force perpendicular to velocity",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State and explain",
+   "context": "State the direction of the force on the positron at A and why its speed is unchanged.",
+   "answer": "Towards centre; perpendicular to velocity so no work done",
+   "marking_points": [
+    "B1: force towards centre of circle",
+    "B1: perpendicular to motion so no work done"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying force is along the velocity"
+   ],
+   "equations": [
+    "F = BQv"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Direction plus no-work argument."
+  },
+  {
+   "q": "22(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 22,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.2 Motion of charged particles",
+   "subtopic": "flux density from circular track radius",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the magnetic flux density from the positron's speed and track radius.",
+   "answer": "1.6 × 10⁻² T",
+   "marking_points": [
+    "C1: mv²/r = BQv",
+    "C1: B = mv/(Qr)",
+    "A1: ≈ 1.6 × 10⁻² T"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using proton mass",
+    "Algebra slips cancelling v"
+   ],
+   "equations": [
+    "F = BQv",
+    "F = mv²/r"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Equate magnetic and centripetal force and rearrange."
+  },
+  {
+   "q": "22(c)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 23,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.2 Fundamental particles",
+   "subtopic": "annihilation photon wavelength",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Positron–electron annihilation gives two identical photons; calculate their wavelength.",
+   "answer": "2.4 × 10⁻¹² m",
+   "marking_points": [
+    "C1: energy of two photons = 2mc² (each photon hc/λ = mc²)",
+    "C1: λ = h/(mc)",
+    "A1: ≈ 2.4 × 10⁻¹² m"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Giving each photon the total 2mc²",
+    "Including positron KE"
+   ],
+   "equations": [
+    "E = mc²",
+    "E = hc/λ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Rest energy shared then converted to wavelength."
+  },
+  {
+   "q": "23(a)",
+   "section": "B",
+   "marks": 6,
+   "qp_page": 24,
+   "ms_page": 17,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "measuring half-thickness of lead for gamma (*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Describe an experiment to find lead's half-thickness for gamma rays and use the graph to find photon energy, with safety and quality.",
+   "answer": "GM tube/counter, vary lead thickness, plot count rate vs thickness, read half-thickness, use graph",
+   "marking_points": [
+    "Level 3 (5–6): E1 and E2; all description points; two safety precautions; Q1 and Q2",
+    "Level 2 (3–4): E1; D1, D2 and attempt at D3 or D4; one safety point; Q1 or Q2",
+    "Level 1 (1–2): E1; D1 and D2; one safety point; quality points not relevant",
+    "Equipment: GM tube with counter/ratemeter and lead plates; micrometer or calipers for thickness",
+    "Description: count for fixed time to get count rate; vary thickness; plot count rate against thickness and find half-thickness; use Fig. 23.1 to get energy",
+    "Safety: don't point source at people; keep distance; handle with tongs",
+    "Quality: long counting times; subtract background"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting background correction",
+    "Not explaining how half-thickness is read from the graph"
+   ],
+   "equations": [
+    "I = I₀e^(−μx)",
+    "half-thickness x½ = ln2/μ"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Design a method and use a given graph. Asterisked LoR question."
+  },
+  {
+   "q": "23(b)",
+   "section": "B",
+   "marks": 4,
+   "qp_page": 25,
+   "ms_page": 18,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "mass of tracer from activity",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "From initial activity, half-life, molar mass and mass fraction, find the mass of FDG injected.",
+   "answer": "1.2 × 10⁻¹² kg",
+   "marking_points": [
+    "C1: λ = ln2/6600 ≈ 1.05 × 10⁻⁴ s⁻¹",
+    "C1: N = A/λ ≈ 3.8 × 10¹²",
+    "C1: mass of FDG = (N/N_A) × 0.018 ÷ 0.099",
+    "A1: ≈ 1.2 × 10⁻¹² kg"
+   ],
+   "allow_reject_ignore": [
+    "Accept 1.15 × 10⁻¹² kg"
+   ],
+   "pitfalls": [
+    "Multiplying by 0.099 instead of dividing",
+    "Not converting MBq to Bq"
+   ],
+   "equations": [
+    "λ = ln2/t½",
+    "A = λN",
+    "n = N/N_A"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Decay constant → N → moles → mass of F-18 → mass of FDG."
+  },
+  {
+   "q": "23(c)",
+   "section": "B",
+   "marks": 2,
+   "qp_page": 25,
+   "ms_page": 18,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.2 Diagnostic methods in medicine",
+   "subtopic": "ethics of access to PET",
+   "type": "compare-suggest",
+   "secondary_types": [],
+   "command_word": "Discuss",
+   "context": "Discuss ethical issues raised by PET scanners needing nearby accelerators.",
+   "answer": "Rationing decisions; unequal access by location",
+   "marking_points": [
+    "B1: doctors must decide who can have a scan",
+    "B1: some patients miss out because of location / not all have access"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Discussing radiation risk rather than ethical access issues"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Judgement on fairness of access."
+  },
+  {
+   "q": "24(a)",
+   "section": "B",
+   "marks": 1,
+   "qp_page": 26,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.3 Using ultrasound",
+   "subtopic": "piezoelectric effect",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State what the piezoelectric effect is.",
+   "answer": "Material expands/contracts when p.d. applied across opposite faces",
+   "marking_points": [
+    "B1: expands or contracts when p.d. applied across faces"
+   ],
+   "allow_reject_ignore": [
+    "Allow the same idea stated in reverse order (p.d. applied across faces, material expands or contracts)"
+   ],
+   "pitfalls": [],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Definition."
+  },
+  {
+   "q": "24(b)",
+   "section": "B",
+   "marks": 3,
+   "qp_page": 26,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.3 Using ultrasound",
+   "subtopic": "acoustic impedance matching",
+   "type": "explain",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Explain",
+   "context": "Explain why the reflected-intensity versus Z graph shows a dip.",
+   "answer": "Reflection fraction (Z₁−Z₂)²/(Z₁+Z₂)² is zero when Z = 2.5 × 10⁶",
+   "marking_points": [
+    "B1: reflected fraction = (Z₁ − Z₂)²/(Z₁ + Z₂)²",
+    "B1: reflection occurs when Z ≠ 2.5 × 10⁶ kg m⁻² s⁻¹",
+    "B1: at Z = 2.5 × 10⁶ impedances match so no reflection"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not identifying matching impedance value from material A"
+   ],
+   "equations": [
+    "I_r/I₀ = (Z₂ − Z₁)²/(Z₂ + Z₁)²"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Interpret curve via reflection formula and matching."
+  },
+  {
+   "q": "24(c)",
+   "section": "B",
+   "marks": 4,
+   "qp_page": 27,
+   "ms_page": 19,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.3 Using ultrasound",
+   "subtopic": "Doppler ultrasound for blood speed",
+   "type": "describe",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Describe and explain",
+   "context": "Describe and explain a Doppler ultrasound method for blood speed in an arm artery, plus one patient advantage.",
+   "answer": "Angled transducer; frequency shift Δf = 2vf cosθ/c gives v; non-invasive",
+   "marking_points": [
+    "B1: transducer at an angle; ultrasound reflected by moving blood cells",
+    "B1: reflected frequency/wavelength changed",
+    "B1: Δf = 2vf cosθ/c so Δf gives blood speed",
+    "B1: advantage – non-invasive / no incision / lower infection risk"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Placing transducer perpendicular (cos 90° = 0)",
+    "Forgetting the factor 2"
+   ],
+   "equations": [
+    "Δf = 2fv cosθ/c"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Reflection from moving cells → shift → speed."
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "1": {
+  "needs": [
+   "D-current",
+   "F-carriers"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Conventional current is the direction positive charge flows; negative ions moving the other way add to it.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "E-W=VQ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential difference is energy transferred per unit charge; total charge is the number of electrons times e.",
+  "derivable": true
+ },
+ "3": {
+  "needs": [
+   "D-si",
+   "E-power",
+   "E-kWh"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The watt is a unit of power, whereas the joule, kilowatt-hour and electronvolt measure energy.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "F-ldr-thermistor",
+   "E-divider",
+   "P-kirchhoff2",
+   "E-series-parallel"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An NTC thermistor's resistance rises when cooled; parallel branches across an ideal battery act independently.",
+  "derivable": false
+ },
+ "5": {
+  "needs": [
+   "P-superposition",
+   "E-intensity",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Waves in antiphase subtract amplitudes; intensity is proportional to amplitude squared.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tube closed at one end supports only odd multiples of its fundamental frequency.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "E-C=Q/V",
+   "E-cap-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "On a p.d.–charge graph the gradient is V/Q and the area is the energy stored.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "M-constant-ratio",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Losing a fixed percentage each second means multiplying by the same factor every second.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "E-C-plates",
+   "E-C=Q/V",
+   "E-E=V/d",
+   "P-charge"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An isolated capacitor keeps its charge; capacitance falls with separation, and field strength is V/d.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "D-antiparticle",
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An antiparticle has the same mass as its particle; hadrons feel the strong force, leptons do not.",
+  "derivable": false
+ },
+ "11": {
+  "needs": [
+   "E-BQv",
+   "E-centripetal",
+   "E-r=mv/BQ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The magnetic force provides centripetal force, so momentum equals BQr.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "P-nuclear-conservation",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nucleon number and proton number are conserved in nuclear reactions.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-selector",
+   "E-BQv",
+   "E-E=F/Q",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An undeviated charge has equal and opposite electric and magnetic forces, needing perpendicular fields.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "F-xray-attenuation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In Compton scattering an X-ray photon gives energy to an electron and leaves with a longer wavelength.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "E-refraction",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the critical angle the refracted ray travels along the boundary, so sin C equals the ratio of indices.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Where waves meet, their displacements add to give the resultant displacement.",
+  "derivable": false
+ },
+ "16(b)(i)": {
+  "needs": [
+   "E-young",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fringe spacing is best measured across several fringes; λ = ax/D in metres.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "F-em-spectrum",
+   "E-young"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Red light has a longer wavelength than blue; fringe spacing is proportional to wavelength.",
+  "derivable": false
+ },
+ "17(a)": {
+  "needs": [
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The SI base quantities include current, temperature and amount of substance besides mass, length and time.",
+  "derivable": false
+ },
+ "17(b)(i)": {
+  "needs": [
+   "E-resistivity",
+   "E-series-parallel",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance is ρL/A with A = πd²/4, and series resistances add.",
+  "derivable": true
+ },
+ "17(b)(ii)1": {
+  "needs": [
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A metre rule suits wire length; a micrometer suits a sub-millimetre diameter.",
+  "derivable": true
+ },
+ "17(b)(ii)2": {
+  "needs": [
+   "K-uncertainty",
+   "M-sigfigs",
+   "E-resistivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainties add, doubling for a squared quantity; uncertainty sets the precision of the result.",
+  "derivable": true
+ },
+ "17(b)(ii)3": {
+  "needs": [
+   "D-errors",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A zero error shifts every reading the same way; R depends on the inverse square of diameter.",
+  "derivable": true
+ },
+ "18(a)(i)": {
+  "needs": [
+   "P-kirchhoff2",
+   "E-series-parallel",
+   "P-resistance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Opposing e.m.f.s subtract around a loop; parallel resistors combine by reciprocals.",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current depends on the net e.m.f. in the loop and reverses when that net value changes sign.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "K-pag",
+   "E-elec-power",
+   "F-circuit-symbols",
+   "K-graph",
+   "K-evaluate"
+  ],
+  "given": [
+   "D-internal"
+  ],
+  "new": [],
+  "assumed": "Power in a variable resistor comes from V and I readings; peak power occurs where R equals internal resistance.",
+  "derivable": false
+ },
+ "19(a)": {
+  "needs": [
+   "P-photon",
+   "E-photon",
+   "D-workfunction",
+   "F-photoelectric-obs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light arrives as photons, each giving all its energy to one electron; emission needs energy above the work function.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "E-photoelectric",
+   "E-photon",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work function equals photon energy at the threshold wavelength; surplus photon energy becomes maximum kinetic energy.",
+  "derivable": true
+ },
+ "19(c)": {
+  "needs": [
+   "E-photoelectric",
+   "E-W=VQ",
+   "F-photoelectric-obs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photoelectrons leave with a spread of kinetic energies; a reverse p.d. removes eV of energy from each.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field lines run from positive to negative charge and meet conducting surfaces at right angles.",
+  "derivable": false
+ },
+ "20(b)": {
+  "needs": [
+   "D-electric-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electric potential is work done per unit positive charge bringing it from infinity.",
+  "derivable": false
+ },
+ "20(c)(i)": {
+  "needs": [
+   "E-V-point",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A charged sphere behaves as a point charge at its centre; V = Q/4πε₀r.",
+  "derivable": true
+ },
+ "20(c)(ii)1": {
+  "needs": [
+   "P-newton1",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Three forces in equilibrium form a closed triangle, so horizontal force equals weight times tan θ.",
+  "derivable": true
+ },
+ "20(c)(ii)2": {
+  "needs": [
+   "E-E=F/Q"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electric field strength is force per unit positive charge.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "E-permittivity",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For a dielectric-filled parallel-plate capacitor C = εA/d, using the material's permittivity.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-cap-combos"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Capacitors in series combine by reciprocals and in parallel simply add.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-cap-exp",
+   "E-tau",
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "While charging, resistor p.d. decays exponentially from the e.m.f. with time constant CR.",
+  "derivable": true
+ },
+ "22(a)": {
+  "needs": [
+   "K-evaluate",
+   "K-uncertainty",
+   "K-graph",
+   "E-BIL",
+   "K-B-balance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A good F–I graph needs enough points, a line through all error bars and a large gradient triangle; gradient equals BL.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "P-flux-linkage",
+   "F-generator-transformer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alternating primary current makes changing flux in the core; changing flux linkage induces e.m.f. in the secondary.",
+  "derivable": false
+ },
+ "22(b)(ii)1": {
+  "needs": [
+   "E-transformer",
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For an ideal transformer currents are in the inverse ratio of turns; P = VI gives the secondary current.",
+  "derivable": true
+ },
+ "22(b)(ii)2": {
+  "needs": [
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An e.m.f. is induced only while the flux linkage is changing; steady direct current gives none.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "D-strong-force"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The strong force acts between nucleons, attracting to about 3 fm and repelling below about 0.5 fm.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "F-quarks",
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Protons and neutrons are hadrons made of three up or down quarks.",
+  "derivable": false
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "F-beta-decay",
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In beta-minus decay a down quark becomes an up quark, emitting an electron and an antineutrino.",
+  "derivable": false
+ },
+ "23(c)": {
+  "needs": [
+   "E-nuclear-radius",
+   "E-density",
+   "M-geometry",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nuclear mass is proportional to nucleon number; volume grows with radius cubed.",
+  "derivable": true
+ },
+ "24(a)": {
+  "needs": [
+   "D-binding-energy",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy per nucleon is total binding energy divided by nucleon number; deuterium has two nucleons.",
+  "derivable": false
+ },
+ "24(b)": {
+  "needs": [
+   "F-fusion",
+   "E-mean-ke",
+   "D-strong-force"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Positive nuclei repel; only very fast nuclei get close enough for the strong force to fuse them.",
+  "derivable": false
+ },
+ "24(c)": {
+  "needs": [
+   "E-mass-energy",
+   "E-photon",
+   "F-pair-annihilation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A photon must supply at least the rest energy of both particles created.",
+  "derivable": true
+ },
+ "25(a)": {
+  "needs": [
+   "F-pet",
+   "F-pair-annihilation",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "PET uses a positron-emitting tracer; annihilation gives two gamma photons travelling in opposite directions.",
+  "derivable": false
+ },
+ "25(b)": {
+  "needs": [
+   "E-decay-exp",
+   "E-half-life",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Activity decays exponentially; the decay constant comes from ln 2 over the half-life.",
+  "derivable": true
+ },
+ "25(c)": {
+  "needs": [
+   "F-pet"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Scarce specialist scanners mean some patients wait longer or travel further for diagnosis.",
+  "derivable": true
+ }
+}

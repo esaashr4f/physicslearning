@@ -1,0 +1,1115 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "November 2021",
+ "slug": "nov2021",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark needed before dependent A marks; A = accuracy mark depending on the method; C = compensatory method mark, implied by later correct working; B = independent mark.",
+  "Error carried forward (ECF) is given for arithmetic, transcription and power-of-ten slips within a question, but never for wrong physics or an incorrect equation (XP).",
+  "Extra significant figures are not penalised; too few significant figures is handled in the scheme and penalised only once per paper.",
+  "Unless guidance says otherwise, substitution into an equation may be done with any quantity as the subject.",
+  "Level-of-response (*) questions: the examiner picks the level from the descriptor (L1 = 1-2, L2 = 3-4, L3 = 5-6 marks), then the mark within it by how well the communication and reasoning meet it.",
+  "Notation: / separates acceptable alternatives; brackets hold words not essential for credit; underlined words are required; AW = alternative wording; ORA = or reverse argument; Allow / Not / Reject / Ignore guide examiners.",
+  "A contradiction within a response (CON) prevents the mark; BOD marks may be given where the answer is not quite complete but sufficient.",
+  "Autumn 2021 series (mark scheme dated October 2021).",
+  "Paper 3 has no sections; level-of-response parts are 2(b), 4(a)."
+ ],
+ "questions": [
+  {
+   "q": "1(a)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 5,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.1 Dynamics",
+   "subtopic": "train acceleration from F = ma",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show a 2.1 × 10⁵ kg train with 190 kN resultant force accelerates at about 1 m s⁻².",
+   "answer": "a ≈ 0.90 m s⁻²",
+   "marking_points": [
+    "M1: 190 × 10³ = 2.1 × 10⁵ a (a = 0.905; final A0)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not converting kN"
+   ],
+   "equations": [
+    "F = ma"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Direct substitution to reach given value."
+  },
+  {
+   "q": "1(a)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 5,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.1.2 Linear motion",
+   "subtopic": "distance to reach 6 m/s",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find distance the train covers accelerating from rest to 6.0 m s⁻¹.",
+   "answer": "≈20 m",
+   "marking_points": [
+    "C1: 36 = 2 × 0.90 × s",
+    "A1: s = 20 m"
+   ],
+   "allow_reject_ignore": [
+    "Any valid suvat route; ECF from (i)",
+    "MS notes a = 1 gives 18 m"
+   ],
+   "pitfalls": [],
+   "equations": [
+    "v² = u² + 2as"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single suvat equation."
+  },
+  {
+   "q": "1(a)(iii)1",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 5,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.3.3 Power",
+   "subtopic": "constant power from F-v graph",
+   "type": "show-that",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Show",
+   "context": "Use the force-speed graph to show the motor's output power stays about 4 MW.",
+   "answer": "Fv ≈ 4.2 MW at every point",
+   "marking_points": [
+    "B1: P = Fv written",
+    "B1: one correct product, e.g. 100 kN × 42 m s⁻¹ = 4.2 MW",
+    "B1: Fv constant (hyperbola, F ∝ 1/v, or two correct products)"
+   ],
+   "allow_reject_ignore": [
+    "Equation must be seen",
+    "No credit for area under curve"
+   ],
+   "pitfalls": [
+    "Calculating area under the graph",
+    "Only one point checked without arguing constancy"
+   ],
+   "equations": [
+    "P = Fv"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "show-that",
+    "evaluate"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Read pairs, compute Fv, judge constancy."
+  },
+  {
+   "q": "1(a)(iii)2",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 5,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "current from electrical power",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find current drawn from the 25 kV cable at 50 m s⁻¹.",
+   "answer": "≈170 A",
+   "marking_points": [
+    "C1: 4.2 × 10⁶ = 25 × 10³ × I",
+    "A1: I = 170 A (160-170)"
+   ],
+   "allow_reject_ignore": [
+    "4 MW or ECF from part 1 allowed"
+   ],
+   "pitfalls": [
+    "Using 25 V instead of 25 kV"
+   ],
+   "equations": [
+    "P = VI"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Single equation using power from above."
+  },
+  {
+   "q": "1(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 5,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.4 Resistivity",
+   "subtopic": "resistance of cable",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find resistance of one 1500 m length of the overhead wire.",
+   "answer": "0.25 Ω",
+   "marking_points": [
+    "C1: R = 1.8 × 10⁻⁸ × 1500/1.1 × 10⁻⁴",
+    "A1: 0.25 Ω"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Inverting A and L"
+   ],
+   "equations": [
+    "R = ρL/A"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single substitution."
+  },
+  {
+   "q": "1(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 4,
+   "ms_page": 5,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.4.2 Mechanical properties of matter",
+   "subtopic": "tension from Young modulus",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find tension in one length of wire from Young modulus, area and 1.3 % strain.",
+   "answer": "1.7 × 10⁴ N",
+   "marking_points": [
+    "C1: E = σ/ε = T/(Aε), or stress = 1.56 × 10⁸ Pa",
+    "C1: T = 1.2 × 10¹⁰ × 1.1 × 10⁻⁴ × 0.013",
+    "A1: 1.7 × 10⁴ N"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using 1.3 instead of 0.013 for strain"
+   ],
+   "equations": [
+    "E = σ/ε",
+    "σ = F/A"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Young modulus gives stress, stress times area gives tension."
+  },
+  {
+   "q": "2(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 5,
+   "ms_page": 6,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.3 Potential dividers",
+   "subtopic": "potential divider with LDR",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "With covered LDR at 3000 Ω in series with 1500 Ω and 12 V, find the voltmeter reading.",
+   "answer": "4.0 V",
+   "marking_points": [
+    "C1: total R = 4500 Ω",
+    "A1: V = 12 × 1500/4500 = 4.0 V"
+   ],
+   "allow_reject_ignore": [
+    "Current route (2.67 mA × 1.5 kΩ) accepted"
+   ],
+   "pitfalls": [
+    "Finding p.d. across the LDR instead of the fixed resistor"
+   ],
+   "equations": [
+    "V_out = V_in R₂/(R₁ + R₂)"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "p.d. shares in ratio of resistances."
+  },
+  {
+   "q": "2(a)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 6,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.3 Potential dividers",
+   "subtopic": "change in divider output",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show that full illumination (100 Ω) changes the voltmeter reading by over 7 V.",
+   "answer": "11.25 − 4.0 = 7.25 V",
+   "marking_points": [
+    "C1: V = 12 × 1500/1600 = 11.25 V (difference 7.25 V, A0)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [],
+   "equations": [
+    "V_out = V_in R₂/(R₁ + R₂)"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that",
+    "ratio"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Recompute output and compare."
+  },
+  {
+   "q": "2(b)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 6,
+   "ms_page": 7,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.1 Planning",
+   "subtopic": "verifying I = ke^(−nx) for LDR (LOR*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Describe",
+   "context": "Plan an experiment with tracing paper sheets to test an exponential current law for an LDR and find k and n.",
+   "answer": "Measure I for varied total thickness x; plot ln I v x; straight line, gradient −n, intercept ln k",
+   "marking_points": [
+    "Level 3 (5-6): clear valid experiment and sensible table, graph and accuracy points",
+    "Level 2 (3-4): reasonable experiment plus one of table/graph/accuracy, or an attempt at all three",
+    "Level 1 (1-2): attempt at experiment and one of table, graph or accuracy",
+    "Indicative: circuit with ammeter in series with LDR; micrometer for one sheet (or callipers for m sheets, x = mt); measure I for various x",
+    "Indicative table: x (or m and x), I, ln I with suitable units",
+    "Indicative graph: ln I against x; straight line, negative gradient = −n; intercept = ln k, k = e^c (or I with no paper)",
+    "Indicative precautions: darkened room; fixed source-LDR distance; same lamp and LDR; avoid shadows; clamp apparatus"
+   ],
+   "allow_reject_ignore": [
+    "MS indicative text says 'LED' where LDR is meant",
+    "Question printed with asterisk before the part letter: *(b)"
+   ],
+   "pitfalls": [
+    "Plotting I against x and not linearising",
+    "Varying lamp distance as well as paper",
+    "No circuit diagram"
+   ],
+   "equations": [
+    "I = ke^(−nx)",
+    "ln I = ln k − nx"
+   ],
+   "skills": [
+    "practical",
+    "graph",
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "linearise",
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Design method, log-linearise exponential, interpret gradient and intercept."
+  },
+  {
+   "q": "3(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "GPE definition",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Give the definition of GPE for an object located in a gravitational field.",
+   "answer": "Work done bringing the object from infinity to that point",
+   "marking_points": [
+    "B1: work done to bring object from infinity to the point"
+   ],
+   "allow_reject_ignore": [
+    "Ignore equations"
+   ],
+   "pitfalls": [
+    "Using mgh or omitting infinity"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Definition."
+  },
+  {
+   "q": "3(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "GPE of probe",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the probe's GPE magnitude in solar orbit is about 7 × 10¹¹ J.",
+   "answer": "≈7.2 × 10¹¹ J",
+   "marking_points": [
+    "C1: E = GMm/r",
+    "C1: full substitution including G (final value A0)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Squaring r"
+   ],
+   "equations": [
+    "E_p = −GMm/r"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Substitute into booklet equation."
+  },
+  {
+   "q": "3(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "orbital KE is half GPE magnitude",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show the probe's kinetic energy is half the GPE magnitude found earlier.",
+   "answer": "v ≈ 29.8 km s⁻¹, KE ≈ 3.6 × 10¹¹ J",
+   "marking_points": [
+    "C1: v = 2πr/T ≈ 29.8 km s⁻¹",
+    "M1: KE = ½ × 810 × v²",
+    "A1: KE ≈ 3.6 × 10¹¹ J"
+   ],
+   "allow_reject_ignore": [
+    "Algebraic proof via mv²/r = GMm/r² earns full marks"
+   ],
+   "pitfalls": [
+    "Using T in years"
+   ],
+   "equations": [
+    "v = 2πr/T",
+    "E_k = ½mv²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 3,
+   "moves_why": "Speed from period feeds KE, compare with GPE."
+  },
+  {
+   "q": "3(b)(iii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 8,
+   "ms_page": 8,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "subtopic": "total orbital energy",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the probe's total energy.",
+   "answer": "−3.6 × 10¹¹ J",
+   "marking_points": [
+    "M1: total = −7.2 × 10¹¹ + 3.6 × 10¹¹ shown (value A0)"
+   ],
+   "allow_reject_ignore": [
+    "Working must be shown; ECF from (i) and (ii)"
+   ],
+   "pitfalls": [
+    "Adding magnitudes"
+   ],
+   "equations": [
+    "E = E_k + E_p"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "energy"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Sum signed energies."
+  },
+  {
+   "q": "3(c)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "nuclei needed for RTG power",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find number of Pu-238 nuclei to supply 470 W given α energy and 88-year half-life.",
+   "answer": "≈2.1 × 10²⁴",
+   "marking_points": [
+    "C1: A = 470/8.8 × 10⁻¹³ = 5.3 × 10¹⁴ Bq",
+    "C1: λ = ln2/(88 × 3.16 × 10⁷) ≈ 2.5 × 10⁻¹⁰ s⁻¹",
+    "A1: N = A/λ ≈ 2.1 × 10²⁴"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Leaving half-life in years",
+    "Not linking power to activity"
+   ],
+   "equations": [
+    "A = P/E",
+    "λ = ln2/t½",
+    "A = λN"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "exponential",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Power to activity, half-life to λ, then N."
+  },
+  {
+   "q": "3(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 8,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.3 Radioactivity",
+   "subtopic": "power after 100 years",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the power still available 100 years later.",
+   "answer": "≈210 W",
+   "marking_points": [
+    "C1: P = P₀e^(−λt)",
+    "C1: P = 470 e^(−ln2 × 100/88)",
+    "A1: 210 W"
+   ],
+   "allow_reject_ignore": [
+    "N or A form accepted; ECF for N or A"
+   ],
+   "pitfalls": [
+    "Linear decrease assumption"
+   ],
+   "equations": [
+    "P = P₀e^(−λt)"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "exponential"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Exponential decay over time."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 10,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.4 Ideal gases",
+   "subtopic": "internal energy of air in open oven (LOR*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "show-that",
+    "explain"
+   ],
+   "command_word": "Show/Explain",
+   "context": "Show air's internal energy in an open oven at constant pressure and volume doesn't change with temperature, using kinetic theory.",
+   "answer": "E = (3/2)pV ≈ 9.8 kJ independent of T, as N falls when T rises",
+   "marking_points": [
+    "Level 3 (5-6): clear kinetic theory explanation plus clear proof or correct calculation",
+    "Level 2 (3-4): partial explanation plus partial proof or calculation",
+    "Level 1 (1-2): attempt at explanation, proof or calculation",
+    "Indicative kinetic theory: pressure from momentum change in wall collisions; higher T means faster molecules, harder and more frequent collisions; constant p requires fewer molecules (air escapes)",
+    "Indicative proof: pV = NkT and E = (3/2)NkT give E = (3/2)pV; ideal gas internal energy is all KE",
+    "Indicative calculation: E = 1.5 × 1.0 × 10⁵ × 0.065 ≈ 9.8 kJ; N ≈ 1.6 × 10²⁴ at 293 K and 1.0 × 10²⁴ at 473 K, NT constant"
+   ],
+   "allow_reject_ignore": [
+    "Asterisked level-of-response question"
+   ],
+   "pitfalls": [
+    "Assuming N constant",
+    "Forgetting to convert 200 °C to kelvin",
+    "Not explaining why pressure stays constant"
+   ],
+   "equations": [
+    "pV = NkT",
+    "E = (3/2)NkT",
+    "pV = ⅓Nm⟨c²⟩"
+   ],
+   "skills": [
+    "extended-writing",
+    "derivation"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "rearrange",
+    "chain"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Combine gas equations algebraically and explain molecular changes."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.1 Magnetic fields",
+   "subtopic": "field of a flat coil",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch the magnetic field pattern around a current-carrying flat coil.",
+   "answer": "Loops passing through the coil centre, circling each side",
+   "marking_points": [
+    "B1: one correct line through coil centre",
+    "B1: more than one line, all through centre with correct shape and direction"
+   ],
+   "allow_reject_ignore": [
+    "Ignore spacing and lines on right; incomplete loops accepted for first mark"
+   ],
+   "pitfalls": [
+    "Lines not passing through the coil centre"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Right-hand grip rule shape."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 13,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "eddy currents in saucepan",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain the origin of the large alternating current induced in the saucepan base.",
+   "answer": "Alternating flux links base, inducing e.m.f.; low resistance gives large current",
+   "marking_points": [
+    "B1×2 from: coil's flux links the base; flux linkage constantly changes, inducing alternating e.m.f.; current large due to low resistance of metal"
+   ],
+   "allow_reject_ignore": [
+    "Field lines cutting the base allowed; bald Faraday's law statement allowed"
+   ],
+   "pitfalls": [
+    "Saying the hob conducts current directly into the pan"
+   ],
+   "equations": [
+    "ε = −Δ(NΦ)/Δt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Changing flux to e.m.f. to current."
+  },
+  {
+   "q": "4(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 13,
+   "ms_page": 10,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "safety of induction hob",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why touching the cooking area without a pan on it is safe.",
+   "answer": "Glass and hand have very high resistance, so induced current is negligible",
+   "marking_points": [
+    "M1: glass-ceramic/hand has very high resistance (insulator)",
+    "A1: so induced current or heating is negligible"
+   ],
+   "allow_reject_ignore": [
+    "Not 'induced e.m.f. is small'"
+   ],
+   "pitfalls": [
+    "Claiming no e.m.f. is induced"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Resistance to current to heating."
+  },
+  {
+   "q": "5(a)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 14,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "resonance tube stationary wave",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain/State",
+   "context": "Explain formation of the fundamental stationary wave in the air column and relate l to λ.",
+   "answer": "Reflection at water, superposition, node at water and antinode at top; l = λ/4",
+   "marking_points": [
+    "B1: wave reflects at water surface",
+    "B1: reflected wave superposes with incident wave",
+    "B1: node at water surface and antinode at open end",
+    "B1: l = λ/4"
+   ],
+   "allow_reject_ignore": [
+    "Interact/combine not accepted for superpose"
+   ],
+   "pitfalls": [
+    "Putting antinode at water surface",
+    "Stating l = λ/2"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Linked chain reflection to superposition to node pattern."
+  },
+  {
+   "q": "5(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 15,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.4 Stationary waves",
+   "subtopic": "linearising resonance equation",
+   "type": "show-that",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Show plotting l against 1/f gives gradient v/4 and intercept −k.",
+   "answer": "l = (v/4)(1/f) − k",
+   "marking_points": [
+    "M1: rearrange to l = (v/4)(1/f) − k",
+    "A1: compare with y = mx + c"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not making the y = mx + c comparison"
+   ],
+   "equations": [
+    "4(l + k) = v/f"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "linearise",
+    "rearrange",
+    "show-that"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Rearrange given equation and identify gradient and intercept."
+  },
+  {
+   "q": "5(b)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 15,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "speed of sound from gradient",
+   "type": "graph-gradient",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Calculate speed of sound from the gradient of the best-fit line.",
+   "answer": "v ≈ 320 m s⁻¹",
+   "marking_points": [
+    "B1: large triangle (Δx > 0.6 × 10⁻³ s)",
+    "B1: gradient 80-82 m s⁻¹",
+    "B1: v = 4 × gradient ≈ 320 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "320 ± 20 accepted; ECF from wrong gradient"
+   ],
+   "pitfalls": [
+    "Ignoring the 10⁻³ factor",
+    "Forgetting factor 4"
+   ],
+   "equations": [
+    "gradient = v/4"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "linearise"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read gradient, apply gradient = v/4."
+  },
+  {
+   "q": "5(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "frequency from best-fit line",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Estimate",
+   "context": "Use the best-fit line to estimate tuning-fork frequency when l = 22 cm.",
+   "answer": "≈350 Hz",
+   "marking_points": [
+    "C1: 1/F read as 2.83-2.84 × 10⁻³ s",
+    "A1: F = 350 Hz"
+   ],
+   "allow_reject_ignore": [
+    "Only alternative methods using line values accepted"
+   ],
+   "pitfalls": [
+    "Forgetting to take reciprocal",
+    "Reading from a data point not the line"
+   ],
+   "equations": [
+    "F = 1/(1/F)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read value from line and invert."
+  },
+  {
+   "q": "5(c)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 17,
+   "ms_page": 11,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "percentage uncertainty expression",
+   "type": "uncertainty-error",
+   "secondary_types": [],
+   "command_word": "Write",
+   "context": "Write percentage uncertainty in F in terms of v, l, k and their absolute uncertainties.",
+   "answer": "100Δv/v + 100(Δl + Δk)/(l + k)",
+   "marking_points": [
+    "B1: 100Δv/v term",
+    "B1: + 100(Δl + Δk)/(l + k)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Treating l and k uncertainties as separate fractions"
+   ],
+   "equations": [
+    "F = v/(4(l + k))"
+   ],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "uncertainty",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Rearrange for F, combine uncertainties for quotient and sum."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 18,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "centripetal force from R − W graph",
+   "type": "explain",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Explain",
+   "context": "Explain how the R − W graph shows the tourist's centripetal force is 0.050 N.",
+   "answer": "At bottom/top only vertical forces act, so R − W magnitude equals centripetal force",
+   "marking_points": [
+    "B1: at t = 0 (or 15, 30 min) centripetal force is R − W since only vertical forces act"
+   ],
+   "allow_reject_ignore": [
+    "Resultant upward force at bottom accepted"
+   ],
+   "pitfalls": [
+    "Saying centripetal force varies"
+   ],
+   "equations": [
+    "F = mv²/r"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Read amplitude at points where force is vertical."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "need for friction in circular motion",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why a horizontal friction force on the tourist is required.",
+   "answer": "Centripetal resultant not always vertical; only friction is horizontal",
+   "marking_points": [
+    "B1×2 from: resultant must always point to centre; resultant sometimes has horizontal component; only friction can supply it (R and W vertical)"
+   ],
+   "allow_reject_ignore": [
+    "F provides horizontal component of centripetal force accepted"
+   ],
+   "pitfalls": [
+    "Saying friction stops the tourist sliding without linking to centripetal force"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Direction of resultant needs horizontal component."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "graph of horizontal force over rotation",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Sketch how horizontal friction varies over 30 minutes, right as positive.",
+   "answer": "Negative sine curve, period 30 min, amplitude 0.050 N, from origin",
+   "marking_points": [
+    "B1: sinusoid starting at origin, one cycle in 30 min, peak 0.050 N",
+    "B1: correct phase (negative sine)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Cosine shape not starting at zero",
+    "Wrong sign/phase"
+   ],
+   "equations": [
+    "F = F_c cosθ"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Horizontal component of rotating centripetal force with direction."
+  },
+  {
+   "q": "6(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 19,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "friction at 40°",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find friction magnitude when the pod is 40° above horizontal.",
+   "answer": "0.038 N",
+   "marking_points": [
+    "C1: F = 0.050 cos40°",
+    "A1: 0.038 N"
+   ],
+   "allow_reject_ignore": [
+    "Triangle-of-forces methods allowed; ECF from graph"
+   ],
+   "pitfalls": [
+    "Using sin40°"
+   ],
+   "equations": [
+    "F = F_c cosθ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Horizontal component of centripetal force."
+  },
+  {
+   "q": "6(c)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 19,
+   "ms_page": 12,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.2.2 Centripetal force",
+   "subtopic": "radius from centripetal force",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find distance of tourist's centre of mass from the wheel's centre.",
+   "answer": "≈62 m",
+   "marking_points": [
+    "C1: m = 650/9.81 = 66.3 kg",
+    "C1: d = 0.050/(mω²) with ω = 2π/1800 ≈ 3.5 × 10⁻³ rad s⁻¹",
+    "A1: d ≈ 62 m"
+   ],
+   "allow_reject_ignore": [
+    "v = 2πr/T route accepted",
+    "Not m = 650 kg or 65 kg"
+   ],
+   "pitfalls": [
+    "Using weight as mass",
+    "Period in minutes"
+   ],
+   "equations": [
+    "m = W/g",
+    "ω = 2π/T",
+    "F = mrω²"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "rearrange",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Mass and ω from data feed rearranged centripetal equation."
+  }
+ ]
+}

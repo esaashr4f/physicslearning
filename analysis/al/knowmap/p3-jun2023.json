@@ -1,0 +1,291 @@
+{
+ "1(a)(i)": {
+  "needs": [
+   "E-g-point",
+   "P-field-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational field strength, and so acceleration, is greatest where the orbiter is closest to the planet.",
+  "derivable": true
+ },
+ "1(a)(ii)": {
+  "needs": [
+   "P-kepler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's first law: orbits are ellipses with the central body at one focus.",
+  "derivable": false
+ },
+ "1(b)(i)": {
+  "needs": [
+   "P-kepler",
+   "E-kepler3",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kepler's third law: T² is proportional to r³ for bodies orbiting the same mass.",
+  "derivable": true
+ },
+ "1(b)(ii)": {
+  "needs": [
+   "D-geostationary",
+   "E-kepler3"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A stationary orbit sits high above one spot; studying the upper atmosphere needs a low orbit covering the whole planet.",
+  "derivable": false
+ },
+ "2(a)(i)": {
+  "needs": [
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wire diameter is measured with a micrometer at several places and orientations.",
+  "derivable": false
+ },
+ "2(a)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-evaluate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Discard anomalies, average the rest, and take half the range as the uncertainty.",
+  "derivable": false
+ },
+ "2(b)(i)": {
+  "needs": [
+   "E-emf",
+   "E-resistivity",
+   "M-geometry",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "E.m.f. equation with internal resistance, resistance from resistivity, and circle area from diameter.",
+  "derivable": true
+ },
+ "2(b)(ii)1": {
+  "needs": [
+   "K-graph",
+   "K-linearise",
+   "E-resistivity",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of 1/I against L equals 4ρ/(πεd²); diameter must be converted from mm.",
+  "derivable": true
+ },
+ "2(b)(ii)2": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intercept equals r/ε; worst-fit line gives intercept uncertainty; percentage uncertainties add for a product.",
+  "derivable": true
+ },
+ "3(a)(i)": {
+  "needs": [
+   "F-massive-star",
+   "D-white-dwarf-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A red supergiant's core collapses beyond the Chandrasekhar limit in a supernova, forming neutrons from protons and electrons.",
+  "derivable": false
+ },
+ "3(a)(ii)": {
+  "needs": [
+   "F-massive-star"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Neutron stars are extremely dense with intense gravity and no fusion.",
+  "derivable": false
+ },
+ "3(b)": {
+  "needs": [
+   "E-density",
+   "M-geometry",
+   "F-atom-sizes",
+   "E-u"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Density is mass over volume of a sphere; a nucleon has mass about 1 u.",
+  "derivable": true
+ },
+ "3(c)(i)": {
+  "needs": [
+   "D-graph-meaning",
+   "M-area-curve"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Area under a power–time graph is energy.",
+  "derivable": true
+ },
+ "3(c)(ii)": {
+  "needs": [
+   "E-intensity",
+   "E-ly-pc",
+   "M-geometry",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy spreads over a sphere of area 4πd²; the dish collects the fraction of its area to that sphere.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "D-terminal",
+   "P-newton1",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At terminal velocity weight equals drag plus upthrust, so resultant force and acceleration are zero.",
+  "derivable": false
+ },
+ "4(b)(i)": {
+  "needs": [
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reading a formula for proportionalities: here terminal speed depends on radius squared.",
+  "derivable": true
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "K-pag",
+   "K-method",
+   "K-linearise",
+   "K-instruments",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Terminal velocity practical: check constant speed over equal distances, vary radius, plot v against r²; convert mm and mPa s.",
+  "derivable": false
+ },
+ "5(a)(i)": {
+  "needs": [
+   "E-cap-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored in a capacitor is ½CV².",
+  "derivable": true
+ },
+ "5(a)(ii)": {
+  "needs": [
+   "E-cap-combos"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Capacitances in parallel add.",
+  "derivable": true
+ },
+ "5(b)": {
+  "needs": [
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is energy delivered per unit time; a power station supplies about 1 GW.",
+  "derivable": true
+ },
+ "5(c)": {
+  "needs": [
+   "E-mass-energy",
+   "E-u",
+   "D-binding-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy released equals mass lost times c²; convert u to kg; number of reactions is total energy over energy per reaction.",
+  "derivable": true
+ },
+ "6(a)": {
+  "needs": [
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrical power P = V²/R.",
+  "derivable": true
+ },
+ "6(b)(i)": {
+  "needs": [
+   "D-latent"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Specific latent heat of fusion: energy per kilogram to melt a solid with no temperature change.",
+  "derivable": false
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "E-latent",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy supplied equals power times time; mass melted is energy over latent heat.",
+  "derivable": true
+ },
+ "6(b)(iii)": {
+  "needs": [
+   "E-shc",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Heaters lose energy to surroundings, and solid must first be warmed to its melting point.",
+  "derivable": true
+ },
+ "6(b)(iv)": {
+  "needs": [
+   "F-phase-change"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Temperature is constant during melting and solidifying; it rises when heated and falls when cooled.",
+  "derivable": false
+ },
+ "6(c)(i)": {
+  "needs": [
+   "F-pair-annihilation",
+   "F-xray-attenuation",
+   "P-mass-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pair production: a high-energy photon near a nucleus turns into an electron and its antiparticle.",
+  "derivable": false
+ },
+ "6(c)(ii)": {
+  "needs": [
+   "F-cat-scan",
+   "F-pet",
+   "F-pair-annihilation",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How CAT and PET scanners build 3D images and the dose and cost they carry versus benefits.",
+  "derivable": false
+ }
+}

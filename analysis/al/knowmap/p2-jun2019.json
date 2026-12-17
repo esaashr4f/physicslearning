@@ -1,0 +1,519 @@
+{
+ "1": {
+  "needs": [
+   "P-charge"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kirchhoff's first law expresses conservation of charge.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "E-coulomb",
+   "P-field-inverse-square"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A uniformly charged sphere acts as a point charge at its centre, so use centre-to-centre distance.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "P-charge",
+   "E-Q=It"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Currents at a junction balance; charge is current times time; each electron carries e.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-pathdiff",
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In-phase sources give constructive interference when path difference is a whole number of wavelengths.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a potential divider the p.d. across a component depends on its share of total resistance.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-Anev",
+   "E-resistivity",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallel wires share the same p.d.; combining I = Anev with R = ρL/A removes area.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "F-em-spectrum",
+   "E-refraction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Properties of EM waves: transverse, speed c in vacuum, slower in denser media.",
+  "derivable": false
+ },
+ "8": {
+  "needs": [
+   "E-E-point"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field strength of a point charge falls with the inverse square of distance.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A long straight current-carrying wire produces circular field lines around it.",
+  "derivable": false
+ },
+ "10": {
+  "needs": [
+   "E-faraday",
+   "D-flux"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Induced e.m.f. equals rate of change of flux linkage.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-nuclear-radius",
+   "M-geometry",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nuclear radius goes as A^(1/3), so nuclear volume is proportional to nucleon number.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-attenuation",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-ray intensity falls exponentially with thickness for each material in turn.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-cap-exp",
+   "E-tau",
+   "F-capacitor-charging"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "While a capacitor charges, the resistor p.d. decays exponentially with time constant CR.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "E-cap-exp",
+   "D-time-constant"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Discharge current starts at maximum and falls to about 37% after one time constant.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "E-transformer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For an ideal transformer, current ratio is the inverse of the turns ratio.",
+  "derivable": true
+ },
+ "16(a)": {
+  "needs": [
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Period is a time interval, so it is read from a time axis.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "E-speed",
+   "D-wave-terms",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A wave moves one wavelength in one period, and frequency is the reciprocal of period.",
+  "derivable": true
+ },
+ "16(c)(i)": {
+  "needs": [
+   "E-refraction",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light is slower in a material by the refractive index factor.",
+  "derivable": true
+ },
+ "16(c)(ii)": {
+  "needs": [
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Frequency from c and vacuum wavelength; period is its reciprocal.",
+  "derivable": true
+ },
+ "16(c)(iii)": {
+  "needs": [
+   "E-phase",
+   "D-wave-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Phase difference is the fraction of a period times 360°.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "K-method",
+   "K-linearise",
+   "K-instruments",
+   "K-graph",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Timing a wave over a measured distance; varying and measuring depth; linearising a square-root law.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "D-stationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a stationary wave every point reverses displacement after half a period.",
+  "derivable": false
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "D-stationary"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Nodes are points of permanent zero displacement.",
+  "derivable": false
+ },
+ "17(b)": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-v=fλ",
+   "E-nodes"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Closed tube: node at closed end, antinode at open end; speed of sound fixed.",
+  "derivable": false
+ },
+ "18(a)": {
+  "needs": [
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kirchhoff's second law: e.m.f.s equal p.d.s round a closed loop, from energy conservation.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "E-resistivity",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearrange R = ρL/A and combine base units; A here is area, not ampere.",
+  "derivable": true
+ },
+ "18(c)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drawing a best-fit straight line and finding its gradient from a large triangle.",
+  "derivable": true
+ },
+ "18(c)(ii)": {
+  "needs": [
+   "E-emf",
+   "E-resistivity",
+   "M-straight-line",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Combine e.m.f. equation with R = ρL/A and compare with y = mx + c.",
+  "derivable": true
+ },
+ "18(c)(iii)": {
+  "needs": [
+   "K-linearise",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistivity equals gradient times area times e.m.f.; area from the diameter.",
+  "derivable": true
+ },
+ "18(c)(iv)": {
+  "needs": [
+   "D-errors",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A constant offset in one variable shifts a straight line but leaves its gradient unchanged.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "E-R=V/I",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Read current from an I–V characteristic; series components carry equal current.",
+  "derivable": true
+ },
+ "19(b)": {
+  "needs": [
+   "P-kirchhoff2",
+   "P-charge",
+   "E-R=V/I"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parallel branches share the same p.d.; branch currents add; loop p.d.s sum to the e.m.f.",
+  "derivable": true
+ },
+ "19(c)(i)": {
+  "needs": [
+   "E-photon",
+   "E-elec-power",
+   "E-photon-rate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon rate equals power divided by energy per photon.",
+  "derivable": true
+ },
+ "19(c)(ii)": {
+  "needs": [
+   "E-photon",
+   "E-photoelectric",
+   "E-eV-joule",
+   "D-workfunction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Emission needs photon energy at least equal to the work function; convert J to eV.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "E-BQv",
+   "E-centripetal",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Magnetic force on a moving charge provides the centripetal force for circular motion.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "F-beta-decay",
+   "D-hadron-lepton"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Beta-minus decay emits an electron and an electron antineutrino.",
+  "derivable": false
+ },
+ "20(b)(ii)": {
+  "needs": [
+   "E-decay-exp",
+   "E-half-life",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay constant from half-life, then exponential decay solved with natural logs.",
+  "derivable": true
+ },
+ "21(a)(i)": {
+  "needs": [
+   "F-beta-decay",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Neutron-rich nuclei decay by β⁻, turning a neutron into a proton.",
+  "derivable": false
+ },
+ "21(a)(ii)": {
+  "needs": [
+   "F-beta-decay",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Neutron-poor nuclei decay by β⁺, turning a proton into a neutron.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "D-fission-fusion"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Each fission releases neutrons that can trigger further fissions.",
+  "derivable": false
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "F-reactor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Control rods absorb neutrons to limit the fission rate.",
+  "derivable": false
+ },
+ "21(b)(iii)": {
+  "needs": [
+   "E-mass-energy",
+   "E-u",
+   "D-mole"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass loss gives energy per fission; nuclei count from mass, molar mass and Avogadro constant.",
+  "derivable": false
+ },
+ "22(a)(i)": {
+  "needs": [
+   "M-ratio",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Inverse proportion means the product Qd stays constant.",
+  "derivable": true
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "E-C=Q/V",
+   "E-C-plates"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Capacitance of parallel plates is inversely proportional to their separation.",
+  "derivable": true
+ },
+ "22(b)(i)": {
+  "needs": [
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A stationary drop has balanced forces, so electric force equals weight.",
+  "derivable": true
+ },
+ "22(b)(ii)": {
+  "needs": [
+   "E-E=V/d",
+   "P-newton2",
+   "E-W=mg",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electric force is proportional to p.d.; acceleration comes from the resultant of electric force and weight.",
+  "derivable": true
+ },
+ "22(c)": {
+  "needs": [
+   "K-method",
+   "E-E=V/d",
+   "K-safety",
+   "K-linearise",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Field between plates is V/d; planning with controls, safe high-voltage handling, linear graph from a given relation.",
+  "derivable": true
+ },
+ "23(a)": {
+  "needs": [
+   "F-xray-tube"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "X-ray tube: heated cathode, high-voltage anode target in a vacuum; electron KE becomes X-ray photons.",
+  "derivable": false
+ },
+ "23(b)": {
+  "needs": [
+   "F-xray-attenuation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photoelectric absorption, Compton scattering and pair production as X-ray attenuation mechanisms.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "D-ultrasound"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An alternating p.d. makes a piezoelectric crystal vibrate at ultrasonic frequency.",
+  "derivable": false
+ },
+ "24(b)": {
+  "needs": [
+   "E-reflect-ratio",
+   "E-Z",
+   "D-acoustic-impedance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reflected fraction depends on the difference in acoustic impedance (density × speed) across a boundary.",
+  "derivable": true
+ }
+}

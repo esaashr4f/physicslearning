@@ -1,0 +1,1130 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "June 2023",
+ "slug": "jun2023",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes: M = method mark that dependent A marks rely on; A = accuracy mark dependent on an M or C mark; C = compensatory method mark that can be awarded if later working implies it; B = independent mark that must be seen.",
+  "Error carried forward (ECF) is allowed within a question for arithmetic (AE), transcription (TE) and power-of-ten (POT) slips, but not for wrong physics or a wrong equation (XP).",
+  "Extra significant figures are not penalised; answers given to fewer than 2 s.f. (when data are 2 s.f.) are penalised once only in the whole paper, unless the guidance says otherwise.",
+  "For substitution into an equation any subject is accepted unless the guidance states otherwise.",
+  "Level-of-response (*) questions: the marker starts at Level 3 and works down; position within a level depends on how consistently the descriptor is met (L1 = 1–2, L2 = 3–4, L3 = 5–6 marks); quality of extended response is assessed.",
+  "Notation: / separates alternatives; brackets mark non-essential words; underlined words must appear; AW = alternative wording; ORA = or reverse argument; Allow/Not/Reject/Ignore lists qualify each point.",
+  "Multiple choice: two letters in a box, or contradictory responses, score zero.",
+  "List answers: only the requested number of responses is marked, reading left to right then line by line."
+ ],
+ "questions": [
+  {
+   "q": "1(a)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.2 Newton's law of gravitation",
+   "subtopic": "acceleration in elliptical orbit",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Mark",
+   "context": "Mark the point on MAVEN's elliptical orbit with greatest acceleration.",
+   "answer": "Closest point to Mars (periapsis)",
+   "marking_points": [
+    "B1: X at the point of the orbit nearest Mars"
+   ],
+   "allow_reject_ignore": [
+    "A dot or circle on the orbit allowed"
+   ],
+   "pitfalls": [
+    "Marking the far point, where speed is lowest"
+   ],
+   "equations": [
+    "g = GM/r²"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Acceleration rises as distance falls (inverse square)."
+  },
+  {
+   "q": "1(a)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "Kepler's first law",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain how Kepler's first law applies to MAVEN's orbit.",
+   "answer": "Elliptical orbit with Mars at one focus",
+   "marking_points": [
+    "B1: orbit is an ellipse",
+    "B1: Mars (its centre of mass) at one focus"
+   ],
+   "allow_reject_ignore": [
+    "General statement allowed",
+    "Not the Sun at a focus"
+   ],
+   "pitfalls": [
+    "Putting the Sun at the focus",
+    "Saying Mars is at the centre"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "State the law applied to this orbit."
+  },
+  {
+   "q": "1(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 9,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "testing Kepler's third law with data",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show that",
+   "context": "Use the period and radius table for four Martian orbits to show Kepler's third law holds.",
+   "answer": "T²/r³ roughly constant (≈ 7.4 × 10⁻¹¹ h² km⁻³)",
+   "marking_points": [
+    "C1: T² ∝ r³ stated (or T²/r³ constant)",
+    "A1: T²/r³ (or r³/T²) calculated for at least two orbits giving similar values"
+   ],
+   "allow_reject_ignore": [
+    "Not T² = r³",
+    "Ignore s.f. and incorrect extra calculations"
+   ],
+   "pitfalls": [
+    "Writing T² = r³ without a constant",
+    "Calculating for only one orbit"
+   ],
+   "equations": [
+    "T² ∝ r³"
+   ],
+   "skills": [
+    "data-analysis"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "evaluate",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Compute T²/r³ for several rows and judge constancy."
+  },
+  {
+   "q": "1(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 3,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.4.3 Planetary motion",
+   "subtopic": "orbit choice for atmospheric probe",
+   "type": "compare-suggest",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest two reasons MAVEN was not placed in an areostationary orbit.",
+   "answer": "Must view the whole planet, not one spot; must be close to/in the upper atmosphere",
+   "marking_points": [
+    "B1: needs to observe the whole planet/atmosphere, not a fixed location",
+    "B1: needs to be near/within the atmosphere to sample it (atmosphere must be mentioned)"
+   ],
+   "allow_reject_ignore": [
+    "Ignore collisions, mass, period, speed, direction"
+   ],
+   "pitfalls": [
+    "Not mentioning the atmosphere at all"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Link orbit properties to mission purpose."
+  },
+  {
+   "q": "2(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 4,
+   "ms_page": 11,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.2 Implementing",
+   "subtopic": "measuring wire diameter",
+   "type": "practical-method",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Suggest how the five diameter readings were taken.",
+   "answer": "Micrometer/calipers at different positions and orientations along the wire",
+   "marking_points": [
+    "B1: micrometer or (vernier/digital) calipers",
+    "B1: readings at different places/orientations along the wire"
+   ],
+   "allow_reject_ignore": [
+    "Ignore 'take multiple readings'"
+   ],
+   "pitfalls": [
+    "Naming a ruler",
+    "Only saying repeat readings"
+   ],
+   "equations": [],
+   "skills": [
+    "practical"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "plan"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Choose instrument and technique."
+  },
+  {
+   "q": "2(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 4,
+   "ms_page": 11,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "mean and uncertainty, anomaly",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Explain",
+   "context": "Explain how d = 0.455 ± 0.005 mm was obtained from the five readings.",
+   "answer": "Discard 0.495 anomaly, mean of other four, uncertainty = half range",
+   "marking_points": [
+    "M1: exclude 0.495 mm as anomalous",
+    "A1: mean of remaining four values",
+    "A1: half the range of remaining values"
+   ],
+   "allow_reject_ignore": [
+    "Ignore median/mode and resolution references"
+   ],
+   "pitfalls": [
+    "Including the anomaly",
+    "Using instrument resolution as the uncertainty"
+   ],
+   "equations": [
+    "uncertainty = ½ × range"
+   ],
+   "skills": [
+    "uncertainty",
+    "data-analysis"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Identify anomaly, average, half-range."
+  },
+  {
+   "q": "2(b)(i)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 5,
+   "ms_page": 11,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.2 Internal resistance",
+   "subtopic": "linear form for 1/I",
+   "type": "derivation",
+   "secondary_types": [],
+   "command_word": "Show",
+   "context": "Derive the given linear expression for 1/I in terms of L, ρ, ε, d and r.",
+   "answer": "1/I = (4ρ/πεd²)L + r/ε",
+   "marking_points": [
+    "M1: ε = I(R + r)",
+    "M1: R = ρL/A with A = πd²/4",
+    "A1: clear steps to the given equation"
+   ],
+   "allow_reject_ignore": [
+    "Allow ε = V + Ir with V = IR; A = πr² with r = d/2"
+   ],
+   "pitfalls": [
+    "Using radius and diameter interchangeably",
+    "Skipping steps in a given-answer derivation"
+   ],
+   "equations": [
+    "ε = I(R + r)",
+    "R = ρL/A",
+    "A = πd²/4"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Combine three equations algebraically."
+  },
+  {
+   "q": "2(b)(ii)1",
+   "section": "",
+   "marks": 2,
+   "qp_page": 7,
+   "ms_page": 12,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.4 Resistivity",
+   "subtopic": "resistivity from gradient",
+   "type": "graph-gradient",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Calculate",
+   "context": "Find the best-fit gradient of 1/I against L and use it to find resistivity.",
+   "answer": "gradient 5.0 A⁻¹ m⁻¹; ρ ≈ 1.2 × 10⁻⁶ Ω m",
+   "marking_points": [
+    "C1: gradient 5.0 A⁻¹ m⁻¹ (large triangle, Δx ≥ 0.35 m)",
+    "A1: ρ = πd²ε × gradient/4 = 1.2 × 10⁻⁶ Ω m"
+   ],
+   "allow_reject_ignore": [
+    "ECF for gradient (ρ = 2.358 × 10⁻⁷ × gradient)"
+   ],
+   "pitfalls": [
+    "Forgetting to convert mm to m in d",
+    "Using radius instead of diameter"
+   ],
+   "equations": [
+    "gradient = 4ρ/(πεd²)"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read",
+    "linearise",
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Read gradient, equate to 4ρ/πεd², rearrange."
+  },
+  {
+   "q": "2(b)(ii)2",
+   "section": "",
+   "marks": 4,
+   "qp_page": 7,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.3.2 Internal resistance",
+   "subtopic": "internal resistance and uncertainty from intercept",
+   "type": "uncertainty-error",
+   "secondary_types": [
+    "graph-read"
+   ],
+   "command_word": "Determine",
+   "context": "Find the cell's internal resistance and absolute uncertainty using intercepts and the e.m.f. uncertainty.",
+   "answer": "r = 0.6 ± 0.5 Ω",
+   "marking_points": [
+    "B1: r = intercept × ε = 0.40 × 1.45 = 0.58 Ω",
+    "M1: worst-fit intercept about 0.73 A⁻¹ (0.70–0.75)",
+    "A1: fractional uncertainty ≈ 0.034 + 0.825 = 0.86 (or r_max = 0.73 × 1.5 ≈ 1.1 Ω)",
+    "A1: r = 0.6 ± 0.5 Ω, value and uncertainty to same d.p."
+   ],
+   "allow_reject_ignore": [
+    "Ignore gradient uncertainty attempts",
+    "Special case: 0.6 ± 0.6 Ω accepted"
+   ],
+   "pitfalls": [
+    "Quoting value and uncertainty to different decimal places",
+    "Ignoring the ε uncertainty",
+    "Using the gradient instead of intercept"
+   ],
+   "equations": [
+    "r = ε × intercept",
+    "fractional uncertainties add for products"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "linearise",
+    "uncertainty"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Intercept to r, worst-fit line, combine uncertainties."
+  },
+  {
+   "q": "3(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 9,
+   "ms_page": 14,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.1 Stars",
+   "subtopic": "neutron star formation",
+   "type": "describe",
+   "secondary_types": [],
+   "command_word": "Describe",
+   "context": "Describe how a neutron star forms.",
+   "answer": "Core of a massive star collapses in a supernova; protons capture electrons to form neutrons",
+   "marking_points": [
+    "B1 ×2 from: remnant of a red supergiant (>~10 solar masses); fusion can no longer support against gravity; core collapse/implosion; Type II supernova; core mass between 1.4 and ~3 solar masses; protons capture electrons making neutrons"
+   ],
+   "allow_reject_ignore": [
+    "Ignore 'runs out of fuel'"
+   ],
+   "pitfalls": [
+    "Confusing with white dwarf formation from a Sun-like star"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Recall stellar evolution facts."
+  },
+  {
+   "q": "3(a)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 9,
+   "ms_page": 15,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.1 Stars",
+   "subtopic": "neutron star property",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State one characteristic of a neutron star.",
+   "answer": "Extremely dense",
+   "marking_points": [
+    "B1: one of – extremely dense; very strong gravitational field; supported by neutron degeneracy pressure; no fusion; core mass above Chandrasekhar limit (if not already credited)"
+   ],
+   "allow_reject_ignore": [
+    "Not just 'high density'; ignore size, temperature, spin, made of neutrons"
+   ],
+   "pitfalls": [
+    "Saying only 'made of neutrons' or 'high density'"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Single recalled property."
+  },
+  {
+   "q": "3(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 16,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.1 The nuclear atom",
+   "subtopic": "neutron star vs nuclear density",
+   "type": "show-that",
+   "secondary_types": [
+    "estimate"
+   ],
+   "command_word": "Show that",
+   "context": "Show a neutron star's average density is comparable to that of a nucleus using given masses and radii.",
+   "answer": "Both ≈ 10¹⁷ kg m⁻³ (5 × 10¹⁷ vs 4 × 10¹⁷)",
+   "marking_points": [
+    "C1: ρ = m/V with V = 4/3 πr³",
+    "A1: neutron star density ≈ 5 × 10¹⁷ kg m⁻³",
+    "A1: nucleon density ≈ 4 × 10¹⁷ kg m⁻³ (m ≈ 1.66 × 10⁻²⁷ kg)"
+   ],
+   "allow_reject_ignore": [
+    "Ratio of densities ≈ 0.8 or 1.2, or m/r³ comparisons, can score both A marks"
+   ],
+   "pitfalls": [
+    "Forgetting km and fm conversions",
+    "Using diameter as radius"
+   ],
+   "equations": [
+    "ρ = m/V",
+    "V = 4/3 πr³"
+   ],
+   "skills": [
+    "estimate"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "estimate",
+    "show-that"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Volume then density for two objects and compare."
+  },
+  {
+   "q": "3(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 10,
+   "ms_page": 16,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "energy from area under power–time graph",
+   "type": "graph-area",
+   "secondary_types": [
+    "estimate"
+   ],
+   "command_word": "Estimate",
+   "context": "Estimate the energy received in one pulsar rotation from the area under the power–time graph.",
+   "answer": "≈ 1.1 × 10⁻²⁴ J",
+   "marking_points": [
+    "C1: about 11 ± 1 large squares (or equivalent)",
+    "A1: 1.1 × 10⁻²⁴ J (1.0–1.2)"
+   ],
+   "allow_reject_ignore": [
+    "Any valid area method"
+   ],
+   "pitfalls": [
+    "Ignoring the 10⁻²² and 10⁻³ axis multipliers"
+   ],
+   "equations": [
+    "E = area under P–t graph"
+   ],
+   "skills": [
+    "graph",
+    "estimate"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Count squares and scale by square value."
+  },
+  {
+   "q": "3(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 11,
+   "ms_page": 17,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "subtopic": "inverse square scaling to total emission",
+   "type": "estimate",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Estimate",
+   "context": "Estimate total energy emitted per rotation from the received energy, dish area and 300 pc distance.",
+   "answer": "≈ 4 × 10¹¹ J",
+   "marking_points": [
+    "C1: 300 pc = 9.3 × 10¹⁸ m",
+    "C1: ratio 4πd²/3000 ≈ 3.6 × 10³⁵",
+    "A1: ≈ 4.0 × 10¹¹ J (3.6–4.4 × 10¹¹)"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (c)(i)",
+    "Intensity-ratio approaches allowed"
+   ],
+   "pitfalls": [
+    "Using 2πd² or forgetting 4π",
+    "Not converting parsecs"
+   ],
+   "equations": [
+    "I = P/4πd²",
+    "1 pc = 3.1 × 10¹⁶ m"
+   ],
+   "skills": [
+    "estimate",
+    "units"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "ratio",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Convert distance, area ratio, scale energy."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 12,
+   "ms_page": 18,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.2 Motion with non-uniform acceleration",
+   "subtopic": "terminal velocity",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Describe and explain",
+   "context": "Describe and explain motion at terminal velocity.",
+   "answer": "Constant velocity because weight balances drag (+ upthrust), so zero resultant force",
+   "marking_points": [
+    "B1: constant velocity / zero acceleration",
+    "B1: weight = drag (+ upthrust)",
+    "B1: zero resultant force"
+   ],
+   "allow_reject_ignore": [
+    "Ignore 'constant speed'",
+    "Not 'no resultant forces' (plural)"
+   ],
+   "pitfalls": [
+    "Saying constant speed only",
+    "Writing 'no forces act'"
+   ],
+   "equations": [
+    "F = ma"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "explain-chain"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Forces balance leads to zero acceleration."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 12,
+   "ms_page": 19,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.2 Motion with non-uniform acceleration",
+   "subtopic": "applying terminal velocity formula",
+   "type": "compare-suggest",
+   "secondary_types": [],
+   "command_word": "Suggest",
+   "context": "Use the given terminal velocity formula to suggest why rain falls but mist appears to float.",
+   "answer": "v ∝ r², so tiny mist droplets have tiny terminal velocity",
+   "marking_points": [
+    "B1 ×2 from: v ∝ r²; smaller radius gives smaller v; mist droplets must be smaller than raindrops",
+    "Alternative density-difference arguments accepted"
+   ],
+   "allow_reject_ignore": [
+    "ORA allowed"
+   ],
+   "pitfalls": [
+    "Not linking to the r² term"
+   ],
+   "equations": [
+    "v = 2gr²(ρs − ρf)/9η"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "given-formula",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Proportional reasoning with given formula."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 13,
+   "ms_page": 20,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.1 Planning",
+   "subtopic": "terminal velocity experiment and estimate",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method",
+    "estimate"
+   ],
+   "command_word": "Describe",
+   "context": "Describe an accurate experiment to verify the terminal velocity formula and estimate the lowest terminal velocity for a 1 mm sphere.",
+   "answer": "Spheres dropped in a tall tube; time over a measured distance after checking terminal velocity; plot v against r²; lowest v ≈ 0.075 m s⁻¹ (steel in oil)",
+   "marking_points": [
+    "L3 (5–6): clear description including check for terminal velocity, and clear analysis (correct lowest v or verifying method)",
+    "L2 (3–4): some description leading to v plus limited analysis, or limited description with clear analysis",
+    "L1 (1–2): limited description or limited analysis",
+    "Indicative: long vertical tube; distance by metre rule; time by stopclock/light gates/video; avoid parallax; check v reached (equal times for equal distances); vary r, measure with micrometer; plot v vs r², straight line through origin; steel + sunflower oil gives lowest v ≈ 0.075 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "POT error in estimate tolerated for L3 analysis"
+   ],
+   "pitfalls": [
+    "Not checking terminal velocity has been reached",
+    "Using radius 1 mm instead of 0.5 mm",
+    "Choosing lead/water, which gives the highest not lowest v",
+    "Asterisked question: quality of extended response is assessed"
+   ],
+   "equations": [
+    "v = 2gr²(ρs − ρf)/9η",
+    "v = d/t"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing",
+    "estimate",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "given-formula",
+    "linearise",
+    "estimate"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Plan method, choose materials, substitute in formula, choose a verification graph."
+  },
+  {
+   "q": "5(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 21,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.2 Energy",
+   "subtopic": "capacitance from stored energy",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the total capacitance storing 400 MJ at 24 kV.",
+   "answer": "1.4 F",
+   "marking_points": [
+    "C1: 400 × 10⁶ = ½ C (24 × 10³)²",
+    "A1: C = 1.4 F"
+   ],
+   "allow_reject_ignore": [
+    "W = ½QV with C = Q/V route allowed"
+   ],
+   "pitfalls": [
+    "Not squaring V",
+    "kV/MJ prefix slips"
+   ],
+   "equations": [
+    "W = ½CV²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Rearrange energy equation for C."
+  },
+  {
+   "q": "5(a)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 21,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.1.1 Capacitors",
+   "subtopic": "capacitors in parallel",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why the capacitors are connected in parallel to reach this capacitance.",
+   "answer": "Parallel capacitances add, increasing the total",
+   "marking_points": [
+    "B1: parallel connection increases total capacitance (C_T = C₁ + C₂ + …)"
+   ],
+   "allow_reject_ignore": [
+    "Ignore 'store more charge/energy'"
+   ],
+   "pitfalls": [
+    "Confusing with series rule"
+   ],
+   "equations": [
+    "C_T = ΣC"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall combination rule."
+  },
+  {
+   "q": "5(b)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 21,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "power for fast discharge",
+   "type": "explain",
+   "secondary_types": [
+    "calculation-single-step"
+   ],
+   "command_word": "Explain",
+   "context": "Use a calculation to explain why the lasers use capacitors rather than mains power.",
+   "answer": "400 MJ in 1 ms needs 4 × 10¹¹ W, hundreds of power stations' output",
+   "marking_points": [
+    "M1: P ≈ 400 × 10⁶ ÷ 10⁻³ = 4.0 × 10¹¹ W",
+    "A1: about 400 power stations' worth / far more than 1 GW",
+    "Alternative: a 1 GW station takes 0.4 s, much longer than 1 ms"
+   ],
+   "allow_reject_ignore": [
+    "ECF for POT from (a)(i)"
+   ],
+   "pitfalls": [
+    "Not comparing with the 1 GW figure given"
+   ],
+   "equations": [
+    "P = E/t"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Compute power and compare with given station output."
+  },
+  {
+   "q": "5(c)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 17,
+   "ms_page": 22,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "number of D–T fusions",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find how many D–T fusions release energy equal to the 400 MJ stored.",
+   "answer": "1.4 × 10²⁰",
+   "marking_points": [
+    "C1: mass defect = 0.018883 u",
+    "C1: × 1.661 × 10⁻²⁷ kg gives 3.14 × 10⁻²⁹ kg",
+    "C1: × (3.00 × 10⁸)² gives 2.82 × 10⁻¹² J per reaction",
+    "A1: 400 × 10⁶ ÷ 2.82 × 10⁻¹² = 1.4 × 10²⁰"
+   ],
+   "allow_reject_ignore": [
+    "ECF on mass defect unless wrong physics",
+    "1.66 or 1.67 × 10⁻²⁷ kg allowed; negative defect allowed"
+   ],
+   "pitfalls": [
+    "Rounding masses too early (small difference of large numbers)",
+    "Forgetting to divide total energy by energy per reaction"
+   ],
+   "equations": [
+    "Δm = Σm_reactants − Σm_products",
+    "E = Δmc²",
+    "N = E_total/E_one"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "energy",
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Mass defect → kg → energy → count."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 23,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.2.5 Power",
+   "subtopic": "heater resistance",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the resistance of a 40 W heater on a 12 V supply.",
+   "answer": "3.6 Ω",
+   "marking_points": [
+    "C1: P = V²/R",
+    "A1: R = 12² ÷ 40 = 3.6 Ω"
+   ],
+   "allow_reject_ignore": [
+    "I = P/V then R = V/I allowed"
+   ],
+   "pitfalls": [
+    "Using R = P/V"
+   ],
+   "equations": [
+    "P = V²/R"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Rearrange P = V²/R."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 18,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "specific latent heat of fusion",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "Define",
+   "context": "Define specific latent heat of fusion.",
+   "answer": "Energy per unit mass to melt solid to liquid at constant temperature",
+   "marking_points": [
+    "B1: energy per unit mass to change solid to liquid (or released on solidifying) with no temperature change"
+   ],
+   "allow_reject_ignore": [
+    "L = E/m only if symbols defined"
+   ],
+   "pitfalls": [
+    "Omitting 'per unit mass' or 'constant temperature'"
+   ],
+   "equations": [
+    "E = mL"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "definition"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Precise definition."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 23,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "mass melted per minute",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the maximum PLA mass the heater could melt in one minute.",
+   "answer": "2.6 × 10⁻² kg",
+   "marking_points": [
+    "C1: Pt = mL",
+    "A1: m = 40 × 60 ÷ 9.4 × 10⁴ = 2.6 × 10⁻² kg"
+   ],
+   "allow_reject_ignore": [
+    "2.5 × 10⁻² treated as arithmetic (rounding) error"
+   ],
+   "pitfalls": [
+    "Using t = 1 s",
+    "Truncating to 2.5 × 10⁻²"
+   ],
+   "equations": [
+    "E = Pt",
+    "E = mL"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Electrical energy equated to latent heat."
+  },
+  {
+   "q": "6(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 18,
+   "ms_page": 24,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "real printer limitations",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why real printing is slower than the calculated melting rate suggests.",
+   "answer": "Energy lost to surroundings and needed to heat PLA to 160 °C; time to move and solidify",
+   "marking_points": [
+    "B1 ×2 from: heat lost to surroundings/printer parts; energy needed to raise PLA to melting point; time to move nozzle; time for PLA to solidify"
+   ],
+   "allow_reject_ignore": [
+    "Not sound or light losses"
+   ],
+   "pitfalls": [
+    "Citing sound/light energy losses"
+   ],
+   "equations": [
+    "E = mcΔθ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Identify energy demands beyond latent heat."
+  },
+  {
+   "q": "6(b)(iv)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 19,
+   "ms_page": 24,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "heating/cooling curve",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Complete",
+   "context": "Sketch PLA temperature from entering the heater at 20 °C to solid at point B.",
+   "answer": "Rise to 160 °C, plateau, rise above then fall to 160 °C, plateau, fall to B",
+   "marking_points": [
+    "B1: line rises continuously from A to 160 °C then flat",
+    "B1: after plateau, rises then falls back to 160 °C",
+    "B1: second plateau at 160 °C then falls gradually to B"
+   ],
+   "allow_reject_ignore": [
+    "A flat-topped shape earns first and third marks"
+   ],
+   "pitfalls": [
+    "Missing the two plateaus",
+    "Not heating above melting point"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Sketch with phase-change plateaus."
+  },
+  {
+   "q": "6(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 20,
+   "ms_page": 25,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.1 Using X-rays",
+   "subtopic": "pair production",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Account for electron–positron creation by energetic X-ray photons travelling through tissue.",
+   "answer": "Pair production near a nucleus: photon energy becomes a particle–antiparticle pair",
+   "marking_points": [
+    "B1 ×2 from: photon interacts with/near a nucleus and disappears; positron is the electron's antiparticle; photon energy becomes mass (matter and antimatter); pair production"
+   ],
+   "allow_reject_ignore": [
+    "Ignore scattering, Compton, photoelectric",
+    "Not 'atom' for nucleus; not annihilation"
+   ],
+   "pitfalls": [
+    "Confusing pair production with annihilation",
+    "Citing Compton or photoelectric effect"
+   ],
+   "equations": [
+    "E = mc²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "recall-fact",
+    "energy"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Recall pair production mechanism."
+  },
+  {
+   "q": "6(c)(ii)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 21,
+   "ms_page": 26,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.5.2 Diagnostic methods in medicine",
+   "subtopic": "CAT and PET scans and risk–benefit",
+   "type": "level-of-response",
+   "secondary_types": [
+    "explain",
+    "compare-suggest"
+   ],
+   "command_word": "Explain / Discuss",
+   "context": "Explain how CAT and PET scans work and weigh pros and cons of scanning to make a radiotherapy bolus.",
+   "answer": "CAT: rotating X-ray fan beam, detector ring, slices to 3D; PET: positron tracer, annihilation gammas in opposite directions, timing locates source; scan dose and cost vs more effective, lower-dose radiotherapy",
+   "marking_points": [
+    "L3 (5–6): clear explanation of both scans and clear risk–benefit discussion",
+    "L2 (3–4): limited explanation of both or clear on one, with basic discussion",
+    "L1 (1–2): one scan only, or both with errors, or limited discussion",
+    "Indicative: thin fan X-ray beam, rotating detectors, slices combined into 3D; PET tracer, e⁺e⁻ annihilation, two gamma photons opposite, timing difference locates event, 3D image; both give dose to healthy tissue and cost, but bolus lowers radiotherapy dose and may save life"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Describing PET without annihilation/coincidence detection",
+    "Discussing only advantages",
+    "Confusing CAT with plain X-ray",
+    "Asterisked question: quality of extended response is assessed"
+   ],
+   "equations": [],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 5,
+   "moves_why": "Two mechanisms plus balanced judgement."
+  }
+ ]
+}

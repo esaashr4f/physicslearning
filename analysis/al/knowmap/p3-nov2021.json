@@ -1,0 +1,300 @@
+{
+ "1(a)(i)": {
+  "needs": [
+   "E-F=ma",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acceleration equals resultant force divided by mass, with kN converted to N.",
+  "derivable": true
+ },
+ "1(a)(ii)": {
+  "needs": [
+   "E-suvat"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Constant-acceleration equation v² = u² + 2as from rest.",
+  "derivable": true
+ },
+ "1(a)(iii)1": {
+  "needs": [
+   "E-power",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power equals force times velocity; constant power means F × v is the same at every point.",
+  "derivable": true
+ },
+ "1(a)(iii)2": {
+  "needs": [
+   "E-elec-power",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Electrical power is VI, with 25 kV in volts.",
+  "derivable": true
+ },
+ "1(b)(i)": {
+  "needs": [
+   "E-resistivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Resistance from resistivity: R = ρL/A.",
+  "derivable": true
+ },
+ "1(b)(ii)": {
+  "needs": [
+   "E-stress-strain",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Young modulus is stress over strain; stress is force over area; a percentage strain must be made a decimal.",
+  "derivable": true
+ },
+ "2(a)(i)": {
+  "needs": [
+   "E-divider"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential divider: the p.d. across a resistor is its share of the total resistance times supply voltage.",
+  "derivable": true
+ },
+ "2(a)(ii)": {
+  "needs": [
+   "E-divider"
+  ],
+  "given": [
+   "F-ldr-thermistor"
+  ],
+  "new": [],
+  "assumed": "Lower LDR resistance in bright light gives the fixed resistor a bigger share of the supply.",
+  "derivable": true
+ },
+ "2(b)": {
+  "needs": [
+   "K-ln-graph",
+   "K-method",
+   "K-instruments",
+   "F-circuit-symbols",
+   "K-linearise",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Measuring current and paper thickness, controlling variables, and testing an exponential with a ln graph.",
+  "derivable": true
+ },
+ "3(a)": {
+  "needs": [
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational potential energy is the work done bringing an object from infinity to that point.",
+  "derivable": false
+ },
+ "3(b)(i)": {
+  "needs": [
+   "E-Vg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Magnitude of GPE is GMm/r; show-that needs full substitution including G.",
+  "derivable": true
+ },
+ "3(b)(ii)": {
+  "needs": [
+   "E-omega",
+   "E-v=ωr",
+   "E-Ek",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Orbital speed is 2πr/T with the period in seconds; kinetic energy is ½mv².",
+  "derivable": true
+ },
+ "3(b)(iii)": {
+  "needs": [
+   "E-Vg",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total energy is KE plus GPE, and GPE is negative.",
+  "derivable": true
+ },
+ "3(c)(i)": {
+  "needs": [
+   "E-activity",
+   "E-half-life",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power equals activity times energy per decay; λ = ln2/half-life in seconds; A = λN.",
+  "derivable": true
+ },
+ "3(c)(ii)": {
+  "needs": [
+   "E-decay-exp",
+   "E-half-life",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is proportional to activity, which decays exponentially.",
+  "derivable": true
+ },
+ "4(a)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-mean-ke",
+   "P-ideal-gas-model",
+   "D-internal-energy",
+   "P-kinetic-model",
+   "E-kelvin"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ideal gas internal energy is total molecular KE, (3/2)NkT; with pV = NkT this is (3/2)pV; air leaves an open oven.",
+  "derivable": true
+ },
+ "4(b)(i)": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The field of a flat coil: lines pass through the centre and loop round each side.",
+  "derivable": false
+ },
+ "4(b)(ii)": {
+  "needs": [
+   "P-flux-linkage",
+   "P-resistance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Changing flux linkage induces an e.m.f.; low resistance gives a large current.",
+  "derivable": true
+ },
+ "4(b)(iii)": {
+  "needs": [
+   "P-resistance",
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Insulators such as glass and skin have very high resistance, so induced current is tiny.",
+  "derivable": true
+ },
+ "5(a)": {
+  "needs": [
+   "D-stationary",
+   "F-stationary-patterns",
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reflection and superposition make stationary waves; closed end is a node, open end an antinode; fundamental is λ/4.",
+  "derivable": false
+ },
+ "5(b)(i)": {
+  "needs": [
+   "M-straight-line",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Rearranging an equation into y = mx + c form to identify gradient and intercept.",
+  "derivable": true
+ },
+ "5(b)(ii)": {
+  "needs": [
+   "K-graph",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient from a large triangle, minding the 10⁻³ axis factor, then v = 4 × gradient.",
+  "derivable": true
+ },
+ "5(c)(i)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Reading a value off a best-fit line and taking the reciprocal.",
+  "derivable": true
+ },
+ "5(c)(ii)": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "For a quotient percentage uncertainties add; for a sum l + k absolute uncertainties add first.",
+  "derivable": true
+ },
+ "6(a)": {
+  "needs": [
+   "P-centripetal",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the top and bottom only vertical forces act, so R − W is the resultant towards the centre.",
+  "derivable": true
+ },
+ "6(b)(i)": {
+  "needs": [
+   "P-centripetal",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The resultant must always point to the centre; R and W are vertical so friction supplies any horizontal part.",
+  "derivable": true
+ },
+ "6(b)(ii)": {
+  "needs": [
+   "P-centripetal",
+   "M-trig",
+   "M-sin-cos-time"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The horizontal component of a rotating centripetal force varies sinusoidally with the rotation period.",
+  "derivable": true
+ },
+ "6(b)(iii)": {
+  "needs": [
+   "M-trig",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Friction equals the horizontal component of the centripetal force.",
+  "derivable": true
+ },
+ "6(c)": {
+  "needs": [
+   "E-centripetal",
+   "E-omega",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass from weight; ω = 2π/T in seconds; F = mω²r.",
+  "derivable": true
+ }
+}

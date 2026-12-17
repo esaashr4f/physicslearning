@@ -1,0 +1,1099 @@
+{
+ "course": "al",
+ "paper": 3,
+ "session": "Specimen (sample assessment material)",
+ "slug": "specimen",
+ "total_marks": 70,
+ "general_conventions": [
+  "Mark codes (MACB): B = independent mark for a point that must be seen; M = method mark on which later A marks depend; C = compensatory method mark that is awarded if later correct working implies it even when not written; A = accuracy/answer mark depending on an M or C mark.",
+  "Significant figures: if the data are to 2 s.f., answers to 2 or more s.f. are accepted; an answer given to fewer than 2 s.f. is penalised once only in the whole paper unless the guidance says otherwise.",
+  "Annotations: ALLOW = acceptable answers; DO NOT ALLOW = not creditworthy; IGNORE = irrelevant statements; words in brackets are not essential; underlined words must be present; ECF = error carried forward; AW = alternative wording; ORA = or reverse argument.",
+  "Level-of-response (*) questions: read the whole answer, choose the level whose descriptor best fits (L1 = 1-2, L2 = 3-4, L3 = 5-6 marks), then take the higher mark in the level if both the science and the communication statement (quality of reasoning) are well matched, otherwise the lower mark.",
+  "No response (NR) is recorded for a blank or irrelevant answer; an attempt that earns no credit scores 0. Crossed-out work is not marked if an alternative is given.",
+  "This is OCR's sample (specimen) mark scheme, published with the 2014 specimen paper; it was never used in a live series, so there is no examiners' report or grade boundary data.",
+  "Level-of-response questions on this paper are 5(a) and 7(a).",
+  "A0 in the mark scheme denotes a 'show that' final line that carries no mark of its own (e.g. 1(a)(i))."
+ ],
+ "questions": [
+  {
+   "q": "1(a)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "flow speed from mass flow rate",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show that",
+   "context": "Show the pipe water speed is roughly 0.9 m s⁻¹ using the mass flow rate and pipe area.",
+   "answer": "0.93 m s⁻¹",
+   "marking_points": [
+    "C1: mass per second = Aρv",
+    "A1: 7.5 × 10⁻⁵ × 1000 × v = 0.070 giving v ≈ 0.93 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Final A0 line: stating 0.93 alone earns no extra mark"
+   ],
+   "pitfalls": [
+    "Quoting 0.9 without showing more precise working",
+    "Not linking mass flow to volume flow"
+   ],
+   "equations": [
+    "ρ = m/V",
+    "m/t = Aρv"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "show-that",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Build m/t = Aρv and solve to a given value."
+  },
+  {
+   "q": "1(a)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "continuity: speed at narrower outlet",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Outlet holes total a quarter of the pipe area; find the water's exit speed.",
+   "answer": "3.7 m s⁻¹",
+   "marking_points": [
+    "A1: 3.7 m s⁻¹"
+   ],
+   "allow_reject_ignore": [
+    "Accept 3.72"
+   ],
+   "pitfalls": [
+    "Dividing by 4 instead of multiplying"
+   ],
+   "equations": [
+    "Av = constant"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Inverse proportion of speed with area."
+  },
+  {
+   "q": "1(a)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "force from rate of change of momentum of water",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the force on the shower head due to the water accelerating through it.",
+   "answer": "0.195 N",
+   "marking_points": [
+    "C1: F = Δ(mv)/Δt = 0.070 × (3.72 − 0.93)",
+    "A1: ≈ 0.195 N"
+   ],
+   "allow_reject_ignore": [
+    "ECF from (a)(ii)",
+    "Accept 0.19 or 0.20 N"
+   ],
+   "pitfalls": [
+    "Using the exit speed alone rather than the change in speed"
+   ],
+   "equations": [
+    "F = Δp/Δt = (m/t)Δv"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Mass flow rate times change of velocity using earlier answers."
+  },
+  {
+   "q": "1(a)(iv)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 2,
+   "ms_page": 7,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.5.1 Newton's laws of motion",
+   "subtopic": "direction of reaction force",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw the direction of the force from (iii) on the shower head diagram.",
+   "answer": "Arrow pointing into the head, at right angles to its face",
+   "marking_points": [
+    "B1: arrow directed into the shower head, normal to its face"
+   ],
+   "allow_reject_ignore": [
+    "Reasonable attempt credited"
+   ],
+   "pitfalls": [
+    "Drawing the arrow in the direction the water leaves"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Third-law direction of reaction force."
+  },
+  {
+   "q": "1(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 3,
+   "ms_page": 7,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.1.3 Thermal properties of materials",
+   "subtopic": "heating power for flowing water",
+   "type": "calculation-single-step",
+   "secondary_types": [
+    "define-state"
+   ],
+   "command_word": "Calculate",
+   "context": "Water heated from 14 °C to 30 °C at 0.070 kg s⁻¹; find the energy transfer rate with a unit.",
+   "answer": "4.7 × 10³ W",
+   "marking_points": [
+    "C1: P = (m/t)cΔθ = 0.070 × 4200 × 16",
+    "A1: ≈ 4700",
+    "B1: unit W (J s⁻¹)"
+   ],
+   "allow_reject_ignore": [
+    "Allow 4.7 kW if unit consistent"
+   ],
+   "pitfalls": [
+    "Using 30 °C instead of the temperature change",
+    "Giving J as the unit"
+   ],
+   "equations": [
+    "P = (m/t)cΔθ"
+   ],
+   "skills": [
+    "units"
+   ],
+   "difficulty": 1,
+   "moves": [
+    "units"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Single relation with appropriate unit."
+  },
+  {
+   "q": "2(a)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.1.2 Linear motion",
+   "subtopic": "stopping distance equation",
+   "type": "explain",
+   "secondary_types": [
+    "derivation"
+   ],
+   "command_word": "Explain",
+   "context": "Explain why stopping distance d = vt + v²/2a.",
+   "answer": "Thinking distance vt plus braking distance v²/2a",
+   "marking_points": [
+    "B1: thinking distance vt and braking distance v²/2a from v² = u² + 2as, summed"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Explaining only one term"
+   ],
+   "equations": [
+    "s = vt",
+    "v² = u² + 2as"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Combine two suvat stages into one expression."
+  },
+  {
+   "q": "2(b)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 5,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "1.1.3 Analysis",
+   "subtopic": "linearising d/v against v",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "Explain",
+   "context": "Explain why plotting d/v against v is a sensible choice.",
+   "answer": "d/v = v/2a + t is of form y = mx + c with constant a, t",
+   "marking_points": [
+    "B1: d/v = v/2a + t gives a straight line (y = mx + c)",
+    "B1: because a and t are constants"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not identifying gradient 1/2a and intercept t"
+   ],
+   "equations": [
+    "d/v = (1/2a)v + t"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Rearrange into straight-line form."
+  },
+  {
+   "q": "2(c)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 6,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "error bars and best-fit/worst-fit lines",
+   "type": "graph-plot",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Complete",
+   "context": "Fill in the missing d/v value with uncertainty, then plot points with error bars and draw lines.",
+   "answer": "1.30 ± 0.18 s; points plotted; best and worst lines",
+   "marking_points": [
+    "B1: 1.30 ± 0.18 entered (allow ±0.16 to ±0.2)",
+    "B1: points with error bars plotted, best-fit line within tolerance and worst acceptable line through all error bars"
+   ],
+   "allow_reject_ignore": [
+    "ECF for value and first error bar"
+   ],
+   "pitfalls": [
+    "Adding absolute rather than percentage uncertainties for a quotient",
+    "Worst line not passing through all error bars"
+   ],
+   "equations": [
+    "%Δ(d/v) = %Δd + %Δv"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty",
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Combine uncertainties then plot with error bars and lines."
+  },
+  {
+   "q": "2(c)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M2 Foundations of physics",
+   "topic": "2.2.1 Measurements and uncertainties",
+   "subtopic": "a and t from gradient and intercept with uncertainties",
+   "type": "graph-gradient",
+   "secondary_types": [
+    "uncertainty-error"
+   ],
+   "command_word": "Determine",
+   "context": "Use the graph to find a and t with their absolute uncertainties.",
+   "answer": "a ≈ 7.7 ± 1.2 m s⁻²; t ≈ 0.65 ± 0.3 s",
+   "marking_points": [
+    "B1: gradient ≈ 0.065 and a = 1/(2 × gradient) ≈ 7.7 m s⁻²",
+    "B1: y-intercept ≈ 0.65 so t ≈ 0.65 s",
+    "B1: gradient uncertainty ≈ 0.010–0.012 giving Δa ≈ ±1.1 to ±1.2",
+    "B1: intercept uncertainty ≈ ±0.3 s (both uncertainties needed)"
+   ],
+   "allow_reject_ignore": [
+    "Allow a from 7.3 to 7.7",
+    "ECF from graph"
+   ],
+   "pitfalls": [
+    "Using gradient as a directly",
+    "Not using the worst-fit line for uncertainties"
+   ],
+   "equations": [
+    "gradient = 1/2a",
+    "intercept = t"
+   ],
+   "skills": [
+    "graph",
+    "uncertainty",
+    "data-analysis"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "graph-read",
+    "linearise",
+    "uncertainty",
+    "rearrange"
+   ],
+   "scaffolded": true,
+   "steps": 4,
+   "moves_why": "Interpret gradient and intercept and use worst line for uncertainties."
+  },
+  {
+   "q": "2(d)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 7,
+   "ms_page": 8,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "effect of zero error on intercept",
+   "type": "practical-evaluate",
+   "secondary_types": [],
+   "command_word": "Discuss",
+   "context": "Recorded distances were too large due to a zero error; discuss the effect on the true value of t.",
+   "answer": "True t smaller",
+   "marking_points": [
+    "M1: actual d/v values lower",
+    "M1: so y-intercept lower",
+    "A1: so actual t smaller"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not linking the change to the intercept"
+   ],
+   "equations": [
+    "intercept = t"
+   ],
+   "skills": [
+    "practical",
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Error → d/v → intercept → t."
+  },
+  {
+   "q": "3(a)(i)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 8,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "two-beam microwave interference with moving reflector",
+   "type": "explain",
+   "secondary_types": [
+    "practical-evaluate"
+   ],
+   "command_word": "Explain",
+   "context": "Explain why the received microwave signal varies as H moves and what affects detecting the maxima–minima difference.",
+   "answer": "Signals from H and M superpose; phase difference varies; detectability depends on relative amplitudes",
+   "marking_points": [
+    "B1: reflected signals from M and H add at receiver (interfere)",
+    "B1: path difference varies 0 to λ (phase 0 to 2π)",
+    "B1: resultant varies between A + a and A − a",
+    "B1 ×3 (any three): M's signal attenuated as it travels further; absorbed passing twice through H / some reflected at H's back; H's signal grows as H approaches; if A ≫ a variation hard to detect"
+   ],
+   "allow_reject_ignore": [
+    "Full credit for discussion in terms of (A² − a²)/(A² + a²)"
+   ],
+   "pitfalls": [
+    "Not considering relative amplitudes of the two signals",
+    "Ignoring the partial reflection/absorption by hardboard"
+   ],
+   "equations": [
+    "path difference = nλ (max) / (n + ½)λ (min)"
+   ],
+   "skills": [
+    "extended-writing",
+    "practical"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "evaluate"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Superposition chain plus evaluation of detectability."
+  },
+  {
+   "q": "3(a)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "justifying 7 mm and 200 Hz predictions",
+   "type": "show-that",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Justify",
+   "context": "Justify the 7 mm max-to-min movement and 200 Hz tone at 2.8 m s⁻¹ for 28 mm waves.",
+   "answer": "λ/4 = 7 mm; one cycle per 14 mm; 200 cycles s⁻¹ needs 2.8 m s⁻¹",
+   "marking_points": [
+    "B1: max to min when H moves λ/4 (7 mm) since path difference changes by λ/2",
+    "B1: each λ/2 (14 mm) moved gives one cycle",
+    "B1: 200 Hz requires 100λ per second = 2.8 m s⁻¹"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Forgetting the path difference is twice the movement"
+   ],
+   "equations": [
+    "path difference = 2 × displacement",
+    "f = v/(λ/2)"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "ratio",
+    "show-that"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Doubling of path and scaling to frequency."
+  },
+  {
+   "q": "3(b)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 9,
+   "ms_page": 9,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.1 Wave motion",
+   "subtopic": "radar gun pulse timing derivation",
+   "type": "derivation",
+   "secondary_types": [
+    "show-that"
+   ],
+   "command_word": "Show that",
+   "context": "By considering how far the car moves in t₀, derive v = c(t₀ − t)/2t₀.",
+   "answer": "2vt₀ = c(t₀ − t)",
+   "marking_points": [
+    "B1: car moves vt₀ in t₀",
+    "M1: path lengths of the two pulses differ by c(t₀ − t)",
+    "A1: this equals twice the car's movement (reflection), so 2vt₀ = c(t₀ − t)"
+   ],
+   "allow_reject_ignore": [
+    "Space–time diagram or T₀ − T argument accepted"
+   ],
+   "pitfalls": [
+    "Forgetting the factor 2 for the round trip"
+   ],
+   "equations": [
+    "distance = speed × time"
+   ],
+   "skills": [
+    "derivation"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "show-that",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Algebraic derivation to a given result."
+  },
+  {
+   "q": "4(a)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 10,
+   "ms_page": 10,
+   "topic_module": "M3 Forces and motion",
+   "topic": "3.2.4 Density and pressure",
+   "subtopic": "flotation: upthrust equals weight",
+   "type": "show-that",
+   "secondary_types": [
+    "calculation-multi-step"
+   ],
+   "command_word": "Show that",
+   "context": "Show that more than 40 mm of the loaded floating tube is above the water.",
+   "answer": "l ≈ 45 mm",
+   "marking_points": [
+    "B1: weight = upthrust = A(0.30 − l)ρg (Archimedes)",
+    "C1: 4.9 = π(0.025)² × (0.30 − l) × 1000 × 9.8",
+    "A1: l ≈ 0.045 m = 45 mm"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using diameter as radius",
+    "Using full tube length as submerged"
+   ],
+   "equations": [
+    "upthrust = ρVg",
+    "A = πr²"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "show-that",
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 3,
+   "moves_why": "Equate weight with upthrust and solve for l."
+  },
+  {
+   "q": "4(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.3 Damping",
+   "subtopic": "driver amplitude from resonance curve",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "From the amplitude–frequency graph, state the oscillator's amplitude.",
+   "answer": "5 mm",
+   "marking_points": [
+    "A1: 5 mm"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Reading the peak instead of the zero-frequency amplitude"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Low-frequency limit read from graph."
+  },
+  {
+   "q": "4(b)(ii)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 11,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.3 Damping",
+   "subtopic": "scaling frequency axis at resonance",
+   "type": "graph-read",
+   "secondary_types": [],
+   "command_word": "Add",
+   "context": "Add a frequency scale so the peak matches the natural frequency (period about 1 s).",
+   "answer": "1.0 Hz at the peak",
+   "marking_points": [
+    "B1: 1.0 Hz marked at the peak"
+   ],
+   "allow_reject_ignore": [
+    "Minimum: 0–3 Hz at 1 Hz intervals"
+   ],
+   "pitfalls": [
+    "Not linking period 1 s to 1 Hz resonance"
+   ],
+   "equations": [
+    "f = 1/T"
+   ],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-read"
+   ],
+   "scaffolded": true,
+   "steps": 1,
+   "moves_why": "Natural frequency placed at peak."
+  },
+  {
+   "q": "4(b)(iii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 11,
+   "ms_page": 10,
+   "topic_module": "M5 Newtonian world and astrophysics",
+   "topic": "5.3.3 Damping",
+   "subtopic": "effect of heavy damping on resonance curve",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Sketch",
+   "context": "Sketch the expected amplitude–frequency curve in viscous oil.",
+   "answer": "Lower, broader peak at about same (slightly lower) frequency",
+   "marking_points": [
+    "B1: resonance at roughly the same (or a little lower) frequency",
+    "B1: lower amplitude and wider peak; curves do not cross; starts at (0, 5 mm)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Curves crossing",
+    "Shifting peak to much higher frequency"
+   ],
+   "equations": [],
+   "skills": [
+    "graph"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "graph-draw"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Sketch damped resonance shape."
+  },
+  {
+   "q": "5(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 12,
+   "ms_page": 11,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "validating Faraday's law with a rotating magnet (*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "practical-method"
+   ],
+   "command_word": "Plan",
+   "context": "Plan an experiment with the motor-driven magnet and oscilloscope to verify max e.m.f. ∝ rotation frequency.",
+   "answer": "Vary motor speed; measure peak e.m.f. and period on CRO; plot V vs f; straight line through origin",
+   "marking_points": [
+    "Level 3 (5–6): P1, P2; M1, M2, M4, M5; A2, A3; C1, C2",
+    "Level 2 (3–4): P1; M1, M4 and M2 or M5; A3; C1",
+    "Level 1 (1–2): P1; M1 and M4; A3; C1",
+    "Plan: vary rotation speed via motor control; amplitude rises and period falls; measure max e.m.f. and period each setting",
+    "Measurements: peak e.m.f. from graticule × V/cm; period from graticule × time-base",
+    "Analysis: tabulate V and T; f = 1/T; plot V against f",
+    "Conclusion: straight line through origin validates the law"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not explaining how oscilloscope settings convert divisions to volts and seconds",
+    "Omitting the 'through origin' criterion"
+   ],
+   "equations": [
+    "ε = −d(NΦ)/dt",
+    "f = 1/T"
+   ],
+   "skills": [
+    "practical",
+    "extended-writing",
+    "graph"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "plan",
+    "linearise"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Method design plus graph criterion. Asterisked LoR question."
+  },
+  {
+   "q": "5(b)(i)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 12,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "flux and average induced e.m.f.",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the initial flux through the pole area, then the e.m.f. as B falls linearly to zero in 5.0 s.",
+   "answer": "0.026 V",
+   "marking_points": [
+    "B1: Φ = BA = 0.20 × 0.10 × 0.080 = 0.0016 Wb",
+    "B1: e.m.f. = NΦ/t = 80 × 0.0016/5 ≈ 0.026 V"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Using coil area rather than pole area",
+    "Forgetting the 80 turns"
+   ],
+   "equations": [
+    "Φ = BA",
+    "ε = NΔΦ/Δt"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain"
+   ],
+   "scaffolded": true,
+   "steps": 2,
+   "moves_why": "Flux then Faraday's law."
+  },
+  {
+   "q": "5(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 14,
+   "ms_page": 12,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.3.3 Electromagnetism",
+   "subtopic": "Lenz's law direction",
+   "type": "explain",
+   "secondary_types": [
+    "sketch-draw"
+   ],
+   "command_word": "State",
+   "context": "Mark the induced current direction on the coil and state how the laws were used.",
+   "answer": "Current opposes the decrease – maintains field; anticlockwise viewed from S pole",
+   "marking_points": [
+    "M1: Lenz's law – current acts to maintain the collapsing field",
+    "A1: anticlockwise as viewed from the S pole"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Opposing the field itself rather than the change"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "explain-chain",
+    "vectors"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Apply Lenz's law to deduce direction."
+  },
+  {
+   "q": "6(a)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "diffraction grating wavelength",
+   "type": "calculation-multi-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Given first-order angles and two wavelengths, find the third wavelength.",
+   "answer": "6.51 × 10⁻⁷ m",
+   "marking_points": [
+    "C1: d from λ = d sin θ with a known line (d ≈ 2 × 10⁻⁶ m)",
+    "A1: λ₃ = d sin 19.0° ≈ 6.51 × 10⁻⁷ m"
+   ],
+   "allow_reject_ignore": [
+    "Ratio method via sin 19.0/sin 12.5 accepted"
+   ],
+   "pitfalls": [
+    "Pairing wavelengths with the wrong angles"
+   ],
+   "equations": [
+    "d sin θ = nλ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "chain",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Find d then apply to third angle (or ratio)."
+  },
+  {
+   "q": "6(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 16,
+   "ms_page": 13,
+   "topic_module": "M1 Development of practical skills in physics",
+   "topic": "1.1.4 Evaluation",
+   "subtopic": "higher orders reduce percentage uncertainty",
+   "type": "explain",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State how using higher orders improves the accuracy of wavelengths.",
+   "answer": "Same angle uncertainty on bigger angles ⇒ smaller % uncertainty",
+   "marking_points": [
+    "B1: same uncertainty in angle for all, so larger angles give smaller percentage error"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Saying higher orders are brighter or sharper"
+   ],
+   "equations": [],
+   "skills": [
+    "uncertainty"
+   ],
+   "difficulty": 2,
+   "moves": [
+    "uncertainty"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Percentage uncertainty argument."
+  },
+  {
+   "q": "6(b)(ii)",
+   "section": "",
+   "marks": 2,
+   "qp_page": 16,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.4.3 Superposition",
+   "subtopic": "maximum diffraction order",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "How many orders can be seen for the shorter wavelength?",
+   "answer": "4",
+   "marking_points": [
+    "C1: n_max = d sin 90°/λ ≈ 4.6",
+    "A1: round down to n = 4"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Rounding 4.6 up to 5"
+   ],
+   "equations": [
+    "d sin θ = nλ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "rearrange"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "Set θ = 90° and take integer part."
+  },
+  {
+   "q": "6(c)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 17,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "energy level transitions",
+   "type": "sketch-draw",
+   "secondary_types": [],
+   "command_word": "Draw",
+   "context": "Draw and label the three downward transitions to the common lower level that give the three lines.",
+   "answer": "Three downward arrows; longest arrow labelled 4.33 × 10⁻⁷ m",
+   "marking_points": [
+    "B1: three downward arrows correctly labelled (largest gap = shortest wavelength 4.33 × 10⁻⁷ m)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Matching longest wavelength to biggest energy gap",
+    "Upward arrows"
+   ],
+   "equations": [
+    "E = hc/λ"
+   ],
+   "skills": [],
+   "difficulty": 2,
+   "moves": [
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Inverse relation of energy gap and wavelength."
+  },
+  {
+   "q": "6(c)(ii)",
+   "section": "",
+   "marks": 3,
+   "qp_page": 17,
+   "ms_page": 13,
+   "topic_module": "M4 Electrons, waves and photons",
+   "topic": "4.5.1 Photons",
+   "subtopic": "photon wavelength and EM region",
+   "type": "calculation-single-step",
+   "secondary_types": [],
+   "command_word": "Calculate",
+   "context": "Find the wavelength of 4.8 × 10⁻²⁰ J photons and name the EM region.",
+   "answer": "4.1 × 10⁻⁶ m; infrared",
+   "marking_points": [
+    "C1: ΔE = hc/λ",
+    "A1: λ ≈ 4.1 × 10⁻⁶ m",
+    "B1: infrared"
+   ],
+   "allow_reject_ignore": [
+    "ECF for region from wrong wavelength"
+   ],
+   "pitfalls": [
+    "Calling it visible or microwave"
+   ],
+   "equations": [
+    "E = hc/λ"
+   ],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 2,
+   "moves_why": "One equation plus region recall."
+  },
+  {
+   "q": "7(a)",
+   "section": "",
+   "marks": 6,
+   "qp_page": 18,
+   "ms_page": 14,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "fission vs fusion and sustaining conditions (*)",
+   "type": "level-of-response",
+   "secondary_types": [
+    "describe"
+   ],
+   "command_word": "Describe",
+   "context": "Describe fission and fusion, one similarity and one difference, and conditions for each to be sustained.",
+   "answer": "Fission: neutron-induced splitting; fusion: light nuclei overcoming repulsion; both release energy; controlled chain reaction vs hot dense plasma",
+   "marking_points": [
+    "Level 3 (5–6): all basic descriptions; one similarity and one difference; conditions fully described",
+    "Level 2 (3–4): partial descriptions; S and D but one unclear; conditions lack detail",
+    "Level 1 (1–2): poor descriptions; only S or D; conditions missing",
+    "Basic: fission – neutron absorbed, nucleus splits into two fragments plus 2–3 neutrons; fusion – light nuclei fast enough to overcome Coulomb repulsion join",
+    "Similarity: energy released; rest mass decreases; binding energy increases; conservation laws",
+    "Difference: cold vs hot; heavy vs light nuclei; ~200 MeV vs ~30 MeV per reaction",
+    "Conditions: fission chain reaction controlled by absorbing/moderating neutrons; fusion needs very hot, dense plasma (e.g. in stars)"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Not stating conditions for sustaining each process",
+    "Confusing which needs high temperature"
+   ],
+   "equations": [
+    "E = Δmc²"
+   ],
+   "skills": [
+    "extended-writing"
+   ],
+   "difficulty": 3,
+   "moves": [
+    "explain-chain",
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 6,
+   "moves_why": "Extended description with conditions. Asterisked LoR question."
+  },
+  {
+   "q": "7(b)(i)",
+   "section": "",
+   "marks": 1,
+   "qp_page": 19,
+   "ms_page": 15,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "disadvantage of fission reactors",
+   "type": "define-state",
+   "secondary_types": [],
+   "command_word": "State",
+   "context": "State one major disadvantage of fission reactors.",
+   "answer": "Long-lived radioactive waste",
+   "marking_points": [
+    "B1: radioactive by-products affecting environment/future generations"
+   ],
+   "allow_reject_ignore": [],
+   "pitfalls": [
+    "Vague 'dangerous'"
+   ],
+   "equations": [],
+   "skills": [],
+   "difficulty": 1,
+   "moves": [
+    "recall-fact"
+   ],
+   "scaffolded": false,
+   "steps": 1,
+   "moves_why": "Recall."
+  },
+  {
+   "q": "7(b)(ii)",
+   "section": "",
+   "marks": 4,
+   "qp_page": 19,
+   "ms_page": 15,
+   "topic_module": "M6 Particles and medical physics",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "subtopic": "energy per kilogram: fission vs fusion",
+   "type": "calculation-multi-step",
+   "secondary_types": [
+    "explain"
+   ],
+   "command_word": "Explain",
+   "context": "Explain via particle numbers per kilogram why fusion of hydrogen gives about eight times more energy than U-235 fission.",
+   "answer": "~2.6 × 10²⁴ U nuclei → 5.1 × 10²⁶ MeV; 6.0 × 10²⁶ H → 1.5 × 10²⁶ reactions → 4.2 × 10²⁷ MeV; ratio ≈ 8",
+   "marking_points": [
+    "B1: number of U nuclei in 1 kg ≈ 2.56 × 10²⁴ (one reaction each)",
+    "B1: energy from U ≈ 5.1 × 10²⁶ MeV",
+    "B1: H nuclei 6.02 × 10²⁶, reactions = this/4",
+    "B1: energy from H ≈ 4.2 × 10²⁷ MeV, ≈ 8 times more"
+   ],
+   "allow_reject_ignore": [
+    "Alternative mole-based argument or per-nucleon argument (0.85 MeV vs 7 MeV per nucleon) accepted",
+    "Appreciating the key is number of nuclei/nucleons scores one mark alone"
+   ],
+   "pitfalls": [
+    "Forgetting four H nuclei per fusion reaction",
+    "Using 1 g instead of 1 kg inconsistently"
+   ],
+   "equations": [
+    "N = (m/M)N_A",
+    "total energy = number of reactions × energy per reaction"
+   ],
+   "skills": [],
+   "difficulty": 3,
+   "moves": [
+    "chain",
+    "ratio"
+   ],
+   "scaffolded": false,
+   "steps": 4,
+   "moves_why": "Particle numbers → reactions → energies, compared by ratio."
+  }
+ ]
+}

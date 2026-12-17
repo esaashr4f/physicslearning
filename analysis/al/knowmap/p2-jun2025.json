@@ -1,0 +1,550 @@
+{
+ "1": {
+  "needs": [
+   "F-gamma-camera"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The parts of a gamma camera and what each does; the scintillator turns gamma photons into light.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "F-atom-sizes",
+   "M-estimate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Typical size of an atom is about 10⁻¹⁰ m.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "F-be-curve",
+   "D-fission-fusion",
+   "D-binding-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy per nucleon peaks near iron; fission of heavy and fusion of light nuclei both release energy.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "E-Anev",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Current equals A n e v; cross-sectional area from radius.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "E-activity",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Activity is proportional to number of nuclei, so for the same isotope mass ratio equals activity ratio.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "P-random-decay",
+   "K-radiation-absorption",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay is random, so counting for a long time reduces the relative uncertainty in count rate.",
+  "derivable": false
+ },
+ "7": {
+  "needs": [
+   "E-emf",
+   "E-series-parallel",
+   "D-internal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Combine resistors, find current from e.m.f. over total resistance, then terminal p.d. is e.m.f. minus lost volts.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A tube closed at one end has a node at the closed end; fundamental length is a quarter wavelength.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "K-uncertainty",
+   "E-nuclear-radius"
+  ],
+  "given": [
+   "E-nuclear-radius"
+  ],
+  "new": [],
+  "assumed": "Percentage uncertainties add when multiplying; a power multiplies the percentage uncertainty.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "D-wave-terms",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Amplitude from displacement axis; period from displacement–time graph; f = 1/T.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-BQv",
+   "E-Ek",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Speed from kinetic energy; magnetic force F = BQv with proton charge e.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-intensity",
+   "E-mass-energy",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Luminosity equals intensity times sphere area 4πd²; mass converted per second is luminosity over c².",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "D-kinematics",
+   "D-electric-field-strength",
+   "D-current"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Which quantities have direction (field strength, force) and which do not (current, potential, power).",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "D-current"
+  ],
+  "given": [],
+  "new": [
+   "Charge is quantised in multiples of e"
+  ],
+  "assumed": "Charge on any object is a whole-number multiple of the elementary charge 1.6 × 10⁻¹⁹ C.",
+  "derivable": false
+ },
+ "15": {
+  "needs": [
+   "D-ultrasound",
+   "D-transverse"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ultrasound is a longitudinal sound wave above 20 kHz.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "E-divider",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Components sharing a supply in series form a potential divider.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "D-current",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Conventional current flows from positive to negative terminal outside the source.",
+  "derivable": false
+ },
+ "16(c)": {
+  "needs": [
+   "E-divider",
+   "E-R=V/I",
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Larger series resistance lowers current and takes a larger share of the supply p.d.",
+  "derivable": true
+ },
+ "16(d)": {
+  "needs": [
+   "D-current"
+  ],
+  "given": [],
+  "new": [
+   "Number density in conductors, semiconductors, insulators"
+  ],
+  "assumed": "Metals have far more free charge carriers per unit volume than semiconductors, insulators fewest.",
+  "derivable": false
+ },
+ "16(e)": {
+  "needs": [
+   "P-kirchhoff2",
+   "D-emf-pd",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential rises across the source and falls across each resistive component, staying constant along ideal wires.",
+  "derivable": true
+ },
+ "17": {
+  "needs": [
+   "P-duality",
+   "E-debroglie",
+   "F-electron-diffraction",
+   "P-photon",
+   "F-photoelectric-obs",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "De Broglie wavelength and electron diffraction evidence; photons with E = hf and photoelectric evidence.",
+  "derivable": false
+ },
+ "18(a)": {
+  "needs": [
+   "F-xray-tube"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Structure of an X-ray tube: heated cathode filament emits electrons towards an anode target.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "F-xray-tube"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Most electron energy becomes heat at the anode; spreading the impact area prevents melting.",
+  "derivable": false
+ },
+ "18(c)": {
+  "needs": [
+   "F-xray-tube",
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Characteristic X-rays: inner-shell electron knocked out, outer electron drops and emits a photon.",
+  "derivable": false
+ },
+ "18(d)": {
+  "needs": [
+   "E-photon",
+   "E-eV-joule",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals kinetic energy lost; convert keV to J; λ = hc/E.",
+  "derivable": true
+ },
+ "18(e)": {
+  "needs": [
+   "E-attenuation",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity falls exponentially with thickness; take natural logs to find the attenuation coefficient.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "D-hadron-lepton",
+   "D-strong-force"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Hadrons are made of quarks and feel the strong force; leptons are fundamental and do not.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "F-beta-decay",
+   "D-hadron-lepton"
+  ],
+  "given": [
+   "F-beta-decay"
+  ],
+  "new": [],
+  "assumed": "In β⁺ decay a positron and an electron neutrino are emitted; both are leptons.",
+  "derivable": false
+ },
+ "19(c)": {
+  "needs": [
+   "E-half-life",
+   "E-decay-exp",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Decay constant is ln 2 over half-life; activity decays exponentially; times in seconds.",
+  "derivable": true
+ },
+ "19(d)": {
+  "needs": [
+   "F-pet",
+   "F-pair-annihilation",
+   "D-tracer"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "PET: positron annihilates with an electron giving two gamma photons in opposite directions; timing locates the source.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "P-superposition",
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Waves in antiphase add to give zero (or reduced) resultant displacement.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "E-pathdiff",
+   "E-grating",
+   "M-radians",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "First bright fringe where path difference is one wavelength; small-angle approximation sin θ ≈ tan θ.",
+  "derivable": true
+ },
+ "20(b)(ii)1": {
+  "needs": [
+   "E-young",
+   "F-em-spectrum"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Green light has a shorter wavelength than red; fringe spacing is proportional to wavelength.",
+  "derivable": false
+ },
+ "20(b)(ii)2": {
+  "needs": [
+   "D-coherence"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Interference fringes need coherent sources with constant phase difference; filament light is not coherent.",
+  "derivable": false
+ },
+ "20(c)": {
+  "needs": [
+   "D-polarisation",
+   "D-transverse",
+   "F-polarisation-waves"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Polarisation confines transverse oscillations to one plane; sound oscillates parallel to travel.",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "F-generator-transformer",
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "E.m.f. is greatest when flux linkage changes fastest, i.e. coil plane parallel to field.",
+  "derivable": false
+ },
+ "21(b)": {
+  "needs": [
+   "P-flux-linkage",
+   "F-generator-transformer",
+   "E-faraday"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faster rotation raises rate of change of flux linkage (larger peak e.m.f.) and shortens the period.",
+  "derivable": true
+ },
+ "21(c)(i)": {
+  "needs": [
+   "E-flux",
+   "D-flux",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Flux = BA cos θ with angle to normal; flux linkage multiplies by turns; area of a rectangular coil.",
+  "derivable": true
+ },
+ "21(c)(ii)": {
+  "needs": [
+   "E-faraday"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Average induced e.m.f. is change in flux linkage divided by time taken.",
+  "derivable": true
+ },
+ "21(d)": {
+  "needs": [
+   "E-elec-power",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Total appliance power minus turbine supply is drawn from mains; I = P/V.",
+  "derivable": true
+ },
+ "21(e)": {
+  "needs": [
+   "E-kWh"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Domestic electrical energy is billed in kilowatt-hours.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "E-C=Q/V",
+   "D-capacitance"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge stored is proportional to p.d. for a capacitor.",
+  "derivable": false
+ },
+ "22(b)": {
+  "needs": [
+   "E-cap-energy",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy stored equals area under the Q–V graph, ½QV.",
+  "derivable": false
+ },
+ "22(c)(i)": {
+  "needs": [
+   "E-Q=It",
+   "E-C=Q/V",
+   "E-C-plates",
+   "E-permittivity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charge = current × time; C = Q/V; parallel-plate C = εᵣε₀A/d rearranged for separation.",
+  "derivable": true
+ },
+ "22(c)(ii)": {
+  "needs": [
+   "K-evaluate",
+   "K-instruments",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Accuracy versus precision; how resolution, slower charging, repeats and graphs improve results.",
+  "derivable": false
+ },
+ "22(d)": {
+  "needs": [
+   "E-dQdt",
+   "E-cap-exp",
+   "E-tau",
+   "K-spreadsheet-model",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Iterative ΔQ = −QΔt/CR modelling; exponential discharge and time constant at 37% of initial charge.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "E-divider",
+   "E-R=V/I",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In series the p.d.s share in the ratio of resistances; current is the same through both.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Substitute into a given formula and record to the same decimal places as the table.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Plot points accurately to within half a small square.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A single thin straight best-fit line, not forced through a false origin.",
+  "derivable": true
+ },
+ "23(c)": {
+  "needs": [
+   "E-resistivity",
+   "K-linearise",
+   "K-graph",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of R against l equals ρ/A; area from diameter πd²/4; convert cm to m.",
+  "derivable": true
+ },
+ "23(d)": {
+  "needs": [
+   "D-errors",
+   "K-instruments",
+   "K-evaluate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Meaning of resolution, accuracy and parallax error in reading a ruler.",
+  "derivable": false
+ }
+}

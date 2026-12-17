@@ -1,0 +1,492 @@
+{
+ "1": {
+  "needs": [
+   "P-flux-linkage"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Faraday's law: induced e.m.f. equals the rate of change of magnetic flux linkage.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "D-diffraction",
+   "D-coherence",
+   "P-superposition"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A grating spreads light by diffraction at each slit, and the waves then interfere to give bright maxima.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "E-W=VQ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy transferred is VIt with current in amperes and time in seconds.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-V-point",
+   "E-E-point",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Potential is a scalar that adds with sign; field strength is a vector. At the midpoint of ±Q potentials cancel.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "F-iv-curves",
+   "F-circuit-symbols"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "An LED conducts only when forward biased in the direction of its symbol's arrow, following conventional current.",
+  "derivable": false
+ },
+ "6": {
+  "needs": [
+   "K-spreadsheet-model",
+   "M-constant-ratio"
+  ],
+  "given": [
+   "E-dQdt"
+  ],
+  "new": [],
+  "assumed": "Step-by-step modelling: each time step the charge falls by a fixed fraction of its current value.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-divider",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a series circuit p.d.s divide in the ratio of the resistances.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "E-young",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fringe spacing x = λD/a, so it scales with both wavelength and screen distance.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "F-stationary-patterns",
+   "E-nodes",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A closed tube has a node at the closed end and antinode at the open end; node to antinode is λ/4.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "P-charge",
+   "P-kirchhoff2",
+   "E-elec-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Currents at a junction add; parallel branches share the supply p.d.; identical series resistors share it equally.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "P-superposition",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Superposed displacements add point by point; frequency is the reciprocal of period.",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "E-flux",
+   "D-flux",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Flux linkage is NBA cos θ, using the field component normal to the coil and the number of turns.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "F-radiations",
+   "P-nuclear-conservation",
+   "D-nuclide"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alpha decay lowers A by 4 and Z by 2; beta-minus decay raises Z by 1 with A unchanged.",
+  "derivable": false
+ },
+ "14": {
+  "needs": [
+   "E-Z",
+   "E-reflect-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Acoustic impedance Z = ρc and the booklet's reflected intensity fraction formula.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "P-random-decay",
+   "D-errors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Scatter in repeated count readings shows radioactive decay is random.",
+  "derivable": false
+ },
+ "16(a)(i)": {
+  "needs": [
+   "E-v=fλ",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Wave equation v = fλ; the shortest wavelength goes with the highest frequency.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "K-instruments",
+   "K-method",
+   "E-v=fλ"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A signal generator and loudspeaker make the sound; an oscilloscope time-base gives the period and f = 1/T.",
+  "derivable": false
+ },
+ "16(b)": {
+  "needs": [
+   "D-stationary",
+   "D-transverse"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stationary waves have nodes and antinodes with varying amplitude; sound oscillations are longitudinal.",
+  "derivable": false
+ },
+ "16(c)": {
+  "needs": [
+   "D-refraction",
+   "E-refraction",
+   "K-pag"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Critical-angle method with a semicircular block: aim at the centre of the flat face, find the grazing angle, n = 1/sin C.",
+  "derivable": false
+ },
+ "17(a)": {
+  "needs": [
+   "D-workfunction"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Work function is the minimum energy to free an electron from a metal surface.",
+  "derivable": false
+ },
+ "17(b)(i)": {
+  "needs": [
+   "P-photon",
+   "E-photon",
+   "D-workfunction",
+   "E-photoelectric"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy depends on frequency, not intensity; one photon interacts with one electron.",
+  "derivable": true
+ },
+ "17(b)(ii)": {
+  "needs": [
+   "E-photoelectric",
+   "E-photon",
+   "E-debroglie",
+   "E-Ek",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Einstein's equation gives maximum KE; fastest electrons have shortest de Broglie wavelength λ = h/mv.",
+  "derivable": true
+ },
+ "18(a)(i)": {
+  "needs": [
+   "F-circuit-symbols",
+   "P-kirchhoff2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Conventional current leaves the positive terminal; with opposing cells the larger e.m.f. sets the direction.",
+  "derivable": false
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "P-kirchhoff2",
+   "E-emf",
+   "E-series-parallel"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Round a single loop, opposing e.m.f.s subtract and all resistances, including internal ones, add.",
+  "derivable": true
+ },
+ "18(a)(iii)": {
+  "needs": [
+   "E-Anev",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "I = Anev, with cross-sectional area πr² from the given diameter.",
+  "derivable": true
+ },
+ "18(a)(iv)": {
+  "needs": [
+   "F-iv-curves",
+   "K-evaluate"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A metal's resistance rises as it heats, so keeping it cool keeps the current at the calculated value.",
+  "derivable": false
+ },
+ "18(b)": {
+  "needs": [
+   "E-emf",
+   "K-linearise",
+   "E-elec-power",
+   "E-R=V/I",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "V = E − Ir as a straight line: intercept is E, gradient is −r; R = V/I and P = VI; maximum power when R = r.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "F-field-patterns"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A straight wire has concentric circular field lines, direction by the right-hand grip rule, spreading out with distance.",
+  "derivable": false
+ },
+ "19(b)": {
+  "needs": [
+   "E-BIL",
+   "K-B-balance",
+   "E-W=mg",
+   "K-uncertainty",
+   "M-units",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force on the wire equals change in balance reading times g; B = F/IL; percentage uncertainties add.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "E-cap-exp",
+   "E-tau",
+   "M-ln-exp",
+   "F-capacitor-charging"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Charging follows V = V₀(1 − e^(−t/CR)); τ = CR; solve with natural logs.",
+  "derivable": true
+ },
+ "20(b)": {
+  "needs": [
+   "K-graph",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Draw a best-fit line, find its gradient and equate it to the gradient term in the given equation.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "F-xray-attenuation",
+   "P-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In Compton scattering a photon ejects an electron and scatters with less energy and longer wavelength.",
+  "derivable": false
+ },
+ "21(b)": {
+  "needs": [
+   "E-attenuation",
+   "E-intensity",
+   "E-power",
+   "M-ln-exp"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Intensity falls as I₀e^(−μx); power is intensity times area; energy is power times time.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "F-cat-scan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "CAT scanning uses X-rays to give 3D images with better soft-tissue contrast than a plain X-ray.",
+  "derivable": false
+ },
+ "22": {
+  "needs": [
+   "F-pet",
+   "F-pair-annihilation",
+   "D-antiparticle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Positrons annihilate electrons making two gamma photons in opposite directions; timing locates the source.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "F-reactor"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Control rods absorb neutrons; the moderator slows neutrons so they cause fission.",
+  "derivable": false
+ },
+ "23(b)": {
+  "needs": [
+   "D-fission-fusion",
+   "F-fusion",
+   "F-be-curve",
+   "D-mole",
+   "E-eV-joule"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Differences between fission and fusion; moles to number of nuclei; MeV to joules; two deuterons per fusion.",
+  "derivable": false
+ },
+ "24(a)(i)": {
+  "needs": [
+   "E-E=V/d",
+   "E-E=F/Q",
+   "E-F=ma"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Uniform field E = V/d; force on charge is EQ; acceleration is F/m.",
+  "derivable": true
+ },
+ "24(a)(ii)": {
+  "needs": [
+   "E-speed",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The field acts vertically only, so horizontal speed stays constant.",
+  "derivable": true
+ },
+ "24(a)(iii)": {
+  "needs": [
+   "E-suvat",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Starting with zero vertical velocity, vertical displacement is ½at².",
+  "derivable": true
+ },
+ "24(b)": {
+  "needs": [
+   "D-antiparticle",
+   "F-charge-in-field"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A positron has the electron's mass but opposite charge, so it deflects equally the other way.",
+  "derivable": false
+ },
+ "24(c)": {
+  "needs": [
+   "E-selector",
+   "E-BQv",
+   "E-E=F/Q",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Crossed fields: magnetic force BQv balances electric force EQ only at one speed.",
+  "derivable": true
+ },
+ "25(a)(i)": {
+  "needs": [
+   "E-activity",
+   "E-half-life"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Activity is λN and λ = ln2/half-life, so for equal N the shorter half-life gives more activity.",
+  "derivable": true
+ },
+ "25(a)(ii)": {
+  "needs": [
+   "F-radiations"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Alpha is stopped by thin glass but beta particles pass through it.",
+  "derivable": false
+ },
+ "25(b)(i)": {
+  "needs": [
+   "P-nuclear-conservation"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Proton number is conserved in a nuclear reaction.",
+  "derivable": true
+ },
+ "25(b)(ii)": {
+  "needs": [
+   "D-binding-energy",
+   "E-mass-energy",
+   "E-u",
+   "D-nuclide",
+   "M-sigfigs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Binding energy is mass defect times c²; carbon-14 has 6 protons and 8 neutrons; divide by 14 nucleons.",
+  "derivable": false
+ }
+}

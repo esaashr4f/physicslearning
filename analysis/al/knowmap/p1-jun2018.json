@@ -1,0 +1,568 @@
+{
+ "1": {
+  "needs": [
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The seven SI base units (kg, m, s, A, K, mol, cd) and that the volt is a derived unit.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "P-vectors",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Which quantities have a direction; energy, mass and power are scalars while momentum, force and displacement are vectors.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "E-shc",
+   "E-power"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Energy lost on cooling is mcΔθ and power is energy transferred per second; convert minutes to seconds.",
+  "derivable": true
+ },
+ "4": {
+  "needs": [
+   "E-shm-a",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In a = −ω²x the coefficient is ω²; frequency follows from ω = 2πf.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "P-moments",
+   "D-couple",
+   "E-moment"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Two equal opposite parallel forces form a couple whose torque is force × separation; equilibrium needs balancing moments.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "E-latent",
+   "D-mole",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass equals number of moles times molar mass (convert g to kg); energy to vaporise is mL.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-elastic"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy stored in a Hooke's-law spring is half force times extension.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "E-hf=dE",
+   "E-photon",
+   "P-energy-levels"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Photon energy equals the gap between levels; energy levels are negative, so the lower level is more negative.",
+  "derivable": true
+ },
+ "9": {
+  "needs": [
+   "D-damping",
+   "F-shm-graphs",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Air resistance always opposes velocity and grows with speed; in SHM speed is greatest at zero displacement.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "P-newton2",
+   "E-F=ma",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Connected bodies share one acceleration; resultant force on the whole system divided by total mass; mass = W/g.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "E-stress-strain",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Young modulus is stress over strain, so extension = FL/(EA); same F and L means extension ∝ 1/(EA).",
+  "derivable": true
+ },
+ "12": {
+  "needs": [
+   "D-graph-meaning",
+   "D-terminal",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of v–t is acceleration; drag is zero at rest and grows with speed until terminal velocity.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-Vg",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational potential energy is −GMm/r measured from the centre; the change is the difference between two radii.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "E-ideal-gas",
+   "D-si"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The molar gas constant R = pV/nT has unit J mol⁻¹ K⁻¹, and pV has the unit of energy.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "F-shm-energy",
+   "E-elastic"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In SHM potential energy is least at equilibrium and rises as x², giving a parabola.",
+  "derivable": true
+ },
+ "16(a)(i)": {
+  "needs": [
+   "P-vectors",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The vertical component of a velocity at angle θ above the horizontal is v sin θ.",
+  "derivable": true
+ },
+ "16(a)(ii)": {
+  "needs": [
+   "E-suvat",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the top the vertical velocity is zero; vertical motion has acceleration g independent of horizontal motion.",
+  "derivable": true
+ },
+ "16(a)(iii)": {
+  "needs": [
+   "P-vectors",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "With no horizontal force the horizontal velocity stays constant, so speed is not zero at the top.",
+  "derivable": true
+ },
+ "16(a)(iv)": {
+  "needs": [
+   "E-Ek",
+   "M-trig",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the highest point only the horizontal component v cos θ remains; kinetic energy is ½mv².",
+  "derivable": true
+ },
+ "16(b)": {
+  "needs": [
+   "K-method",
+   "K-linearise",
+   "E-suvat",
+   "K-instruments",
+   "K-safety"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fixed drop height gives fixed fall time so range ∝ launch speed; measure speed electronically, mark landing point, plot x against v.",
+  "derivable": true
+ },
+ "17(a)(i)": {
+  "needs": [
+   "P-centripetal",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The force keeping a body in circular orbit is gravity directed towards the centre of the orbit.",
+  "derivable": true
+ },
+ "17(a)(ii)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Orbital speed is circumference divided by period; convert km to m.",
+  "derivable": true
+ },
+ "17(a)(iii)": {
+  "needs": [
+   "E-newton-grav",
+   "E-centripetal",
+   "E-kepler3"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravitational attraction provides the centripetal force, so GM/r² = v²/r for an orbit.",
+  "derivable": true
+ },
+ "17(b)(i)": {
+  "needs": [
+   "M-log-graphs"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to take base-10 logarithms of data values on a calculator and quote them sensibly.",
+  "derivable": true
+ },
+ "17(b)(ii)1": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to plot a point accurately and draw a single ruled best-fit straight line.",
+  "derivable": true
+ },
+ "17(b)(ii)2": {
+  "needs": [
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient is rise over run from a large triangle drawn on the best-fit line.",
+  "derivable": true
+ },
+ "17(b)(ii)3": {
+  "needs": [
+   "E-g-point",
+   "K-log-log",
+   "M-log-graphs",
+   "M-straight-line"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Taking logs of g = GM/r² gives a linear relation in lg r; compare with y = mx + c.",
+  "derivable": true
+ },
+ "17(c)(i)": {
+  "needs": [
+   "E-g-point",
+   "P-field-inverse-square",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Fields of two masses act in opposite directions between them and add as vectors; each falls as 1/r².",
+  "derivable": true
+ },
+ "17(c)(ii)": {
+  "needs": [
+   "E-g-point",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the null point the two field strengths are equal; distances are measured from each planet's centre.",
+  "derivable": true
+ },
+ "18(a)": {
+  "needs": [
+   "E-Ek",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy per second equals ½ × mass per second × v²; MW to W.",
+  "derivable": true
+ },
+ "18(b)(i)": {
+  "needs": [
+   "D-si",
+   "E-power",
+   "E-density"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Base units of density, area, speed and of the watt (J s⁻¹ = kg m² s⁻³).",
+  "derivable": true
+ },
+ "18(b)(ii)": {
+  "needs": [
+   "M-geometry",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The swept area of blades of length L is a circle of radius L; rearrange the given power formula.",
+  "derivable": true
+ },
+ "18(b)(iii)": {
+  "needs": [
+   "E-efficiency",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Useful output = efficiency × input; number of units must be rounded up to a whole turbine.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "F-hr-diagram"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Positions of white dwarfs (hot, dim) and red giants (cool, bright) on an HR diagram.",
+  "derivable": false
+ },
+ "19(b)(i)": {
+  "needs": [
+   "E-wien"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Peak wavelength is inversely proportional to absolute surface temperature, so λmax T is constant.",
+  "derivable": true
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "F-hr-diagram"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Main-sequence stars hotter than the Sun lie up and to the left; temperature increases to the left.",
+  "derivable": false
+ },
+ "20(a)": {
+  "needs": [
+   "E-Ek",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Kinetic energy is ½mv² and momentum is mv; eliminate v.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "D-graph-meaning",
+   "D-kinematics"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Velocity is the gradient of displacement–time; steeper slope means larger speed, downward slope negative.",
+  "derivable": true
+ },
+ "20(b)(ii)": {
+  "needs": [
+   "E-Ek",
+   "E-Ep"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Constant speed means constant kinetic energy; GPE rises in proportion to height gained.",
+  "derivable": true
+ },
+ "20(b)(iii)1": {
+  "needs": [
+   "E-suvat",
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The load was already moving when released; its speed is the s–t gradient; free fall has a = g.",
+  "derivable": true
+ },
+ "20(b)(iii)2": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Average force equals change in momentum divided by stopping time; ms to s.",
+  "derivable": true
+ },
+ "21(a)": {
+  "needs": [
+   "P-newton3",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Third-law pairs act on different bodies and are the same type of force; normal contact force is electrostatic in origin.",
+  "derivable": false
+ },
+ "21(b)": {
+  "needs": [
+   "E-v=ωr",
+   "E-omega",
+   "K-uncertainty",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Revolutions per minute is a frequency; v = 2πfr; percentage uncertainty carries through a proportional relation.",
+  "derivable": true
+ },
+ "21(c)": {
+  "needs": [
+   "E-centripetal",
+   "P-centripetal",
+   "E-W=mg"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the top the resultant downward force provides the centripetal force; losing contact means normal force is zero.",
+  "derivable": true
+ },
+ "22(a)(i)": {
+  "needs": [
+   "D-collisions"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "In an elastic collision total kinetic energy is conserved.",
+  "derivable": false
+ },
+ "22(a)(ii)": {
+  "needs": [
+   "P-momentum",
+   "E-p=mv",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is conserved separately in two perpendicular directions; resolve each velocity with sine/cosine.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "E-mean-ke",
+   "D-rms",
+   "F-maxwell-boltzmann",
+   "E-kelvin"
+  ],
+  "given": [
+   "D-escape-velocity"
+  ],
+  "new": [],
+  "assumed": "Mean kinetic energy of a gas atom is 3kT/2; atoms have a spread of speeds so some exceed the mean greatly.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "D-cosmological-principle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Homogeneous means matter is distributed uniformly, the same density everywhere on a large scale.",
+  "derivable": false
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-hubble",
+   "E-doppler-em",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Recession speed from Hubble's law; fractional wavelength shift equals v/c and is an increase for receding galaxies.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "F-massive-star",
+   "D-escape-velocity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A black hole's escape velocity exceeds the speed of light, so even light cannot leave it.",
+  "derivable": false
+ },
+ "23(c)": {
+  "needs": [
+   "F-universe-timeline",
+   "P-big-bang"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The order of stages after the Big Bang: hot dense start, inflation, quarks and leptons, hadrons, then light nuclei.",
+  "derivable": false
+ },
+ "24(a)": {
+  "needs": [
+   "M-straight-line",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "sin θ is opposite over hypotenuse; a relation y = kx gives a straight line through the origin with gradient k.",
+  "derivable": true
+ },
+ "24(b)(i)": {
+  "needs": [
+   "E-grating",
+   "K-graph",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Grating spacing d is the reciprocal of lines per metre; d sin θ = nλ with second-order maxima.",
+  "derivable": true
+ },
+ "24(b)(ii)": {
+  "needs": [
+   "K-uncertainty",
+   "K-graph"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Error bars show absolute uncertainty; small uncertainties may be smaller than the plotting scale.",
+  "derivable": true
+ },
+ "24(b)(iii)": {
+  "needs": [
+   "D-errors",
+   "K-instruments"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Precision describes how closely repeat readings agree; a protractor has coarse resolution for angles.",
+  "derivable": false
+ }
+}

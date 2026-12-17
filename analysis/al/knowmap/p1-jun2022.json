@@ -1,0 +1,507 @@
+{
+ "1": {
+  "needs": [
+   "D-kinematics",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Vectors have size and direction; mass is scalar while any force, including centripetal, is a vector.",
+  "derivable": false
+ },
+ "2": {
+  "needs": [
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The uncertainty in a mean from repeat readings is taken as half the range of the readings.",
+  "derivable": false
+ },
+ "3": {
+  "needs": [
+   "D-graph-meaning"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gradient of a velocity-time graph is acceleration and area under it is displacement.",
+  "derivable": false
+ },
+ "4": {
+  "needs": [
+   "P-newton2",
+   "D-forces",
+   "P-newton1"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Drag acts opposite to motion; a resultant force opposite to the velocity slows the object.",
+  "derivable": true
+ },
+ "5": {
+  "needs": [
+   "P-newton1",
+   "P-moments",
+   "P-vectors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Equilibrium needs zero resultant force and zero resultant moment about any point.",
+  "derivable": true
+ },
+ "6": {
+  "needs": [
+   "P-momentum",
+   "E-p=mv",
+   "M-trig"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Momentum is conserved separately in each perpendicular direction; components found with sine and cosine.",
+  "derivable": true
+ },
+ "7": {
+  "needs": [
+   "E-shc",
+   "E-power",
+   "K-linearise"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Heater energy Pt equals mcΔθ; the gradient of temperature against time is the heating rate.",
+  "derivable": true
+ },
+ "8": {
+  "needs": [
+   "P-ideal-gas-model",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The kinetic theory assumptions: negligible molecular volume, elastic collisions, no forces except in collisions, random motion.",
+  "derivable": false
+ },
+ "9": {
+  "needs": [
+   "E-kinetic-theory",
+   "D-mole",
+   "D-rms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "pV = ⅓Nm⟨c²⟩ with N equal to the Avogadro constant for one mole.",
+  "derivable": true
+ },
+ "10": {
+  "needs": [
+   "P-energy",
+   "F-shm-energy",
+   "D-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At the lowest point the spring is most stretched and the mass is momentarily at rest.",
+  "derivable": true
+ },
+ "11": {
+  "needs": [
+   "D-si",
+   "D-grav-potential",
+   "D-angular-velocity"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Units of common quantities, e.g. gravitational potential is energy per unit mass, J kg⁻¹.",
+  "derivable": false
+ },
+ "12": {
+  "needs": [
+   "P-energy-levels",
+   "E-hf=dE",
+   "E-photon"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Absorbing a photon lifts an electron to a higher level; photon energy is inversely proportional to wavelength.",
+  "derivable": true
+ },
+ "13": {
+  "needs": [
+   "E-doppler-em",
+   "E-grating",
+   "P-doppler"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "A receding source has its wavelength increased by Δλ = λv/c; grating angle from d sin θ = nλ.",
+  "derivable": true
+ },
+ "14": {
+  "needs": [
+   "E-hubble",
+   "E-ly-pc",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Age of universe ≈ 1/H₀ = d/v, with both distance and speed in SI units.",
+  "derivable": true
+ },
+ "15": {
+  "needs": [
+   "D-cosmological-principle"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "The cosmological principle: universe homogeneous and isotropic on large scales.",
+  "derivable": false
+ },
+ "16(a)": {
+  "needs": [
+   "K-pag",
+   "E-hooke",
+   "K-graph",
+   "K-method"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "How to load an elastic sample, measure extension with a rule, and get k from a force–extension graph gradient.",
+  "derivable": true
+ },
+ "16(b)(i)": {
+  "needs": [
+   "E-elastic",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Elastic energy in a stretched cord is ½kx² using extension in metres.",
+  "derivable": true
+ },
+ "16(b)(ii)": {
+  "needs": [
+   "E-Ek",
+   "P-energy",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "All stored elastic energy becomes the ball's kinetic energy; Ek = ½mv².",
+  "derivable": false
+ },
+ "16(b)(iii)": {
+  "needs": [
+   "P-vectors",
+   "E-suvat",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Horizontal and vertical motions are independent; fall time set by height alone.",
+  "derivable": true
+ },
+ "16(b)(iv)": {
+  "needs": [
+   "D-forces",
+   "P-energy",
+   "F-drag-factors"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Air resistance and energy losses in the cord reduce the actual launch and flight speed.",
+  "derivable": true
+ },
+ "17(a)": {
+  "needs": [
+   "E-power",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Power is energy transferred per unit time.",
+  "derivable": true
+ },
+ "17(b)": {
+  "needs": [
+   "E-power",
+   "E-W=mg",
+   "P-newton1",
+   "D-forces"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Constant velocity means balanced forces; driving force from P = Fv; weight equals normal contact force.",
+  "derivable": true
+ },
+ "17(c)": {
+  "needs": [
+   "F-stopping",
+   "E-suvat",
+   "E-F=ma",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stopping distance is thinking distance plus braking distance; deceleration from F = ma.",
+  "derivable": false
+ },
+ "18(a)(i)": {
+  "needs": [
+   "E-density",
+   "M-geometry",
+   "E-speed"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Air reaching the tent in time t fills a box of tent area × wind speed × t.",
+  "derivable": true
+ },
+ "18(a)(ii)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-p=mv",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force equals rate of change of momentum; deflection through 90° removes all forward momentum.",
+  "derivable": true
+ },
+ "18(b)": {
+  "needs": [
+   "E-F=dp/dt",
+   "E-stress-strain",
+   "M-ratio",
+   "M-trig",
+   "P-newton2"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Force from wind depends on mass flow and speed; rope stress is force per area; rope angle changes force components.",
+  "derivable": true
+ },
+ "19(a)": {
+  "needs": [
+   "D-internal-energy",
+   "F-phase-change",
+   "P-kinetic-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Internal energy is total random KE plus PE of particles; at constant temperature mean KE is fixed.",
+  "derivable": false
+ },
+ "19(b)(i)": {
+  "needs": [
+   "E-ideal-gas",
+   "E-kelvin",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Ideal gas equation with temperature in kelvin and pressure in pascals.",
+  "derivable": false
+ },
+ "19(b)(ii)": {
+  "needs": [
+   "D-mole"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mass equals number of moles times molar mass in kg mol⁻¹.",
+  "derivable": false
+ },
+ "19(b)(iii)": {
+  "needs": [
+   "E-ideal-gas",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "At fixed volume, n is proportional to p/T.",
+  "derivable": true
+ },
+ "19(b)(iv)": {
+  "needs": [
+   "E-latent",
+   "P-energy",
+   "D-latent"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Water vapour condenses then freezes, releasing both latent heats, all absorbed by boiling nitrogen.",
+  "derivable": true
+ },
+ "20(a)": {
+  "needs": [
+   "D-si",
+   "D-angular-velocity",
+   "E-omega"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Base units of acceleration and displacement; angular frequency has unit s⁻¹.",
+  "derivable": true
+ },
+ "20(b)(i)": {
+  "needs": [
+   "E-pressure",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Pressure difference from a fluid column is hρg; h is the full level difference.",
+  "derivable": true
+ },
+ "20(b)(ii)1": {
+  "needs": [
+   "E-shm-a",
+   "E-omega",
+   "M-rearrange"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Matching a given equation to a = −ω²x identifies ω²; then T = 2π/ω.",
+  "derivable": true
+ },
+ "20(b)(ii)2": {
+  "needs": [
+   "D-damping",
+   "F-shm-graphs",
+   "P-shm"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Light damping keeps the period but makes amplitude decrease gradually; release from rest gives a cosine start.",
+  "derivable": false
+ },
+ "20(b)(ii)3": {
+  "needs": [
+   "D-resonance",
+   "F-resonance-curves"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Driving at the natural frequency causes resonance with large-amplitude oscillation.",
+  "derivable": false
+ },
+ "21(a)": {
+  "needs": [
+   "F-star-formation",
+   "P-field-model"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Stars form when gravity pulls a cloud of gas and dust together.",
+  "derivable": false
+ },
+ "21(b)(i)": {
+  "needs": [
+   "E-ly-pc",
+   "M-geometry",
+   "M-units"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Parsec to metre conversion and the volume of a sphere from its radius.",
+  "derivable": true
+ },
+ "21(b)(ii)": {
+  "needs": [
+   "E-mean-ke",
+   "D-internal-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Mean KE per particle is (3/2)kT; total equals number of particles times mean KE.",
+  "derivable": true
+ },
+ "21(c)(i)": {
+  "needs": [
+   "M-ratio",
+   "E-density",
+   "M-geometry"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "With equal density, mass is proportional to volume, which scales as diameter cubed.",
+  "derivable": true
+ },
+ "21(c)(ii)": {
+  "needs": [
+   "F-massive-star",
+   "D-white-dwarf-terms"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Life cycle of a massive star: red supergiant, supernova, then neutron star or black hole.",
+  "derivable": false
+ },
+ "22(a)": {
+  "needs": [
+   "E-stefan",
+   "K-uncertainty"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Percentage uncertainty of a quantity raised to a power is multiplied by that power.",
+  "derivable": true
+ },
+ "22(b)": {
+  "needs": [
+   "K-log-log",
+   "M-log-graphs",
+   "M-straight-line",
+   "F-hr-diagram",
+   "E-stefan"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Logs turn a power law into a straight line whose gradient is the power; hot main-sequence stars are more massive and far more luminous.",
+  "derivable": false
+ },
+ "23(a)": {
+  "needs": [
+   "E-newton-grav",
+   "E-centripetal",
+   "E-omega",
+   "P-centripetal"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gravity provides the centripetal force for a circular orbit; ω = 2π/T.",
+  "derivable": true
+ },
+ "23(b)(i)": {
+  "needs": [
+   "E-kepler3",
+   "P-kepler",
+   "M-ratio"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "T² ∝ r³ for bodies orbiting the same star; Earth's orbital period is one year.",
+  "derivable": true
+ },
+ "23(b)(ii)": {
+  "needs": [
+   "E-Vg",
+   "P-energy"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Gain in KE equals loss of gravitational PE, with PE = −GMm/r.",
+  "derivable": true
+ },
+ "23(b)(iii)": {
+  "needs": [
+   "P-energy",
+   "E-Vg",
+   "D-grav-potential"
+  ],
+  "given": [],
+  "new": [],
+  "assumed": "Launch also involves Earth's gravitational well, air resistance and fuel energy, not just the Sun's field.",
+  "derivable": true
+ }
+}
