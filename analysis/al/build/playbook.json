@@ -1,0 +1,4571 @@
+{
+ "intro": "Everything learned from reading all 30 past H556 papers (Papers 1, 2 and 3 from 10 exam series) side by side with their mark schemes and examiners' reports: how marks are really given, where they are lost, and what keeps coming back. The numbers come from the 1302 analysed question parts in this app.",
+ "mechanics": [
+  {
+   "title": "Working earns most calculation marks",
+   "body": "Multi-step calculations are usually marked C1 C1 A1: two method marks (C1) for the right values in the right equations, then one answer mark. Clear working still scores 2 of 3 with a wrong final answer. A wrong answer with no working scores nothing.",
+   "stat": "96 of 177 multi-step question parts are marked C1 C1 A1, and 18 more C1 C1 C1 A1"
+  },
+  {
+   "title": "In a show-that, the method is the mark",
+   "body": "Write the equation, put in every value (constants from the data booklet too), then give your value to one more significant figure than printed (3.46 for 3.5). Never work backwards from the printed answer. If you can't do it, use the printed value in the next part.",
+   "stat": "In 25 of the 100 show-that question parts, the printed value on its own earns nothing (A0)"
+  },
+  {
+   "title": "Error carried forward has limits",
+   "body": "Arithmetic slips, copying errors and power-of-ten (POT) errors cost one mark; later parts are then marked using your wrong value (ecf). Wrong physics, such as °C in pV = nRT or a diameter used as a radius, is not carried forward in the same way, so it can cost every mark that depends on it.",
+   "stat": "Error carried forward (ecf) is named in the mark schemes of 147 question parts"
+  },
+  {
+   "title": "Contradictions and hedging score zero",
+   "body": "One right and one wrong statement in the same answer loses the mark. When a list is asked for, only the number asked for is marked, in order. Two letters in a multiple-choice box score nothing.",
+   "stat": "Applies on all three papers"
+  },
+  {
+   "title": "Significant figures",
+   "body": "Give 2 or 3 significant figures (s.f.) unless told otherwise; more is never penalised, fewer than 2 loses a mark once per paper. When the question asks for a set number of s.f., the final mark needs exactly that number. Keep full values in the calculator and round only at the end.",
+   "stat": "Significant figures are mentioned in the mark schemes of 53 question parts"
+  },
+  {
+   "title": "Kelvin, seconds and metres from the centre",
+   "body": "The three A level conversions that cost whole answers: temperature in kelvin for every gas and kinetic theory equation, time in seconds before using λ, CR, ω or an orbital period, and orbit radius measured from the centre of the planet, not its surface.",
+   "stat": "Using °C is the listed slip in 18 question parts; a time not converted to seconds in 31"
+  },
+  {
+   "title": "When a unit mark exists",
+   "body": "A unit only costs a mark when the mark scheme gives a separate mark for it (for example Wb, Wb-turns, T, F, Bq, kg mol⁻¹). If the unit is printed on the answer line you need not repeat it, but a wrong unit you add can contradict your answer.",
+   "stat": "13 question parts give a mark (B1) just for the unit"
+  },
+  {
+   "title": "Signs that matter",
+   "body": "In most calculations the size of a deceleration, momentum change or energy change scores even without its sign. The exceptions are gravitational potential and potential energy, and total orbital energy, which must be negative.",
+   "stat": "A missing minus sign is the listed slip in 8 gravitational-field question parts"
+  }
+ ],
+ "commands": [
+  {
+   "word": "Calculate",
+   "need": "The commonest written command (255 question parts). Equation, values put in (in SI units), answer to 2–3 s.f. Method marks come from what you write down."
+  },
+  {
+   "word": "Determine",
+   "need": "Usually a value from a graph, a table or an earlier answer. Show the readings you took (draw on the graph) and how you used them; they must fall inside the range the mark scheme accepts."
+  },
+  {
+   "word": "Show (that)",
+   "need": "125 question parts, including about 20 derivations. Every step shown, every value put in, then your own value to one more significant figure than printed. A bare printed value earns nothing."
+  },
+  {
+   "word": "Explain",
+   "need": "A chain of linked physics reasons, one mark per link: cause → what changes → effect, using the right term at each step. Use the data or situation in the question; a general statement of a law is not enough."
+  },
+  {
+   "word": "Describe",
+   "need": "81 question parts, 26 of them six-mark answers. For experiments: apparatus, what you measure and with what, what you keep constant, then the analysis. For processes (PET, a star's life): the stages in order, one fact per mark."
+  },
+  {
+   "word": "State / Define",
+   "need": "A short exact answer. Learn definitions with every qualifier: per unit mass, from infinity, rate of change of flux linkage, at constant temperature. 71 of the 84 define-or-state parts are worth one mark."
+  },
+  {
+   "word": "Suggest",
+   "need": "Any sensible physics-based idea that fits this situation, with its reason. A stock phrase earns nothing. Never leave it blank."
+  },
+  {
+   "word": "Estimate",
+   "need": "Use sensible values, say what you assumed, and keep the power of ten right. The answer may sit in a wide range, but unit conversions still count."
+  },
+  {
+   "word": "Discuss / Evaluate",
+   "need": "Points for and against, backed by numbers, ending in a judgement. For evaluations, a comparison with no numbers is capped at Level 1 in six-mark questions."
+  },
+  {
+   "word": "Sketch / Draw / Plot",
+   "need": "Named features earn the marks: field-line arrows and spacing, an exponential that never reaches zero, a constant period while damped. Plot points to within half a small square and draw a ruled best-fit line."
+  }
+ ],
+ "practical": [
+  {
+   "title": "Gradients",
+   "body": "Use a large triangle covering at least half your line and read points on the line, not data points. Include axis multipliers (×10⁻³) and units. Label it ('gradient = …') so the examiner can award the mark."
+  },
+  {
+   "title": "Worst line and uncertainty",
+   "body": "The worst acceptable line is the steepest or shallowest line that still passes through every error bar. Uncertainty in the gradient (or intercept) = |best − worst|. Paper 3 asks for this in almost every series."
+  },
+  {
+   "title": "Linearise first",
+   "body": "Rearrange into y = mx + c, taking ln or lg first for an exponential or a power law. Say what you plot on each axis and what the gradient and intercept equal. ln V against t gives −1/CR; lg y against lg x gives the power."
+  },
+  {
+   "title": "Uncertainty in a log",
+   "body": "For ln x, the absolute uncertainty is roughly the fractional uncertainty in x; find it by working out ln of the largest and smallest values and halving the difference. Error bars on a log graph are not the same size at both ends."
+  },
+  {
+   "title": "Combining uncertainties",
+   "body": "Add percentage uncertainties when multiplying or dividing; multiply by the power for squares, cubes and T⁴. For a mean of repeats, the uncertainty is half the range. Give an uncertainty to the same decimal places as its value."
+  },
+  {
+   "title": "Improving an experiment",
+   "body": "Marks go to a specific fix for the stated problem: a data logger for times too short to hand-time, a named instrument with better resolution, repeats to spot anomalies, a larger range. 'Be more careful' scores nothing."
+  },
+  {
+   "title": "Name the instrument for every quantity",
+   "body": "Top-pan balance for mass, micrometer for diameter, metre rule or vernier calipers for length, light gates or data logger for short times, voltmeter across and ammeter in series. Define any derived quantity you will calculate."
+  },
+  {
+   "title": "Consistent or not?",
+   "body": "To judge whether a result agrees with an accepted value, compare the difference with your uncertainty: if the accepted value lies inside your range, the result is consistent. Percentage difference = |yours − accepted| / accepted × 100%."
+  }
+ ],
+ "lor": {
+  "summary": "Every A level paper has two six-mark questions marked as a whole answer by level ('Level of Response'): 60 in the 30 papers, 20 on each of Papers 1, 2 and 3. The examiner picks a level (L1 1–2 marks, L2 3–4, L3 5–6) from how complete and clear the answer is, then a mark within it. 29 of the 60 ask you to plan or describe an experiment; about 26 need a calculation or a value from data for Level 3.",
+  "checklist": [
+   "A labelled diagram of the set-up",
+   "Named measuring instruments for every quantity, including any derived one",
+   "What you vary, what you measure, and what you keep constant (and how)",
+   "A safety point specific to this experiment",
+   "The straight-line graph you would plot, with ln or lg if needed and both axes named",
+   "What the gradient or intercept equals, and how it gives the answer",
+   "If data are given, use them: a calculated value or a check of the relationship",
+   "How you would get the uncertainty, if the question asks"
+  ],
+  "note": "Each bullet in the question is a separate area the examiner looks for: an answer that covers only some of them stops at Level 2 however good it is. Bullet points and short headings help. Explanation six-markers (fission against fusion, the life of a star, kinetic theory) need every term in the question used and linked, and a number where the question gives data."
+ },
+ "units": [
+  [
+   "eV, keV, MeV ↔ J",
+   "× or ÷ 1.60 × 10⁻¹⁹ (1 MeV = 1.60 × 10⁻¹³ J)"
+  ],
+  [
+   "u → kg",
+   "× 1.661 × 10⁻²⁷"
+  ],
+  [
+   "°C → K",
+   "+ 273 (every gas law and kinetic theory equation)"
+  ],
+  [
+   "hours, days, years → s",
+   "× 3600, × 86 400, × 3.16 × 10⁷"
+  ],
+  [
+   "ly, pc, AU → m",
+   "9.46 × 10¹⁵, 3.09 × 10¹⁶, 1.50 × 10¹¹"
+  ],
+  [
+   "g mol⁻¹ → kg mol⁻¹",
+   "÷ 1000 (molar mass)"
+  ],
+  [
+   "mm², cm² → m²",
+   "× 10⁻⁶, × 10⁻⁴"
+  ],
+  [
+   "cm³, litre → m³",
+   "× 10⁻⁶, × 10⁻³"
+  ],
+  [
+   "μF, nF, pF",
+   "× 10⁻⁶, 10⁻⁹, 10⁻¹²"
+  ],
+  [
+   "nm, μm, mm",
+   "× 10⁻⁹, 10⁻⁶, 10⁻³ m"
+  ],
+  [
+   "GPa, MPa, kW h",
+   "× 10⁹ Pa, × 10⁶ Pa, × 3.6 × 10⁶ J"
+  ],
+  [
+   "Diameter → radius",
+   "halve it; orbit radius = planet radius + height"
+  ]
+ ],
+ "traps": [
+  {
+   "topic": "Ideal gases and kinetic theory",
+   "spec": "5.1.4",
+   "items": [
+    "Temperature in kelvin, always",
+    "n is moles: mass = n × molar mass, with molar mass in kg mol⁻¹",
+    "½m⟨c²⟩ = (3/2)kT uses the mass of one particle; take the square root for r.m.s. speed",
+    "Internal energy of an ideal gas is kinetic only: (3/2)NkT, or (3/2)nRT",
+    "Kinetic theory assumptions: elastic collisions, negligible volume of particles, no forces except in collisions, collision time much less than time between"
+   ]
+  },
+  {
+   "topic": "Thermal properties",
+   "spec": "5.1.3",
+   "items": [
+    "During melting or boiling, temperature is constant: potential energy rises, mean kinetic energy does not",
+    "Energy from a heater = power × time in seconds",
+    "Use the gradient of the temperature–time graph for the heating rate, not one reading",
+    "Internal energy is the sum of the random kinetic and potential energies of the particles"
+   ]
+  },
+  {
+   "topic": "Circular motion",
+   "spec": "5.2.2",
+   "items": [
+    "Centripetal force is the resultant towards the centre, not an extra force: name what provides it (tension, friction, gravity, the normal force)",
+    "There is no outward force in an explanation",
+    "Convert a period in minutes or hours to seconds before ω = 2π/T",
+    "Top of a loop: weight + normal force = mv²/r; it loses contact when the normal force reaches zero"
+   ]
+  },
+  {
+   "topic": "Simple harmonic motion",
+   "spec": "5.3.1",
+   "items": [
+    "Conditions: acceleration proportional to displacement and directed towards the equilibrium position (opposite to displacement)",
+    "Calculator in radians for x = A cos ωt",
+    "v max = ωA, a max = ω²A; ω = 2πf",
+    "Period of SHM does not depend on amplitude (isochronous)"
+   ]
+  },
+  {
+   "topic": "Damping and resonance",
+   "spec": "5.3.3",
+   "items": [
+    "Resonance: driving frequency equals natural frequency, giving maximum amplitude",
+    "More damping: lower, broader peak, shifted slightly to lower frequency",
+    "Light damping: amplitude falls but the period stays the same",
+    "Damping force opposes velocity, not acceleration"
+   ]
+  },
+  {
+   "topic": "Gravitational potential and orbital energy",
+   "spec": "5.4.4",
+   "items": [
+    "Potential is work done per unit mass bringing a mass from infinity; it is negative",
+    "Energy to move between orbits = m × change in potential, using r from the centre",
+    "In orbit KE = ½ × |GPE|, so total energy = −GMm/2r",
+    "Escape velocity √(2GM/r) does not depend on the escaping mass"
+   ]
+  },
+  {
+   "topic": "Orbits and Kepler's laws",
+   "spec": "5.4.3",
+   "items": [
+    "Derive T² = (4π²/GM)r³ by setting GMm/r² equal to mv²/r with v = 2πr/T",
+    "Geostationary: period 24 h, above the equator, moving west to east",
+    "Ratio questions in AU and years need no SI conversion if both sides use the same units",
+    "Kepler's second law: equal areas in equal times, so the planet is fastest when nearest the Sun"
+   ]
+  },
+  {
+   "topic": "Stars and their radiation",
+   "spec": "5.5.2",
+   "items": [
+    "Wien: λmax T = 2.9 × 10⁻³ m K, wavelength in metres",
+    "Stefan: L = 4πr²σT⁴; raise T to the fourth power and take a square root for r",
+    "Intensity at the Earth = L / 4πd²",
+    "Absorption lines: photons of exactly the energy-level gap are absorbed by atoms in the cooler outer layers"
+   ]
+  },
+  {
+   "topic": "Cosmology",
+   "spec": "5.5.3",
+   "items": [
+    "Δλ/λ = v/c only for v much less than c",
+    "Hubble: v = H₀d, H₀ in s⁻¹ (convert from km s⁻¹ Mpc⁻¹), age ≈ 1/H₀",
+    "Evidence for the Big Bang: galactic redshift (expansion) and the CMB, radiation from the early universe stretched to microwaves",
+    "Parsec definition uses a parallax angle of one arcsecond and the Earth–Sun distance of 1 AU"
+   ]
+  },
+  {
+   "topic": "Capacitor charge and discharge",
+   "spec": "6.1.3",
+   "items": [
+    "Time constant τ = CR; after one τ, 37% remains on discharge",
+    "ln(V₀/V) = t/CR: put in the fraction remaining, not the fraction lost",
+    "Charging: V = V₀(1 − e^(−t/CR)), current still decays",
+    "Plot ln V against t: gradient = −1/CR"
+   ]
+  },
+  {
+   "topic": "Capacitors and energy",
+   "spec": "6.1.1",
+   "items": [
+    "Combination rules are the opposite of resistors: parallel capacitances add",
+    "Energy = ½QV = ½CV²: the area under a Q–V graph, not QV",
+    "C = ε₀εᵣA/d: separation in metres, area in m²",
+    "Charge sharing: total charge is conserved, energy is not"
+   ]
+  },
+  {
+   "topic": "Electric fields",
+   "spec": "6.2.3",
+   "items": [
+    "Uniform field E = V/d with d in metres; force qE is the same everywhere between the plates",
+    "A charged particle between plates moves like a projectile: constant horizontal speed, constant acceleration across",
+    "Field lines go from + to −, at right angles to the plates and evenly spaced",
+    "Use the sign of the charge for direction: electrons accelerate towards the positive plate"
+   ]
+  },
+  {
+   "topic": "Charges in magnetic fields",
+   "spec": "6.3.2",
+   "items": [
+    "F = BQv acts at right angles to the velocity, so speed and kinetic energy do not change",
+    "r = mv/BQ; a faster or heavier particle gives a bigger circle",
+    "Velocity selector: BQv = EQ, so v = E/B whatever the charge",
+    "Fleming's left-hand rule uses conventional current: reverse it for electrons"
+   ]
+  },
+  {
+   "topic": "Electromagnetic induction",
+   "spec": "6.3.3",
+   "items": [
+    "Faraday's law: induced e.m.f. equals the rate of change of magnetic flux linkage (key words)",
+    "Flux linkage = NBA cos θ; a change of flux linkage, not the flux itself",
+    "Lenz's law: the induced current opposes the change that causes it",
+    "Generator e.m.f. is greatest when the coil is parallel to the field (flux linkage zero, changing fastest)"
+   ]
+  },
+  {
+   "topic": "Radioactive decay",
+   "spec": "6.4.3",
+   "items": [
+    "λ = ln 2 / t½ with t½ in seconds when activity is in Bq",
+    "A = λN: N is the number of nuclei, so use the Avogadro constant to get it from mass",
+    "Decay is random (can't predict which nucleus) and spontaneous (unaffected by conditions)",
+    "Background count must be subtracted before using a count rate"
+   ]
+  },
+  {
+   "topic": "Binding energy, fission and fusion",
+   "spec": "6.4.4",
+   "items": [
+    "Binding energy is the minimum energy to separate all nucleons; it is not stored energy in the nucleus",
+    "Mass defect in u × 931.5 MeV, or in kg × c²",
+    "Energy released = total binding energy after − before",
+    "Fusion needs high temperature and density to overcome electrostatic repulsion"
+   ]
+  },
+  {
+   "topic": "Particles and decay equations",
+   "spec": "6.4.2",
+   "items": [
+    "β⁻: a down quark becomes an up quark, giving an electron and an electron antineutrino",
+    "β⁺: up becomes down, giving a positron and an electron neutrino",
+    "Balance A and Z on both sides",
+    "Annihilation makes two photons, each with energy mc² for one particle at rest"
+   ]
+  },
+  {
+   "topic": "X-rays and medical imaging",
+   "spec": "6.5.1",
+   "items": [
+    "I = I₀e^(−μx): μ and x in matching units (mm⁻¹ with mm, m⁻¹ with m)",
+    "Name the attenuation process for the energy: simple scatter (very low), photoelectric (below ~100 keV), Compton (higher), pair production (above 1.02 MeV)",
+    "Contrast media (barium, iodine) have a high atomic number, so they absorb more",
+    "A CAT scan builds a 3D image from many slices; it gives a higher dose than an X-ray photo"
+   ]
+  },
+  {
+   "topic": "Ultrasound",
+   "spec": "6.5.3",
+   "items": [
+    "Acoustic impedance Z = ρc; reflected fraction = (Z₂ − Z₁)²/(Z₂ + Z₁)²",
+    "Coupling gel removes air, whose impedance is very different from skin's",
+    "A-scan: distance = speed × time ÷ 2 for the echo",
+    "Doppler blood flow: Δf/f = 2v cos θ / c"
+   ]
+  },
+  {
+   "topic": "Stationary waves (still every series)",
+   "spec": "4.4.4",
+   "items": [
+    "Node to node is λ/2",
+    "Closed end is a node, open end an antinode; closed pipe fundamental L = λ/4, open pipe L = λ/2",
+    "Formation: reflection and superposition of two waves of the same frequency travelling in opposite directions",
+    "Node and antinode belong to stationary waves only; don't use them for interference patterns"
+   ]
+  },
+  {
+   "topic": "Momentum and Newton's laws",
+   "spec": "3.5.1",
+   "items": [
+    "Newton's second law: resultant force is proportional to the rate of change of momentum",
+    "Force from a flow = mass per second × change in velocity",
+    "Third-law pairs act on different objects and are the same type of force",
+    "Impulse = area under the force–time graph, unit N s"
+   ]
+  }
+ ],
+ "mcq": [
+  "Papers 1 and 2 each start with 15 one-mark multiple-choice questions; Paper 3 has none. That is 300 of the 2700 marks in the 30 papers (11%).",
+  "Paper 1's questions lean on Module 5 (71 of 150) and Module 3 (51); Paper 2's on Module 6 (79) and Module 4 (59).",
+  "The answer letters are not evenly spread (C 89, B 84, D 68, A 59 of 300), but the gaps are too small to guess from. Work it out.",
+  "About a third (86 of 300) are mostly recall; the rest need a quick ratio, calculation or graph reading. Write the working in the margin.",
+  "Questions 1 and 2 are usually the gentlest; after that difficulty does not rise steadily, so skip a hard one and come back to it.",
+  "Aim for about 18–20 minutes on Section A (1.35 minutes per mark). Never leave a box blank or put two letters."
+ ],
+ "timing": "Papers 1 and 2 are 100 marks in 2 hours 15 minutes: 1.35 minutes per mark, so about 20 minutes for the 15 multiple-choice questions and 8–10 minutes for each six-mark question. Paper 3 is 70 marks in 1 hour 30 minutes: about 1.3 minutes per mark, or roughly 15 minutes for each 12-mark question.",
+ "more": [
+  {
+   "title": "Modules 5 and 6 decide your grade",
+   "body": "They carry 1378 of the 2700 marks (51%): Module 5 is about half of Paper 1 and Module 6 about half of Paper 2. But AS content (Modules 1–4) still carries 49%, and 52% of Paper 3. You can't drop either."
+  },
+  {
+   "title": "Exponentials and logs are an A level signature",
+   "body": "51 question parts use an exponential or a log: capacitor discharge, radioactive decay, X-ray attenuation and log-log power laws. Practise turning each curve into a straight line until it is automatic."
+  },
+  {
+   "title": "Paper 3 is the hardest paper per mark",
+   "body": "37% of Paper 3's marks are rated hard, against 22% on Paper 1 and 21% on Paper 2. Every Paper 3 has a full graph-analysis question with a worst line, and two six-mark questions. 6 of the 8 Paper 3 examiners' reports say candidates misread questions, missed information in the stem or left parts blank."
+  },
+  {
+   "title": "Don't save effort for the last question",
+   "body": "Of 158 hard written parts, 73 are a part (b), 38 a part (c), but 26 are a part (a). Difficulty does not rise steadily through a paper, so a hard part can come early."
+  },
+  {
+   "title": "Where examiners say marks go",
+   "body": "In the examiners' ratings, cause → effect explanations were poorly answered 65% of the time (31 of 48 rated parts), vectors and planning 58%, judging from data 48%. By topic, gravitational potential (6 of 7), electromagnetic induction (7 of 12) and circular motion (3 of 6) were the worst."
+  },
+  {
+   "title": "Topics link across modules on Paper 3",
+   "body": "Paper 3 questions usually mix two or three modules: capacitors with graph analysis, gas laws with sound in pipes, circular motion with gravitation, induction with oscillations. Practise questions that switch topic halfway through."
+  }
+ ],
+ "difficulty": [
+  {
+   "level": 1,
+   "name": "Easy",
+   "what": "One idea, one step. Recall a definition or fact, substitute straight into one equation, read a value off a graph, or pick a multiple-choice answer you either know or don't.",
+   "requires": [
+    "Exact recall of definitions with every qualifier",
+    "Choosing the one equation that fits and substituting in SI units",
+    "Reading graphs and scales accurately",
+    "On average 1.0 move and 1.4 reasoning steps"
+   ],
+   "tackle": "Speed and accuracy marks: about 26 marks on Papers 1 and 2 and 12 on Paper 3. Answer briefly, use the key word, convert units, move on."
+  },
+  {
+   "level": 2,
+   "name": "Standard",
+   "what": "Two or three linked steps. Combine two equations, rearrange first, take a gradient and use it, explain a short cause-and-effect chain, or handle an exponential.",
+   "requires": [
+    "Linking two equations and carrying a value through",
+    "Short explanations naming the physics at every link",
+    "Using a gradient, intercept or area",
+    "On average 1.7 moves and 2.3 steps"
+   ],
+   "tackle": "About half of every paper. Write the working as a chain so each step earns its method mark (C1). This is where an A or A* is won or lost."
+  },
+  {
+   "level": 3,
+   "name": "Hard",
+   "what": "Planning, judgement or pulling ideas together: six-mark answers, long calculations across topics, judging data against a claim, linearising an unfamiliar relationship, or a situation you haven't seen.",
+   "requires": [
+    "Designing a full method with analysis (all 60 six-mark answers are rated hard)",
+    "Choosing the route yourself, with no prompts for the steps in between",
+    "Combining modules, especially on Paper 3",
+    "On average 2.7 moves and 3.9 steps"
+   ],
+   "tackle": "Plan before writing. For calculations, write what you are finding and the chain of equations first. For six-mark answers, cover every bullet in the question."
+  }
+ ],
+ "content": [
+  {
+   "title": "Half the marks are still AS content",
+   "body": "Modules 1–4 carry 49% of all A level marks: 49% of Paper 1, 47% of Paper 2 and 52% of Paper 3. Forces, waves, circuits and quantum physics must stay sharp all year."
+  },
+  {
+   "title": "Each paper has its own home topics",
+   "body": "Astrophysics (5.5) gave 147 marks on Paper 1 and 23 on Paper 3, but only 1 on Paper 2. Medical imaging (6.5) gave 115 marks on Paper 2 and 16 on Paper 3, none on Paper 1. Nuclear physics (6.4) appears on Papers 2 (179 marks) and 3 (55)."
+  },
+  {
+   "title": "Untested practicals are a gap",
+   "body": "17 of the 399 learning outcomes have never been tested. They include several practical techniques: the electrical method for specific heat capacity and latent heat, the whirling bung for circular motion, and capacitors in series and parallel with meters. Also never asked: Brownian motion with smoke particles. Know them anyway."
+  },
+  {
+   "title": "Planning comes back every series",
+   "body": "Experimental design (1.1.1) is tested in every series and on all three papers (32, 21 and 20 marks), mostly as six-mark answers. Pendulums, terminal velocity, power laws and exponential relationships are favourite settings."
+  },
+  {
+   "title": "Familiar set-ups keep returning",
+   "body": "Gas in a fixed container, heating curves, masses on springs, geostationary satellites, a star's spectrum, capacitor discharge through a resistor, charged particles between plates, a falling magnet through a coil and the binding-energy curve appear in almost every series."
+  }
+ ],
+ "moves": {
+  "rows": [
+   [
+    "Chain two or more equations",
+    1,
+    26,
+    37
+   ],
+   [
+    "Cause → effect explanation",
+    2,
+    24,
+    34
+   ],
+   [
+    "Linearise (choose what to plot)",
+    1,
+    5,
+    23
+   ],
+   [
+    "Read a graph",
+    5,
+    14,
+    22
+   ],
+   [
+    "Judge or decide from data",
+    1,
+    6,
+    22
+   ],
+   [
+    "Rearrange non-trivially",
+    5,
+    20,
+    22
+   ],
+   [
+    "Plan an experiment",
+    3,
+    2,
+    20
+   ],
+   [
+    "Uncertainty",
+    2,
+    5,
+    14
+   ],
+   [
+    "Vectors and directions",
+    7,
+    10,
+    12
+   ],
+   [
+    "Energy bookkeeping",
+    1,
+    6,
+    12
+   ],
+   [
+    "Ratio and scaling",
+    4,
+    8,
+    10
+   ],
+   [
+    "Use an unfamiliar given formula",
+    0,
+    3,
+    9
+   ],
+   [
+    "Simple recall",
+    31,
+    5,
+    6
+   ],
+   [
+    "Exponentials and logs",
+    1,
+    6,
+    5
+   ],
+   [
+    "Show that",
+    11,
+    13,
+    5
+   ],
+   [
+    "Definition",
+    12,
+    1,
+    1
+   ]
+  ],
+  "notes": [
+   {
+    "title": "Hard questions stack up more steps",
+    "body": "A 'move' is one kind of thinking a question needs, such as reading a graph or linking two equations. Across the 1002 written parts, easy ones need 1.0 move and 1.4 reasoning steps on average, standard ones 1.7 moves and 2.3 steps, and hard ones 2.7 moves and 3.9 steps. The jump to hard is about joining more moves, not harder physics."
+   },
+   {
+    "title": "Chains and explanations dominate hard parts",
+    "body": "Linking equations appears in 37% of hard parts and cause → effect explanations in 34%, against 1–2% of easy parts. Practise long calculations and multi-link explanations most."
+   },
+   {
+    "title": "Planning, linearising and judging appear almost only in hard parts",
+    "body": "Planning jumps from 2% of standard parts to 20% of hard ones, linearising from 5% to 23% and judging from data from 6% to 22%. They mostly sit in six-mark answers and Paper 3's data-analysis question."
+   },
+   {
+    "title": "Exponentials are a standard skill, not a hard one",
+    "body": "Exponentials and logs appear in 6% of standard parts and 5% of hard ones: examiners expect them to be routine. Losing marks on ln and e is losing standard marks."
+   },
+   {
+    "title": "Paper 3 holds the most hard parts",
+    "body": "Of 158 hard written parts, 62 are on Paper 3, 51 on Paper 1 and 45 on Paper 2, although Paper 3 is the shortest paper. All 60 six-mark answers are rated hard."
+   }
+  ]
+ },
+ "boundaries": {
+  "jun2017": [
+   [
+    81,
+    71,
+    62,
+    52,
+    43,
+    33
+   ],
+   [
+    79,
+    68,
+    57,
+    47,
+    36,
+    25
+   ],
+   [
+    47,
+    39,
+    32,
+    25,
+    18,
+    12
+   ],
+   [
+    207,
+    178,
+    151,
+    124,
+    97,
+    70
+   ]
+  ],
+  "jun2018": [
+   [
+    83,
+    72,
+    60,
+    49,
+    38,
+    27
+   ],
+   [
+    81,
+    69,
+    57,
+    46,
+    35,
+    24
+   ],
+   [
+    55,
+    47,
+    39,
+    31,
+    24,
+    17
+   ],
+   [
+    219,
+    188,
+    158,
+    128,
+    98,
+    68
+   ]
+  ],
+  "jun2019": [
+   [
+    88,
+    80,
+    70,
+    59,
+    48,
+    36
+   ],
+   [
+    87,
+    77,
+    65,
+    53,
+    41,
+    30
+   ],
+   [
+    55,
+    47,
+    39,
+    32,
+    25,
+    18
+   ],
+   [
+    230,
+    204,
+    174,
+    144,
+    114,
+    84
+   ]
+  ],
+  "nov2020": [
+   [
+    84,
+    75,
+    62,
+    49,
+    36,
+    23
+   ],
+   [
+    82,
+    72,
+    59,
+    46,
+    34,
+    22
+   ],
+   [
+    55,
+    45,
+    38,
+    31,
+    24,
+    17
+   ],
+   [
+    221,
+    192,
+    159,
+    126,
+    94,
+    62
+   ]
+  ],
+  "nov2021": [
+   [
+    83,
+    69,
+    58,
+    46,
+    34,
+    23
+   ],
+   [
+    78,
+    66,
+    54,
+    43,
+    32,
+    21
+   ],
+   [
+    53,
+    47,
+    39,
+    31,
+    23,
+    15
+   ],
+   [
+    214,
+    182,
+    151,
+    120,
+    89,
+    59
+   ]
+  ],
+  "jun2022": [
+   [
+    83,
+    73,
+    60,
+    47,
+    34,
+    21
+   ],
+   [
+    79,
+    67,
+    54,
+    41,
+    28,
+    16
+   ],
+   [
+    49,
+    41,
+    33,
+    25,
+    18,
+    10
+   ],
+   [
+    211,
+    181,
+    147,
+    113,
+    80,
+    47
+   ]
+  ],
+  "jun2023": [
+   [
+    74,
+    65,
+    54,
+    43,
+    32,
+    22
+   ],
+   [
+    81,
+    69,
+    57,
+    45,
+    34,
+    22
+   ],
+   [
+    56,
+    48,
+    40,
+    32,
+    24,
+    16
+   ],
+   [
+    211,
+    182,
+    151,
+    120,
+    90,
+    60
+   ]
+  ],
+  "jun2024": [
+   [
+    72,
+    63,
+    52,
+    42,
+    32,
+    22
+   ],
+   [
+    84,
+    70,
+    58,
+    46,
+    34,
+    22
+   ],
+   [
+    51,
+    42,
+    36,
+    29,
+    22,
+    15
+   ],
+   [
+    207,
+    175,
+    146,
+    117,
+    88,
+    59
+   ]
+  ],
+  "jun2025": [
+   [
+    75,
+    66,
+    56,
+    46,
+    36,
+    26
+   ],
+   [
+    84,
+    74,
+    62,
+    50,
+    39,
+    27
+   ],
+   [
+    47,
+    39,
+    33,
+    27,
+    21,
+    16
+   ],
+   [
+    206,
+    179,
+    151,
+    123,
+    96,
+    69
+   ]
+  ],
+  "jun2026": [
+   [
+    75,
+    65,
+    56,
+    47,
+    39,
+    30
+   ],
+   [
+    80,
+    71,
+    59,
+    46,
+    33,
+    21
+   ],
+   [
+    52,
+    42,
+    36,
+    31,
+    25,
+    19
+   ],
+   [
+    207,
+    178,
+    151,
+    124,
+    97,
+    70
+   ]
+  ]
+ },
+ "strategy": {
+  "summary": "An A* has needed 206–230 of 270 marks (76–85%) since 2017, and 206–211 in every series since 2022. An A has needed 175–204 (65–76%), and 175–182 since 2022. Roughly: an A* is every easy mark, 90% of standard marks and under half of the hard ones (about 218); an A is 95% of easy, 75% of standard and a quarter of the hard marks (about 181). The standard marks, half of every paper, decide it.",
+  "phases": [
+   {
+    "name": "1 · Secure the base",
+    "when": "First",
+    "items": [
+     "Learn the A level definitions word for word with every qualifier: gravitational potential, Faraday's law, binding energy, internal energy, time constant, SHM conditions. 71 of the 84 define-or-state parts are worth one mark each.",
+     "Know where every equation sits in the data booklet, and fix the conversions for good: kelvin, seconds, u, MeV, molar mass in kg, distances from the centre.",
+     "Master ln, lg and e: half-life, time constant, attenuation, and plotting a straight line from a curve."
+    ]
+   },
+   {
+    "name": "2 · Target the marks examiners say are lost",
+    "when": "Then",
+    "items": [
+     "Cause → effect explanations (poorly answered in 65% of rated parts): write a chain, one link per mark, using the situation given.",
+     "Circular motion and gravitational potential: the resultant force is the centripetal force; potential is negative and measured from the centre.",
+     "Electromagnetic induction: rate of change of flux linkage, applied to this coil, not a general statement.",
+     "Paper 3 data analysis: linearise, plot, gradient, worst line, uncertainty, in one 12–16 mark question every series."
+    ]
+   },
+   {
+    "name": "3 · Practise papers the right way",
+    "when": "Throughout",
+    "items": [
+     "Start with the gentler series (June 2023, June 2018, November 2021); keep the hardest (Specimen, June 2017, June 2025) as timed mocks near May.",
+     "Do Paper 3 under time from early on: 70 marks in 90 minutes is tight, and it needs every module.",
+     "Mark strictly against the mark scheme, then read the examiners' comments for every part you dropped. Keep a log of mistakes by type and fix the top two each week."
+    ]
+   },
+   {
+    "name": "4 · Papers 1 and 2 on the day",
+    "when": "21 and 27 May 2027",
+    "items": [
+     "1.35 minutes per mark: Section A in about 20 minutes, then Section B. Check the clock at the 1-hour mark: you should be about 45 marks in.",
+     "Do the first part of each question fast; skip any part that stalls you for more than two minutes and come back.",
+     "Six-mark answers: 8–10 minutes each; jot a plan of the bullets first, then write in short headed points.",
+     "Every calculation: equation → values in SI → answer to 2–3 s.f. with unit. Show-that: one extra significant figure."
+    ]
+   },
+   {
+    "name": "5 · Paper 3 on the day",
+    "when": "8 June 2027",
+    "items": [
+     "No multiple choice: about 6 questions of 10–15 marks, each mixing two or three modules. Allow 1.3 minutes per mark, about 15 minutes per question.",
+     "Read the whole stem and underline every value and condition; Paper 3 hides needed data in the introduction.",
+     "Take the data-analysis question steadily: sharp pencil, 30 cm ruler, large triangle, worst line through every error bar, |best − worst| for the uncertainty.",
+     "If a part is unfamiliar, write the physics you recognise (an equation, a principle) and move on; never leave a gap. Come back with the time saved."
+    ]
+   }
+  ]
+ },
+ "repeats": [
+  {
+   "title": "Ideal gas in a fixed container",
+   "how": "pV = nRT with T in kelvin and V in m³; convert moles to mass with molar mass in kg mol⁻¹, or find a new pressure at constant volume.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "20(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19(d)"
+    }
+   ]
+  },
+  {
+   "title": "r.m.s. speed from temperature",
+   "how": "½m⟨c²⟩ = (3/2)kT with m the mass of one molecule (molar mass ÷ Avogadro constant); take the square root at the end.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(a)(ii)2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(d)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(b)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Specific and latent heat from a heating graph",
+   "how": "Energy = power × time; use the sloping part for mc Δθ and the flat part for mL.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19(c)"
+    }
+   ]
+  },
+  {
+   "title": "Internal energy during a change of state",
+   "how": "Temperature constant, so mean kinetic energy constant; the energy goes into breaking bonds, raising potential energy.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(b)"
+    }
+   ]
+  },
+  {
+   "title": "SHM: ω, maximum speed and acceleration",
+   "how": "ω = 2πf, v max = ωA, a max = ω²A, often from a graph or a given a = −kx equation.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(a)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(a)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Resonance curves and damping",
+   "how": "Peak at the natural frequency; more damping gives a lower, broader peak. A lightly damped oscillation keeps its period as the amplitude falls.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "4(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(c)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "20(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18(c)"
+    }
+   ]
+  },
+  {
+   "title": "What provides the centripetal force",
+   "how": "Name the real force (tension, friction, normal force, gravity) and set the resultant towards the centre equal to mv²/r.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(iii)"
+    }
+   ]
+  },
+  {
+   "title": "Kepler's third law and geostationary orbits",
+   "how": "GMm/r² = m(2πr/T)²/r gives T² ∝ r³; geostationary T = 24 h; or a ratio in AU and years.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(a)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(i)"
+    }
+   ]
+  },
+  {
+   "title": "Gravitational potential, escape and orbital energy",
+   "how": "ΔE = mΔV with V = −GM/r from the centre; in orbit KE = ½|GPE| and total energy = −GMm/2r.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Wien then Stefan: temperature, then radius",
+   "how": "T from λmax T = 2.9 × 10⁻³ m K, then r from L = 4πr²σT⁴, or a ratio between two stars.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(a)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Redshift, recession speed and Hubble's law",
+   "how": "Δλ/λ = v/c from a spectrum, then d = v/H₀ with H₀ in s⁻¹, or the age of the universe ≈ 1/H₀.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)"
+    }
+   ]
+  },
+  {
+   "title": "Evidence for the Big Bang",
+   "how": "Redshift of distant galaxies shows expansion; the CMB is radiation from the hot early universe, stretched to microwave wavelengths.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(e)"
+    }
+   ]
+  },
+  {
+   "title": "The life of a star",
+   "how": "Nebula collapses under gravity, fusion starts, main sequence, red giant (or supergiant), then white dwarf, or supernova and neutron star or black hole, depending on mass.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(a)(i)"
+    }
+   ]
+  },
+  {
+   "title": "Capacitor discharge: time and time constant",
+   "how": "V = V₀e^(−t/CR); take ln to find a time, or use the gradient of ln V against t (−1/CR).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "22(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "20(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "20(e)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(a)"
+    }
+   ]
+  },
+  {
+   "title": "Capacitor combinations and energy stored",
+   "how": "Parallel capacitances add, series combine as reciprocals; energy = ½CV², the area under a Q–V graph.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "20(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "21(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "22(a)(i)3"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "22(b)"
+    }
+   ]
+  },
+  {
+   "title": "Charged particle in a uniform electric field",
+   "how": "E = V/d, F = EQ, a = F/m; between plates the particle moves like a projectile.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "21(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "1(a)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "22(a)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(i)"
+    }
+   ]
+  },
+  {
+   "title": "Charged particle in a magnetic field",
+   "how": "BQv = mv²/r gives r = mv/BQ; in a velocity selector BQv = EQ.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "22(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "2(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "20(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Faraday's law: change of flux linkage over time",
+   "how": "e.m.f. = Δ(NΦ)/Δt; flux linkage = NBA, or the gradient of a flux-linkage–time graph.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "5(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "21(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "21(b)(ii)2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "21(c)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Transformers",
+   "how": "Vs/Vp = Ns/Np; for an ideal transformer VpIp = VsIs; a d.c. supply gives no changing flux, so no output.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "22(b)(ii)1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "22(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(b)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Radioactive decay: λ, N and time to fall",
+   "how": "λ = ln 2/t½, A = λN, then A = A₀e^(−λt) solved for t or A with times in seconds.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "23(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "25(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "24(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "20(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(c)"
+    }
+   ]
+  },
+  {
+   "title": "Decay equations and β decay at quark level",
+   "how": "Balance A and Z; β⁻ is d → u with an electron and an antineutrino, β⁺ is u → d with a positron and a neutrino.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "1(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "24(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "3(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "22(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(e)"
+    }
+   ]
+  },
+  {
+   "title": "Binding energy and energy released",
+   "how": "Mass defect × c² (or × 931.5 MeV per u); energy released = binding energy of products − reactants; per kilogram for fission against fusion.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "7(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "25(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "25(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(c)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Annihilation and pair production",
+   "how": "Two photons each of energy mc² from annihilation at rest; pair production needs a photon of at least 2mc² (1.02 MeV for electrons).",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "22(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "24(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "25(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "22(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(c)(i)"
+    }
+   ]
+  },
+  {
+   "title": "X-ray attenuation",
+   "how": "I = I₀e^(−μx); take ln to find μ or x, or read μ from the gradient of ln I against x.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "21(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "18(e)"
+    }
+   ]
+  },
+  {
+   "title": "PET scans and the gamma camera",
+   "how": "Positron annihilates with an electron, giving two gamma photons in opposite directions; the arrival time difference locates the tracer. Gamma camera: collimator, scintillator, photomultiplier tubes.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "25(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "25(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "22"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "23(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(d)"
+    }
+   ]
+  },
+  {
+   "title": "Ultrasound and acoustic impedance",
+   "how": "Z = ρc; a big difference in Z reflects most of the wave, so gel is used to avoid an air gap.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "16(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "17(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "17(c)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Derive the straight-line form",
+   "how": "Rearrange (taking ln if needed) into y = mx + c and say what the gradient and intercept equal.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "18(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "18(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(b)(i)"
+    }
+   ]
+  },
+  {
+   "title": "Gradient with worst-line uncertainty (Paper 3)",
+   "how": "Best line, worst line through all error bars, value from the gradient or intercept, uncertainty = |best − worst|.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Force from rate of change of momentum",
+   "how": "F = Δp/Δt, or mass per second × change in velocity for a flow of air, water or gas.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "1(a)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "20(b)(iii)2"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(b)(ii)2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "18(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "17(b)(iii)"
+    }
+   ]
+  },
+  {
+   "title": "Internal resistance from a graph",
+   "how": "E = V + Ir, or a rearranged form such as 1/I against R: gradient and intercept give E and r.",
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "16(b)(ii)1"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "18(c)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "18(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "18(c)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(c)"
+    }
+   ]
+  },
+  {
+   "title": "Six-mark plan to test a relationship",
+   "how": "Diagram, instruments, variables and controls, safety, the straight-line graph to plot and what the gradient should be if the relationship holds.",
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "19(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "16(d)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "19"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "18"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "2(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(c)"
+    }
+   ]
+  }
+ ],
+ "afl": [
+  {
+   "src": "p1-jun2018",
+   "tip": "Always enter an answer for every multiple choice question; use the space around it for working."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Round only at the final step of a calculation."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Read the command word (show, describe, explain) and respond to what it asks."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Learn the vocabulary in the Practical Skills Handbook (precision, accuracy, uncertainty)."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Refer to specific quantities precisely, e.g. constant density rather than 'the same everywhere'."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Use the extra pages at the back rather than writing into the next question's space."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Bring a ruler and draw best-fit lines carefully; draw diagrams large and labelled."
+  },
+  {
+   "src": "p1-jun2018",
+   "tip": "Keep field strength, force, potential, p.d. and potential energy distinct; each has its own formula."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Underline or circle key data in each question before calculating."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Keep full values on the calculator between steps; do not truncate mid-calculation."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Use technical vocabulary (work function, threshold frequency, magnetic flux) in explanations."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Write named quantities in prose rather than symbols such as φ or f."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Bullet points are acceptable and can make extended answers clearer."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Take constants such as h and c from the data booklet rather than recalling them."
+  },
+  {
+   "src": "p2-jun2018",
+   "tip": "Know your equations exactly; e.g. resistivity is not density, and use C = εA/d for parallel plates."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Show calculations step by step with clear working."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Write short, precise explanations and level-of-response answers."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Read and use all the information in the question stem, including hints at the end of paragraphs."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Check whether answers are physically reasonable before moving on."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Know the difference between a linear and a proportional relationship."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Draw diagrams carefully, using instruments for circles where possible."
+  },
+  {
+   "src": "p3-jun2018",
+   "tip": "Be familiar with standard apparatus such as signal generators and oscilloscopes."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Read the command word (describe, explain, show) and shape the answer to it."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Use the space around multiple choice questions for working, and always record a final letter."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Round only at the final step of a calculation."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Learn the standard vocabulary in the Practical Skills Handbook and do practical work regularly."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Read to the end of a multi-part question first; earlier answers often feed later ones."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Draw a free-body diagram to organise force calculations."
+  },
+  {
+   "src": "p1-jun2019",
+   "tip": "Keep answers concise and use the additional answer space only when needed."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Underline key data and command terms in the question before answering."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Answer every part of a level of response prompt, including the final instruction."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Bullet points are acceptable in extended answers and help avoid repetition and contradiction."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Keep all calculator digits through multi-step calculations."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Write Q ∝ 1/d, not Q = 1/d, when stating proportionality."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Know what the Data, Formulae and Relationships booklet contains so constants need not be memorised."
+  },
+  {
+   "src": "p2-jun2019",
+   "tip": "Use precise technical vocabulary in descriptions."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Practise balancing beta-minus decay equations."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Treat circular motion as F = ma with resultant towards the centre, rather than as an extra 'centripetal force'."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Consider doing the diffraction grating practical in Year 13 alongside spectra to reinforce nλ = d sinθ."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Know the layout of the data booklet so formulae and constants can be found quickly."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Use current measurement terminology (ASE Language of Measurement) for accuracy and precision."
+  },
+  {
+   "src": "p3-jun2019",
+   "tip": "Look at the command word (explain vs describe) and set working out in clear steps."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "Learn definitions of key terms precisely."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "In MCQs eliminate unlikely options first and work logically."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "When planning, state the graph to plot and what its gradient or intercept tells you."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "Use the data and relationships booklet fully, and check calculator angle mode."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "Both extended-response investigations make good classroom practicals."
+  },
+  {
+   "src": "p1-nov2020",
+   "tip": "Practise finding a change in potential between two points to get the energy change."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Do MCQ arithmetic on the calculator; jot only key terms or equations."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Underline or circle key terms in the question, e.g. phase difference."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Learn definitions; many MCQs test them directly, e.g. time constant."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Eliminate MCQ options using physics reasoning (signs, limits) before calculating."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Write explanations in short sentences or bullets and avoid contradicting earlier correct statements."
+  },
+  {
+   "src": "p2-nov2020",
+   "tip": "Carry unrounded values through calculations and round only the final answer."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Say 'weight', not 'gravity', when labelling forces."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Practise applying the principle of moments to unfamiliar set-ups."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Take a ruler; a worst-fit line joins opposite error-bar extremes and passes through all bars."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Find the uncertainty directly as best minus worst value rather than via percentages."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Check whether answers are physically reasonable to spot slips."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "In show-that items give full substitution and an answer to more figures than given."
+  },
+  {
+   "src": "p3-nov2020",
+   "tip": "Label angles and add direction arrows on vector and path sketches."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "Practise extended writing for level-of-response items, using scaffolds to build a logical structure."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "In planning answers, write the general straight-line equation beneath the given one to show what the gradient or intercept gives."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "Label the stages of multi-step calculations in words so you do not lose track."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "Learn definitions of key terms precisely."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "Eliminate unlikely options first in multiple choice questions."
+  },
+  {
+   "src": "p1-nov2021",
+   "tip": "Use the Practical Skills handbook; the cantilever plan makes a good class investigation."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "Underline or highlight key terms and instructions in questions."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "Use bullet points in extended answers to stay clear and avoid contradictions."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "Keep extra significant figures in intermediate steps and note any stated s.f. for the final answer."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "Learn definitions of common quantities and use precise scientific terms."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "Get to know the data booklet's content and layout during revision."
+  },
+  {
+   "src": "p2-nov2021",
+   "tip": "In LoR questions address every instruction, including explanations and descriptions, not only calculations."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "Read each question slowly, list the data given, then reread and underline every point to address."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "When describing an experiment spell out each step: how to vary and measure each variable and what to control."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "Always write the formula used, as B and C marks may be given for it."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "In show-that questions substitute every value in full, including constants from the data sheet."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "Give practice in logically structured extended explanations."
+  },
+  {
+   "src": "p3-nov2021",
+   "tip": "Circular motion: a resultant force towards the centre is needed; there is no separate centripetal or outward force."
+  },
+  {
+   "src": "p1-jun2022",
+   "tip": "Work through multiple-choice items logically, eliminating unlikely options first."
+  },
+  {
+   "src": "p1-jun2022",
+   "tip": "Learn definitions of key terms so they can be reproduced accurately."
+  },
+  {
+   "src": "p1-jun2022",
+   "tip": "Use the data and relationships booklet actively."
+  },
+  {
+   "src": "p1-jun2022",
+   "tip": "Use the Practical Skills Handbook to prepare for practical-based and level-of-response questions."
+  },
+  {
+   "src": "p2-jun2022",
+   "tip": "In show-that calculations, write the equation, show a full substitution of every value and give the result to at least one more significant figure than quoted."
+  },
+  {
+   "src": "p2-jun2022",
+   "tip": "Best-fit lines: one continuous line in sharp pencil, balanced points either side, ignore anomalies, watch for false origins, and pass through all error bars."
+  },
+  {
+   "src": "p2-jun2022",
+   "tip": "Only kg, m, s, A, K and mol count as SI base units; all others are derived."
+  },
+  {
+   "src": "p2-jun2022",
+   "tip": "Use bullet points in extended answers to make separate points clear."
+  },
+  {
+   "src": "p2-jun2022",
+   "tip": "Annotate diagrams (e.g. draw the stationary wave) to support reasoning."
+  },
+  {
+   "src": "p3-jun2022",
+   "tip": "Practise descriptive past-paper questions and self-mark against mark schemes."
+  },
+  {
+   "src": "p3-jun2022",
+   "tip": "Write legibly; illegible responses lose marks."
+  },
+  {
+   "src": "p3-jun2022",
+   "tip": "Use the scaffolding in earlier parts (e.g. 1(b)(i), (ii)) to guide later explanations."
+  },
+  {
+   "src": "p3-jun2022",
+   "tip": "Use node and antinode only for stationary waves."
+  },
+  {
+   "src": "p3-jun2022",
+   "tip": "Practise drawing graphs by hand, without plotting software."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "Use precise technical terms (e.g. resultant force, component of weight, rate of change of momentum) rather than everyday phrases."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "Name the specification term a question targets, e.g. say amplitude rather than repeating 'initial displacement'."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "Keep full calculator values through a calculation and round only at the end."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "In show-that questions, give the final value to at least one more significant figure than quoted."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "Use the Practical Skills handbook for table layout, significant figures and level-of-response practical answers."
+  },
+  {
+   "src": "p1-jun2023",
+   "tip": "In multiple choice, eliminate unlikely options first and move on if a question takes too long."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Show working in calculations so compensatory marks can be awarded even if the answer is wrong."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Use standard form to avoid decimal-point counting errors."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Take gradient points from the drawn line, not from the table, using a large triangle."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Read LoR questions carefully and give balanced weight to each part asked for."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "State the direction (sense) of a change, not just that something changes."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Give only the number of responses asked for; extra wrong answers can cancel correct ones."
+  },
+  {
+   "src": "p2-jun2023",
+   "tip": "Use pencil for diagrams and sketches so mistakes can be corrected cleanly."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "Quote a single result from repeated data as the mean, with uncertainty equal to half the range."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "Begin proofs from the standard form of each equation."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "Label key intermediate values (e.g. 'gradient = …', 'intercept of worst line = …') so examiners can award marks."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "Give an uncertainty to the same decimal places as its value."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "When asked to use a calculation, include one or no credit is possible."
+  },
+  {
+   "src": "p3-jun2023",
+   "tip": "In practical design answers, say how terminal velocity is confirmed, which instruments are used and what graph verifies the relation."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "Read the general marking guidance at the front of mark schemes, not only the marking points (e.g. only the first answer to a 'name' question counts)."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "Spend time on how H-R diagram data are gathered and the uncertainties involved, not just the diagram's shape."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "In 'show that' items present every step, especially the rearranged subject, and give the result to one more significant figure than quoted."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "Repeating information given in the stem rarely earns credit."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "When a quantity stays constant, look for a balance or equilibrium and explain each side of it."
+  },
+  {
+   "src": "p1-jun2024",
+   "tip": "Practise describing graph trends first, then relate them to the law or theory being tested."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Error carried forward only works when working is visible; always show the substitution."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Give answers to the least number of significant figures in the data (usually 2), not one."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Plot points as small crosses with a sharp pencil; best-fit curves must pass within one small square of points (see Practical skills handbook Appendix 5)."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Show any relationship as a straight-line graph where possible, stating what is plotted and what the gradient means."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "In 'show that' items show every step and give the result to more significant figures than quoted."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Give only the number of responses asked for; extra answers risk contradiction."
+  },
+  {
+   "src": "p2-jun2024",
+   "tip": "Expect a 'show that' value to be used in the next part."
+  },
+  {
+   "src": "p3-jun2024",
+   "tip": "Illegible work, including calculations, loses marks."
+  },
+  {
+   "src": "p3-jun2024",
+   "tip": "Use a sharp pencil and a 30 cm rule for graphs and diagrams."
+  },
+  {
+   "src": "p3-jun2024",
+   "tip": "Bullet points help structure LoR answers (the exam board publishes a guide to them)."
+  },
+  {
+   "src": "p3-jun2024",
+   "tip": "Apply laws to the specific situation rather than quoting general statements of Faraday's law or Fleming's rule."
+  },
+  {
+   "src": "p3-jun2024",
+   "tip": "When describing an experiment, name the variables measured and the instruments, define derived quantities and use a graphical method."
+  },
+  {
+   "src": "p1-jun2025",
+   "tip": "Do not simply restate information given in the question; add the physics being asked for (e.g. name upthrust)."
+  },
+  {
+   "src": "p1-jun2025",
+   "tip": "Be clear how gravitational potential, potential energy, force and field strength differ; apply the same care to electric fields."
+  },
+  {
+   "src": "p1-jun2025",
+   "tip": "In investigations, say what graph you would plot and what its gradient or intercept shows."
+  },
+  {
+   "src": "p1-jun2025",
+   "tip": "In multiple choice, eliminate unlikely options first and work logically."
+  },
+  {
+   "src": "p1-jun2025",
+   "tip": "Read the whole multi-part question: early parts scaffold later ones."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Plot points with a sharp pencil using the same symbol as existing points, within half a small square, and recheck any that look odd."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Draw one thin ruled best-fit line with points balanced either side; do not force it through a false origin."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Lay out multi-step calculations in stages so method marks can be awarded even if the final answer is wrong."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Keep intermediate values in the calculator to avoid rounding errors; give answers to the significant figures of the data."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Learn the distinct meanings of precision, resolution and accuracy."
+  },
+  {
+   "src": "p2-jun2025",
+   "tip": "Look carefully for questions that have no obvious answer space, such as marking on a diagram."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "Practise describing how to measure derived quantities, naming the equipment (e.g. top-pan balance for mass)."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "Practise extrapolating best-fit lines and stating the assumptions involved."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "For context-based extended responses, decide what generic material to leave out as well as what to include."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "Choose formulae whose variables match the data actually given."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "Structure process explanations stage by stage to avoid contradictions."
+  },
+  {
+   "src": "p3-jun2025",
+   "tip": "Label any additions to diagrams so it is clear what they represent."
+  }
+ ],
+ "overviews": [
+  {
+   "src": "p1-jun2018",
+   "items": [
+    "Marks ranged very widely (from 2 to 99 out of 100); the mean was slightly below the previous year's and timing was not an issue.",
+    "Recall of physics was generally good, and applying knowledge in familiar and unfamiliar contexts was encouraging.",
+    "Mathematical questions, including those resting on GCSE maths, were handled confidently.",
+    "Extended responses (level-of-response items and 17(c)(i)) separated candidates; these need more practice for higher grades.",
+    "Weaker scripts rounded too early, laid out unstructured calculations badly, misremembered prefixes such as nm and MW, and left MCQ boxes blank."
+   ]
+  },
+  {
+   "src": "p2-jun2018",
+   "items": [
+    "Solutions were generally well structured, with clear rearranging, good substitution and sensible significant figures.",
+    "Command words such as describe, explain and show were well understood, and MCQ working space was used well.",
+    "Analytical and graphical skills were generally good, especially in the LED graph question.",
+    "Rounding part-way through long calculations was the main source of lost marks.",
+    "Omission rates on the final question were low, so time was not an issue."
+   ]
+  },
+  {
+   "src": "p3-jun2018",
+   "items": [
+    "The paper tests the whole course mainly through real practical and experimental contexts, rewarding application to unfamiliar settings.",
+    "Logical, clearly laid-out calculations and concise level-of-response answers were key to good marks.",
+    "Processing and interpreting experimental data (Question 4) was central.",
+    "Time was not a problem; few blank sections or unanswered final parts."
+   ]
+  },
+  {
+   "src": "p1-jun2019",
+   "items": [
+    "Marks ranged across the full scale; the mean rose by nearly 8 marks on the previous year.",
+    "Recall of physics was generally good and application to unfamiliar contexts was encouraging.",
+    "Mathematical questions were handled confidently; extended-response and level of response items separated stronger candidates.",
+    "Weaker scripts showed poorly organised unstructured calculations, early rounding and forgotten prefix values such as nm and MW.",
+    "No evidence that candidates ran short of time."
+   ]
+  },
+  {
+   "src": "p2-jun2019",
+   "items": [
+    "Candidates used calculators well, including powers of ten and logarithms, and structured solutions clearly.",
+    "Command words were generally understood and key definitions well recalled.",
+    "Many level of response answers were incomplete, especially 22(c) where controlled variables were neglected.",
+    "Section A discriminated well; Questions 5, 6 and 13 were hardest, 1–4 and 8 easiest.",
+    "Rounding mid-calculation and misuse of proportionality symbols cost marks."
+   ]
+  },
+  {
+   "src": "p3-jun2019",
+   "items": [
+    "Paper 3 targets AO2 and AO3 more heavily, so expect problem-solving in unfamiliar contexts rather than recall.",
+    "Strong candidates showed logical working, structured level of response answers and good extended explanations.",
+    "Weaker candidates struggled to pick the right equation in unfamiliar settings and made arithmetic and power-of-ten slips.",
+    "Many failed to use all information in the stem; circular motion reasoning in 4(b)(ii) was especially weak."
+   ]
+  },
+  {
+   "src": "p1-nov2020",
+   "items": [
+    "Paper covered Modules 1, 2, 3 and 5; style and difficulty matched earlier summer papers.",
+    "Strong candidates set out calculations clearly, showed every step in show-that items and named instruments in investigations.",
+    "Weaker candidates organised thinking poorly, muddled trig functions or degree/radian modes, and forgot GCSE ideas on resultant force and momentum.",
+    "Calculations were a reliable source of marks for well-practised candidates; both extended-response questions were about investigations.",
+    "Misreading questions and ignoring the data booklet cost marks."
+   ]
+  },
+  {
+   "src": "p2-nov2020",
+   "items": [
+    "Paper assessed Modules 1, 2, 4 and 6 with 15 MCQs and a Section B including two extended-response questions.",
+    "Calculations were generally done well and set out clearly; explanation questions were where marks were lost.",
+    "Strong candidates used the data booklet well, kept numbers unrounded and used scientific vocabulary accurately.",
+    "Weaker candidates wrote out full working for MCQs, recalled definitions poorly and rounded too early.",
+    "All MCQs discriminated positively; Questions 2, 12, 14 and 15 were easy, 9 and 11 hardest."
+   ]
+  },
+  {
+   "src": "p3-nov2020",
+   "items": [
+    "Synoptic paper across all modules, often set in real practical contexts; unfamiliar settings rewarded applied understanding.",
+    "Time was sufficient, but harder questions were often left blank.",
+    "Strong candidates set out calculations clearly, kept values in the calculator and drew labelled diagrams with a ruler.",
+    "Weaker candidates rounded early, mis-transcribed data, used vague language (e.g. on polarisation) and gave generalised extended answers."
+   ]
+  },
+  {
+   "src": "p1-nov2021",
+   "items": [
+    "Paper judged similar in style, difficulty and content to earlier series; suitable as a challenging mock for all abilities.",
+    "Strong candidates set out calculations clearly, showed every step in show-that items and named instruments in practical answers.",
+    "Weaker candidates organised working poorly, mixed up sin and cos, had calculators in the wrong angle mode and misread questions.",
+    "Some forgot GCSE ideas such as resultant force and momentum conservation, and made little use of the data booklet.",
+    "Simple calculations were a reliable source of marks; multi-stage ones were harder."
+   ]
+  },
+  {
+   "src": "p2-nov2021",
+   "items": [
+    "Paper covered modules 1, 2, 4 and 6: 15 multiple choice items then ten structured questions, with practical skills throughout.",
+    "MCQs 2, 3 and 11 were most accessible; 4, 5 and 12 were hardest. In Section B, Q18, 20 and 25 went best; Q16, 17 and 22 were hardest.",
+    "Strong candidates answered every MCQ with working, used precise terminology, recalled definitions and set out calculations with symbols.",
+    "Weaker candidates missed prefix conversions, answered a different question, drew careless diagrams and gave thin LoR answers.",
+    "The data booklet greatly reduces rote learning and should be used often."
+   ]
+  },
+  {
+   "src": "p3-nov2021",
+   "items": [
+    "More of this synoptic paper targets AO2 and AO3: analysing data, designing experiments and applying ideas in unfamiliar contexts.",
+    "Strong candidates showed every calculation step and wrote clear, structured answers.",
+    "Weaker candidates struggled to rearrange formulas, slipped on powers of ten and left parts of questions unanswered.",
+    "Many answered only part of a question through misreading or reading too fast.",
+    "Difficulty rises through the paper, so it should be set whole as a mock."
+   ]
+  },
+  {
+   "src": "p1-jun2022",
+   "items": [
+    "Paper covered mechanics, materials, thermal physics, SHM and astrophysics, with style and difficulty similar to earlier series.",
+    "Strong candidates set out calculations clearly, showed every step in show-that items and explained what graphs of their data would reveal (gradient, intercept).",
+    "Weaker candidates organised working poorly, misread questions, mixed up trigonometric functions and underused the data booklet.",
+    "Some GCSE-level ideas were forgotten: resultant force, Hooke's law practical details and momentum conservation.",
+    "Practical experience clearly helped with planning and data-evaluation questions."
+   ]
+  },
+  {
+   "src": "p2-jun2022",
+   "items": [
+    "Paper assessed modules 1, 2, 4 and 6: 15 MCQs plus structured questions including two level-of-response items; no evidence of time pressure.",
+    "Strong candidates answered every MCQ with supporting working, handled logs and exponentials well, converted units carefully and gave detailed LoR answers.",
+    "Weaker candidates skipped MCQs, showed little working, misread graph scales (22(b)(ii)1, 24(b)(i)) and used imprecise terminology (21(a), 24(a)).",
+    "LoR answers often lacked key detail, e.g. how wavelength is found in 17(b) or quark changes in 20(b).",
+    "Error analysis in 21(b)(iii) was often weak."
+   ]
+  },
+  {
+   "src": "p3-jun2022",
+   "items": [
+    "Synoptic paper drawing on all modules, weighted towards multi-stage calculation and problem solving.",
+    "Mathematical questions were generally handled confidently; descriptive answers were weaker.",
+    "Strong candidates used terms precisely, converted prefixes and standard form accurately, showed all working and structured LoR answers well.",
+    "Weaker candidates misused SI prefixes, skipped working, drew inaccurate worst-fit lines and misread questions.",
+    "Handwriting was noticeably poorer than before, costing marks where illegible."
+   ]
+  },
+  {
+   "src": "p1-jun2023",
+   "items": [
+    "Examiners judged this paper noticeably harder than those of earlier years.",
+    "Strong candidates set out calculations clearly, showed each step in 'show that' items and recalled definitions accurately.",
+    "Weaker candidates organised working poorly, mixed up sine and cosine, and forgot GCSE ideas such as resultant force and momentum conservation.",
+    "Planning and data-evaluation questions favoured candidates with real practical experience; a relevant graph is nearly always expected.",
+    "Many weaker answers reused memorised mark-scheme phrases without adapting them to the unfamiliar context."
+   ]
+  },
+  {
+   "src": "p2-jun2023",
+   "items": [
+    "No sign of time pressure, though some harder questions were left blank.",
+    "Strong candidates used technical language, showed intermediate working, and drew careful best-fit lines.",
+    "Weaker candidates made power-of-ten errors from poor prefix knowledge and struggled with logarithms.",
+    "Explanations often lacked a complete logical chain.",
+    "In both level-of-response questions many candidates answered only one of the two required parts."
+   ]
+  },
+  {
+   "src": "p3-jun2023",
+   "items": [
+    "This synoptic paper weights higher-order skills more, including analysing data and designing an experiment.",
+    "Strong candidates showed every calculation step, used accurate terminology and applied knowledge in unfamiliar contexts.",
+    "Weaker candidates struggled to rearrange formulae, set out working haphazardly and made power-of-ten slips.",
+    "Many did not read questions carefully or gave simplistic level-of-response answers missing required parts."
+   ]
+  },
+  {
+   "src": "p1-jun2024",
+   "items": [
+    "Paper covers mechanics, materials, thermal physics, SHM and astrophysics, mixing multi-step calculations, explanations and practical analysis.",
+    "Stronger candidates set out working clearly, showed every step in 'show that' items and stated what a graph's gradient or intercept would give.",
+    "Weaker candidates organised working poorly, mixed up trigonometric functions, misread questions and forgot GCSE ideas such as resultant force and momentum conservation.",
+    "Many reused wording from old mark schemes without adapting it to the new context, and missed parts of level-of-response questions.",
+    "Section A was answered well with very few blanks."
+   ]
+  },
+  {
+   "src": "p2-jun2024",
+   "items": [
+    "Paper covers modules 1, 2, 4 and 6 with 15 MCQs and structured questions including two level-of-response items.",
+    "Strong candidates showed working even in MCQs, converted units carefully, used logarithms and log graphs well, and kept to command words.",
+    "Weaker candidates left MCQs blank, gave too little working in long calculations, and wrote thin LoR answers (diagram in 18(a), safety in 21(d)).",
+    "Common faults: truncating answers to one significant figure (18(b)(iii), 22(b)(ii)) and loose terminology (17(a), 20(c)(i)).",
+    "No evidence of time pressure; Q3, 4, 11 and 13 were accessible, Q7, 9 and 14 discriminated at the top end."
+   ]
+  },
+  {
+   "src": "p3-jun2024",
+   "items": [
+    "Synoptic paper weighted to AO2/AO3: data analysis (Q2) and experiment design (Q5(c)) in unfamiliar contexts.",
+    "Questions blend topics, e.g. Q4 links forces, materials, oscillations and electromagnetism.",
+    "Strong candidates showed clear working (especially 'show that'), wrote structured detailed answers and answered every part of LoR questions.",
+    "Weaker candidates skipped steps, wrote rushed or illegible answers, drew graphs in pen or with short rules, and made power-of-ten errors."
+   ]
+  },
+  {
+   "src": "p1-jun2025",
+   "items": [
+    "Paper covered mechanics, materials, thermal physics, SHM and astrophysics with single and multi-step calculations plus explanations and practical work.",
+    "Section A multiple choice was answered well with very few blanks.",
+    "Strong candidates laid out working clearly, showed every step in show-that items and named instruments in planning answers.",
+    "Weaker candidates misread questions, missed parts of extended-response prompts, and recycled old mark-scheme phrases without adapting them.",
+    "Trigonometry errors and disorganised working cost marks; practical experience clearly helped."
+   ]
+  },
+  {
+   "src": "p2-jun2025",
+   "items": [
+    "Paper assessed Modules 1, 2, 4 and 6: 15 multiple-choice questions then structured questions with two extended-response items and practical work.",
+    "No evidence of timing problems; unanswered parts were scattered and on harder items.",
+    "Strong candidates answered every MCQ, showed working for compensatory marks, and handled logs, exponentials and unit conversions well.",
+    "Weaker candidates gave thin extended responses, drew poor best-fit lines through false origins and used too small a gradient triangle.",
+    "Accuracy, precision and resolution were often confused; Q22(d) was awarded full marks to all because of a question error."
+   ]
+  },
+  {
+   "src": "p3-jun2025",
+   "items": [
+    "Synoptic paper weighted towards applying knowledge and analysing data in unfamiliar contexts, with multi-step calculations.",
+    "Candidates were more confident with mathematical items than with descriptions and explanations.",
+    "Strong candidates showed every calculation step, used precise terminology and answered every part of extended-response prompts.",
+    "Weaker candidates rearranged formulae poorly, set out working haphazardly, misread data or prefixes, and gave generic answers ignoring the context."
+   ]
+  }
+ ],
+ "stability": {
+  "p1": {
+   "module": [
+    {
+     "5": 48.0,
+     "3": 45.0,
+     "1": 4.0,
+     "2": 2.0,
+     "4": 1.0
+    },
+    {
+     "5": 43.0,
+     "3": 28.0,
+     "1": 15.0,
+     "2": 7.0,
+     "4": 7.0
+    },
+    {
+     "5": 48.0,
+     "3": 40.0,
+     "2": 5.0,
+     "4": 5.0,
+     "1": 2.0
+    },
+    {
+     "5": 51.0,
+     "3": 37.0,
+     "1": 8.0,
+     "2": 4.0
+    },
+    {
+     "5": 54.0,
+     "3": 30.0,
+     "1": 10.0,
+     "2": 4.0,
+     "4": 2.0
+    },
+    {
+     "5": 58.0,
+     "3": 26.0,
+     "1": 10.0,
+     "2": 6.0
+    },
+    {
+     "5": 51.0,
+     "3": 39.0,
+     "2": 9.0,
+     "4": 1.0
+    },
+    {
+     "5": 41.0,
+     "3": 40.0,
+     "1": 10.0,
+     "2": 9.0
+    },
+    {
+     "5": 55.0,
+     "3": 30.0,
+     "2": 6.0,
+     "4": 6.0,
+     "1": 3.0
+    },
+    {
+     "5": 60.0,
+     "3": 34.0,
+     "2": 3.0,
+     "1": 2.0,
+     "4": 1.0
+    }
+   ],
+   "kind": [
+    {
+     "E": 36.8,
+     "D": 18.8,
+     "P": 15.6,
+     "K": 12.7,
+     "M": 8.4,
+     "F": 7.8
+    },
+    {
+     "E": 33.1,
+     "D": 20.2,
+     "K": 17.3,
+     "M": 15.8,
+     "P": 10.3,
+     "F": 3.3
+    },
+    {
+     "E": 39.9,
+     "D": 14.2,
+     "M": 13.9,
+     "P": 13.0,
+     "K": 11.6,
+     "F": 7.5
+    },
+    {
+     "E": 32.7,
+     "D": 22.2,
+     "F": 12.7,
+     "K": 12.0,
+     "M": 11.2,
+     "P": 9.3
+    },
+    {
+     "E": 42.0,
+     "P": 18.5,
+     "M": 12.7,
+     "K": 11.8,
+     "D": 11.3,
+     "F": 3.7
+    },
+    {
+     "E": 37.4,
+     "K": 16.3,
+     "P": 14.6,
+     "M": 13.2,
+     "D": 12.4,
+     "F": 6.0
+    },
+    {
+     "E": 36.5,
+     "D": 16.9,
+     "M": 16.0,
+     "P": 15.7,
+     "F": 8.4,
+     "K": 6.5
+    },
+    {
+     "E": 40.9,
+     "P": 14.3,
+     "K": 12.8,
+     "D": 11.7,
+     "F": 10.3,
+     "M": 9.9
+    },
+    {
+     "E": 35.9,
+     "D": 19.6,
+     "P": 17.2,
+     "M": 15.2,
+     "K": 7.2,
+     "F": 4.9
+    },
+    {
+     "E": 35.8,
+     "D": 20.5,
+     "P": 20.0,
+     "M": 9.8,
+     "F": 7.8,
+     "K": 6.0
+    }
+   ],
+   "type": [
+    {
+     "calculation-multi-step": 24.0,
+     "mcq": 15.0,
+     "explain": 15.0,
+     "level-of-response": 12.0,
+     "practical-method": 8.0,
+     "sketch-draw": 6.0,
+     "show-that": 4.0,
+     "define-state": 3.0,
+     "estimate": 3.0,
+     "graph-area": 2.0,
+     "graph-gradient": 2.0,
+     "graph-read": 2.0,
+     "calculation-single-step": 2.0,
+     "compare-suggest": 2.0
+    },
+    {
+     "explain": 18.0,
+     "calculation-multi-step": 16.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 10.0,
+     "show-that": 7.0,
+     "practical-evaluate": 5.0,
+     "compare-suggest": 4.0,
+     "sketch-draw": 3.0,
+     "define-state": 3.0,
+     "practical-method": 2.0,
+     "uncertainty-error": 2.0,
+     "graph-read": 2.0,
+     "graph-plot": 1.0
+    },
+    {
+     "calculation-multi-step": 25.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 10.0,
+     "explain": 7.0,
+     "describe": 6.0,
+     "sketch-draw": 5.0,
+     "derivation": 5.0,
+     "graph-gradient": 4.0,
+     "define-state": 4.0,
+     "show-that": 3.0,
+     "graph-plot": 2.0,
+     "practical-evaluate": 2.0
+    },
+    {
+     "calculation-multi-step": 23.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "explain": 10.0,
+     "describe": 8.0,
+     "show-that": 6.0,
+     "graph-gradient": 5.0,
+     "sketch-draw": 5.0,
+     "define-state": 3.0,
+     "compare-suggest": 3.0,
+     "practical-method": 2.0,
+     "graph-read": 2.0,
+     "calculation-single-step": 2.0,
+     "graph-area": 2.0,
+     "estimate": 2.0
+    },
+    {
+     "calculation-multi-step": 18.0,
+     "mcq": 15.0,
+     "calculation-single-step": 15.0,
+     "level-of-response": 12.0,
+     "describe": 9.0,
+     "show-that": 7.0,
+     "explain": 7.0,
+     "define-state": 5.0,
+     "graph-read": 4.0,
+     "sketch-draw": 3.0,
+     "derivation": 3.0,
+     "graph-gradient": 2.0
+    },
+    {
+     "mcq": 15.0,
+     "calculation-multi-step": 14.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 10.0,
+     "explain": 10.0,
+     "show-that": 7.0,
+     "uncertainty-error": 7.0,
+     "define-state": 5.0,
+     "practical-method": 4.0,
+     "graph-area": 3.0,
+     "compare-suggest": 3.0,
+     "other": 3.0,
+     "graph-gradient": 3.0,
+     "describe": 2.0,
+     "sketch-draw": 2.0
+    },
+    {
+     "show-that": 23.0,
+     "mcq": 15.0,
+     "calculation-multi-step": 13.0,
+     "level-of-response": 12.0,
+     "explain": 8.0,
+     "sketch-draw": 6.0,
+     "calculation-single-step": 5.0,
+     "practical-method": 4.0,
+     "estimate": 4.0,
+     "describe": 4.0,
+     "derivation": 3.0,
+     "compare-suggest": 2.0,
+     "define-state": 1.0
+    },
+    {
+     "explain": 18.0,
+     "mcq": 15.0,
+     "calculation-multi-step": 13.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 9.0,
+     "show-that": 9.0,
+     "compare-suggest": 6.0,
+     "practical-method": 3.0,
+     "derivation": 3.0,
+     "graph-gradient": 3.0,
+     "estimate": 2.0,
+     "practical-evaluate": 2.0,
+     "graph-plot": 2.0,
+     "uncertainty-error": 2.0,
+     "sketch-draw": 1.0
+    },
+    {
+     "calculation-multi-step": 19.0,
+     "mcq": 15.0,
+     "explain": 15.0,
+     "show-that": 13.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 7.0,
+     "define-state": 5.0,
+     "derivation": 4.0,
+     "graph-plot": 3.0,
+     "uncertainty-error": 3.0,
+     "sketch-draw": 2.0,
+     "practical-evaluate": 2.0
+    },
+    {
+     "explain": 20.0,
+     "calculation-multi-step": 18.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "show-that": 11.0,
+     "calculation-single-step": 8.0,
+     "define-state": 4.0,
+     "describe": 2.0,
+     "graph-plot": 2.0,
+     "graph-read": 2.0,
+     "estimate": 2.0,
+     "uncertainty-error": 2.0,
+     "compare-suggest": 2.0
+    }
+   ]
+  },
+  "p2": {
+   "module": [
+    {
+     "6": 59.0,
+     "4": 37.0,
+     "1": 3.0,
+     "2": 1.0
+    },
+    {
+     "6": 56.0,
+     "4": 35.0,
+     "2": 6.0,
+     "1": 2.0,
+     "3": 1.0
+    },
+    {
+     "6": 49.0,
+     "4": 42.0,
+     "1": 5.0,
+     "2": 4.0
+    },
+    {
+     "6": 46.0,
+     "4": 38.0,
+     "1": 14.0,
+     "2": 2.0
+    },
+    {
+     "6": 53.0,
+     "4": 36.0,
+     "1": 7.0,
+     "2": 4.0
+    },
+    {
+     "6": 59.0,
+     "4": 38.0,
+     "1": 3.0
+    },
+    {
+     "6": 52.0,
+     "4": 37.0,
+     "1": 5.0,
+     "3": 4.0,
+     "2": 2.0
+    },
+    {
+     "6": 56.0,
+     "4": 33.0,
+     "1": 9.0,
+     "2": 2.0
+    },
+    {
+     "6": 60.0,
+     "4": 34.0,
+     "1": 5.0,
+     "2": 1.0
+    },
+    {
+     "4": 47.0,
+     "6": 42.0,
+     "1": 8.0,
+     "2": 2.0,
+     "5": 1.0
+    }
+   ],
+   "kind": [
+    {
+     "E": 42.7,
+     "P": 15.3,
+     "F": 14.7,
+     "D": 13.5,
+     "K": 10.3,
+     "M": 3.5
+    },
+    {
+     "E": 35.8,
+     "F": 16.8,
+     "P": 13.2,
+     "D": 12.3,
+     "M": 11.1,
+     "K": 10.7
+    },
+    {
+     "E": 36.3,
+     "F": 17.2,
+     "K": 13.5,
+     "D": 11.9,
+     "P": 11.7,
+     "M": 9.4
+    },
+    {
+     "E": 41.2,
+     "D": 16.0,
+     "K": 15.8,
+     "F": 13.3,
+     "P": 8.8,
+     "M": 5.0
+    },
+    {
+     "E": 40.4,
+     "F": 15.6,
+     "M": 12.3,
+     "D": 12.2,
+     "K": 11.8,
+     "P": 7.8
+    },
+    {
+     "E": 37.5,
+     "F": 18.2,
+     "D": 13.2,
+     "K": 12.2,
+     "P": 10.4,
+     "M": 8.5
+    },
+    {
+     "E": 39.1,
+     "M": 17.7,
+     "D": 14.0,
+     "F": 10.2,
+     "K": 9.9,
+     "P": 9.2
+    },
+    {
+     "E": 36.7,
+     "D": 20.8,
+     "F": 19.2,
+     "K": 10.7,
+     "P": 6.8,
+     "M": 5.8
+    },
+    {
+     "E": 45.6,
+     "D": 14.8,
+     "F": 14.1,
+     "K": 10.8,
+     "P": 9.5,
+     "M": 5.2
+    },
+    {
+     "E": 32.1,
+     "D": 20.3,
+     "F": 15.8,
+     "K": 11.4,
+     "M": 10.9,
+     "P": 9.5
+    }
+   ],
+   "type": [
+    {
+     "calculation-multi-step": 32.0,
+     "explain": 18.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "compare-suggest": 5.0,
+     "describe": 4.0,
+     "graph-gradient": 3.0,
+     "practical-evaluate": 3.0,
+     "practical-method": 3.0,
+     "define-state": 2.0,
+     "sketch-draw": 2.0,
+     "graph-plot": 1.0
+    },
+    {
+     "explain": 18.0,
+     "calculation-multi-step": 17.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 10.0,
+     "describe": 8.0,
+     "define-state": 7.0,
+     "show-that": 5.0,
+     "uncertainty-error": 4.0,
+     "sketch-draw": 2.0,
+     "practical-evaluate": 1.0,
+     "compare-suggest": 1.0
+    },
+    {
+     "calculation-multi-step": 18.0,
+     "mcq": 15.0,
+     "explain": 14.0,
+     "level-of-response": 12.0,
+     "show-that": 7.0,
+     "graph-gradient": 5.0,
+     "practical-method": 4.0,
+     "define-state": 4.0,
+     "practical-evaluate": 4.0,
+     "describe": 4.0,
+     "calculation-single-step": 3.0,
+     "other": 3.0,
+     "estimate": 3.0,
+     "derivation": 2.0,
+     "sketch-draw": 2.0
+    },
+    {
+     "calculation-multi-step": 18.0,
+     "mcq": 15.0,
+     "explain": 14.0,
+     "level-of-response": 12.0,
+     "describe": 9.0,
+     "estimate": 7.0,
+     "derivation": 6.0,
+     "show-that": 5.0,
+     "define-state": 4.0,
+     "graph-read": 3.0,
+     "sketch-draw": 2.0,
+     "graph-gradient": 2.0,
+     "practical-evaluate": 2.0,
+     "calculation-single-step": 1.0
+    },
+    {
+     "calculation-multi-step": 20.0,
+     "explain": 19.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "describe": 7.0,
+     "show-that": 5.0,
+     "graph-gradient": 4.0,
+     "define-state": 3.0,
+     "practical-method": 3.0,
+     "derivation": 2.0,
+     "uncertainty-error": 2.0,
+     "estimate": 2.0,
+     "calculation-single-step": 2.0,
+     "compare-suggest": 1.0,
+     "graph-plot": 1.0,
+     "sketch-draw": 1.0,
+     "graph-read": 1.0
+    },
+    {
+     "calculation-multi-step": 19.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "explain": 11.0,
+     "calculation-single-step": 6.0,
+     "practical-method": 6.0,
+     "compare-suggest": 6.0,
+     "describe": 6.0,
+     "sketch-draw": 5.0,
+     "uncertainty-error": 4.0,
+     "graph-gradient": 4.0,
+     "show-that": 4.0,
+     "define-state": 2.0
+    },
+    {
+     "calculation-multi-step": 17.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "show-that": 9.0,
+     "explain": 8.0,
+     "calculation-single-step": 7.0,
+     "graph-read": 6.0,
+     "define-state": 6.0,
+     "describe": 6.0,
+     "sketch-draw": 4.0,
+     "uncertainty-error": 4.0,
+     "compare-suggest": 3.0,
+     "graph-gradient": 3.0
+    },
+    {
+     "explain": 16.0,
+     "mcq": 15.0,
+     "calculation-multi-step": 13.0,
+     "level-of-response": 12.0,
+     "calculation-single-step": 10.0,
+     "compare-suggest": 7.0,
+     "define-state": 5.0,
+     "practical-method": 5.0,
+     "describe": 4.0,
+     "sketch-draw": 3.0,
+     "other": 2.0,
+     "graph-plot": 2.0,
+     "derivation": 2.0,
+     "graph-read": 2.0,
+     "graph-gradient": 2.0
+    },
+    {
+     "calculation-multi-step": 27.0,
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "explain": 10.0,
+     "show-that": 9.0,
+     "compare-suggest": 6.0,
+     "define-state": 6.0,
+     "calculation-single-step": 6.0,
+     "graph-plot": 2.0,
+     "describe": 2.0,
+     "other": 2.0,
+     "sketch-draw": 2.0,
+     "practical-method": 1.0
+    },
+    {
+     "mcq": 15.0,
+     "level-of-response": 12.0,
+     "calculation-multi-step": 11.0,
+     "sketch-draw": 10.0,
+     "describe": 10.0,
+     "explain": 8.0,
+     "calculation-single-step": 8.0,
+     "practical-evaluate": 6.0,
+     "define-state": 4.0,
+     "compare-suggest": 4.0,
+     "graph-gradient": 4.0,
+     "derivation": 3.0,
+     "show-that": 2.0,
+     "graph-plot": 2.0,
+     "other": 1.0
+    }
+   ]
+  },
+  "p3": {
+   "module": [
+    {
+     "6": 30.0,
+     "4": 28.6,
+     "3": 14.3,
+     "2": 11.4,
+     "5": 10.0,
+     "1": 5.7
+    },
+    {
+     "4": 35.7,
+     "6": 30.0,
+     "3": 17.1,
+     "5": 11.4,
+     "2": 4.3,
+     "1": 1.4
+    },
+    {
+     "4": 34.3,
+     "5": 25.7,
+     "6": 15.7,
+     "1": 10.0,
+     "2": 8.6,
+     "3": 5.7
+    },
+    {
+     "5": 25.7,
+     "6": 21.4,
+     "1": 20.0,
+     "4": 14.3,
+     "3": 11.4,
+     "2": 7.1
+    },
+    {
+     "6": 30.0,
+     "5": 22.9,
+     "3": 21.4,
+     "4": 15.7,
+     "2": 5.7,
+     "1": 4.3
+    },
+    {
+     "5": 32.9,
+     "4": 18.6,
+     "6": 17.1,
+     "1": 15.7,
+     "3": 12.9,
+     "2": 2.9
+    },
+    {
+     "5": 32.9,
+     "4": 25.7,
+     "6": 22.9,
+     "1": 14.3,
+     "3": 4.3
+    },
+    {
+     "5": 32.9,
+     "6": 25.7,
+     "4": 18.6,
+     "1": 11.4,
+     "3": 7.1,
+     "2": 4.3
+    },
+    {
+     "3": 21.4,
+     "4": 20.0,
+     "5": 20.0,
+     "1": 20.0,
+     "6": 15.7,
+     "2": 2.9
+    },
+    {
+     "6": 34.3,
+     "5": 22.9,
+     "4": 15.7,
+     "3": 14.3,
+     "1": 7.1,
+     "2": 5.7
+    }
+   ],
+   "kind": [
+    {
+     "E": 37.9,
+     "K": 18.6,
+     "F": 16.6,
+     "M": 10.7,
+     "D": 8.9,
+     "P": 7.4
+    },
+    {
+     "E": 36.8,
+     "K": 18.3,
+     "M": 14.1,
+     "P": 12.9,
+     "D": 10.0,
+     "F": 7.9
+    },
+    {
+     "E": 43.2,
+     "K": 26.0,
+     "M": 13.9,
+     "D": 9.3,
+     "P": 6.7,
+     "F": 1.0
+    },
+    {
+     "E": 39.1,
+     "P": 22.7,
+     "K": 16.8,
+     "M": 12.6,
+     "D": 5.2,
+     "F": 3.6
+    },
+    {
+     "E": 48.4,
+     "P": 16.0,
+     "F": 11.3,
+     "D": 9.4,
+     "M": 7.9,
+     "K": 7.1
+    },
+    {
+     "E": 37.5,
+     "K": 17.9,
+     "P": 16.4,
+     "M": 15.8,
+     "F": 6.2,
+     "D": 6.2
+    },
+    {
+     "E": 34.4,
+     "K": 18.7,
+     "M": 16.4,
+     "P": 13.7,
+     "D": 9.5,
+     "F": 7.2
+    },
+    {
+     "E": 28.3,
+     "K": 21.1,
+     "F": 16.5,
+     "M": 13.0,
+     "D": 12.6,
+     "P": 8.3
+    },
+    {
+     "E": 31.5,
+     "K": 22.6,
+     "P": 19.3,
+     "D": 10.7,
+     "M": 10.1,
+     "F": 5.7
+    },
+    {
+     "E": 31.5,
+     "K": 17.1,
+     "F": 15.7,
+     "P": 13.7,
+     "D": 13.6,
+     "M": 8.3
+    }
+   ],
+   "type": [
+    {
+     "explain": 17.1,
+     "level-of-response": 17.1,
+     "calculation-multi-step": 14.3,
+     "calculation-single-step": 12.9,
+     "show-that": 11.4,
+     "sketch-draw": 5.7,
+     "graph-gradient": 5.7,
+     "practical-evaluate": 4.3,
+     "derivation": 4.3,
+     "graph-plot": 2.9,
+     "graph-read": 2.9,
+     "define-state": 1.4
+    },
+    {
+     "calculation-multi-step": 22.9,
+     "level-of-response": 17.1,
+     "show-that": 14.3,
+     "calculation-single-step": 14.3,
+     "sketch-draw": 8.6,
+     "practical-method": 5.7,
+     "graph-gradient": 5.7,
+     "define-state": 2.9,
+     "graph-plot": 2.9,
+     "explain": 2.9,
+     "practical-evaluate": 1.4,
+     "uncertainty-error": 1.4
+    },
+    {
+     "calculation-multi-step": 20.0,
+     "level-of-response": 17.1,
+     "show-that": 17.1,
+     "explain": 14.3,
+     "calculation-single-step": 8.6,
+     "uncertainty-error": 8.6,
+     "practical-evaluate": 5.7,
+     "sketch-draw": 2.9,
+     "derivation": 2.9,
+     "graph-plot": 2.9
+    },
+    {
+     "calculation-multi-step": 20.0,
+     "level-of-response": 17.1,
+     "explain": 14.3,
+     "calculation-single-step": 8.6,
+     "show-that": 7.1,
+     "graph-gradient": 5.7,
+     "compare-suggest": 4.3,
+     "other": 4.3,
+     "sketch-draw": 4.3,
+     "define-state": 4.3,
+     "uncertainty-error": 2.9,
+     "graph-plot": 2.9,
+     "derivation": 1.4,
+     "estimate": 1.4,
+     "graph-read": 1.4
+    },
+    {
+     "calculation-multi-step": 24.3,
+     "show-that": 20.0,
+     "level-of-response": 17.1,
+     "explain": 12.9,
+     "sketch-draw": 8.6,
+     "calculation-single-step": 8.6,
+     "uncertainty-error": 5.7,
+     "derivation": 2.9
+    },
+    {
+     "show-that": 17.1,
+     "calculation-multi-step": 17.1,
+     "level-of-response": 17.1,
+     "calculation-single-step": 15.7,
+     "explain": 15.7,
+     "sketch-draw": 5.7,
+     "graph-gradient": 4.3,
+     "graph-read": 2.9,
+     "uncertainty-error": 2.9,
+     "define-state": 1.4
+    },
+    {
+     "level-of-response": 17.1,
+     "explain": 14.3,
+     "calculation-multi-step": 12.9,
+     "calculation-single-step": 10.0,
+     "show-that": 7.1,
+     "estimate": 7.1,
+     "graph-read": 5.7,
+     "uncertainty-error": 4.3,
+     "define-state": 4.3,
+     "sketch-draw": 4.3,
+     "practical-method": 2.9,
+     "practical-evaluate": 2.9,
+     "describe": 2.9,
+     "graph-gradient": 2.9,
+     "graph-plot": 1.4
+    },
+    {
+     "level-of-response": 17.1,
+     "explain": 14.3,
+     "uncertainty-error": 10.0,
+     "calculation-single-step": 8.6,
+     "show-that": 7.1,
+     "sketch-draw": 5.7,
+     "define-state": 5.7,
+     "compare-suggest": 5.7,
+     "calculation-multi-step": 5.7,
+     "derivation": 4.3,
+     "estimate": 4.3,
+     "practical-method": 2.9,
+     "graph-gradient": 2.9,
+     "describe": 2.9,
+     "graph-area": 2.9
+    },
+    {
+     "calculation-multi-step": 20.0,
+     "level-of-response": 17.1,
+     "explain": 14.3,
+     "define-state": 7.1,
+     "graph-plot": 7.1,
+     "show-that": 5.7,
+     "calculation-single-step": 4.3,
+     "practical-method": 4.3,
+     "describe": 4.3,
+     "graph-read": 4.3,
+     "derivation": 2.9,
+     "practical-evaluate": 2.9,
+     "graph-gradient": 2.9,
+     "uncertainty-error": 2.9
+    },
+    {
+     "calculation-multi-step": 28.6,
+     "explain": 28.6,
+     "level-of-response": 17.1,
+     "uncertainty-error": 4.3,
+     "derivation": 4.3,
+     "compare-suggest": 2.9,
+     "practical-method": 2.9,
+     "practical-evaluate": 2.9,
+     "define-state": 2.9,
+     "calculation-single-step": 2.9,
+     "graph-plot": 1.4,
+     "graph-read": 1.4
+    }
+   ]
+  },
+  "moves": {
+   "chain": [
+    29.3,
+    19.3,
+    22.6,
+    25.2,
+    17.4,
+    29.3,
+    23.3,
+    17.8,
+    24.8,
+    24.4
+   ],
+   "explain-chain": [
+    25.9,
+    20.7,
+    17.8,
+    17.0,
+    17.4,
+    18.1,
+    17.4,
+    25.2,
+    11.5,
+    32.6
+   ],
+   "plan": [
+    10.7,
+    12.6,
+    10.4,
+    11.9,
+    5.6,
+    8.1,
+    8.9,
+    7.0,
+    10.0,
+    4.1
+   ],
+   "linearise": [
+    9.6,
+    10.7,
+    12.2,
+    9.3,
+    8.9,
+    10.7,
+    10.7,
+    10.0,
+    10.4,
+    2.6
+   ],
+   "uncertainty": [
+    3.3,
+    11.9,
+    6.7,
+    7.0,
+    2.6,
+    4.8,
+    4.8,
+    5.9,
+    7.4,
+    8.5
+   ],
+   "evaluate": [
+    10.0,
+    13.3,
+    7.4,
+    8.1,
+    4.4,
+    5.6,
+    4.4,
+    14.8,
+    11.1,
+    14.8
+   ],
+   "ratio": [
+    6.7,
+    7.0,
+    4.8,
+    10.4,
+    13.0,
+    4.8,
+    13.3,
+    4.4,
+    8.9,
+    4.1
+   ],
+   "given-formula": [
+    2.2,
+    0.0,
+    7.0,
+    10.4,
+    5.9,
+    5.2,
+    4.1,
+    4.1,
+    1.5,
+    3.0
+   ],
+   "exponential": [
+    3.0,
+    4.1,
+    2.6,
+    4.1,
+    3.0,
+    8.1,
+    4.4,
+    4.1,
+    5.6,
+    4.1
+   ]
+  },
+  "subsec_presence": {
+   "1.1.1": 10,
+   "1.1.2": 9,
+   "1.1.3": 10,
+   "1.1.4": 10,
+   "2.1.1": 5,
+   "2.1.2": 10,
+   "2.2.1": 10,
+   "2.3.1": 10,
+   "3.1.1": 10,
+   "3.1.2": 10,
+   "3.1.3": 9,
+   "3.2.1": 10,
+   "3.2.2": 8,
+   "3.2.3": 10,
+   "3.2.4": 8,
+   "3.3.1": 10,
+   "3.3.2": 9,
+   "3.3.3": 10,
+   "3.4.1": 9,
+   "3.4.2": 10,
+   "3.5.1": 10,
+   "3.5.2": 9,
+   "4.1.1": 9,
+   "4.1.2": 8,
+   "4.2.1": 4,
+   "4.2.2": 7,
+   "4.2.3": 9,
+   "4.2.4": 10,
+   "4.2.5": 10,
+   "4.3.1": 8,
+   "4.3.2": 9,
+   "4.3.3": 10,
+   "4.4.1": 10,
+   "4.4.2": 9,
+   "4.4.3": 10,
+   "4.4.4": 10,
+   "4.5.1": 10,
+   "4.5.2": 9,
+   "4.5.3": 7,
+   "5.1.1": 9,
+   "5.1.2": 10,
+   "5.1.3": 9,
+   "5.1.4": 10,
+   "5.2.1": 8,
+   "5.2.2": 10,
+   "5.3.1": 10,
+   "5.3.2": 7,
+   "5.3.3": 10,
+   "5.4.1": 7,
+   "5.4.2": 10,
+   "5.4.3": 10,
+   "5.4.4": 9,
+   "5.5.1": 9,
+   "5.5.2": 10,
+   "5.5.3": 10,
+   "6.1.1": 8,
+   "6.1.2": 6,
+   "6.1.3": 10,
+   "6.2.1": 8,
+   "6.2.2": 6,
+   "6.2.3": 9,
+   "6.2.4": 7,
+   "6.3.1": 9,
+   "6.3.2": 9,
+   "6.3.3": 10,
+   "6.4.1": 9,
+   "6.4.2": 10,
+   "6.4.3": 10,
+   "6.4.4": 10,
+   "6.5.1": 10,
+   "6.5.2": 9,
+   "6.5.3": 9
+  },
+  "outcome_presence": {
+   "1.1.1(a)": 10,
+   "1.1.1(b)": 2,
+   "1.1.2(a)": 9,
+   "1.1.2(c)": 4,
+   "1.1.3(a)": 6,
+   "1.1.3(b)": 7,
+   "1.1.3(c)": 8,
+   "1.1.3(d)": 10,
+   "1.1.3(d)(i)": 3,
+   "1.1.3(d)(ii)": 10,
+   "1.1.4(a)": 7,
+   "1.1.4(b)": 3,
+   "1.1.4(c)": 5,
+   "1.1.4(d)": 10,
+   "1.1.4(e)": 6,
+   "2.1.1(a)": 1,
+   "2.1.1(b)": 4,
+   "2.1.2(a)": 10,
+   "2.1.2(b)": 9,
+   "2.1.2(c)": 2,
+   "2.1.2(d)": 4,
+   "2.1.2(e)": 4,
+   "2.1.2(f)": 5,
+   "2.2.1(a)": 7,
+   "2.2.1(b)": 6,
+   "2.2.1(c)": 10,
+   "2.2.1(d)": 9,
+   "2.3.1(a)": 5,
+   "2.3.1(b)": 6,
+   "2.3.1(c)": 3,
+   "2.3.1(d)": 9,
+   "3.1.1(a)": 5,
+   "3.1.1(b)": 6,
+   "3.1.1(c)": 3,
+   "3.1.1(d)": 7,
+   "3.1.2(a)(i)": 10,
+   "3.1.2(a)(ii)": 1,
+   "3.1.2(b)(i)": 3,
+   "3.1.2(b)(ii)": 3,
+   "3.1.2(c)": 7,
+   "3.1.3(a)": 8,
+   "3.1.3(b)": 9,
+   "3.2.1(a)": 10,
+   "3.2.1(c)": 5,
+   "3.2.1(d)": 8,
+   "3.2.1(e)": 10,
+   "3.2.2(a)": 4,
+   "3.2.2(b)": 5,
+   "3.2.2(c)": 6,
+   "3.2.2(d)(i)": 5,
+   "3.2.2(d)(ii)": 1,
+   "3.2.3(a)": 4,
+   "3.2.3(b)": 4,
+   "3.2.3(c)": 6,
+   "3.2.3(d)": 5,
+   "3.2.3(e)": 9,
+   "3.2.3(f)": 6,
+   "3.2.4(a)": 8,
+   "3.2.4(b)": 4,
+   "3.2.4(c)": 7,
+   "3.3.1(a)": 1,
+   "3.3.1(b)": 4,
+   "3.3.1(c)": 9,
+   "3.3.1(d)": 6,
+   "3.3.1(e)": 5,
+   "3.3.2(a)": 8,
+   "3.3.2(b)": 6,
+   "3.3.2(c)": 4,
+   "3.3.3(a)": 9,
+   "3.3.3(b)": 4,
+   "3.3.3(c)": 8,
+   "3.4.1(a)": 1,
+   "3.4.1(b)": 3,
+   "3.4.1(c)": 7,
+   "3.4.1(d)(i)": 4,
+   "3.4.1(d)(ii)": 2,
+   "3.4.2(a)": 5,
+   "3.4.2(b)": 6,
+   "3.4.2(c)": 8,
+   "3.4.2(d)(i)": 7,
+   "3.4.2(d)(ii)": 2,
+   "3.4.2(e)": 3,
+   "3.4.2(f)": 3,
+   "3.5.1(a)": 8,
+   "3.5.1(b)": 8,
+   "3.5.1(c)": 9,
+   "3.5.1(d)": 4,
+   "3.5.1(e)": 5,
+   "3.5.2(a)": 9,
+   "3.5.2(b)": 6,
+   "3.5.2(c)": 5,
+   "4.1.1(a)": 6,
+   "4.1.1(b)": 1,
+   "4.1.1(c)": 5,
+   "4.1.1(d)": 3,
+   "4.1.1(e)": 3,
+   "4.1.1(f)": 3,
+   "4.1.1(g)": 1,
+   "4.1.2(a)": 5,
+   "4.1.2(b)": 6,
+   "4.1.2(c)": 2,
+   "4.2.1(a)": 1,
+   "4.2.1(b)": 3,
+   "4.2.2(a)": 1,
+   "4.2.2(b)": 2,
+   "4.2.2(c)": 2,
+   "4.2.2(d)": 4,
+   "4.2.2(e)": 2,
+   "4.2.3(a)": 8,
+   "4.2.3(b)": 1,
+   "4.2.3(c)(i)": 6,
+   "4.2.3(d)": 5,
+   "4.2.4(a)(i)": 9,
+   "4.2.4(a)(ii)": 5,
+   "4.2.4(b)": 2,
+   "4.2.4(c)": 4,
+   "4.2.5(a)": 9,
+   "4.2.5(b)": 7,
+   "4.2.5(c)": 3,
+   "4.3.1(a)": 7,
+   "4.3.1(b)": 6,
+   "4.3.1(c)": 3,
+   "4.3.1(d)": 2,
+   "4.3.1(e)": 7,
+   "4.3.1(f)": 3,
+   "4.3.2(a)": 3,
+   "4.3.2(b)": 2,
+   "4.3.2(c)(i)": 8,
+   "4.3.2(c)(ii)": 4,
+   "4.3.3(a)": 2,
+   "4.3.3(b)": 10,
+   "4.3.3(c)(i)": 8,
+   "4.4.1(a)": 1,
+   "4.4.1(b)(i)": 5,
+   "4.4.1(b)(ii)": 5,
+   "4.4.1(c)": 8,
+   "4.4.1(d)": 9,
+   "4.4.1(e)": 3,
+   "4.4.1(f)(i)": 5,
+   "4.4.1(f)(ii)": 1,
+   "4.4.1(f)(iii)": 1,
+   "4.4.1(g)": 8,
+   "4.4.2(a)": 4,
+   "4.4.2(b)": 3,
+   "4.4.2(c)": 4,
+   "4.4.2(d)": 5,
+   "4.4.2(d)(ii)": 1,
+   "4.4.2(e)": 4,
+   "4.4.3(a)(i)": 6,
+   "4.4.3(a)(ii)": 1,
+   "4.4.3(b)": 3,
+   "4.4.3(c)": 9,
+   "4.4.3(d)": 9,
+   "4.4.3(e)": 5,
+   "4.4.3(f)": 3,
+   "4.4.3(g)(i)": 7,
+   "4.4.3(g)(ii)": 1,
+   "4.4.4(a)": 4,
+   "4.4.4(b)": 3,
+   "4.4.4(c)": 3,
+   "4.4.4(d)": 5,
+   "4.4.4(e)(i)": 10,
+   "4.4.4(e)(ii)": 4,
+   "4.4.4(f)": 5,
+   "4.4.4(g)": 8,
+   "4.5.1(a)": 2,
+   "4.5.1(b)": 2,
+   "4.5.1(c)": 10,
+   "4.5.1(d)": 9,
+   "4.5.1(e)(i)": 2,
+   "4.5.1(e)(ii)": 1,
+   "4.5.2(a)(i)": 2,
+   "4.5.2(a)(ii)": 1,
+   "4.5.2(b)": 6,
+   "4.5.2(c)": 8,
+   "4.5.2(d)": 7,
+   "4.5.2(e)": 5,
+   "4.5.2(f)": 1,
+   "4.5.3(a)": 4,
+   "4.5.3(b)": 3,
+   "4.5.3(c)": 6,
+   "5.1.1(a)": 4,
+   "5.1.1(b)": 1,
+   "5.1.1(c)": 1,
+   "5.1.1(d)": 9,
+   "5.1.2(a)": 4,
+   "5.1.2(b)": 6,
+   "5.1.2(d)": 8,
+   "5.1.2(e)": 3,
+   "5.1.2(f)": 3,
+   "5.1.2(g)": 7,
+   "5.1.3(a)": 9,
+   "5.1.3(b)(i)": 2,
+   "5.1.3(c)": 7,
+   "5.1.3(d)(i)": 2,
+   "5.1.4(a)": 8,
+   "5.1.4(b)": 5,
+   "5.1.4(c)": 5,
+   "5.1.4(d)(i)": 9,
+   "5.1.4(d)(ii)": 2,
+   "5.1.4(d)(iii)": 2,
+   "5.1.4(e)": 4,
+   "5.1.4(f)": 6,
+   "5.1.4(g)": 1,
+   "5.1.4(h)": 9,
+   "5.1.4(i)": 5,
+   "5.2.1(a)": 1,
+   "5.2.1(b)": 4,
+   "5.2.1(c)": 7,
+   "5.2.2(a)": 7,
+   "5.2.2(b)": 6,
+   "5.2.2(c)": 2,
+   "5.2.2(d)(i)": 10,
+   "5.3.1(a)": 2,
+   "5.3.1(b)": 9,
+   "5.3.1(c)(i)": 10,
+   "5.3.1(c)(ii)": 5,
+   "5.3.1(d)": 3,
+   "5.3.1(e)": 8,
+   "5.3.1(f)": 5,
+   "5.3.1(g)": 3,
+   "5.3.2(a)": 7,
+   "5.3.2(b)": 2,
+   "5.3.3(a)": 4,
+   "5.3.3(b)(i)": 8,
+   "5.3.3(c)": 6,
+   "5.3.3(d)": 6,
+   "5.3.3(e)": 4,
+   "5.4.1(a)": 1,
+   "5.4.1(b)": 3,
+   "5.4.1(c)": 3,
+   "5.4.1(d)": 2,
+   "5.4.2(a)": 6,
+   "5.4.2(b)": 9,
+   "5.4.2(c)": 3,
+   "5.4.3(a)": 6,
+   "5.4.3(b)": 6,
+   "5.4.3(c)": 4,
+   "5.4.3(d)": 5,
+   "5.4.3(e)": 5,
+   "5.4.4(a)": 2,
+   "5.4.4(b)": 7,
+   "5.4.4(c)": 1,
+   "5.4.4(d)": 9,
+   "5.4.4(e)": 3,
+   "5.5.1(b)": 3,
+   "5.5.1(c)": 4,
+   "5.5.1(d)": 3,
+   "5.5.1(e)": 5,
+   "5.5.1(f)": 6,
+   "5.5.1(g)": 5,
+   "5.5.2(a)": 5,
+   "5.5.2(b)": 3,
+   "5.5.2(c)": 6,
+   "5.5.2(d)": 8,
+   "5.5.2(e)": 3,
+   "5.5.2(f)": 5,
+   "5.5.2(g)": 5,
+   "5.5.2(h)": 9,
+   "5.5.2(i)": 9,
+   "5.5.2(j)": 7,
+   "5.5.2(k)": 4,
+   "5.5.3(a)": 7,
+   "5.5.3(b)": 4,
+   "5.5.3(c)": 5,
+   "5.5.3(d)": 3,
+   "5.5.3(e)": 7,
+   "5.5.3(f)": 9,
+   "5.5.3(g)": 6,
+   "5.5.3(h)": 3,
+   "5.5.3(i)": 3,
+   "5.5.3(j)": 3,
+   "5.5.3(k)": 3,
+   "5.5.3(l)": 2,
+   "5.5.3(m)": 2,
+   "5.5.3(n)": 4,
+   "5.5.3(o)": 2,
+   "6.1.1(a)": 7,
+   "6.1.1(b)": 1,
+   "6.1.1(c)": 3,
+   "6.1.1(d)": 5,
+   "6.1.1(e)(i)": 2,
+   "6.1.2(a)": 2,
+   "6.1.2(b)": 6,
+   "6.1.2(c)": 1,
+   "6.1.3(a)(i)": 4,
+   "6.1.3(a)(ii)": 3,
+   "6.1.3(b)": 10,
+   "6.1.3(c)": 9,
+   "6.1.3(d)": 4,
+   "6.1.3(e)": 5,
+   "6.2.1(a)": 2,
+   "6.2.1(b)": 2,
+   "6.2.1(c)": 5,
+   "6.2.1(d)": 5,
+   "6.2.2(a)": 4,
+   "6.2.2(b)": 2,
+   "6.2.2(c)": 2,
+   "6.2.3(a)": 8,
+   "6.2.3(b)": 6,
+   "6.2.3(c)": 7,
+   "6.2.4(a)": 1,
+   "6.2.4(b)": 6,
+   "6.2.4(c)": 2,
+   "6.2.4(d)": 1,
+   "6.2.4(e)": 2,
+   "6.3.1(a)": 2,
+   "6.3.1(b)": 2,
+   "6.3.1(c)": 6,
+   "6.3.1(d)": 3,
+   "6.3.1(e)(i)": 5,
+   "6.3.1(e)(ii)": 2,
+   "6.3.2(a)": 8,
+   "6.3.2(b)": 6,
+   "6.3.2(c)": 3,
+   "6.3.3(a)": 6,
+   "6.3.3(b)": 6,
+   "6.3.3(c)": 10,
+   "6.3.3(d)(i)": 9,
+   "6.3.3(d)(ii)": 1,
+   "6.3.3(e)": 4,
+   "6.3.3(f)(i)": 5,
+   "6.3.3(f)(ii)": 3,
+   "6.4.1(a)": 3,
+   "6.4.1(c)": 2,
+   "6.4.1(d)": 5,
+   "6.4.1(e)": 4,
+   "6.4.1(f)": 6,
+   "6.4.1(g)": 4,
+   "6.4.2(a)": 2,
+   "6.4.2(b)": 3,
+   "6.4.2(c)": 3,
+   "6.4.2(d)": 5,
+   "6.4.2(e)": 1,
+   "6.4.2(f)": 3,
+   "6.4.2(g)": 2,
+   "6.4.2(h)": 7,
+   "6.4.2(i)": 5,
+   "6.4.2(j)": 4,
+   "6.4.2(k)": 1,
+   "6.4.2(l)": 1,
+   "6.4.3(a)": 4,
+   "6.4.3(b)(i)": 8,
+   "6.4.3(b)(ii)": 6,
+   "6.4.3(c)": 7,
+   "6.4.3(d)": 7,
+   "6.4.3(e)(i)": 10,
+   "6.4.3(e)(ii)": 1,
+   "6.4.3(f)(i)": 7,
+   "6.4.3(f)(ii)": 1,
+   "6.4.3(g)": 1,
+   "6.4.3(h)": 2,
+   "6.4.4(a)": 8,
+   "6.4.4(b)": 6,
+   "6.4.4(c)": 7,
+   "6.4.4(d)": 7,
+   "6.4.4(e)": 3,
+   "6.4.4(f)": 1,
+   "6.4.4(g)": 5,
+   "6.4.4(h)": 4,
+   "6.4.4(i)": 2,
+   "6.4.4(j)": 8,
+   "6.4.4(k)": 5,
+   "6.5.1(a)": 2,
+   "6.5.1(b)": 4,
+   "6.5.1(c)": 6,
+   "6.5.1(d)": 6,
+   "6.5.1(e)": 1,
+   "6.5.1(f)": 4,
+   "6.5.1(g)": 3,
+   "6.5.2(a)": 4,
+   "6.5.2(b)": 3,
+   "6.5.2(c)": 1,
+   "6.5.2(d)": 6,
+   "6.5.2(e)": 6,
+   "6.5.3(a)": 3,
+   "6.5.3(b)": 3,
+   "6.5.3(c)": 3,
+   "6.5.3(d)": 5,
+   "6.5.3(e)": 6,
+   "6.5.3(f)": 3,
+   "6.5.3(g)": 4
+  },
+  "novelty": [
+   [
+    "specimen",
+    198,
+    198
+   ],
+   [
+    "jun2017",
+    187,
+    72
+   ],
+   [
+    "jun2018",
+    172,
+    41
+   ],
+   [
+    "jun2019",
+    173,
+    25
+   ],
+   [
+    "nov2020",
+    173,
+    15
+   ],
+   [
+    "nov2021",
+    179,
+    9
+   ],
+   [
+    "jun2022",
+    189,
+    10
+   ],
+   [
+    "jun2023",
+    187,
+    5
+   ],
+   [
+    "jun2024",
+    190,
+    5
+   ],
+   [
+    "jun2025",
+    191,
+    2
+   ]
+  ],
+  "order": [
+   "specimen",
+   "jun2017",
+   "jun2018",
+   "jun2019",
+   "nov2020",
+   "nov2021",
+   "jun2022",
+   "jun2023",
+   "jun2024",
+   "jun2025"
+  ]
+ },
+ "prose": {
+  "stable_sub": "Measured across all 10 series (the specimen and nine real series to June 2025, 30 papers): the overall shape of each paper barely changes; the exact questions do.",
+  "novelty_note": "Learning outcomes tested for the first time fell from 72 in June 2017 to between 2 and 10 in each series since November 2021, and just 2 in June 2025. New papers bring new settings and new mixes of familiar points, not new content.",
+  "outcome_note": "Each series tests about 184 of the 399 learning outcomes (172–198). Only 17 come up in all 10 series, most appear in 3–8, and 17 have never been tested.",
+  "moves_sub": "The share of each series' marks needing a given step shifts more than the content: explanations range from 12% to 33%, judging from data from 4% to 15%, and using a given formula from 0% to 10%.",
+  "certain": [
+   "Papers 1 and 2: 15 one-mark multiple-choice questions each. Every paper, Paper 3 included, has two six-mark questions (12 marks).",
+   "Paper 1: about half Module 5 (51%, range 41–60%) and a third Module 3 (35%, range 26–45%).",
+   "Paper 2: about half Module 6 (53%, range 42–60%) and 38% Module 4 (range 33–47%).",
+   "Paper 3: every module, with Modules 4, 5 and 6 about 23–24% each, Module 3 13% and practical skills (Module 1) 11%.",
+   "About 37% of the knowledge marks on each paper depend on equations; 36 of the 72 sub-sections of the specification came up in all 10 series and 20 more in 9."
+  ],
+  "unknown": [
+   "Which points within a topic: most learning outcomes appear in only 3–8 of the 10 series.",
+   "The setting: contexts are new almost every time, while the physics underneath is familiar.",
+   "The mix of steps: judging from data has ranged from 4% to 15% of a series' marks, and given formulae from 0% to 10%.",
+   "The 17 never-tested outcomes and 39 tested only once can still be examined.",
+   "Topics are not rotated out: a sub-section tested last series came up again 91% of the time (77% if it wasn't), so don't skip anything because it was just examined."
+  ],
+  "bounds_sub": "The A level grade comes from your total out of 270 (Paper 1 100 + Paper 2 100 + Paper 3 70); only the A level has an A*, and the paper-by-paper boundaries are just a guide.",
+  "bounds_note": "The A* boundary has ranged from 206 (June 2025) to 230 (June 2019), 76–85% of 270, and has stayed at 206–211 since 2022. The A boundary has ranged from 175 (June 2024) to 204 (June 2019), and 175–182 since 2022. June 2019 was the highest series for every grade from A* to E.",
+  "papers_title": "The three papers reward different things",
+  "papers_note": "Papers 1 and 2 share a format (15 multiple-choice questions, then structured questions) but not content: Paper 1 is mechanics and Module 5, Paper 2 is circuits, waves and Module 6, with more describing (6% of its marks, against 3% on Paper 1). Paper 3 has no multiple choice, more six-mark, show-that and uncertainty marks, and 37% of its marks are rated hard, against about 22% on Papers 1 and 2.",
+  "diff_note": "On average a paper has about 22 hard marks on Papers 1 and 2 and 26 on the 70-mark Paper 3. Counting hard marks across all three papers, the toughest series were the Specimen (93), June 2017 (82) and June 2025 (80); the gentlest were June 2023 (55), June 2018 (59) and November 2021 (60). Practise on the gentle ones first and keep the hard ones as mocks.",
+  "prac_sub": "About 22% of all A level marks (605 of 2700) test practical skills such as planning, analysis, uncertainty and evaluation, mostly inside other topics; 202 marks are set on Module 1 itself.",
+  "units_sub": "Power-of-ten, prefix or unit-conversion slips are named in the mark schemes or listed pitfalls of 158 of the 1302 A level question parts.",
+  "eq_sub": "Equations used across all 30 A level papers: 931 of the 1302 question parts need at least one.",
+  "afl_sub": "Advice taken from the examiners' reports on 24 A level papers (Papers 1, 2 and 3, June 2018 to June 2025), rewritten as short tips."
+ }
+}

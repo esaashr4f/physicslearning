@@ -288,7 +288,7 @@
     },
     {
      "understand": "Pythagoras gives the size, tan gives the angle.",
-     "write": "R = √(9.0² + 4.2²) = 9.9 m s⁻¹ — show the substitution, and take the square root at the end."
+     "write": "R = √(9.0² + 4.2²) = 9.9 m s⁻¹; show the substitution, and take the square root at the end."
     }
    ],
    "traps": [
@@ -344,7 +344,7 @@
     },
     {
      "wrong": "If an object is momentarily at rest it has no acceleration.",
-     "right": "At the top of a throw or the bottom of a dive the velocity is zero but the resultant force — and the acceleration — is not."
+     "right": "At the top of a throw or the bottom of a dive the velocity is zero but the resultant force, and the acceleration, is not."
     },
     {
      "wrong": "Air resistance makes the v–t line 'less steep'.",
@@ -559,7 +559,7 @@
     "Constant acceleration means velocity climbs (or falls) at a steady rate: an object accelerating at 3 m s⁻² gains 3 m s⁻¹ every second. Because the velocity grows evenly, its average over any interval is just halfway between the start and end values. Those two ideas are all the suvat equations really say.",
     "Near Earth's surface, with air resistance negligible, every object falls with the same acceleration g ≈ 9.81 m s⁻². A heavier object has more weight, but also more mass to get moving, and the two cancel. That is why a ball dropped 2.0 m always takes about 0.64 s, whatever its mass.",
     "A car's stopping distance has two parts. While the driver reacts, the car keeps going at full speed: thinking distance = speed × reaction time, so it doubles if speed doubles. Once the brakes are on, the car decelerates steadily; from v² = u² + 2as the braking distance grows with speed squared, so doubling speed quadruples it.",
-    "Measuring g is a timing problem. The drop takes a fraction of a second, comparable with human reaction time (about 0.2 s), so electronic timing — an electromagnet release and a trapdoor, or light gates to a timer — makes a big difference. Plotting a graph that should be a straight line (such as h against t²) lets you get g from the gradient and spot systematic errors.",
+    "Measuring g is a timing problem. The drop takes a fraction of a second, comparable with human reaction time (about 0.2 s), so electronic timing, an electromagnet release and a trapdoor, or light gates to a timer, makes a big difference. Plotting a graph that should be a straight line (such as h against t²) lets you get g from the gradient and spot systematic errors.",
     "In Module 6 the same equations describe an electron between charged plates: the uniform field gives a constant acceleration a = eE/m, so suvat gives its time between the plates or how far it travels before stopping, and sideways it moves exactly like a horizontally launched projectile."
    ],
    "buildup": [
@@ -567,7 +567,7 @@
     "2. Because velocity changes evenly, the average velocity is (u + v)/2, so s = ½(u + v)t.",
     "3. Substitute v = u + at into that: s = ½(u + u + at)t = ut + ½at².",
     "4. Eliminate t using t = (v − u)/a: s = ½(u + v)(v − u)/a, which rearranges to v² = u² + 2as.",
-    "5. For free fall from rest (u = 0, a = g): h = ½gt², so t² = (2/g)h — a straight line through the origin with gradient 2/g.",
+    "5. For free fall from rest (u = 0, a = g): h = ½gt², so t² = (2/g)h; a straight line through the origin with gradient 2/g.",
     "6. For braking to rest at constant deceleration a: 0 = u² − 2as, so braking distance s = u²/2a ∝ u²; thinking distance = u × reaction time ∝ u."
    ],
    "misconceptions": [
@@ -784,7 +784,7 @@
     },
     {
      "understand": "From rest, final velocity is twice the average.",
-     "write": "From s = ½(u + v)t with u = 0: v = 2s/t — make v the subject; s = ½vt alone is not accepted."
+     "write": "From s = ½(u + v)t with u = 0: v = 2s/t; make v the subject; s = ½vt alone is not accepted."
     },
     {
      "understand": "A straight-line graph needs the equation in y = mx + c form.",
@@ -830,8 +830,8 @@
     "3.1.3(b)"
    ],
    "idea": [
-    "Drop one ball and fire another sideways from the same height at the same moment: they land together. Gravity pulls both down identically; the sideways speed of the second ball does nothing to its fall. That experiment captures the whole topic — a projectile is two separate motions happening at once.",
-    "Sideways, nothing pushes or pulls (ignoring air), so the horizontal velocity never changes. Vertically, it is just free fall: the upward velocity shrinks by 9.81 m s⁻¹ every second, reaches zero at the top, then grows downwards. At the peak the ball still moves — it has its full horizontal velocity — so its speed is at a minimum, not zero.",
+    "Drop one ball and fire another sideways from the same height at the same moment: they land together. Gravity pulls both down identically; the sideways speed of the second ball does nothing to its fall. That experiment captures the whole topic; a projectile is two separate motions happening at once.",
+    "Sideways, nothing pushes or pulls (ignoring air), so the horizontal velocity never changes. Vertically, it is just free fall: the upward velocity shrinks by 9.81 m s⁻¹ every second, reaches zero at the top, then grows downwards. At the peak the ball still moves, it has its full horizontal velocity, so its speed is at a minimum, not zero.",
     "To solve a projectile problem, split the launch velocity into components, use the vertical motion to find the time of flight (because that is where the acceleration is), and then use that time with the constant horizontal velocity to find how far it goes. Landing velocity is rebuilt from its two components with Pythagoras.",
     "Air resistance breaks the symmetry. It opposes the motion, so it slows the horizontal speed too. The real path is lower everywhere, peaks sooner and comes down more steeply than the ideal parabola.",
     "The same split into independent directions returns in Module 6: an electron fired between charged plates keeps its horizontal velocity while the field gives it a constant sideways acceleration, so its path is a parabola, and in Module 5 an object released from a circular ride leaves along the tangent and then falls as a projectile."
@@ -854,7 +854,7 @@
     },
     {
      "wrong": "Kinetic energy at the ground comes from the vertical velocity.",
-     "right": "KE uses the full speed — combine horizontal and vertical components (jun2023 Paper 2 Q3(c))."
+     "right": "KE uses the full speed; combine horizontal and vertical components (jun2023 Paper 2 Q3(c))."
     },
     {
      "wrong": "With air resistance the path is just a scaled-down copy.",
@@ -866,7 +866,7 @@
     }
    ],
    "sim": "projectile",
-   "sim_guide": "Launch at a fixed speed and vary the angle: note that 30° and 60° land at the same place but with different flight times and landing angles. Switch on air resistance and compare the paths — the peak moves earlier and the descent becomes steeper.",
+   "sim_guide": "Launch at a fixed speed and vary the angle: note that 30° and 60° land at the same place but with different flight times and landing angles. Switch on air resistance and compare the paths; the peak moves earlier and the descent becomes steeper.",
    "exam_shapes": [
     {
      "shape": "Resolve the launch velocity, then maximum height or time to the top",
@@ -1073,7 +1073,7 @@
     "3.5.1(a)"
    ],
    "idea": [
-    "Objects don't need a force to keep moving; they need a force to change how they are moving. A puck on ice glides on because almost nothing acts on it. So whenever velocity is constant — at rest, or cruising steadily — the forces on the object add to zero. Whenever velocity changes, in size or direction, there is a resultant force, and it points the way the velocity is changing.",
+    "Objects don't need a force to keep moving; they need a force to change how they are moving. A puck on ice glides on because almost nothing acts on it. So whenever velocity is constant, at rest, or cruising steadily, the forces on the object add to zero. Whenever velocity changes, in size or direction, there is a resultant force, and it points the way the velocity is changing.",
     "How much the velocity changes depends on mass: the same push gives a small trolley a big acceleration and a loaded one a small acceleration. That is F = ma, where F is the resultant of all forces, not any single one. More fundamentally, the resultant force equals the rate at which momentum changes; F = ma is the version for a fixed mass.",
     "Forces come in pairs because they are interactions. When you push on the wall, the wall pushes on you, equally hard and the opposite way. The two forces in a pair act on different objects and are the same type of force. That is why your weight and the floor's push on your feet are not a third-law pair: both act on you and they are different kinds of force (gravitational vs contact). The partner of your weight is your gravitational pull on the Earth.",
     "A free-body diagram isolates one object and draws only the forces acting on it, each as an arrow from the object with a proper name: weight, normal contact force, tension, friction, drag, upthrust. Once it is drawn, the physics is just 'resultant = ma' in each direction.",
@@ -1085,7 +1085,7 @@
     "3. For constant mass, Δ(mv)/Δt = m Δv/Δt = ma, so F = ma. The newton is the force that gives 1 kg an acceleration of 1 m s⁻².",
     "4. Weight is just F = ma for free fall: W = mg.",
     "5. Draw a free-body diagram; choose a positive direction; write resultant = (forces in + direction) − (forces in − direction) = ma. E.g. for a lift accelerating upward: R − mg = ma, so R = m(g + a).",
-    "6. Third law: if A pushes B, B pushes A with a force of equal size, opposite direction, same type — acting on the other body."
+    "6. Third law: if A pushes B, B pushes A with a force of equal size, opposite direction, same type; acting on the other body."
    ],
    "misconceptions": [
     {
@@ -1314,11 +1314,11 @@
    "translate": [
     {
      "understand": "Force changes momentum.",
-     "write": "N2: 'The resultant force on an object is (directly) proportional to the rate of change of its momentum' (and acts in the same direction)."
+     "write": "N2: 'The resultant force on an object is (directly) proportional to its rate of change of momentum' (and acts in the same direction)."
     },
     {
      "understand": "No resultant force, no change in velocity.",
-     "write": "N1: 'remains at rest or moves at constant velocity unless acted on by a resultant force' — not 'constant speed'."
+     "write": "N1: 'remains at rest or moves at constant velocity unless acted on by a resultant force'; not 'constant speed'."
     },
     {
      "understand": "Forces are interactions between two bodies.",
@@ -1338,7 +1338,7 @@
     },
     {
      "understand": "Free-body diagram shows forces on one object only.",
-     "write": "Arrows from the object, labelled weight (W or mg — not 'gravity'), normal contact force, tension along the string, friction opposite motion; equal pairs drawn equal length."
+     "write": "Arrows from the object, labelled weight (W or mg; not 'gravity'), normal contact force, tension along the string, friction opposite motion; equal pairs drawn equal length."
     }
    ],
    "traps": [
@@ -1358,7 +1358,7 @@
    "id": "c-drag",
    "title": "Drag and terminal velocity",
    "module": 3,
-   "principle": "Newton's second law with a force that grows with speed. Drag opposes motion through a fluid and increases as the object speeds up, so the resultant force — and the acceleration — shrinks until it reaches zero.",
+   "principle": "Newton's second law with a force that grows with speed. Drag opposes motion through a fluid and increases as the object speeds up, so the resultant force, and the acceleration, shrinks until it reaches zero.",
    "spec": [
     "3.2.2(a)",
     "3.2.2(b)",
@@ -1367,9 +1367,9 @@
     "3.2.2(d)(ii)"
    ],
    "idea": [
-    "Moving through air or water means shoving fluid out of the way, and the fluid shoves back. That backward push is drag. It depends on how fast you go (faster means much more drag — roughly with speed squared at everyday speeds in air), on your cross-sectional area and shape, and on the fluid's density and viscosity.",
+    "Moving through air or water means shoving fluid out of the way, and the fluid shoves back. That backward push is drag. It depends on how fast you go (faster means much more drag; roughly with speed squared at everyday speeds in air), on your cross-sectional area and shape, and on the fluid's density and viscosity.",
     "Drop a feather or a skydiver. At the first instant they aren't moving, so there is no drag: the only force is weight, and they accelerate at g. As speed builds, drag grows, so the resultant force (weight minus drag) gets smaller and the acceleration falls. Eventually drag has grown as big as the weight. Resultant force is zero, acceleration is zero, and the speed stays constant: terminal velocity.",
-    "On a v–t graph this shows as a curve that starts with gradient g and gradually flattens to a horizontal line. On an s–t graph it becomes a straight line once terminal velocity is reached, and its gradient is the terminal velocity. An object with bigger weight but the same shape needs more drag to balance, so its terminal velocity is higher — though both start with the same acceleration.",
+    "On a v–t graph this shows as a curve that starts with gradient g and gradually flattens to a horizontal line. On an s–t graph it becomes a straight line once terminal velocity is reached, and its gradient is the terminal velocity. An object with bigger weight but the same shape needs more drag to balance, so its terminal velocity is higher; though both start with the same acceleration.",
     "In a liquid, upthrust joins in: at terminal velocity weight = drag + upthrust. That balance is how you find viscosity from a falling-ball experiment, and why you must check the ball really has reached constant speed before timing it.",
     "In Module 5 a resistive force like drag reappears as damping: it removes energy from an oscillator, so the amplitude of a damped pendulum dies away, and heavier damping lowers and broadens a resonance peak."
    ],
@@ -1383,7 +1383,7 @@
    ],
    "misconceptions": [
     {
-     "wrong": "At terminal velocity the forces are 'balanced' or the object is 'in equilibrium' — that's enough.",
+     "wrong": "At terminal velocity the forces are 'balanced' or the object is 'in equilibrium'; that's enough.",
      "right": "Say: weight = drag (+ upthrust), so the resultant force is zero, so acceleration is zero and velocity is constant."
     },
     {
@@ -1555,7 +1555,7 @@
    "translate": [
     {
      "understand": "Drag grows with speed.",
-     "write": "'As speed increases, drag increases' — the cause of the changing acceleration, stated first."
+     "write": "'As speed increases, drag increases'; the cause of the changing acceleration, stated first."
     },
     {
      "understand": "Resultant force shrinks to zero.",
@@ -1575,7 +1575,7 @@
     },
     {
      "understand": "Timing a short interval is limited by reaction time.",
-     "write": "'Intervals of 0.1 s are comparable with reaction time (~0.2 s), so a video/light gates give smaller uncertainty' — use the data in the table."
+     "write": "'Intervals of 0.1 s are comparable with reaction time (~0.2 s), so a video/light gates give smaller uncertainty'; use the data in the table."
     }
    ],
    "traps": [
@@ -1606,8 +1606,8 @@
    ],
    "idea": [
     "A door is easy to open if you push at the handle and almost impossible if you push near the hinge. Same force, different turning effect. What matters is the perpendicular distance from the pivot to the line along which the force acts. Moment = force × perpendicular distance, measured in N m.",
-    "If something is balanced — a see-saw, a shelf bracket, a plank on a cable — the turning effects cancel: the total clockwise moment equals the total anticlockwise moment about any point you choose. Choosing the pivot (or the point where an unknown force acts) as your reference removes that force from the equation, which is the main trick in moments problems.",
-    "Weight acts as though it's all concentrated at the centre of gravity — the middle of a uniform beam. That's why lifting with bent knees is safer: keeping the load close to your body reduces the perpendicular distance from your hips to the load's line of action, so the moment your back muscles must supply is smaller.",
+    "If something is balanced, a see-saw, a shelf bracket, a plank on a cable, the turning effects cancel: the total clockwise moment equals the total anticlockwise moment about any point you choose. Choosing the pivot (or the point where an unknown force acts) as your reference removes that force from the equation, which is the main trick in moments problems.",
+    "Weight acts as though it's all concentrated at the centre of gravity; the middle of a uniform beam. That's why lifting with bent knees is safer: keeping the load close to your body reduces the perpendicular distance from your hips to the load's line of action, so the moment your back muscles must supply is smaller.",
     "A couple is two equal, opposite, parallel forces that don't act along the same line, like hands on a steering wheel. They cancel as forces, so there's no push, but they add up as a turn: torque = one force × the perpendicular distance between them. Full equilibrium therefore needs both conditions: resultant force zero and resultant moment zero. For three non-parallel forces, that forces them to pass through a single point and form a closed triangle.",
     "In Module 5 the centre of mass returns for binary stars: both stars orbit their common centre of mass, with orbit radii in inverse proportion to their masses. In Module 6 a charged pendulum deflected between plates is solved either by taking moments about the pivot or with a closed force triangle."
    ],
@@ -1808,7 +1808,7 @@
     },
     {
      "understand": "Closer load, smaller moment, smaller force.",
-     "write": "Chain: 'perpendicular distance decreases → moment of the load decreases → force needed (from muscles/spring) decreases' — each link stated."
+     "write": "Chain: 'perpendicular distance decreases → moment of the load decreases → force needed (from muscles/spring) decreases'; each link stated."
     },
     {
      "understand": "A couple turns without pushing.",
@@ -1841,7 +1841,7 @@
    "idea": [
     "Density is how concentrated the mass is. A steel ball and a wooden ball the same size have the same volume but very different masses. ρ = m/V, usually in kg m⁻³; water is about 1000 kg m⁻³. Many exam questions just need you to find a volume carefully (sphere, cylinder, prism) and divide.",
     "Pressure is force spread over area. A stiletto heel hurts more than a trainer because the same weight lands on a far smaller area. p = F/A, where F is the force perpendicular to the surface. A brick exerts its biggest pressure on the smallest face.",
-    "In a liquid, the deeper you go, the more liquid sits above you, so pressure grows: Δp = hρg. Put an object in the liquid and its bottom is deeper than its top, so the liquid pushes up on the bottom harder than it pushes down on the top. The net upward push is upthrust, and it works out to be exactly the weight of the liquid the object pushes aside — Archimedes' principle.",
+    "In a liquid, the deeper you go, the more liquid sits above you, so pressure grows: Δp = hρg. Put an object in the liquid and its bottom is deeper than its top, so the liquid pushes up on the bottom harder than it pushes down on the top. The net upward push is upthrust, and it works out to be exactly the weight of the liquid the object pushes aside; Archimedes' principle.",
     "Floating is the balance case: a floating object sinks until it has displaced its own weight of fluid. In denser water (sea water) it needs to displace less volume, so it floats higher; in a less dense oil it sits lower. An object fully under the surface displaces a fixed volume, so its upthrust stops changing however deep it goes.",
     "Density comes back in Modules 5 and 6: an ideal gas has density ρ = pM/RT, so hot air is less dense than the air around it and a balloon gets upthrust; and the density of a nucleus, found from r = r₀A^(1/3), is about the same for every nucleus."
    ],
@@ -1868,7 +1868,7 @@
     },
     {
      "wrong": "The upthrust keeps increasing as an object goes deeper.",
-     "right": "Once fully submerged, the volume displaced — and the upthrust — stays constant."
+     "right": "Once fully submerged, the volume displaced, and the upthrust, stays constant."
     },
     {
      "wrong": "'Buoyancy' is the name of the force.",
@@ -2063,7 +2063,7 @@
     },
     {
      "understand": "Upthrust comes from displaced fluid.",
-     "write": "'Upthrust = weight of fluid displaced' — the word weight is essential."
+     "write": "'Upthrust = weight of fluid displaced'; the word weight is essential."
     },
     {
      "understand": "Floating means balanced weight and upthrust.",
@@ -2110,8 +2110,8 @@
     "3.3.3(c)"
    ],
    "idea": [
-    "Energy is like a bank balance spread across accounts: kinetic (moving), gravitational potential (raised up), elastic (stretched), thermal (warmer). Physics never makes or destroys any — it only moves it between accounts. Forces are the way energy moves: when a force pushes something along, it transfers energy, and that transfer is called work done.",
-    "Only the part of the force along the motion does work. Pull a suitcase at an angle and only the horizontal component moves it forward; the vertical part does nothing to the energy. That's W = Fx cos θ. The normal contact force on a block sliding up a ramp does no work at all because it's perpendicular to the motion. Lifting something does work against gravity equal to its weight × the vertical height — the sloping distance doesn't matter.",
+    "Energy is like a bank balance spread across accounts: kinetic (moving), gravitational potential (raised up), elastic (stretched), thermal (warmer). Physics never makes or destroys any; it only moves it between accounts. Forces are the way energy moves: when a force pushes something along, it transfers energy, and that transfer is called work done.",
+    "Only the part of the force along the motion does work. Pull a suitcase at an angle and only the horizontal component moves it forward; the vertical part does nothing to the energy. That's W = Fx cos θ. The normal contact force on a block sliding up a ramp does no work at all because it's perpendicular to the motion. Lifting something does work against gravity equal to its weight × the vertical height; the sloping distance doesn't matter.",
     "Falling and rising are just swaps between gravitational and kinetic stores: lose height h and you gain ½mv² = mgh (if nothing else takes a share). Where friction or air resistance acts, some energy goes into thermal stores; the 'missing' energy divided by the distance gives the average resistive force.",
     "Power is the rate: P = W/t. If a force keeps something moving at speed v, it does F × (distance per second) of work each second, so P = Fv. Efficiency compares the useful energy out with the total energy in; the rest is wasted, usually as heat.",
     "The same bookkeeping drives whole topics in Modules 5 and 6: orbits use gravitational potential energy −GMm/r instead of mgh, an oscillator swaps kinetic and potential energy every quarter cycle, a capacitor stores ½QV, and a charged particle crossing a p.d. V gains kinetic energy QV."
@@ -2147,7 +2147,7 @@
     }
    ],
    "sim": null,
-   "sim_guide": null,
+   "sim_guide": "",
    "exam_shapes": [
     {
      "shape": "Speed or kinetic energy from energy conservation",
@@ -2347,7 +2347,7 @@
     },
     {
      "understand": "Power is energy per second.",
-     "write": "Derivation: 'P = W/t and W = Fx, so P = Fx/t = Fv' — each step written."
+     "write": "Derivation: 'P = W/t and W = Fx, so P = Fx/t = Fv'; each step written."
     },
     {
      "understand": "Efficiency compares useful to total.",
@@ -2359,7 +2359,7 @@
     },
     {
      "understand": "Energy that 'disappears' heats things.",
-     "write": "Hysteresis/losses: 'transferred to thermal energy (heat) of the rubber/surroundings' — say where it goes."
+     "write": "Hysteresis/losses: 'transferred to thermal energy (heat) of the rubber/surroundings'; say where it goes."
     }
    ],
    "traps": [
@@ -2391,8 +2391,8 @@
    ],
    "idea": [
     "Hang 1 N on a spring and it stretches, say, 2 cm; hang 2 N and it stretches 4 cm. The spring pulls back in proportion to how far you've stretched it. That's Hooke's law, F = kx, where k (the force constant, in N m⁻¹) measures stiffness: a big k is a stiff spring. The x is always the change in length from the natural length, never the length itself.",
-    "Push the force past the limit of proportionality and the graph curves; push further past the elastic limit and the spring won't fully return — it has been permanently stretched.",
-    "Stretching takes work, because you exert a force through a distance. But the force isn't constant — it starts at zero and rises to F — so the average force is ½F and the work is ½Fx. Geometrically, that's the triangle under the force–extension line. On a curved graph, you count squares instead. Substituting F = kx gives E = ½kx², so doubling the stretch stores four times the energy.",
+    "Push the force past the limit of proportionality and the graph curves; push further past the elastic limit and the spring won't fully return; it has been permanently stretched.",
+    "Stretching takes work, because you exert a force through a distance. But the force isn't constant, it starts at zero and rises to F, so the average force is ½F and the work is ½Fx. Geometrically, that's the triangle under the force–extension line. On a curved graph, you count squares instead. Substituting F = kx gives E = ½kx², so doubling the stretch stores four times the energy.",
     "Springs combined behave intuitively once you think about the load. In series each spring carries the full load and stretches by its own amount, so the total extension adds up and the combination is softer. Side by side (parallel) they share the load and the combination is stiffer.",
     "In Module 5 a mass on a spring becomes the standard simple harmonic oscillator: Hooke's law gives a restoring force F = −kx, so a = −(k/m)x, the period is T = 2π√(m/k), and the energy swaps between kinetic energy and elastic potential energy ½kx²."
    ],
@@ -2611,7 +2611,7 @@
     },
     {
      "understand": "Stiffness is the gradient.",
-     "write": "'k = gradient of F against x' — read from the straight section, and convert mm or cm to m."
+     "write": "'k = gradient of F against x'; read from the straight section, and convert mm or cm to m."
     },
     {
      "understand": "Stored energy is the area.",
@@ -2619,7 +2619,7 @@
     },
     {
      "understand": "Energy grows with x squared.",
-     "write": "E = ½kx² — substitute x as the change in length in metres."
+     "write": "E = ½kx²; substitute x as the change in length in metres."
     },
     {
      "understand": "Graph evidence for Hooke's law.",
@@ -2656,9 +2656,9 @@
     "3.4.2(f)"
    ],
    "idea": [
-    "A thick steel cable and a thin steel wire have very different force constants, yet they're the same material. To compare materials fairly, remove the effect of size. Divide the force by the cross-sectional area to get stress — how hard each square metre is being pulled. Divide the extension by the original length to get strain — the fraction by which it has lengthened. Strain has no unit.",
+    "A thick steel cable and a thin steel wire have very different force constants, yet they're the same material. To compare materials fairly, remove the effect of size. Divide the force by the cross-sectional area to get stress, how hard each square metre is being pulled. Divide the extension by the original length to get strain, the fraction by which it has lengthened. Strain has no unit.",
     "For many materials, stress is proportional to strain at first, and the ratio is the Young modulus E = stress/strain. It's a property of the material: steel is around 2 × 10¹¹ Pa whatever the wire's thickness. A big E means a stiff material that barely stretches.",
-    "Stress–strain graphs tell a material's life story. A ductile metal like copper has a straight elastic section, then a long plastic region where it stretches permanently before breaking. A brittle material like glass stays straight right up to fracture, with no plastic region. Rubber (a polymer) gives a curve and, on unloading, a different curve back to the origin — the loop's area is energy turned into heat. The highest stress reached is the ultimate tensile strength.",
+    "Stress–strain graphs tell a material's life story. A ductile metal like copper has a straight elastic section, then a long plastic region where it stretches permanently before breaking. A brittle material like glass stays straight right up to fracture, with no plastic region. Rubber (a polymer) gives a curve and, on unloading, a different curve back to the origin; the loop's area is energy turned into heat. The highest stress reached is the ultimate tensile strength.",
     "Measuring E in the lab means measuring a long wire (so the extension is big enough to read) and its diameter with a micrometer at several places, because area depends on diameter squared and is the biggest source of uncertainty.",
     "Young modulus often sits inside a longer synoptic problem at A level: a vibrating cantilever whose period depends on E links it to Module 5 oscillations, and the tension in a stretched wire links it to the speed of waves on that wire."
    ],
@@ -2851,7 +2851,7 @@
     },
     {
      "understand": "Strain is fractional stretch.",
-     "write": "'Strain = extension / original length' — and write 'no unit'."
+     "write": "'Strain = extension / original length'; and write 'no unit'."
     },
     {
      "understand": "Young modulus is stiffness of the material.",
@@ -2875,7 +2875,7 @@
     }
    ],
    "traps": [
-    "Ultimate tensile strength is the maximum stress a material can withstand; defining it as a maximum force was the main error (jun2019 Paper 1 Q16(a)).",
+    "Ultimate tensile strength is the largest stress a material can bear before it breaks; defining it as a maximum force was the main error (jun2019 Paper 1 Q16(a)).",
     "A strain of 0.30% is 0.0030, not 0.30; using the percentage directly gives a Young modulus 100 times too small, which was a popular wrong option (jun2023 Paper 1 Q5, jun2019 Paper 1 Q12).",
     "GPa means 10⁹ Pa, and the area needs the radius, not the diameter, in πr² (jun2025 Paper 3 Q6(a)(ii), nov2020 Paper 1 Q16(e)).",
     "Strain is extension ÷ original length; dividing by the final length scores nothing (jun2025 Paper 3 Q6(a)(i)).",
@@ -2902,15 +2902,15 @@
     "3.5.2(c)"
    ],
    "idea": [
-    "Momentum is 'quantity of motion': mass × velocity. A slow lorry and a fast tennis ball can carry similar momentum. It's a vector, so direction matters — choose one direction as positive, and anything moving the other way gets a minus sign.",
+    "Momentum is 'quantity of motion': mass × velocity. A slow lorry and a fast tennis ball can carry similar momentum. It's a vector, so direction matters; choose one direction as positive, and anything moving the other way gets a minus sign.",
     "To change an object's momentum you need a force acting for some time. The product force × time is the impulse, and it equals the change in momentum. That's why airbags and crumple zones work: the same change in momentum spread over a longer time means a smaller force. On a force–time graph, the impulse is the area under the curve.",
-    "When two objects collide, each pushes on the other with an equal and opposite force (Newton's third law) for exactly the same contact time. So they receive equal and opposite impulses, and the total momentum is unchanged. That's conservation of momentum — it holds for every collision or explosion, provided no external force acts on the system.",
+    "When two objects collide, each pushes on the other with an equal and opposite force (Newton's third law) for exactly the same contact time. So they receive equal and opposite impulses, and the total momentum is unchanged. That's conservation of momentum; it holds for every collision or explosion, provided no external force acts on the system.",
     "Kinetic energy is a different story. In a perfectly elastic collision kinetic energy is conserved too, but in most real collisions some kinetic energy becomes heat, sound or deformation: an inelastic collision. Total energy is still conserved; kinetic energy alone isn't. Objects that stick together lose the most kinetic energy possible. To decide which type of collision occurred, calculate the total KE before and after.",
     "Momentum is the bridge into Module 5 kinetic theory: a molecule rebounding elastically from a wall changes its momentum by 2mu, and the force on the wall is that change × the number of collisions per second, which is where pV = ⅓Nm⟨c²⟩ comes from. In Module 6 a nucleus that emits an alpha particle recoils with equal and opposite momentum."
    ],
    "buildup": [
     "1. Momentum p = mv (kg m s⁻¹), a vector.",
-    "2. Newton's second law: F = Δp/Δt, so FΔt = Δp — impulse equals change in momentum (N s = kg m s⁻¹).",
+    "2. Newton's second law: F = Δp/Δt, so FΔt = Δp; impulse equals change in momentum (N s = kg m s⁻¹).",
     "3. For a varying force, impulse = area under the force–time graph.",
     "4. In a collision, N3 gives F_AB = −F_BA for the same Δt, so Δp_A = −Δp_B and total momentum is unchanged.",
     "5. Hence m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ (with signs for direction), if no external force acts.",
@@ -2931,7 +2931,7 @@
     },
     {
      "wrong": "A falling ball gaining momentum breaks conservation of momentum.",
-     "right": "The Earth gains an equal and opposite momentum — the system must include the Earth."
+     "right": "The Earth gains an equal and opposite momentum; the system must include the Earth."
     },
     {
      "wrong": "Conservation of momentum: total momentum before = total after. Done.",
@@ -3231,8 +3231,8 @@
    ],
    "idea": [
     "No ruler, timer or meter gives the exact value. The resolution of the instrument and the scatter between repeat readings tell you how far off you might be. Writing 2.52 ± 0.08 cm says 'somewhere between 2.44 and 2.60 cm'. Percentage uncertainty (0.08/2.52 × 100 ≈ 3%) shows how much that doubt matters relative to the size of the value, which is why measuring something larger (a longer fall, many fringes at once) improves a result.",
-    "There are two kinds of error. Random error scatters readings both ways — repeats and averaging help. Systematic error shifts every reading the same way, like a ruler whose zero is misplaced or a meter that wasn't zeroed — repeats don't help at all. Precision is about how close repeats are to each other; accuracy is about how close they are to the true value.",
-    "When you combine quantities, their doubts combine. Adding or subtracting: add the absolute uncertainties. Multiplying or dividing: add the percentage uncertainties. Raising to a power: multiply the percentage by the power, because d² is really d × d — so the diameter of a wire, appearing squared in the area, counts twice.",
+    "There are two kinds of error. Random error scatters readings both ways, repeats and averaging help. Systematic error shifts every reading the same way, like a ruler whose zero is misplaced or a meter that wasn't zeroed, repeats don't help at all. Precision is about how close repeats are to each other; accuracy is about how close they are to the true value.",
+    "When you combine quantities, their doubts combine. Adding or subtracting: add the absolute uncertainties. Multiplying or dividing: add the percentage uncertainties. Raising to a power: multiply the percentage by the power, because d² is really d × d; so the diameter of a wire, appearing squared in the area, counts twice.",
     "Graphs are the strongest tool. Rearrange the theory into y = mx + c so the expected graph is a straight line; the gradient and intercept then carry physical meaning. A line of best fit averages out random scatter, a non-zero intercept hints at a systematic error, and the steepest or shallowest line that still passes through all the error bars (the worst acceptable line) gives the uncertainty in the gradient.",
     "At A level this toolkit is applied to the Module 5 and 6 laws: exponential decays are linearised with ln (capacitor discharge, radioactive decay, X-ray attenuation), power laws such as T² ∝ r³ are tested with log–log graphs, and every Paper 3 Section A has a data-analysis question built on best-fit and worst acceptable lines."
    ],
@@ -3550,7 +3550,7 @@
     },
     {
      "understand": "Doubts combine by the rules.",
-     "write": "Show each fractional/percentage term and the sum: '%ρ = %m + 3 × %d = 2% + 3 × 4% = 14%' — no bald '14%'."
+     "write": "Show each fractional/percentage term and the sum: '%ρ = %m + 3 × %d = 2% + 3 × 4% = 14%'; no bald '14%'."
     },
     {
      "understand": "A graph gradient carries the physics.",
@@ -5396,7 +5396,7 @@
     "The electromagnetic spectrum returns in Module 5 astrophysics (line spectra, Wien's law and the Doppler shift of light from galaxies) and in Module 6 medical imaging with X-rays and gamma rays, so the order of the regions and their wavelengths is assumed knowledge there."
    ],
    "buildup": [
-    "Refractive index of a material: n = c/v, where c is the speed of light in a vacuum and v the speed in the material.",
+    "Refractive index of a material: n = c/v, with c the vacuum speed of light and v the speed in the material.",
     "Frequency is fixed at the boundary, so λ = v/f falls in the same ratio: λ_medium = λ_vacuum/n.",
     "Applying the wave geometry to a wavefront crossing the boundary gives n1 sin θ1 = n2 sin θ2, with angles measured from the normal.",
     "Critical angle: set θ2 = 90° for light going from n1 into n2 (n1 > n2): sin C = n2/n1, which for air (n2 = 1) is sin C = 1/n.",
@@ -5406,7 +5406,7 @@
    "misconceptions": [
     {
      "wrong": "In n = c/v, c is the speed of light in air.",
-     "right": "c is the speed of light in a vacuum; mention light, and define every symbol."
+     "right": "c is the speed of light in vacuum; mention light, and define every symbol."
     },
     {
      "wrong": "The critical angle is the minimum angle for TIR.",
@@ -5578,7 +5578,7 @@
    "translate": [
     {
      "understand": "n compares light's speed with its vacuum speed.",
-     "write": "Refractive index = speed of light in a vacuum ÷ speed of light in the material (n = c/v, with c and v defined)."
+     "write": "Refractive index = speed of light in vacuum ÷ speed of light in the material (n = c/v, with c and v defined)."
     },
     {
      "understand": "Frequency is locked by the source.",
@@ -6525,7 +6525,7 @@
     },
     {
      "wrong": "The work function is the energy needed for the photoelectric effect.",
-     "right": "It is the minimum energy needed to remove an electron from the surface of the metal."
+     "right": "It is the minimum energy needed to free an electron from the metal surface."
     },
     {
      "wrong": "The gold leaf gains positive charge, or electrons leave the leaf.",
@@ -6718,7 +6718,7 @@
     },
     {
      "understand": "Escaping costs at least φ.",
-     "write": "Work function: the minimum energy needed to remove an electron from the surface of the metal."
+     "write": "Work function: the minimum energy needed to free an electron from the metal surface."
     },
     {
      "understand": "Threshold is where one photon is just enough.",

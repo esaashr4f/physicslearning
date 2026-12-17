@@ -70,3 +70,27 @@ if os.path.isdir(D):
     nm.update({k: v for k, v in extra.items() if k not in nm})
     json.dump(nm, open(f"{out}/nearmiss.json", "w"), ensure_ascii=False)
     print("deep:", {k: len(v) for k, v in nm.items() if isinstance(v, list)})
+
+# ---- A level concepts and definitions ----
+CD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cd")
+if os.path.isdir(CD):
+    cs = []
+    for n in ("concepts-m14", "concepts-m5", "concepts-m6"):
+        f = os.path.join(CD, n + ".json")
+        if os.path.exists(f): cs += json.load(open(f))["concepts"]
+    if cs:
+        cs.sort(key=lambda c: (c["module"] if c["module"] != 1 else 0.5))
+        json.dump({"concepts": cs}, open(f"{out}/concepts.json", "w"), ensure_ascii=False)
+    f = os.path.join(CD, "definitions.json")
+    if os.path.exists(f): shutil.copy(f, f"{out}/definitions.json")
+    print("concepts", len(cs), "definitions", os.path.exists(f))
+
+# ---- Build round: techniques, practice, full playbook (written by agents into al/build/) ----
+import os as _os
+_B = f"{sys.argv[1]}/build"
+for _n in ["techniques", "practice"]:
+    if _os.path.exists(f"{_B}/{_n}.json"):
+        json.dump(json.load(open(f"{_B}/{_n}.json")), open(f"{out}/{_n}.json", "w"), ensure_ascii=False); print("build", _n)
+if _os.path.exists(f"{_B}/playbook.json"):
+    _pb = json.load(open(f"{_B}/playbook.json")); _pb["boundaries"] = gb
+    json.dump(_pb, open(f"{out}/playbook.json", "w"), ensure_ascii=False); print("build playbook", len(_pb))

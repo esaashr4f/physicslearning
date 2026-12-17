@@ -616,6 +616,7 @@ table.heat td.tot { background: none; color: var(--ink-2); font-weight: 600; }
 .bar .track i { position: absolute; inset: 0 auto 0 0; background: var(--accent); border-radius: 0 4px 4px 0; }
 .bar .v { font: 500 12px/1 var(--f-mono); color: var(--ink-2); text-align: right; }
 .cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+.cols3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; align-items: start; }
 .panel { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--r); padding: 18px; min-width: 0; }
 .panel h4 { margin: 0 0 12px; font: 700 16px/1.2 var(--f-display); }
 dl.codes { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 13px; }
@@ -1324,7 +1325,7 @@ const COURSE = (() => { try { const v = JSON.parse(localStorage.getItem("physics
 const AL = COURSE === "al";
 const setCourse = c => { try { if (c) localStorage.setItem("physics:course", JSON.stringify(c)); else localStorage.removeItem("physics:course"); } catch {} try { history.replaceState(null, "", location.pathname + location.search); } catch {} location.reload(); };
 const DATA = AL ? "data/al/" : "data/", PDF = AL ? "pdf/al/" : "pdf/";
-const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills", "insights", "nearmiss", "rootcause"]);
+const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills", "insights", "nearmiss", "rootcause", "concepts", "definitions", "techniques", "practice"]);
 
 const SESSIONS = AL ? [
   { slug: "specimen", y: "SAM", m: "Specimen", label: "Specimen" },
@@ -2098,13 +2099,13 @@ function SpecView({ data, open, query }) {
 /* ---------- Exam playbook ---------- */
 function Playbook({ data, open, openSpec }) {
   const ref = useRef(null); const lenis = useLenis(ref);
-  const pb = data.playbook || {};
+  const pb = data.playbook || {}; const PR = AL ? (pb.prose || {}) : {}; const NS = SESSIONS.length;
   const all = useMemo(() => data.all.filter(q => !q.withdrawn), [data.all]);
   const [done, setDone] = useState(() => store.get("revised", {}));
   useEffect(() => { store.set("revised", done); }, [done]);
   const specText = useMemo(() => Object.fromEntries((data.spec?.outcomes || []).map(o => [o.code, o.text])), [data.spec]);
 
-  const profile = useMemo(() => [1, 2].map(p => {
+  const profile = useMemo(() => PAPER_IDS.map(p => {
     const qs = all.filter(q => q.paper === p); const m = qs.reduce((s, q) => s + (+q.marks || 0), 0);
     const by = {}; for (const q of qs) by[q.type] = (by[q.type] || 0) + (+q.marks || 0);
     const mods = {}; for (const q of qs) { const k = (q.spec_points?.[0] || "?")[0]; mods[k] = (mods[k] || 0) + (+q.marks || 0); }
@@ -2113,7 +2114,7 @@ function Playbook({ data, open, openSpec }) {
   const must = useMemo(() => {
     const ses = {}, parts = {};
     for (const q of all) for (const c of q.spec_points || []) { (ses[c] ||= new Set()).add(q.slug); parts[c] = (parts[c] || 0) + 1; }
-    return Object.keys(ses).filter(c => ses[c].size >= 9).sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).map(c => ({ c, n: ses[c].size, parts: parts[c] }));
+    return Object.keys(ses).filter(c => ses[c].size >= NS - 2).sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).map(c => ({ c, n: ses[c].size, parts: parts[c] }));
   }, [all]);
   const lor = useMemo(() => all.filter(q => q.type === "level-of-response").sort((a, b) => SESSIONS.findIndex(s => s.slug === b.slug) - SESSIONS.findIndex(s => s.slug === a.slug)), [all]);
   const eqs = useMemo(() => { const m = {}; for (const q of all) for (const e of q.equations || []) { const k = e.trim(); m[k] = (m[k] || 0) + 1; } return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 30); }, [all]);
@@ -2125,7 +2126,7 @@ function Playbook({ data, open, openSpec }) {
   const maxT = Math.max(...trend.map(t => t.pct), 1);
   const mcqN = all.filter(q => q.type === "mcq").length;
   const idx = (slug) => SESSIONS.findIndex(s => s.slug === slug);
-  const diffTab = useMemo(() => [1, 2].map(p => {
+  const diffTab = useMemo(() => PAPER_IDS.map(p => {
     const rows = SESSIONS.map(se => { const qs = all.filter(q => q.paper === p && q.slug === se.slug); const m = [1, 2, 3].map(d => qs.filter(q => q.difficulty === d).reduce((t, q) => t + (+q.marks || 0), 0)); return { se, m, t: m[0] + m[1] + m[2] }; });
     const tot = [0, 1, 2].map(i => rows.reduce((t, r) => t + r.m[i], 0)); return { p, rows, tot, T: tot[0] + tot[1] + tot[2] };
   }), [all]);
@@ -2182,10 +2183,10 @@ function Playbook({ data, open, openSpec }) {
   }, [all]);
   const letters = useMemo(() => { const m = { A: 0, B: 0, C: 0, D: 0 }; for (const q of all) if (q.type === "mcq") { const l = (q.answer || "").match(/^[A-D]/)?.[0]; if (l) m[l]++; } return m; }, [all]);
 
-  const SECTIONS = [["pb-strategy", "Strategy"], ["pb-stable", "Exam to exam"], ["pb-bounds", "Grade boundaries"], ["pb-papers", "The two papers"], ["pb-diff", "Difficulty"], ["pb-content", "Content"], ["pb-lost", "Why marks were lost"], ["pb-near", "Near misses"], ["pb-repeat", "Repeat questions"], ["pb-afl", "Examiners' advice"], ["pb-mech", "How marks are awarded"], ["pb-cmd", "Command words"], ["pb-prac", "Practical skills"], ["pb-lor", "Six-mark questions"], ["pb-must", "Must-know outcomes"], ["pb-traps", "Topic traps"], ["pb-units", "Unit conversions"], ["pb-eq", "Equation bank"], ["pb-mcq", "Multiple choice"], ["pb-more", "More patterns"], ["pb-trend", "Trends"]];
+  const SECTIONS = [["pb-strategy", "Strategy"], ["pb-stable", "Exam to exam"], ["pb-bounds", "Grade boundaries"], ["pb-papers", AL ? "The three papers" : "The two papers"], ["pb-diff", "Difficulty"], ["pb-content", "Content"], ["pb-lost", "Why marks were lost"], ["pb-near", "Near misses"], ["pb-repeat", "Repeat questions"], ["pb-afl", "Examiners' advice"], ["pb-mech", "How marks are awarded"], ["pb-cmd", "Command words"], ["pb-prac", "Practical skills"], ["pb-lor", "Six-mark questions"], ["pb-must", "Must-know outcomes"], ["pb-traps", "Topic traps"], ["pb-units", "Unit conversions"], ["pb-eq", "Equation bank"], ["pb-mcq", "Multiple choice"], ["pb-more", "More patterns"], ["pb-trend", "Trends"]];
   const goto = (id) => { const el = ref.current?.querySelector("#" + id); if (!el) return; lenis.current ? lenis.current.scrollTo(el, { offset: -12 }) : el.scrollIntoView(); };
   const L = (arr) => html`<ul>${arr.map((x, i) => html`<li key=${i}>${x}</li>`)}</ul>`;
-  const lbl = (p) => p === "1" ? "M1 Practical" : p === "2" ? "M2 Foundations" : p === "3" ? "M3 Forces" : p === "4" ? "M4 Electrons, waves, photons" : p;
+  const lbl = (p) => p === "5" ? "M5 Newtonian world, astrophysics" : p === "6" ? "M6 Particles, medical physics" : p === "1" ? "M1 Practical" : p === "2" ? "M2 Foundations" : p === "3" ? "M3 Forces" : p === "4" ? "M4 Electrons, waves, photons" : p;
 
   if (!pb.mechanics) return html`<div class="ins" ref=${ref}><div class="ins-inner"><div class="hero"><h2>Playbook not loaded</h2></div></div></div>`;
   return html`<div class="ins" ref=${ref}><div class="ins-inner">
@@ -2207,58 +2208,67 @@ function Playbook({ data, open, openSpec }) {
 
         ${pb.stability && (() => { const S2 = pb.stability; const ms = (arr) => { const n = arr.length, m = arr.reduce((a, b) => a + b, 0) / n; const sd = Math.sqrt(arr.reduce((a, b) => a + (b - m) ** 2, 0) / n); return [m, sd, Math.min(...arr), Math.max(...arr)]; };
           const row = (label, arr) => { const [m, sd, lo, hi] = ms(arr); return html`<tr key=${label}><td>${label}</td><td>${m.toFixed(0)}%</td><td>±${sd.toFixed(0)}</td><td>${lo.toFixed(0)}–${hi.toFixed(0)}%</td></tr>`; };
-          const sub = Object.entries(S2.subsec_presence); const all11 = sub.filter(([, n]) => n === 11).map(([k]) => k).sort((a, b) => a.localeCompare(b, undefined, { numeric: true })); const ten = sub.filter(([, n]) => n === 10).map(([k]) => k).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
-          const oc = Object.values(S2.outcome_presence); const hist = [11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map(n => [n, oc.filter(v => v === n).length]); const hmax = Math.max(...hist.map(h => h[1]));
-          const MOD = { "1": "M1 Practical", "2": "M2 Foundations", "3": "M3 Forces and motion", "4": "M4 Electrons, waves, photons" };
+          const sub = Object.entries(S2.subsec_presence); const all11 = sub.filter(([, n]) => n === NS).map(([k]) => k).sort((a, b) => a.localeCompare(b, undefined, { numeric: true })); const ten = sub.filter(([, n]) => n === NS - 1).map(([k]) => k).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+          const oc = Object.values(S2.outcome_presence); const hist = Array.from({ length: NS }, (_, i) => NS - i).map(n => [n, oc.filter(v => v === n).length]); const hmax = Math.max(...hist.map(h => h[1]));
+          const MOD = { "1": "M1 Practical", "2": "M2 Foundations", "3": "M3 Forces and motion", "4": "M4 Electrons, waves, photons", "5": "M5 Newtonian world, astrophysics", "6": "M6 Particles, medical physics" };
           return html`<section id="pb-stable">
           <h3>Exam to exam: what's predictable and what isn't</h3>
-          <p class="sub">Measured across all 11 exams. The overall shape of each paper barely changes; the exact questions do.</p>
+          <p class="sub">${AL ? (PR.stable_sub || "") : "Measured across all 11 exams. The overall shape of each paper barely changes; the exact questions do."}</p>
           <div class="ev" style=${{ marginBottom: "14px" }}>
-            <div><b>${all11.length} / ${sub.length}</b><span>topic areas of the specification tested in every exam (${ten.length} more in 10 of the 11)</span></div>
-            <div><b>${oc.filter(v => v === 11).length}</b><span>learning outcomes (spec points) tested in every exam</span></div>
+            <div><b>${all11.length} / ${sub.length}</b><span>topic areas of the specification tested in every exam (${ten.length} more in ${NS - 1} of the ${NS})</span></div>
+            <div><b>${oc.filter(v => v === NS).length}</b><span>learning outcomes (spec points) tested in every exam</span></div>
             <div><b>${S2.novelty.slice(-5).reduce((t, r) => t + r[2], 0)}</b><span>learning outcomes tested for the first time in the last 5 exams combined</span></div>
-            <div><b>95% vs 74%</b><span>chance a topic area comes up if it came up last time, compared with if it didn't: OCR doesn't rotate topics</span></div>
+            ${AL ? null : html`<div><b>95% vs 74%</b><span>chance a topic area comes up if it came up last time, compared with if it didn't: OCR doesn't rotate topics</span></div>`}
           </div>
-          <div class="cols2">${[1, 2].map(pp => { const st2 = S2["p" + pp]; const key = (rows, k) => rows.map(r => r[k] || 0);
+          <div class=${PAPER_IDS.length > 2 ? "cols3" : "cols2"}>${PAPER_IDS.filter(pp => S2["p" + pp]).map(pp => { const st2 = S2["p" + pp]; const key = (rows, k) => rows.map(r => r[k] || 0);
             return html`<div class="panel" key=${pp}><h4>${PAPERS[pp].name}: how its marks are split, exam by exam</h4>
               <table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Feature</th><th>Mean</th><th>Spread</th><th>Range</th></tr></thead><tbody>
-                ${["4", "3", "1", "2"].map(k => row(MOD[k], key(st2.module, k)))}
-                ${pp === 1 ? row("Multiple choice", key(st2.type, "mcq")) : row("Six-mark answers", key(st2.type, "level-of-response"))}
+                ${(AL ? Object.keys(Object.assign({}, ...st2.module)).sort().reverse() : ["4", "3", "1", "2"]).map(k => row(MOD[k], key(st2.module, k)))}
+                ${AL ? [pp < 3 ? row("Multiple choice", key(st2.type, "mcq")) : null, row("Six-mark answers", key(st2.type, "level-of-response"))] : pp === 1 ? row("Multiple choice", key(st2.type, "mcq")) : row("Six-mark answers", key(st2.type, "level-of-response"))}
                 ${row("Calculations", st2.type.map(r => (r["calculation-single-step"] || 0) + (r["calculation-multi-step"] || 0) + (r["show-that"] || 0)))}
                 ${row("Explain questions", key(st2.type, "explain"))}
                 ${row("Knowledge: equations", key(st2.kind, "E"))}${row("Knowledge: definitions + facts", st2.kind.map(r => (r.D || 0) + (r.F || 0)))}
               </tbody></table></div>`; })}</div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
             <div class="panel"><h4>Fewer new spec points are tested each exam</h4><p class="sub" style=${{ margin: "0 0 8px" }}>Learning outcomes (spec points) tested for the first time ever, in each exam.</p>
-              <div class="trend" style=${{ height: "120px" }}>${S2.novelty.map(([sl, n, nw]) => html`<div key=${sl} style=${{ height: Math.max(2, nw / 104 * 100) + "%" }} title=${`${SLABEL[sl]}: ${nw} new of ${n} outcomes`}><span>${nw}</span></div>`)}</div>
+              <div class="trend" style=${{ height: "120px" }}>${S2.novelty.map(([sl, n, nw]) => html`<div key=${sl} style=${{ height: Math.max(2, nw / (AL ? Math.max(1, ...S2.novelty.map(x => x[2])) : 104) * 100) + "%" }} title=${`${SLABEL[sl]}: ${nw} new of ${n} outcomes`}><span>${nw}</span></div>`)}</div>
               <div class="trend-x">${S2.novelty.map(([sl]) => { const se = SESSIONS.find(x => x.slug === sl); return html`<span key=${sl}>${se.y === "SAM" ? "SAM" : (se.m === "Nov" ? "N" : "J") + se.y.slice(2)}</span>`; })}</div>
-              <p class="sub" style=${{ margin: "10px 0 0" }}>Since 2019 each exam has tested 0–6 learning outcomes never asked before. New papers mostly bring new settings and new mixes of familiar spec points; they rarely add new content.</p></div>
-            <div class="panel"><h4>How often each learning outcome turns up</h4><p class="sub" style=${{ margin: "0 0 8px" }}>How many learning outcomes were tested in exactly N of the 11 exams.</p>
-              <div class="rep">${hist.map(([n, c]) => html`<div class="row" key=${n} style=${{ gridTemplateColumns: "70px minmax(0,1fr) 40px" }}><b>${n} / 11</b><span style=${{ height: "8px", background: "var(--surface-2)", borderRadius: "4px", overflow: "hidden" }}><i style=${{ display: "block", height: "100%", width: (c / hmax * 100) + "%", background: "var(--accent)" }}></i></span><span>${c}</span></div>`)}</div>
-              <p class="sub" style=${{ margin: "10px 0 0" }}>Each exam sitting (e.g. June 2024) tests about 90 of the 185 learning outcomes, the individual points in the specification. Every topic area comes up every year, but which points within it are tested varies.</p></div>
+              <p class="sub" style=${{ margin: "10px 0 0" }}>${AL ? (PR.novelty_note || "") : "Since 2019 each exam has tested 0–6 learning outcomes never asked before. New papers mostly bring new settings and new mixes of familiar spec points; they rarely add new content."}</p></div>
+            <div class="panel"><h4>How often each learning outcome turns up</h4><p class="sub" style=${{ margin: "0 0 8px" }}>How many learning outcomes were tested in exactly N of the ${NS} exams.</p>
+              <div class="rep">${hist.map(([n, c]) => html`<div class="row" key=${n} style=${{ gridTemplateColumns: "70px minmax(0,1fr) 40px" }}><b>${n} / ${NS}</b><span style=${{ height: "8px", background: "var(--surface-2)", borderRadius: "4px", overflow: "hidden" }}><i style=${{ display: "block", height: "100%", width: (c / hmax * 100) + "%", background: "var(--accent)" }}></i></span><span>${c}</span></div>`)}</div>
+              <p class="sub" style=${{ margin: "10px 0 0" }}>${AL ? (PR.outcome_note || "") : "Each exam sitting (e.g. June 2024) tests about 90 of the 185 learning outcomes, the individual points in the specification. Every topic area comes up every year, but which points within it are tested varies."}</p></div>
           </div>
-          <div class="panel" style=${{ marginTop: "14px" }}><h4>The style of question shifts more than the content</h4><p class="sub" style=${{ margin: "0 0 8px" }}>The fraction of each exam's marks that need this problem-solving step. Judging from data and using a formula you are given were rare before 2020 and now come up regularly.</p>
+          <div class="panel" style=${{ marginTop: "14px" }}><h4>The style of question shifts more than the content</h4><p class="sub" style=${{ margin: "0 0 8px" }}>${AL ? (PR.moves_sub || "") : "The fraction of each exam's marks that need this problem-solving step. Judging from data and using a formula you are given were rare before 2020 and now come up regularly."}</p>
             <div style=${{ overflowX: "auto" }}><table class="dtab"><thead><tr><th style=${{ textAlign: "left" }}>Move</th>${S2.order.map(sl => { const se = SESSIONS.find(x => x.slug === sl); return html`<th key=${sl}>${se.y === "SAM" ? "SAM" : (se.m === "Nov" ? "N" : "J") + se.y.slice(2)}</th>`; })}</tr></thead>
             <tbody>${Object.entries(S2.moves).map(([m, v]) => html`<tr key=${m}><td style=${{ textAlign: "left" }}>${MOVE_LABEL[m]}</td>${v.map((x, i) => html`<td key=${i} style=${{ background: `color-mix(in srgb, var(--accent) ${Math.min(80, x * 4)}%, var(--surface))`, color: x >= 15 ? "var(--surface)" : "var(--ink)" }}>${Math.round(x)}</td>`)}</tr>`)}</tbody></table></div></div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
-            <div class="panel t-score"><h4>Almost certain to come up in every exam</h4><ul>
+            <div class="panel t-score"><h4>Almost certain to come up in every exam</h4>${AL ? L(PR.certain || []) : html`<ul>
               <li>Paper 1: 20 multiple-choice marks; Paper 2: two six-mark questions (12 marks). Fixed every time.</li>
               <li>About half the marks come from Module 4 and about 40% from Module 3, varying by up to 6% either way.</li>
               <li>About a third of marks depend on using equations, and about 7% on facts you have to memorise.</li>
               <li>These ${all11.length} sub-sections, every session: ${all11.map(k => `${k} ${data.spec?.sections?.[k] || ""}`).join("; ")}.</li>
               <li>In 10 of 11 sessions: ${ten.map(k => `${k} ${data.spec?.sections?.[k] || ""}`).join("; ")}.</li>
-            </ul></div>
-            <div class="panel"><h4>What the past papers can't tell you</h4><ul>
+            </ul>`}</div>
+            <div class="panel"><h4>What the past papers can't tell you</h4>${AL ? L(PR.unknown || []) : html`<ul>
               <li>Which points within a topic area come up: most learning outcomes appear in only 3–8 of the 11 exams.</li>
               <li>The setting: contexts are new almost every time; the physics underneath is familiar.</li>
               <li>The mix of problem-solving steps changes: judging from data, ratio reasoning and using given formulae each range from 0% to 12% of an exam.</li>
               <li>Learning outcomes rarely or never tested (4 never, 13 once). They can still be examined and could appear.</li>
               <li>An exam doesn't avoid last year's topics, so you can't safely skip anything just because it came up last time.</li>
-            </ul></div>
+            </ul>`}</div>
           </div>
         </section>`; })()}
 
-        ${pb.boundaries && html`<section id="pb-bounds">
+        ${pb.boundaries && AL && html`<section id="pb-bounds">
+          <h3>Grade boundaries</h3>
+          <p class="sub">${PR.bounds_sub || "Raw marks needed for each grade. The A level grade comes from your total out of 270 across the three papers."}</p>
+          <div class="panel" style=${{ overflowX: "auto" }}><table class="dtab">
+            <thead><tr><th>Series</th><th>P1 A*</th><th>P2 A*</th><th>P3 A*</th><th>A* /270</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>A* as %</th></tr></thead>
+            <tbody>${Object.entries(pb.boundaries).map(([k, [p1, p2, p3, o]]) => html`<tr key=${k}><td>${k === "jun2026" ? "June 2026" : SLABEL[k] || k}</td><td>${p1[0]}</td><td>${p2[0]}</td><td>${p3[0]}</td><td style=${{ fontWeight: 700 }}>${o[0]}</td><td>${o[1]}</td><td>${o[2]}</td><td>${o[3]}</td><td>${o[4]}</td><td>${o[5]}</td><td>${Math.round(o[0] / 270 * 100)}%</td></tr>`)}</tbody>
+          </table></div>
+          ${PR.bounds_note ? html`<p class="sub" style=${{ marginTop: "12px" }}>${PR.bounds_note}</p>` : null}
+        </section>`}
+        ${pb.boundaries && !AL && html`<section id="pb-bounds">
           <h3>Grade boundaries</h3>
           <p class="sub">Raw marks needed for each grade, from OCR's published boundaries. The AS grade comes from your total out of 140, so a weaker paper can be balanced by a stronger one. OCR does not publish June 2016 in this form.</p>
           <div class="panel" style=${{ overflowX: "auto" }}><table class="dtab">
@@ -2269,18 +2279,18 @@ function Playbook({ data, open, openSpec }) {
         </section>`}
 
         <section id="pb-papers">
-          <h3>The two papers reward different things</h3>
+          <h3>${AL ? (PR.papers_title || "The three papers reward different things") : "The two papers reward different things"}</h3>
           <p class="sub">How all the marks across every exam split by question type and by specification module.</p>
-          <div class="cols2">${profile.map(pp => html`<div class="panel" key=${pp.p}>
+          <div class=${PAPER_IDS.length > 2 ? "cols3" : "cols2"}>${profile.map(pp => html`<div class="panel" key=${pp.p}>
             <h4>${PAPERS[pp.p].name} · ${PAPERS[pp.p].sub}</h4>
             <table class="prof"><thead><tr><th>Question type</th><th style=${{ textAlign: "right" }}>Share</th></tr></thead><tbody>
               ${pp.types.map(([t, m]) => html`<tr key=${t}><td>${tl(t)}</td><td class="n"><span class="bar2" style=${{ width: Math.round(m / pp.m * 160) + "px" }}></span>${Math.round(m / pp.m * 100)}%</td></tr>`)}
             </tbody></table>
             <table class="prof" style=${{ marginTop: "14px" }}><thead><tr><th>Main module tested</th><th style=${{ textAlign: "right" }}>Share</th></tr></thead><tbody>
-              ${["4", "3", "1", "2"].filter(k => pp.mods[k]).map(k => html`<tr key=${k}><td>${lbl(k)}</td><td class="n">${Math.round(pp.mods[k] / pp.m * 100)}%</td></tr>`)}
+              ${(AL ? Object.keys(pp.mods).filter(k => /^[1-6]$/.test(k)).sort((a, b) => pp.mods[b] - pp.mods[a]) : ["4", "3", "1", "2"]).filter(k => pp.mods[k]).map(k => html`<tr key=${k}><td>${lbl(k)}</td><td class="n">${Math.round(pp.mods[k] / pp.m * 100)}%</td></tr>`)}
             </tbody></table>
           </div>`)}</div>
-          <p class="sub" style=${{ marginTop: "14px" }}>Paper 1 is won on recall and precise wording: multiple choice and explanations together outweigh the calculations. Paper 2 is won on working and the two six-mark answers. Module 4 outweighs Module 3 on both.</p>
+          <p class="sub" style=${{ marginTop: "14px" }}>${AL ? (PR.papers_note || "") : "Paper 1 is won on recall and precise wording: multiple choice and explanations together outweigh the calculations. Paper 2 is won on working and the two six-mark answers. Module 4 outweighs Module 3 on both."}</p>
         </section>
 
         ${pb.difficulty && html`<section id="pb-diff">
@@ -2296,7 +2306,7 @@ function Playbook({ data, open, openSpec }) {
             <div class="blk ex"><span class="h">Examples</span>${st.ex.map(q => html`<button key=${q.paper + q.slug + q.q} onClick=${() => open(q.paper, q.slug, q)}>P${q.paper} ${SLABEL[q.slug]} Q${q.q} · ${q.marks}m · ${q.context}</button>`)}</div>
           </div>`; })}</div>
 
-          <div class="cols2" style=${{ marginTop: "16px" }}>${diffTab.map(t => html`<div class="panel" key=${t.p}>
+          <div class=${PAPER_IDS.length > 2 ? "cols3" : "cols2"} style=${{ marginTop: "16px" }}>${diffTab.map(t => html`<div class="panel" key=${t.p}>
             <h4>${PAPERS[t.p].name}: marks by difficulty</h4>
             <div style=${{ overflowX: "auto" }}><table class="dtab">
               <thead><tr><th>Session</th><th>Easy</th><th>Std</th><th>Hard</th><th></th></tr></thead>
@@ -2318,7 +2328,7 @@ function Playbook({ data, open, openSpec }) {
             <div class="legend3"><span><i class="s1"></i>Easy</span><span><i class="s2"></i>Standard</span><span><i class="s3"></i>Hard</span></div>
           </div>
           <div class="cards2" style=${{ marginTop: "14px" }}>${pb.moves.notes.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>`}
-          <p class="sub" style=${{ marginTop: "14px" }}>Paper 2 carries about twice the hard marks of Paper 1, mostly through its six-mark answers. Easy and standard marks make up about 88% of Paper 1 and 76% of Paper 2, so securing them comes first. For mock practice, the hardest sets are June 2016 Paper 1 and June 2018 Paper 2; the gentlest are June 2018 and November 2021 Paper 1. The dots on each exam button in the Questions tab show how many hard marks it has. These difficulty ratings come from this app's analysis; OCR doesn't publish them.</p>
+          <p class="sub" style=${{ marginTop: "14px" }}>${AL ? (PR.diff_note || "") : "Paper 2 carries about twice the hard marks of Paper 1, mostly through its six-mark answers. Easy and standard marks make up about 88% of Paper 1 and 76% of Paper 2, so securing them comes first. For mock practice, the hardest sets are June 2016 Paper 1 and June 2018 Paper 2; the gentlest are June 2018 and November 2021 Paper 1. The dots on each exam button in the Questions tab show how many hard marks it has. These difficulty ratings come from this app's analysis; OCR doesn't publish them."}</p>
         </section>`}
 
         ${pb.content && html`<section id="pb-content">
@@ -2331,8 +2341,8 @@ function Playbook({ data, open, openSpec }) {
             <div class="panel"><h4>Falling: fewer marks since 2021</h4><p class="sub" style=${{ margin: "0 0 10px" }}>Still examined, just less heavily.</p><div class="rep">${content.tr.slice(0, 7).map(r => html`<div class="row" key=${r.k}><b>${r.k}</b><span>${secTitle(r.k)}</span><span>${r.e.toFixed(1)}→${r.l.toFixed(1)}%</span></div>`)}</div></div>
           </div>
           <div class="cols2" style=${{ marginTop: "14px" }}>
-            <div class="panel"><h4>Settings that keep coming back</h4><div class="ctxs">${content.ctx.map(c => html`<div key=${c.k}>${c.k}<span>${c.s}/11 · ${c.m}m</span></div>`)}</div></div>
-            <div class="panel"><h4>Apparatus you're expected to know</h4><div class="ctxs">${content.app.map(c => html`<div key=${c.k}>${c.k}<span>${c.n} parts · ${c.s}/11</span></div>`)}</div></div>
+            <div class="panel"><h4>Settings that keep coming back</h4><div class="ctxs">${content.ctx.map(c => html`<div key=${c.k}>${c.k}<span>${c.s}/${NS} · ${c.m}m</span></div>`)}</div></div>
+            <div class="panel"><h4>Apparatus you're expected to know</h4><div class="ctxs">${content.app.map(c => html`<div key=${c.k}>${c.k}<span>${c.n} parts · ${c.s}/${NS}</span></div>`)}</div></div>
           </div>
           <div class="cards2" style=${{ marginTop: "14px" }}>${pb.content.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>
         </section>`}
@@ -2357,7 +2367,7 @@ function Playbook({ data, open, openSpec }) {
           <div class="nm-tools">
             <input id="nm-search" type="search" placeholder="Search near misses…" value=${nmTxt} onInput=${e => { setNmTxt(e.target.value); setNmLimit(30); }} aria-label="Search near misses" />
             <select id="nm-cat" value=${nmCat} onChange=${e => { setNmCat(e.target.value); setNmLimit(30); }} aria-label="Category"><option value="all">All categories</option>${nmCats.map(([c, n]) => html`<option key=${c} value=${c}>${CAT[c] || c} (${n})</option>`)}</select>
-            <select id="nm-paper" value=${nmPaper} onChange=${e => setNmPaper(e.target.value)} aria-label="Paper"><option value="all">Both papers</option><option value="1">Paper 1</option><option value="2">Paper 2</option></select>
+            <select id="nm-paper" value=${nmPaper} onChange=${e => setNmPaper(e.target.value)} aria-label="Paper"><option value="all">${AL ? "All papers" : "Both papers"}</option>${PAPER_IDS.map(p => html`<option key=${p} value=${String(p)}>Paper ${p}</option>`)}</select>
             <select id="nm-sev" value=${nmSev} onChange=${e => setNmSev(e.target.value)} aria-label="Severity"><option value="all">Any severity</option><option value="lose all marks for that part">Lose the whole part</option><option value="lose one mark">Lose one mark</option><option value="capped">Capped</option><option value="risk only">Risk only</option></select>
           </div>
           <p class="sub" style=${{ margin: "0 0 10px" }}>${nmList.length} shown</p>
@@ -2386,8 +2396,8 @@ function Playbook({ data, open, openSpec }) {
 
         ${pb.afl && html`<section id="pb-afl">
           <h3>The examiners' own advice</h3>
-          <p class="sub">Paraphrased from the summaries and learning tips in OCR's examiners' reports, 2018–2025.</p>
-          <div class="cols2">${(pb.overviews || []).map(o => html`<div class="panel" key=${o.src}><h4>${o.src.startsWith("p1") ? "Paper 1" : "Paper 2"} · ${SLABEL[o.src.slice(3)]}</h4>${L(o.items)}${(pb.afl.filter(a => a.src === o.src)).length ? html`<div class="blk" style=${{ marginTop: "8px" }}><span class="h">Learning tips</span>${L(pb.afl.filter(a => a.src === o.src).map(a => a.tip))}</div>` : null}</div>`)}</div>
+          <p class="sub">${AL ? (PR.afl_sub || "") : "Paraphrased from the summaries and learning tips in OCR's examiners' reports, 2018–2025."}</p>
+          <div class="cols2">${(pb.overviews || []).map(o => html`<div class="panel" key=${o.src}><h4>${"Paper " + o.src[1]} · ${SLABEL[o.src.slice(3)]}</h4>${L(o.items)}${(pb.afl.filter(a => a.src === o.src)).length ? html`<div class="blk" style=${{ marginTop: "8px" }}><span class="h">Learning tips</span>${L(pb.afl.filter(a => a.src === o.src).map(a => a.tip))}</div>` : null}</div>`)}</div>
         </section>`}
 
         <section id="pb-mech">
@@ -2403,7 +2413,7 @@ function Playbook({ data, open, openSpec }) {
 
         <section id="pb-prac">
           <h3>Practical skills: the biggest single source of marks</h3>
-          <p class="sub">Analysing data (spec point 1.1.3) earns more marks than any single physics topic area, and planning experiments (1.1.1) is close behind. Both turn up inside ordinary physics questions.</p>
+          <p class="sub">${AL ? (PR.prac_sub || "") : "Analysing data (spec point 1.1.3) earns more marks than any single physics topic area, and planning experiments (1.1.1) is close behind. Both turn up inside ordinary physics questions."}</p>
           <div class="cards2">${pb.practical.map((r, i) => html`<div class="rule" key=${i}><h4>${r.title}</h4><p>${r.body}</p></div>`)}</div>
         </section>
 
@@ -2420,12 +2430,12 @@ function Playbook({ data, open, openSpec }) {
         </section>
 
         <section id="pb-must">
-          <h3>Must-know: tested in at least 9 of the 11 exams</h3>
+          <h3>Must-know: tested in at least ${NS - 2} of the ${NS} exams</h3>
           <p class="sub">${must.length} learning outcomes (individual points in the OCR specification) come up almost every year. Tick them off as you revise; ticks are saved in this browser only.</p>
           <div class="panel"><div class="must">${must.map(m => html`<label key=${m.c} class=${done[m.c] ? "done" : ""}>
             <input type="checkbox" id=${"must-" + m.c} checked=${!!done[m.c]} onChange=${e => setDone(d => ({ ...d, [m.c]: e.target.checked }))} />
             <span class="c">${m.c}</span><span class="t">${specText[m.c] || ""}</span>
-            <button class="link n" onClick=${e => { e.preventDefault(); openSpec(m.c); }}>${m.n}/11 · ${m.parts} parts →</button></label>`)}</div>
+            <button class="link n" onClick=${e => { e.preventDefault(); openSpec(m.c); }}>${m.n}/${NS} · ${m.parts} parts →</button></label>`)}</div>
             <p class="sub" style=${{ margin: "12px 0 0" }}>${Object.values(done).filter(Boolean).length} of ${must.length} ticked.</p></div>
         </section>
 
@@ -2439,13 +2449,13 @@ function Playbook({ data, open, openSpec }) {
 
         <section id="pb-units">
           <h3>Unit conversions that cost marks</h3>
-          <p class="sub">Roughly 90 mark-scheme notes warn about unit and prefix slips. A power-of-ten slip costs one mark, and later working that uses the wrong value can still score (error carried forward).</p>
+          <p class="sub">${AL ? (PR.units_sub || "") : "Roughly 90 mark-scheme notes warn about unit and prefix slips. A power-of-ten slip costs one mark, and later working that uses the wrong value can still score (error carried forward)."}</p>
           <div class="panel"><div class="units">${pb.units.map(([a, b]) => html`<div key=${a}><b>${a}</b><span>${b}</span></div>`)}</div></div>
         </section>
 
         <section id="pb-eq">
           <h3>Equation bank, by how often it's needed</h3>
-          <p class="sub">The equations used in the most question parts across all 22 papers. All are on the data sheet or must be recalled; know when each applies.</p>
+          <p class="sub">${AL ? (PR.eq_sub || "") : "The equations used in the most question parts across all 22 papers. All are on the data sheet or must be recalled; know when each applies."}</p>
           <div class="eqs">${eqs.map(([e, n]) => html`<div key=${e}><b>${e}</b><span>${n} parts</span></div>`)}</div>
         </section>
 
@@ -3016,7 +3026,7 @@ function MockExam({ data, onSaved }) {
     <h3>Mock exam</h3><p class="lead">Sit a full paper against the clock, then mark yourself part by part against the real mark scheme. Your score, the grade it would have earned that year and every mark you drop feed the progress dashboard.</p>
     <div class="dd-tools"><div class="seg">${PAPER_IDS.map(p => html`<button key=${p} aria-pressed=${paper === p} onClick=${() => { setPaper(p); if (p !== 1 && ["supp", "defs", "units", "graphs"].includes(slug)) setSlug("cover"); }}><b>${PAPERS[p].name}</b><small>${PAPERS[p].sub}</small></button>`)}</div>
       <select id="mock-slug" value=${slug} onChange=${e => setSlug(e.target.value)} aria-label="Session">${railFor(paper).filter(s => !s.ext).map(s => html`<option key=${s.slug} value=${s.slug}>${s.label}</option>`)}</select></div>
-    <div class="panel"><ul><li>${PAPERS[paper].total} marks in ${Math.floor(PAPERS[paper].mins / 60)} hour${PAPERS[paper].mins >= 120 ? "s" : ""}${PAPERS[paper].mins % 60 ? " " + (PAPERS[paper].mins % 60) + " minutes" : ""}: about ${(PAPERS[paper].mins / PAPERS[paper].total).toFixed(2).replace(/0$/, "")} minutes per mark.</li><li>Write your answers on paper; the mark scheme stays hidden until you finish.</li><li>Have the formula booklet open (Whole paper → Formulae).</li></ul>
+    <div class="panel"><ul>${AL ? html`<li>${PAPERS[paper].total} marks in ${PAPERS[paper].mins === 135 ? "2 hours 15 minutes" : "1 hour 30 minutes"}: about ${(PAPERS[paper].mins / PAPERS[paper].total).toFixed(2).replace(/0$/, "")} minutes per mark.</li>` : html`<li>70 marks in 1 hour 30 minutes: about 1.3 minutes per mark.</li>`}<li>Write your answers on paper; the mark scheme stays hidden until you finish.</li><li>Have the formula booklet open (Whole paper → Formulae).</li></ul>
       ${isCombo(slug) ? html`<p class="muted" style=${{ margin: "0 0 10px", fontSize: "13px" }}>Combination Paper: before each question, spend 30 seconds writing your plan (principle → equations → route). When marking, you'll rate the plan as well as the answer.</p>` : null}
       <button class="btn" onClick=${() => { setScores({}); setPlans({}); setElapsed(0); setRunning(true); setPhase("sit"); }}>Start ${PAPERS[paper].name}, ${SLABEL[slug]}</button></div>
   </div>`;
@@ -3044,7 +3054,7 @@ function PracticeSet({ data, onSaved }) {
   const P = data.practice?.questions || []; const [style, setStyle] = useState("all"), [open, setOpen] = useState({}), [marks, setMarks] = useState(() => store.get("pq", {}));
   useEffect(() => { store.set("pq", marks); onSaved?.(); }, [marks]);
   if (!P.length) return html`<div class="lesson"><h3>Practice set</h3><p class="lead">The practice questions are still being written.</p></div>`;
-  const styles = [...new Set(P.map(q => q.style))]; const SL = { "six-mark": "Six-mark", uncertainty: "Uncertainty", linearise: "Choosing what to plot", ratio: "Ratio and scaling", "show-that": "Show that", mcq: "Multiple choice" };
+  const styles = [...new Set(P.map(q => q.style))]; const SL = { "six-mark": "Six-mark", uncertainty: "Uncertainty", linearise: "Choosing what to plot", ratio: "Ratio and scaling", "show-that": "Show that", mcq: "Multiple choice", exponential: "Exponentials and logs", synoptic: "Synoptic" };
   const list = P.filter(q => style === "all" || q.style === style);
   return html`<div class="lesson">
     <h3>Practice set</h3><p class="lead">${P.length} original exam-style questions in the styles textbooks rarely practise, each with a mark scheme written to OCR's conventions. Answer on paper, then reveal the scheme and mark yourself.</p>
@@ -3401,14 +3411,14 @@ function Techniques({ data, open, item, setItem }) {
   const lessons = T.lessons; const L = lessons.find(l => l.id === cur);
   const moveRows = Object.keys(MOVE_LABEL).filter(m => st.by[m]).sort((a, b) => st.share(b, 3) - st.share(a, 3));
   const lessonView = L && (() => {
-    const s2 = st.by[L.id] || { parts: [], marks: 0, unscaf: 0, poor: 0, judged: 0 };
+    const s2 = st.by[L.id] || (() => { const ps = L.id === "six-mark" ? all.filter(q => q.type === "level-of-response") : (L.refs || []).map(r => all.find(q => q.paper == r.paper && q.slug === r.slug && q.q === r.q)).filter(Boolean); return { parts: ps, marks: ps.reduce((t, q) => t + (+q.marks || 0), 0), unscaf: ps.filter(q => q.scaffolded === false).length, poor: 0, judged: 0 }; })();
     const list = s2.parts.filter(q => !onlyUnscaf || q.scaffolded === false).slice().sort((a, b) => (a.difficulty - b.difficulty) || (SESSIONS.findIndex(s => s.slug === b.slug) - SESSIONS.findIndex(s => s.slug === a.slug)));
     return html`<div class="lesson">
             <h3>${L.title}</h3>
       <p class="lead">${L.what}</p>
       <div class="ev">
         <div><b>${s2.parts.length}</b><span>question parts need it (${s2.marks} marks)</span></div>
-        <div><b>${st.share(L.id, 1)}% → ${st.share(L.id, 3)}%</b><span>of easy → hard written parts</span></div>
+        ${st.by[L.id] || !AL ? html`<div><b>${st.share(L.id, 1)}% → ${st.share(L.id, 3)}%</b><span>of easy → hard written parts</span></div>` : html`<div><b>${["", "Easy", "Standard", "Hard"].map((_, d) => s2.parts.filter(q => q.difficulty === d).length).slice(1).join(" / ")}</b><span>easy / standard / hard parts</span></div>`}
         <div><b>${s2.parts.length ? Math.round(s2.unscaf / s2.parts.length * 100) : 0}%</b><span>where you work out the method yourself</span></div>
         <div><b>${s2.judged ? Math.round(s2.poor / s2.judged * 100) + "%" : "–"}</b><span>rated poorly answered by examiners${st.poorBase != null ? ` (all parts: ${st.poorBase}%)` : ""}</span></div>
       </div>
@@ -3479,7 +3489,7 @@ function Techniques({ data, open, item, setItem }) {
       <nav class="tq-nav" aria-label="Techniques">
         ${A && html`<button class=${cur === "anatomy" ? "on" : ""} onClick=${() => setCur("anatomy")}><span>How a question is built</span></button>`}
         <button class=${cur === "overview" ? "on" : ""} onClick=${() => setCur("overview")}><span>Overview</span></button>
-        ${lessons.map(l => html`<button key=${l.id} class=${cur === l.id ? "on" : ""} onClick=${() => setCur(l.id)}><span>${l.title.split(":")[0]}</span><small>${st.by[l.id]?.parts.length || 0}</small></button>`)}
+        ${lessons.map(l => html`<button key=${l.id} class=${cur === l.id ? "on" : ""} onClick=${() => setCur(l.id)}><span>${l.title.split(":")[0]}</span><small>${st.by[l.id]?.parts.length || (l.id === "six-mark" ? all.filter(q => q.type === "level-of-response").length : l.refs?.length) || 0}</small></button>`)}
       </nav>
       ${cur === "gaps" ? html`<${GapCheck} data=${data} />` : cur === "skills" && data.subskills ? html`<${SkillsBreakdown} data=${data} open=${open} />` : cur === "know" && data.knowledge ? html`<${KnowledgeMap} data=${data} open=${open} />` : cur === "defs" && data.definitions ? html`<${DefDrill} data=${data} open=${open} />` : cur === "anatomy" && A ? anatomyView : cur === "overview" || !L ? overview : lessonView}
     </div>
@@ -3838,9 +3848,9 @@ function Icon({ n, size = 18 }) {
 }
 const NAV = AL ? [
   { group: null, items: [["home", "Today"]] },
-  { group: "Learn", items: [["spec", "Specification"], ["guide", "Question guide"], ["knowledge", "Knowledge checklist"], ["skills", "Maths and practical skills"]] },
-  { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["progress", "My progress"]] },
-  { group: "Reference", items: [["papers", "Full papers"], ["analysis", "Paper analysis"]] },
+  { group: "Learn", items: [["concepts", "Concepts"], ["spec", "Specification"], ["guide", "Question guide"], ["techniques", "Techniques"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["skills", "Maths and practical skills"]] },
+  { group: "Practise", items: [["questions", "Past questions"], ["mock", "Mock exam"], ["practice", "Practice set"], ["progress", "My progress"]] },
+  { group: "Reference", items: [["papers", "Full papers"], ["strategy", "Exam strategy"], ["analysis", "Paper analysis"]] },
 ] : [
   { group: null, items: [["home", "Study plan"]] },
   { group: "Learn", items: [["concepts", "Concepts"], ["guide", "Question guide"], ["techniques", "Techniques"], ["skills", "Maths and practical skills"], ["definitions", "Definitions"], ["knowledge", "Knowledge checklist"], ["words", "Words explained"], ["cheatsheet", "Cheat sheet"], ["traps", "Traps and misconceptions"], ["givens", "The Givens"], ["gaps", "Final gap check"]] },

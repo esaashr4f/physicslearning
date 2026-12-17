@@ -235,7 +235,7 @@ async function main() {
   // ---------- mark scheme (landscape) ----------
   const ms = await page.evaluate(({ data, meta }) => {
     const root = document.getElementById('root'); root.innerHTML = '';
-    const head = `<div class="mh"><span>AS Physics A · ${meta.code}</span><span>Mark Scheme</span><span>${data.series || "Claude Paper"}</span></div>`;
+    const head = `<div class="mh"><span>A Level Physics A · ${meta.code}</span><span>Mark Scheme</span><span>${data.series || "Claude Paper"}</span></div>`;
     const rowsA = [], blocks = [];
     const qs = data.questions;
     const A = qs.filter(q => q.section === 'A');
@@ -248,7 +248,7 @@ async function main() {
       <tr><td>ecf</td><td>error carried forward</td></tr><tr><td>AW</td><td>alternative wording</td></tr><tr><td>ORA</td><td>or reverse argument</td></tr>
       <tr><td>POT</td><td>powers of ten error: penalise once only</td></tr><tr><td>SF</td><td>If data are to 2 s.f., allow answers to 2 or more s.f. Penalise an answer given to fewer than 2 s.f. once only.</td></tr></table></div>`, newPage: false });
     if (A.length) {
-      blocks.push({ html: `<div><p class="mtitle" style="margin-top:6px">SECTION A</p><table class="ms"><colgroup><col style="width:9%"><col style="width:38%"><col style="width:7%"><col style="width:46%"></colgroup><tr><th>Question</th><th>Answer</th><th>Marks</th><th>Guidance</th></tr>${A.map(q => { const p = q.parts[0]; return `<tr><td class="c">${q.n}</td><td class="c">${p.answer}</td><td class="c">1</td><td>${(p.ms && p.ms[0] && p.ms[0].guidance) || ''}</td></tr>`; }).join('')}<tr><td></td><td style="text-align:right"><b>Total</b></td><td class="c">20</td><td></td></tr></table></div>`, newPage: true });
+      blocks.push({ html: `<div><p class="mtitle" style="margin-top:6px">SECTION A</p><table class="ms"><colgroup><col style="width:9%"><col style="width:38%"><col style="width:7%"><col style="width:46%"></colgroup><tr><th>Question</th><th>Answer</th><th>Marks</th><th>Guidance</th></tr>${A.map(q => { const p = q.parts[0]; return `<tr><td class="c">${q.n}</td><td class="c">${p.answer}</td><td class="c">1</td><td>${(p.ms && p.ms[0] && p.ms[0].guidance) || ''}</td></tr>`; }).join('')}<tr><td></td><td style="text-align:right"><b>Total</b></td><td class="c">${A.reduce((t, q) => t + q.parts.reduce((u, p) => u + (+p.marks || 0), 0), 0)}</td><td></td></tr></table></div>`, newPage: true });
     }
     const B = qs.filter(q => q.section !== 'A');
     const colg = `<colgroup><col style="width:4%"><col style="width:5%"><col style="width:5%"><col style="width:40%"><col style="width:6%"><col style="width:40%"></colgroup>`;
