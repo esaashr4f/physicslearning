@@ -1,0 +1,2876 @@
+{
+ "items": [
+  {
+   "category": "six-mark-answers",
+   "topic": "Diffraction grating wavelength plan",
+   "looks_right": "Finding the wavelength of red light through a grating with the double-slit formula, wavelength = ax/D, and measuring the angle with a protractor.",
+   "why_lost": "The scheme caps any answer that uses the double-slit formula for a grating at Level 1 (2 marks out of 6), however good the rest is. Protractor angles and using order 4 or d = 0.5 m were also common slips.",
+   "what_scores": "Use n lambda = d sin theta with n = 1, find d from the lines per mm (1/300 mm), get theta from tan theta = x/D using the ruler distances, then estimate the percentage uncertainty from the distance readings.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "5(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Efficiency of a shake torch (planning)",
+   "looks_right": "Planning an efficiency experiment where the input energy is the work done by your hand, or a single mgh for one fall of the magnet.",
+   "why_lost": "Any plan that does not use the gravitational potential energy of the falling magnet as the input is capped at Level 1. Examiners also saw mgh written instead of nmgh, n never stated as the variable, and efficiency written as energy lost over energy in.",
+   "what_scores": "Input energy = nmgh (count n inversions, weigh the magnet, h = tube length minus magnet length); output from the capacitor (half CV squared) or LED power times time; repeat for different n and plot efficiency against n, then say what the shape shows.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(c)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Terminal velocity experiment",
+   "looks_right": "A neat ball-bearing-in-oil method that times the fall over one marked distance and then works out the speed.",
+   "why_lost": "Level 3 needs you to say how you know terminal velocity has been reached; most answers missed this. In the estimate, many used the 1 mm diameter as the radius and forgot the 10 to the minus 3 on viscosity, and choosing lead in water gives the highest, not lowest, speed.",
+   "what_scores": "Time the sphere between several equally spaced marks and check equal times (constant speed); vary r (micrometer) and plot v against r squared for a straight line through the origin; for the estimate use r = 0.5 mm and the denser fluid.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "4(b)(ii)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Resistance against temperature plan",
+   "looks_right": "Taking R0 as the resistance at room temperature and concluding that R is proportional to temperature.",
+   "why_lost": "R0 means the resistance at 0 degrees C (ice and water, or by extrapolation), and R = R0(1 + k theta) is linear with an intercept, not proportional. Missing stirring, missing a wait for equilibrium, and heating with the test wire itself were the other common gaps.",
+   "what_scores": "Ice bath for R0 (cross-check by extrapolating), water bath stirred and left to settle, small current to avoid self-heating, plot R against theta, k = gradient divided by R0.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "1(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Induced e.m.f. against frequency plan",
+   "looks_right": "Using a power supply set to a higher voltage to change the frequency, a cell symbol for the a.c. source, or timing a spinning magnet with a stopwatch.",
+   "why_lost": "Frequency must come from a signal generator, and the current in the primary coil has to stay constant so the flux amplitude is constant. An oscilloscope wired in series, or no graphical test of proportionality, pulls the answer down a level.",
+   "what_scores": "Signal generator to coil X with an ammeter (keep I constant with a rheostat); oscilloscope across coil Y; peak e.m.f. = trace height times y-gain, period from time-base so f = 1/T; plot peak e.m.f. against f and look for a straight line through the origin.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "5(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Identifying gamma, beta-minus and beta-plus sources",
+   "looks_right": "A careful, safe method that tests each source with paper, aluminium and lead, including a test for alpha.",
+   "why_lost": "There was no alpha source, and a safe method that never tells beta-minus from beta-plus stays in the lower levels. Some answers used the magnet to pick up the sources or talked about positive and negative magnetic poles.",
+   "what_scores": "Measure background, then use a few mm of aluminium (stops both betas, not gamma) and a magnetic field across the beam: gamma is undeflected, the two betas bend opposite ways; use Fleming's left-hand rule on a diagram and move the GM tube to find the deflected beam.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Rocket maximum height and constant g",
+   "looks_right": "Listing 'g is constant' as one of your assumptions and using 3.1 km/s as the upward speed.",
+   "why_lost": "'g constant' was given in the stem, so it earns nothing as an assumption. The upward component needs sin 75 degrees, and Level 3 needs an evaluation backed by a calculation of how much g falls at that height (with r squared).",
+   "what_scores": "Vertical speed = 3100 sin 75; assume constant acceleration in the powered stage and no air resistance after; add the two heights; then calculate g at that height with the inverse square law and judge whether constant g was reasonable.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Thermistor as a load to find e.m.f. and r",
+   "looks_right": "A good V against I method drawn with a variable resistor symbol, with uncertainty treated as 'use a worst fit line'.",
+   "why_lost": "The question was about a thermistor, so the circuit symbol and a practical way of changing its temperature (a water bath) are expected. Vague mentions of a worst fit line do not count as an uncertainty treatment.",
+   "what_scores": "Thermistor in a water bath with a thermometer; record V and I at several temperatures; plot V against I, e.m.f. = y-intercept and r = minus the gradient; repeat readings, use half the range for error bars, then use steepest and shallowest lines for the uncertainty in the gradient.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(c)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Comparing gravitational and thermal energy storage",
+   "looks_right": "Working out the wax energy but subtracting one heating stage, or leaving out the efficiencies, then giving only opinions on which is better.",
+   "why_lost": "All three wax stages (heat solid, melt, heat liquid) must be added, both efficiencies applied, and Level 3 expects a clear numerical comparison per kilogram. Prefix slips and wrong temperature changes were common.",
+   "what_scores": "Sand: mgh per kg times 0.7. Wax: mc delta theta (solid) + mL + mc delta theta (liquid), times 0.95. Compare the two numbers, then add pros and cons such as cost, long term storage and converting heat back to electricity.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(c)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Gamma rays against X-rays for sterilising insects",
+   "looks_right": "Writing about hospital patients, or saying gamma rays are only produced by annihilation, then comparing which radiation is more penetrating.",
+   "why_lost": "The context was insects in canisters, so practical and safety comparisons were wanted. Gamma comes mainly from nuclei de-exciting after decay (for example cobalt-60), and penetration alone is not a practical comparison.",
+   "what_scores": "Gamma: radioactive source, always on, needs shielded storage and replacing as it decays. X-rays: electrons accelerated through a large p.d. hit a metal target, can be switched off, need high voltage. Then compare exposure time, shielding and safety.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "5(b)(ii)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "CAT and PET scans for a radiotherapy bolus",
+   "looks_right": "Describing CAT and PET well, then discussing whether a scan is better than surgery.",
+   "why_lost": "The risk and benefit discussion had to be about scanning to shape a bolus. Physics errors also cost a level: X-rays do not reflect in a CAT scanner and technetium-99m is not a PET tracer.",
+   "what_scores": "CAT: thin fan beam, rotating detectors, slices built into a 3D image. PET: positron tracer, annihilation gives two gamma photons in opposite directions, timing locates the event. Then weigh the extra dose and cost against a better fitted bolus and a lower dose to healthy tissue.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(c)(ii)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Two-source microwave interference",
+   "looks_right": "Saying the waves 'cancel out' at minima and 'add up' at maxima, and varying f while also moving the transmitters.",
+   "why_lost": "The scheme wants path difference in whole or half wavelengths and in phase or antiphase. When testing x proportional to 1/f, a and D must be kept fixed.",
+   "what_scores": "Path difference n lambda gives in-phase, constructive maxima; (n + 1/2) lambda gives antiphase minima; x = cD/(af); measure across several fringes with a ruler, vary f, plot x against 1/f (or check fx is constant).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(b)(i)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Radio waves reflected from a metal sheet",
+   "looks_right": "Explaining the reflection experiment with nodes and antinodes, and giving the sheet distance as the path difference.",
+   "why_lost": "Examiners did not want a stationary wave treatment here, and the extra path is twice the sheet distance. Giving only the maxima, or swapping the positions of maxima and minima, kept answers in the lower levels.",
+   "what_scores": "Polarisation part: vertical aerial lined up with the electric field gives maximum current, at 90 degrees none. Reflection part: incident and reflected waves superpose; extra path = 2 times distance; zero when exactly in antiphase; give actual distances.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(d)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Explaining notes about the Sun",
+   "looks_right": "Rewording each lecture note in your own words or doing long calculations that were not asked for.",
+   "why_lost": "Each statement has to be expanded with physics: mass loss from E = mc squared, the link between temperature and particle kinetic energy, and Coulomb repulsion. Restating gains little.",
+   "what_scores": "Fusion turns hydrogen into helium and mass lost per second = L/c squared; mean kinetic energy = (3/2)kT so hotter protons can get close enough to overcome repulsion; fusion still happens at lower temperatures because some protons are much faster than average.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Internal energy of air in an open oven",
+   "looks_right": "Using kinetic theory with a fixed number of molecules, or treating (3/2)kT as the energy of the whole gas.",
+   "why_lost": "The oven is open, so air escapes as it warms and N falls; (3/2)kT is per molecule. Assuming N is constant breaks the argument.",
+   "what_scores": "Pressure stays at atmospheric because molecules leave; combine pV = NkT with E = (3/2)NkT to get E = (3/2)pV, which does not depend on temperature; use kelvin if you calculate.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Testing an exponential law for an LDR",
+   "looks_right": "A sketchy plan that plots current against thickness and does not say how thickness is measured.",
+   "why_lost": "The answer must cover each bullet: the experiment, a table, the graph and accuracy points. A plot of I against x is not linear, and moving the lamp as well as adding paper adds a second variable.",
+   "what_scores": "Ammeter in series with the LDR, fixed lamp distance; measure one sheet with a micrometer (or a stack with callipers); table of sheets, x, I and ln I; plot ln I against x: gradient = minus n, intercept = ln k.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "2(b)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Speed of sound by two methods",
+   "looks_right": "Describing the stationary wave method but taking the distance between adjacent nodes as one wavelength.",
+   "why_lost": "Node to node is half a wavelength. Both experiments must be described and explained, and Level 3 also needs some discussion of reducing uncertainty.",
+   "what_scores": "Interference: coherent speakers, maxima and minima, wavelength from fringe spacing, v = f lambda. Stationary wave: reflector, nodes lambda/2 apart. Measure across many nodes or fringes to cut percentage uncertainty.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(b)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Identifying hidden components in a box",
+   "looks_right": "Connecting the supply straight across each pair of terminals and reading the ammeter.",
+   "why_lost": "Across the plain wire this is a short circuit; the 100 ohm resistor is there to limit current. Plans without expected currents for each component struggled to reach the top level.",
+   "what_scores": "Put the resistor in series every time, test each pair of terminals, work out expected currents with V = IR for each candidate component, and match the readings.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "six-mark-answers",
+   "topic": "Fission against fusion",
+   "looks_right": "Good descriptions of fission and fusion with a similarity and a difference, but nothing on what keeps each going.",
+   "why_lost": "The conditions for sustaining each process are a full strand of the question; without them the answer cannot reach Level 3.",
+   "what_scores": "Fission: chain reaction needs enough fissile mass and slowed neutrons. Fusion: very high temperature (and density) so nuclei overcome Coulomb repulsion.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "7(a)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Worst acceptable line",
+   "looks_right": "Drawing the worst line by joining the tops of the first and last error bars, or a line that just misses one bar.",
+   "why_lost": "A worst line must pass through every error bar, normally from the opposite extremes of the end bars. Joining the tops (or bottoms) gives a parallel line, and short rulers, thick lines or two half lines also lost the mark.",
+   "what_scores": "Use a 30 cm rule and a sharp pencil; go from the top of one end bar to the bottom of the other, check it passes through every bar (within half a small square).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)3"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Gradient triangle size",
+   "looks_right": "Finding the gradient from a small triangle, or from two table values.",
+   "why_lost": "Most Paper 3 gradient questions give a mark for a large triangle (typically at least half the line). Using data points off the line also loses it.",
+   "what_scores": "Draw a triangle over at least half the length of the line, read the corners off the line, write the readings down and label 'gradient = ...'.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Value and uncertainty to the same decimal places",
+   "looks_right": "Writing a correct value with an uncertainty quoted to a different number of decimal places, such as 0.58 plus or minus 0.5.",
+   "why_lost": "Paper 3 repeatedly gives a separate mark for matching decimal places. It was one of the most common reasons good answers dropped a mark.",
+   "what_scores": "Round the uncertainty first (usually 1 or 2 s.f.), then round the value to the same decimal place: 0.6 plus or minus 0.5 ohm, 2.3 plus or minus 0.3 x 10 to the minus 4 F.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Percentage uncertainty from a worst line",
+   "looks_right": "Dividing the difference between the best and worst gradients by the worst gradient, or recalculating a best gradient that was already given.",
+   "why_lost": "The percentage uncertainty is the difference divided by the best value. Recomputing a given gradient wastes time and can give an inconsistent answer.",
+   "what_scores": "Percentage uncertainty = (worst gradient minus best gradient) / best gradient x 100, using the best value printed in the question.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Judging accuracy",
+   "looks_right": "Saying your value is accurate because it is 'close to' the true value, or agrees to 2 s.f., or quoting a percentage difference and calling it the percentage uncertainty.",
+   "why_lost": "An accuracy judgement needs a number (percentage difference) and that number compared with your percentage uncertainty. Many found the difference but never compared it.",
+   "what_scores": "Percentage difference = (your value minus accepted) / accepted x 100; if it is smaller than your percentage uncertainty (or the accepted value lies within your range) it is accurate.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(v)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Judging precision",
+   "looks_right": "Saying repeat readings are 'fairly close together', or that data with more significant figures are more precise.",
+   "why_lost": "Precision is about spread of repeat readings, and the second mark needs a number such as a range or a percentage uncertainty. Number of significant figures is ignored.",
+   "what_scores": "Quote the range or half range for one set and compare it with the mean, e.g. a range of 0.6 s on a mean of 14.4 s is about 4 %.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Uncertainty in a logarithm",
+   "looks_right": "Taking ln of the absolute uncertainty (ln 40) or writing 40/300 as the uncertainty without explaining why.",
+   "why_lost": "The uncertainty in ln N comes from ln of the upper and lower values (or half their difference). Both the value and its uncertainty are needed for the mark, usually to 2 decimal places.",
+   "what_scores": "Work out ln(N + delta N) and ln(N minus delta N) and halve the difference, e.g. ln 340 and ln 260 give about plus or minus 0.14.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Uncertainty with powers and sums",
+   "looks_right": "Giving the uncertainty in v squared as the same percentage as v, such as plus or minus 0.10. Or: Adding the percentage uncertainty in mu straight on, or writing separate fractions for l and k when the formula contains (l + k).",
+   "why_lost": "Squaring doubles the percentage uncertainty; a power of one half halves it. Missing the factor is a standard lost mark on Paper 3. For a square root the percentage uncertainty is halved. For a sum, the absolute uncertainties add first, then you divide by the whole sum.",
+   "what_scores": "Percentage uncertainty in x to the n = n times percentage uncertainty in x; convert back to absolute and match decimal places. Percentage in f = percentage in gradient + half the percentage in mu; percentage in F = 100 delta v/v + 100(delta l + delta k)/(l + k).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Mean and uncertainty from repeat readings",
+   "looks_right": "Averaging all five diameter readings and quoting half the smallest scale division as the uncertainty.",
+   "why_lost": "An obvious anomaly must be left out first, and for repeated readings the uncertainty is half the range, not the instrument resolution (which suits a single reading).",
+   "what_scores": "Say which reading is anomalous and why, average the rest, and give half the range of the remaining values.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(a)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Naming instruments and techniques",
+   "looks_right": "Saying 'take repeat readings' for a wire diameter, or 'time the oscillation' without naming a timer. Or: Plotting force against extension without saying how either is found.",
+   "why_lost": "Marks go for the instrument (micrometer, stopwatch, top-pan balance) and the technique: readings at different places and orientations, many oscillations divided by the number. Counting swings in a fixed time is less accurate. Each step is a separate mark: how length is measured, extension = stretched length minus original, force from weight mg, and k from the gradient.",
+   "what_scores": "Micrometer at several points and angles along the wire; stopwatch timing at least 5 oscillations then divide; balance and ruler for mass per unit length. Ruler for length, extension = new length minus original length, force = mg of the masses added, plot F against x, k = gradient.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Uncertainty from an intercept",
+   "looks_right": "Finding internal resistance from the gradient, or ignoring the uncertainty in the given e.m.f.",
+   "why_lost": "r came from the intercept times epsilon, so the uncertainty needs both the worst intercept and the e.m.f. uncertainty (or maximum intercept times maximum e.m.f.).",
+   "what_scores": "r = intercept x e.m.f.; uncertainty = (percentage in intercept + percentage in e.m.f.) of r; then match decimal places.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Following an error through to the result",
+   "looks_right": "Saying a tilted card makes the time shorter and stopping there, or claiming the card looks longer.",
+   "why_lost": "These questions mark a chain, one link per mark: time, then speed, then gradient, then g (or d/v values, then intercept, then reaction time). A chain started the wrong way can still earn up to most marks if consistent.",
+   "what_scores": "Write each step: shorter effective length so shorter time, so larger calculated speed, so steeper gradient, so g too large.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(d)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(d)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(e)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Systematic and random errors",
+   "looks_right": "Calling the effect of one wrongly valued capacitor in every reading of a run a random error.",
+   "why_lost": "An error that shifts every reading in a set the same way is systematic.",
+   "what_scores": "Systematic, because it moves all readings for that run in one direction; then say which way it moves the gradient and result.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(e)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Zero errors read from a graph",
+   "looks_right": "Drawing a straight line through curved data, or forcing the line through the origin, then quoting the zero error.",
+   "why_lost": "The zero error is the intercept of the correct best-fit curve. Later calculations also need the correction subtracted before using the reading.",
+   "what_scores": "Draw a smooth curve, read where it meets the axis (0.3 kV here), and subtract that from later readings before Q = CV.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Measuring a force for F = BIL",
+   "looks_right": "Saying 'measure the force on the wire' and picking the current as the main uncertainty without reason.",
+   "why_lost": "You must say how F is measured (magnets on a top-pan balance) and justify the biggest uncertainty, usually the length of wire in the field.",
+   "what_scores": "Magnets on a balance, wire clamped above; F from change in reading; plot F against I, gradient = BL; length in the field is uncertain because the field edge is not sharp.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "2(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "practical-and-uncertainty",
+   "topic": "Higher orders and accuracy",
+   "looks_right": "Saying higher diffraction orders are brighter or sharper so they are more accurate.",
+   "why_lost": "The point is percentage uncertainty: the angle reading has the same absolute uncertainty, so a bigger angle gives a smaller percentage.",
+   "what_scores": "Same uncertainty in each angle, larger angles at higher orders, so smaller percentage uncertainty in the wavelength.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "6(b)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Axis multipliers and units",
+   "looks_right": "Reading a gradient straight off a graph whose axis says x 10 to the minus 3, or one in mm, and using it as if it were in SI units.",
+   "why_lost": "Power of ten errors from axis labels were among the most reported faults: the 10 to the minus 3 on 1/f, the 10 to the minus 6 on 1/R, mm on the thickness axis, a false origin, and the multipliers on a power and time graph.",
+   "what_scores": "Before calculating, rewrite each axis reading in SI units with its multiplier; check whether the axis starts at zero.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)1"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Turning the gradient into the answer",
+   "looks_right": "Stopping at the gradient, or using it directly as the quantity asked for.",
+   "why_lost": "The gradient is usually a combination: v/4, 1.20g, 1/(2a), N squared R C ln 2. The final mark goes for the extra step.",
+   "what_scores": "Write what the gradient equals from y = mx + c, then rearrange: v = 4 x gradient, g = gradient/1.20, a = 1/(2 x gradient), R = gradient/(C ln 2).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Plotting by hand",
+   "looks_right": "Plotting N instead of N squared, leaving the axis label without a unit, or forgetting to draw the best-fit line at all.",
+   "why_lost": "Plotting questions mark axis label with unit, a sensible linear scale, accurate points (within half a small square) and the line. Pen, short rulers and thick lines were also criticised.",
+   "what_scores": "Label as quantity / unit (T / s), choose a scale that uses over half the grid, plot in sharp pencil, draw one thin best-fit line with even scatter.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)3"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Showing a graph is linear",
+   "looks_right": "Rearranging the equation correctly and saying 'so it is a straight line'.",
+   "why_lost": "The mark needs an explicit match with y = mx + c, naming what is y, x, the gradient and the intercept. Rearranging without saying this was a common reason for 0.",
+   "what_scores": "Write the rearranged equation under y = mx + c and state: y = ln N, x = d, gradient = minus mu, intercept = ln N0.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Reading values off graphs",
+   "looks_right": "Using a plotted point or a table value to find a value 'from the graph'. Or: Reading the time for half a cycle as the period. Or: Labelling the axis plus delta f and minus delta f.",
+   "why_lost": "When asked to use the best-fit line, only values read off the line count. Period is one full cycle. A half-period read gives double the frequency. The axis shows actual received frequency, so it is the source frequency plus and minus the shift.",
+   "what_scores": "Read the value off your best-fit line, mark it, then do the reciprocal or other step. Measure across several full cycles and divide, then f = 1/T. Mark 1700 Hz in the middle and 1700 plus and minus delta f at the extremes.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(c)(iii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Reading capacitor discharge graphs",
+   "looks_right": "Finding the time for the charge to halve, or using a charging section. Or: Drawing a tangent somewhere on the curve and using its gradient as the maximum current.",
+   "why_lost": "The time constant is the time to fall to 1/e (about 37 %) on a discharge curve. Maximum current needs the tangent at the steepest point; check micro and milli prefixes.",
+   "what_scores": "Pick a starting value on the discharge section, find 0.37 of it, read the time taken. Draw the tangent at the start of the discharge, use a large triangle, convert microcoulombs and milliseconds.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(iii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Operating point of a non-ohmic lamp",
+   "looks_right": "Finding the lamp's resistance from the gradient of a tangent and using epsilon = I(R + r).",
+   "why_lost": "Resistance of a non-ohmic component is V/I at that point, not 1/gradient. The current is found where the cell's line meets the lamp curve.",
+   "what_scores": "Draw V = epsilon minus Ir on the I and V graph and read the intersection, or use trial and improvement.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(b)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "graphs-and-reading",
+   "topic": "Showing a quantity is constant",
+   "looks_right": "Working out P = Fv at one point on the curve.",
+   "why_lost": "'Show it stays constant' needs P = Fv written and at least two products, or the inverse proportion argued. Area under the curve earns nothing.",
+   "what_scores": "Write P = Fv, calculate it at two or more points, and say the values are the same.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "1(a)(iii)1"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Labelling forces",
+   "looks_right": "Labelling the downward arrow 'gravity', or adding a centripetal force or 'repulsion' arrow.",
+   "why_lost": "Forces must be named as forces (weight, tension, electric force). Extra arrows such as centripetal force can cost the whole mark.",
+   "what_scores": "Draw only real forces from contact or fields, through the right point, labelled weight / W / mg, tension, electric force.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "1(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(a)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Sketch graphs: axes, labels and phase",
+   "looks_right": "A good sine curve with the horizontal axis labelled time, and maximum speed marked at a peak. Or: A flux linkage curve in phase with the e.m.f., a damped resonance curve crossing the original, or a friction graph that starts at maximum.",
+   "why_lost": "A distance axis labelled as time gets nothing for that scale; particles move fastest at zero displacement, not at peaks. Displacement scale needs a unit. Shapes and phases carry the marks: flux is 90 degrees out of phase with e.m.f.; damped curves sit below and are wider and never cross; the friction graph followed a negative sine from zero.",
+   "what_scores": "Label displacement / m and distance / m with values (amplitude and wavelength), and mark maximum speed where the curve crosses the axis. Think about which quantity is zero when the other is largest, and check the starting value before drawing.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "4(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Particle paths and vector diagrams",
+   "looks_right": "Sketching the new alpha path from the same height, without arrows, or a vector triangle with no labels.",
+   "why_lost": "Marks need the path to start further from the nucleus, the angle labelled, arrows for direction, and the nucleus momentum clearly identified.",
+   "what_scores": "Label every angle, add direction arrows, and say which arrow is which momentum.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(d)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(d)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Energy level transitions",
+   "looks_right": "Drawing an upward arrow for emission, or using a level's value instead of a gap.",
+   "why_lost": "Emission is a downward arrow; the photon energy is the difference between two levels, never the level value or a jump to zero.",
+   "what_scores": "Find the gap that matches the photon energy, draw a downward arrow between those levels, and justify the choice (middle wavelength means middle gap).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "6(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Heating and cooling curve",
+   "looks_right": "A smooth rising and falling temperature curve with no flat sections.",
+   "why_lost": "Without a flat section at the melting temperature the sketch scored zero. Few showed the rise above melting point between the two plateaus.",
+   "what_scores": "Rise, flat at 160 degrees C (melting), rise above it, fall back, flat again (solidifying), then fall.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(iv)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Current during repeated charging",
+   "looks_right": "Sketching a smooth sine wave for current, all above the axis.",
+   "why_lost": "Each half cycle is an exponential decay and the current reverses on discharge; the axis needs a label, unit and scale fitted to the maximum current.",
+   "what_scores": "Exponential decays that switch sign at each step of the square wave, with labelled, scaled current axis.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Orbits about a centre of mass",
+   "looks_right": "Two circles centred on the larger star's centre, drawn freehand.",
+   "why_lost": "Both orbits are centred on the common centre of mass, with radii inversely in proportion to mass. Very uneven shapes also lost the mark.",
+   "what_scores": "Draw both circles around the centre of mass with radii 1 : 4 using compasses if you can.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(b)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "diagrams-and-sketches",
+   "topic": "Circuit symbols",
+   "looks_right": "An LDR with arrows pointing outwards, or a variable resistor where a thermistor is needed.",
+   "why_lost": "Wrong or near-miss symbols lose the mark and can drop a planning answer's level.",
+   "what_scores": "LDR: arrows pointing in. Thermistor: resistor box with a line through it. Signal generator, not a cell, for a.c.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(b)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Circular motion and orbits: real forces only",
+   "looks_right": "Explaining with a centrifugal force, or treating the centripetal force as an extra force on the diagram. Or: Saying there is no gravity on the space station, or no resultant force on the astronaut.",
+   "why_lost": "Any mention of centrifugal force scored zero in one question. The centripetal force is the resultant of real forces, so contact or friction forces change to provide it. Gravity is still strong there and there is a resultant force. The feeling comes from no contact force from the floor.",
+   "what_scores": "Say the object accelerates towards the centre, so there must be a resultant inward force, then say which real force (friction, contact, weight) changes to provide it. Astronaut and station have the same acceleration, so the floor exerts no normal contact force.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Faraday's law applied",
+   "looks_right": "Quoting Faraday's law in general, or saying e.m.f. depends on the flux, or explaining a trace by where the magnet is.",
+   "why_lost": "E.m.f. depends on the rate of change of flux linkage, and Paper 3 wants it applied step by step to the coils and magnets given.",
+   "what_scores": "Trace it: moving magnet changes flux linkage in coil Y, so e.m.f. is induced, a current flows in coil X, the alternating field there exerts a force on the other magnet.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Rocket propulsion",
+   "looks_right": "Writing 'action and reaction' or that the exhaust pushes on the air.",
+   "why_lost": "Third law pairs must be named on the rocket and the gas, and the forward force must be compared with the weight to explain upward acceleration.",
+   "what_scores": "Rocket pushes gas backwards, gas pushes rocket forwards with equal force, this exceeds the weight so there is an upward resultant.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Forced oscillations and resonance",
+   "looks_right": "Saying the magnet always oscillates at 2.5 Hz, or describing only how the amplitude changes.",
+   "why_lost": "A driven system oscillates at the driving frequency; amplitude peaks when that equals the natural frequency. Say which object drives and which is driven.",
+   "what_scores": "Driven object follows the driver frequency; maximum amplitude (most energy transfer) at the natural frequency, giving the value.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Terminal velocity",
+   "looks_right": "Saying 'the forces are balanced' or 'no forces act', or that acceleration is constant.",
+   "why_lost": "Each idea is a separate mark: constant velocity, zero acceleration, weight equals drag (plus upthrust), zero resultant force. 'No forces' is wrong.",
+   "what_scores": "Velocity constant, acceleration zero, drag + upthrust = weight so resultant force is zero.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Orbits: Kepler's laws and binary stars",
+   "looks_right": "Answering a Kepler's first law question with the equal areas law, or putting the Sun at the focus of a Mars orbit. Or: Arguing with F = mv squared/r that the lighter star moves faster, or that the stars would collide otherwise.",
+   "why_lost": "The first law is the ellipse with the central body at one focus. The body here was Mars. Force arguments scored zero. The marks are for the shared period and the different radius.",
+   "what_scores": "Orbit is an ellipse with the centre of Mars at one focus. Both stars have the same period, the lighter one has a bigger orbit, so v = 2 pi r/T is larger.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Stationary wave in a tube or wire",
+   "looks_right": "A general account of stationary waves, or saying the waves 'combine', without linking to the fundamental.",
+   "why_lost": "Marks need reflection, superposition of waves in opposite directions, the node and antinode positions and the length relation (lambda/4 closed, lambda/2 open). 'Interact' or 'combine' is not accepted for superpose.",
+   "what_scores": "Wave reflects, incident and reflected waves superpose, node at the closed end, antinode at the open end, so l = lambda/4.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Maximum acceleration and frequency",
+   "looks_right": "Using a = (2 pi f) squared A and concluding a is proportional to f squared.",
+   "why_lost": "The amplitude changes with frequency here, but maximum speed is fixed, so a max = 2 pi f v max and a is proportional to f.",
+   "what_scores": "Spot which quantity is constant (v max) and write a max in terms of it.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(a)(iii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Polarisation and interference",
+   "looks_right": "Saying the pattern gets dimmer as the transmitter turns, without saying what happens to the maxima and minima.",
+   "why_lost": "At 90 degrees the pattern disappears because perpendicular polarisations do not interfere; at 180 degrees maxima and minima swap.",
+   "what_scores": "Describe the interference pattern, not just brightness, at 90 and 180 degrees, with the reason.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Cosmic microwave background",
+   "looks_right": "Saying the radiation came from stars, was made as microwaves, or that photons cooled down.",
+   "why_lost": "The CMB comes from the hot early universe; expansion stretched the wavelengths. In Wien's law it is the peak wavelength that is inversely proportional to T.",
+   "what_scores": "Gamma photons from the Big Bang, universe expanded and cooled, wavelengths stretched to microwaves; peak wavelength was shorter in the past.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(b)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Neutron stars",
+   "looks_right": "Saying neutron stars come from red giants, or describing them as 'small, hot, made of neutrons'.",
+   "why_lost": "Only red supergiants (core collapse, supernova) form neutron stars. Properties like 'high density' or ones repeated from the stem are too vague.",
+   "what_scores": "Massive star core collapses in a supernova; give a precise property such as extreme density comparable to a nucleus or neutron degeneracy pressure.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(a)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Doppler effect",
+   "looks_right": "Saying the source frequency changes when it moves, or using the speed of light in the ultrasound blood flow formula.",
+   "why_lost": "The observed frequency differs from the emitted one; the emitted frequency does not change. In ultrasound c is the speed of sound, and a time delay is not a Doppler method. The factor 2 applies only to reflections.",
+   "what_scores": "Observed frequency differs due to relative motion; for blood flow, reflection from moving cells with the probe at an angle gives a frequency shift.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(c)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Answer in the context given",
+   "looks_right": "Saying alpha is unsuitable because it is strongly ionising and short range, and stopping there. Or: General statements like 'it is too far away' or 'there are energy losses' that could fit any question.",
+   "why_lost": "Two-mark 'suggest' items need a property and its consequence in context. Contradictory properties (weakly ionising and short range) cancel out. Paper 3 'suggest' items expect a link to the stated purpose: sampling the atmosphere, heat to surroundings and warming PLA to melting point, separating the signal from noise. Sound and light losses or motors were rejected or ignored.",
+   "what_scores": "Alpha has a range of a few cm in air, so it would not reach insects across a 10 cm canister. Re-read what the device is for and link each point to it.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "5(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(a)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(d)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Pair production",
+   "looks_right": "Saying the X-ray photon hits an atom or electron, or calling it annihilation.",
+   "why_lost": "Pair production happens near a nucleus; annihilation is the reverse process.",
+   "what_scores": "Photon near a nucleus disappears and its energy becomes the mass of an electron and its antiparticle, the positron.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(c)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Induction hob safety and eddy currents",
+   "looks_right": "Saying no e.m.f. is induced in your hand, or that the e.m.f. is small.",
+   "why_lost": "The e.m.f. may still be induced; it is safe because the glass ceramic and hand have high resistance so current is negligible.",
+   "what_scores": "High resistance, so negligible induced current and heating.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(b)(iii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "vectors-and-direction",
+   "topic": "Directions and forces in electromagnetism",
+   "looks_right": "Saying the force on the moving proton changes because its direction or angle to the field changes. Or: Saying the field points the way the electrons move, or using the grip rule with electron flow. Or: Saying the induced current opposes the magnetic field.",
+   "why_lost": "The field is uniform and the motion stays perpendicular to it, so only the speed changes the force (F = BQv). Electrons are negative, so they move opposite to the field and opposite to conventional current. It opposes the change in flux, so when the field collapses the current tries to keep it.",
+   "what_scores": "The proton's speed is different at the two points. State conventional current direction first, then apply the rule. State Lenz's law with 'change', then give the direction.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "5(b)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Internal energy in melting",
+   "looks_right": "Saying temperature keeps rising while the wax melts, or talking about GPE.",
+   "why_lost": "Melting raises potential energy of particles at constant temperature; heating solid or liquid raises kinetic energy.",
+   "what_scores": "Internal energy = sum of random KE and PE; heating raises KE; melting raises PE.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Charge shuttle",
+   "looks_right": "Explaining the bouncing ball as simple harmonic motion.",
+   "why_lost": "'Oscillate' here means shuttling: the ball touches a plate, picks up its charge, and is repelled.",
+   "what_scores": "Stronger field pulls the ball to the plate, it gains that plate's charge, is repelled to the other plate, and repeats.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "1(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "explanations",
+   "topic": "Why rectification is needed",
+   "looks_right": "Saying the diode amplifies the weak radio signal.",
+   "why_lost": "The induced current alternates, so a d.c. meter averages zero; the diode lets current flow one way.",
+   "what_scores": "Current alternates, the diode rectifies it so the meter shows a reading.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(c)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Kelvin and molar mass in gas calculations",
+   "looks_right": "Putting 17 for temperature, or molar mass in g/mol, or using molar mass in (1/2)mc squared = (3/2)kT.",
+   "why_lost": "Using Celsius was treated as wrong physics from that point in one paper. Mixing the per-mole and per-molecule forms gives nonsense speeds.",
+   "what_scores": "Add 273, convert g/mol to kg/mol, and pair R with molar mass or k with mass of one molecule.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(a)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(b)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Pressure and resultant force (water rocket, spring)",
+   "looks_right": "Multiplying the inside pressure by the hole area to get the force (26 N), or using h rho g. Or: Dividing the thrust or total spring force by the mass without taking the weight off.",
+   "why_lost": "The atmosphere pushes back, so the net force uses the pressure difference. Ignoring it got only a special case mark. Acceleration uses the resultant force and the full mass (rocket plus water).",
+   "what_scores": "Force = (inside minus outside pressure) x area. Resultant = upward force minus weight; mass = everything that accelerates.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(b)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Which distance in gravity and spreading",
+   "looks_right": "Using the height above the surface, or forgetting to square the radius when scaling g. Or: Using the separation of two stars as each orbit radius. Or: Using 2 pi d squared or forgetting the 4 pi.",
+   "why_lost": "Field strength uses distance from the centre, squared. For equal masses each orbits at half the separation, but the gravitational force uses the full separation. Energy spreads over a sphere of area 4 pi d squared.",
+   "what_scores": "r = Earth's radius + height; g r squared = constant. F = GM squared/D squared; centripetal force uses radius D/2. Total = received x 4 pi d squared / dish area.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(c)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Negative potential energy",
+   "looks_right": "Adding the sizes of kinetic and potential energy to find total orbital energy.",
+   "why_lost": "Gravitational potential energy is negative; total = KE + (negative GPE). Dropping the sign ruins the derivation.",
+   "what_scores": "Keep the minus sign: E = minus GMm/r + (1/2)mv squared.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Capacitor formulae",
+   "looks_right": "Using W = QV. Or: Treating two capacitors as in series or using the potential divider equation.",
+   "why_lost": "Stored energy is half QV (or half CV squared, or Q squared/2C); QV is wrong physics. Charge is conserved and after switching they are in parallel.",
+   "what_scores": "Pick the form that matches the data you have. Q = EC0 before = V(C + C0) after.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(a)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Counting multipliers in a stem",
+   "looks_right": "Calculating for one electron, one inversion or one pulse.",
+   "why_lost": "Stems hide factors: 2000 photoelectrons, 4 to the power 9 multiplication, two pulses per inversion, 80 inversions, four hydrogen nuclei per fusion.",
+   "what_scores": "List every count in the stem before starting and apply each once.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "6(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "7(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Time units",
+   "looks_right": "Leaving periods in hours or days, or half-life in years.",
+   "why_lost": "Unconverted time units were among the most reported Paper 3 errors.",
+   "what_scores": "Convert to seconds first.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(c)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Charged particles in fields: picking the formula",
+   "looks_right": "Using Coulomb's law for a charge between parallel plates, or putting 4000 V into (1/2)mv squared. Or: Finding the radius with r = mv/BQ, ignoring the electric force.",
+   "why_lost": "Between plates the field is uniform: E = V/d and work done = QV. The centripetal force is the resultant of both forces; using one alone was wrong physics.",
+   "what_scores": "F = QV/d; energy gained = QV. Speed from BQv, resultant = magnetic minus electric force, r = mv squared/resultant.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "1(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Mass defect",
+   "looks_right": "Rounding the masses before subtracting.",
+   "why_lost": "The mass defect is a small difference of large numbers; early rounding destroys it. Converting u to kg was also missed.",
+   "what_scores": "Keep all figures, subtract, then multiply by 1.661 x 10 to the minus 27 kg and c squared.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(c)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Wavelength in pipes",
+   "looks_right": "Using the pipe length as the wavelength, or lambda = 4L for an open pipe.",
+   "why_lost": "For an open pipe the fundamental is lambda = 2L, and the show-that needs that statement or diagram.",
+   "what_scores": "Say half a wavelength fits in the pipe, so lambda = 2L, then f = v/lambda.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Exponentials and logs",
+   "looks_right": "Using log base 10, 0.9 instead of 0.1, a straight-line decrease, or the charging form for a discharge.",
+   "why_lost": "A level decay needs natural logs and the correct form. At half time, write T not general t in the equation.",
+   "what_scores": "x = x0 e to the minus t/RC (or minus lambda t); ln 2 for halving; use the fraction remaining.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)5"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Simple harmonic motion formulae",
+   "looks_right": "Forgetting to square omega, or using f instead of omega.",
+   "why_lost": "a = omega squared x with omega = 2 pi f; using omega not omega squared was a transcription error worth at most 2 of 3.",
+   "what_scores": "Find omega = 2 pi f first, then square it.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(a)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Derivations with a given result",
+   "looks_right": "Writing mgh = (1/2)mv squared and then changing one m to (m + 0.800) to match the answer.",
+   "why_lost": "Given-answer derivations need every step justified; switching symbols without reason earns nothing.",
+   "what_scores": "State the physics (energy lost by the falling mass = KE gained by both masses), then rearrange in clear steps.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Using earlier results correctly",
+   "looks_right": "Recomputing the energy from scratch, or putting the difference in periods into the formula.",
+   "why_lost": "Evaluate the formula for each period separately, then subtract energies.",
+   "what_scores": "E1 and E2 separately, then delta E = E2 minus E1, then P = delta E/delta t.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Upthrust on another planet",
+   "looks_right": "Using 9.81 or the probe's own mass.",
+   "why_lost": "Upthrust = weight of fluid displaced, using local g.",
+   "what_scores": "Displaced volume x atmosphere density x local g.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Principle of moments",
+   "looks_right": "Mixing cm and m on two sides or using wrong perpendicular distances.",
+   "why_lost": "Each force needs its own perpendicular distance from the pivot.",
+   "what_scores": "Weight x sideways displacement = electric force x vertical length.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "1(a)(iii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "calculation-method",
+   "topic": "Choosing the formula that matches the data",
+   "looks_right": "Using the resistivity formula when the power rating is given, or the ultrasound factor 2 for a moving speaker.",
+   "why_lost": "Paper 3 rewards choosing the equation whose variables match what you are given.",
+   "what_scores": "Start from the data: power and voltage means R = V squared/P; source moving means no factor 2.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "1(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(c)(ii)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "vectors-and-direction",
+   "topic": "Resolving forces",
+   "looks_right": "Swapping sin and cos.",
+   "why_lost": "On a slope, along the slope uses sin, perpendicular uses cos. Swapping gets only partial credit.",
+   "what_scores": "Draw the triangle and check which side is opposite the angle.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "vectors-and-direction",
+   "topic": "Combining perpendicular quantities",
+   "looks_right": "Adding perpendicular forces or distances directly.",
+   "why_lost": "Perpendicular vectors combine with Pythagoras.",
+   "what_scores": "Resultant = square root of (a squared + b squared).",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(iii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(c)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "rounding-and-sig-figs",
+   "topic": "Exact significant figures demanded",
+   "looks_right": "Giving 8.9 or 8.870 when asked for 3 s.f., or 2.15 when asked for 2 s.f.",
+   "why_lost": "When the question names a number of s.f., the usual leniency is switched off.",
+   "what_scores": "Give exactly the s.f. asked for; use the data booklet value of G.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "rounding-and-sig-figs",
+   "topic": "Over-rounding",
+   "looks_right": "Rounding 9.97 to 10, or a show-that answer to the printed value. Or: Giving 0.06 m or 0.03 kg.",
+   "why_lost": "Rounding to 10 or the printed value loses a mark; show-that answers need more s.f. than given. Unless allowed, fewer than 2 s.f. is penalised once in the paper.",
+   "what_scores": "Keep at least one more s.f. than the printed value. Give 2 or 3 s.f.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "6(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(c)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "rounding-and-sig-figs",
+   "topic": "Rounding to a whole number in context",
+   "looks_right": "Rounding 4.6 orders up to 5.",
+   "why_lost": "You cannot see a partial order; round down.",
+   "what_scores": "n max = d/lambda rounded down.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "rounding-and-sig-figs",
+   "topic": "Decimal places in tables",
+   "looks_right": "Writing a mean as 50 in a column of 1 d.p. values.",
+   "why_lost": "Means must match the column's decimal places.",
+   "what_scores": "Write 50.0.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(c)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "units-and-prefixes",
+   "topic": "Units of the answer",
+   "looks_right": "Writing T m to the minus 2 for flux or giving the answer with no unit.",
+   "why_lost": "Some parts give a mark just for the unit.",
+   "what_scores": "Flux in Wb or T m squared; power in W.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(a)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "1(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "units-and-prefixes",
+   "topic": "Prefixes",
+   "looks_right": "Treating GPa, pF, mV, km, cm squared or mm as base units.",
+   "why_lost": "Power of ten slips from prefixes lose the mark where they happen.",
+   "what_scores": "Rewrite every quantity in SI with powers of ten.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "Time constant",
+   "looks_right": "Saying the time constant is CR, or the time for charge to fall by 1/e.",
+   "why_lost": "It is the time to fall to 1/e of the starting value.",
+   "what_scores": "Time for current, charge or p.d. to fall to 1/e (about 37 %) of its initial value.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(a)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "Gravitational potential energy",
+   "looks_right": "Writing mgh or leaving out infinity.",
+   "why_lost": "The A level definition is the work done bringing the mass from infinity.",
+   "what_scores": "Work done to move the object from infinity to that point.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(a)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "Accuracy and precision",
+   "looks_right": "Swapping them, or saying precision means more decimal places.",
+   "why_lost": "Accuracy is closeness to the true value; precision is agreement of repeats.",
+   "what_scores": "Accuracy: close to true value. Precision: small spread of repeats.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "6(d)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "Specific latent heat",
+   "looks_right": "Energy needed to melt a substance.",
+   "why_lost": "Needs per unit mass and no temperature change.",
+   "what_scores": "Energy per unit mass to change solid to liquid at constant temperature.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "Kinetic theory assumptions",
+   "looks_right": "Particles are very small; time between collisions is negligible.",
+   "why_lost": "Must compare particle volume to container; it is collision duration that is negligible.",
+   "what_scores": "Negligible particle volume compared with container; collision time negligible compared with time between collisions.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(b)(i)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "definitions",
+   "topic": "E.m.f., internal resistance and strain",
+   "looks_right": "Internal resistance is the resistance of the cell; strain is extension over final length.",
+   "why_lost": "Restating the term or using final length scores nothing.",
+   "what_scores": "Internal resistance causes energy loss inside the cell; e.m.f. is energy per unit charge from chemical to electrical; strain = extension / original length.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(a)(i)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  },
+  {
+   "category": "wording",
+   "topic": "Precise physics words",
+   "looks_right": "Writing voltage for induced e.m.f., varying for alternating, combine for superpose, air for exhaust gas. Or: Saying the needle rests 'downwards' or describing sensitivity in many words.",
+   "why_lost": "These near words were rejected in specific mark schemes. Use 'vertical' and 'sensitivity'.",
+   "what_scores": "Use e.m.f., alternating, superpose, gas. Restoring moment returns it to vertical; small distance increases sensitivity.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(a)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "wording",
+   "topic": "Nuclear equation symbols",
+   "looks_right": "Writing a neutrino in beta-minus decay, N for neutron, or a gamma-like antineutrino.",
+   "why_lost": "Particle symbols and numbers must be exact.",
+   "what_scores": "Beta-minus: electron + antineutrino; beta-plus: positron + neutrino; balance A and Z.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "1(c)"
+    }
+   ],
+   "severity": "lose one mark",
+   "paper": 3
+  },
+  {
+   "category": "marking-rules",
+   "topic": "Show-that substitution and working backwards",
+   "looks_right": "Writing E = GMm/r and the printed answer, or E = hc/lambda with symbols. Or: Using the table to reproduce the given value.",
+   "why_lost": "Show-that marks need every value substituted, including constants; no credit for working backwards. Working backwards was limited to 1 mark.",
+   "what_scores": "Substitute every value and give more s.f. than printed. Work forwards from the data.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "5(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "1(b)(iii)"
+    }
+   ],
+   "severity": "capped",
+   "paper": 3
+  },
+  {
+   "category": "marking-rules",
+   "topic": "When told to use a calculation",
+   "looks_right": "Explaining with words only.",
+   "why_lost": "No calculation means no credit.",
+   "what_scores": "Do the calculation and compare it with the given figure.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "3(b)"
+    }
+   ],
+   "severity": "lose all marks for that part",
+   "paper": 3
+  }
+ ],
+ "leniencies": [
+  {
+   "topic": "Signs of answers",
+   "detail": "A minus sign on an acceleration, field strength, gradient or mass defect is optional; the magnitude scores.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(i)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "1 s.f. accepted in named parts",
+   "detail": "Some parts accept a 1 s.f. answer without the usual penalty, such as 9 N for a centripetal force, a tangent current, an electron count and 20 kOhm.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Ratio methods",
+   "detail": "Ratios instead of full substitution score full marks, for example Stefan's law with Sun ratios, speed of sound in helium scaled from air, grating ratios and Hooke's law ratios.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(b)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Correct answer gets the method marks",
+   "detail": "A correct final answer scores all the compensatory method marks (C1), and stating an intermediate value can score earlier C marks.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "1(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(c)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Alternative routes",
+   "detail": "Algebraic proofs, trial and improvement, scale drawings, triangles of forces and space-time diagrams are accepted alongside the expected method.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "3(b)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Special case part marks",
+   "detail": "Several named slips still earn partial credit: using 2.4 V instead of 4.0 V, ignoring atmospheric pressure (26.4 N), using 2R or 1 day for a binary, leaving out the 2000 electrons, not correcting for zero error, or picking the wrong transition but calculating correctly.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "4(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "4(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "6(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(b)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Diagrams count as working",
+   "detail": "A labelled diagram can replace words, for example half a wavelength drawn in the pipe, field lines on a figure, or a labelled amplitude and frequency graph.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Word equations and layout",
+   "detail": "A word equation is enough for beta-plus decay, nucleon and proton numbers may be written on the right, and adding a gamma photon is ignored.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "1(a)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Generous ranges",
+   "detail": "Graph-based answers carry wide ranges, for example 2.70 to 2.90 A, 1.69 to 2.32 x 10^47 J, 320 plus or minus 20 m/s and 5 to 16 % uncertainty.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "5(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Power of ten forgiven",
+   "detail": "A power of ten slip is ignored in some gradient marks and can still allow Level 3 analysis in a 6-mark answer.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(a)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Uncertainty tolerances",
+   "detail": "Uncertainty answers allow alternatives such as plus or minus 0.13 for ln N, 0.6 plus or minus 0.6 ohm as a special case, and error bar lengths not judged.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Short simple answers allowed",
+   "detail": "Plain wording earns the mark where the physics is right: 'the experiment takes longer', single load F/x, mass against extension gradient, electrons are negatively charged.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Rounded given values",
+   "detail": "Using a rounded value from a show-that (4 MW, 1 m/s squared, 10^-4 m/s) is accepted.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "1(a)(iii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "1(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "5(a)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Irrelevant extras ignored",
+   "detail": "Extra attempts to include weight, incorrect extra calculations and side remarks are ignored rather than penalised, unless they contradict.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(iii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(ii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Faraday wording",
+   "detail": "A bald statement of Faraday's law and the idea of field lines cutting are accepted in some explanations.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(a)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Roughly equal conclusion",
+   "detail": "Concluding that the difference is negligible was accepted for normal contact force at pole and equator.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(iii)"
+    }
+   ],
+   "paper": 3
+  },
+  {
+   "topic": "Units optional",
+   "detail": "Some parts need no unit, but if one is given it must be correct.",
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    }
+   ],
+   "paper": 3
+  }
+ ],
+ "general": [
+  "Paper 3 is 70 marks of structured questions with no multiple choice, and every series had exactly two 6-mark level of response questions (20 across the 10 papers); they are starred, so communication is assessed.",
+  "Level of response marking: the examiner starts at Level 3 and works down, then gives the top or bottom mark of the level. Each level asks for a line of reasoning that is clear and logically structured, and missing a whole strand drops you a level.",
+  "Some 6-mark answers have a hard cap: a named wrong method (double-slit formula for a grating, no GPE input for efficiency) limits the whole answer to Level 1.",
+  "Significant figures: data to 2 s.f. means 2 or more s.f. is accepted; more s.f. is never penalised; fewer than 2 s.f. is penalised once in the paper unless the question demands a particular number.",
+  "ECF: arithmetic (AE), transcription (TE) and power of ten (POT) errors lose only the mark where they happen. Wrong physics or a wrong equation (XP) gets no ECF.",
+  "Mark types: M marks must be seen and their A marks depend on them; C marks can be implied by later working; B marks are independent and must be seen.",
+  "Show-that questions: the printed answer earns no mark; you are marked on full substitution, constants included, and an answer to more s.f. than printed. Working backwards earns nothing.",
+  "Contradictions (CON): a correct point next to a wrong one gets no credit.",
+  "Underlined words must appear; ORA and AW mean reverse arguments and alternative wording are accepted.",
+  "Graphs: use a large triangle, read points to half a small square, draw worst lines through all error bars from opposite extremes, and quote uncertainty to the same decimal places as the value.",
+  "Write the formula: examiners repeatedly note that writing the equation gains a compensatory mark even if the arithmetic goes wrong.",
+  "Illegible working loses marks; use a sharp pencil and a 30 cm rule.",
+  "Paper 3 is synoptic: one question mixes topics from several modules, so read the whole stem and use hints in it.",
+  "When the question says use a calculation, a words-only answer scores zero."
+ ]
+}

@@ -52,3 +52,21 @@ if kn: kn.pop("extras", None); json.dump(kn, open(f"{out}/knowledge.json", "w"),
 if os.path.exists(f"{A}/subskills_al.json"): shutil.copyfile(f"{A}/subskills_al.json", f"{out}/subskills.json")
 print("examiners", len(ex), "specmapped", sum(bool(q["spec_points"]) for q in allq), "knowmapped", sum("needs" in q for q in allq), "subtagged", sum("sub" in q for q in allq))
 print("papers", len(keys), "parts", len(allq), "marks", sum(q["marks"] for q in allq), "regions", len(regions))
+
+# ---- deep analyses (insights, near misses, root causes, themes) ----
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "deep")
+if os.path.isdir(D):
+    for n in ("insights", "rootcause", "themes"):
+        f = os.path.join(D, n + ".json")
+        if os.path.exists(f): shutil.copy(f, f"{out}/{n}.json")
+    nm = {"items": [], "leniencies": [], "general": []}; extra = {}
+    for p in (1, 2, 3):
+        f = os.path.join(D, f"nearmiss-p{p}.json")
+        if not os.path.exists(f): continue
+        d = json.load(open(f))
+        for k, v in d.items():
+            if isinstance(v, list): nm.setdefault(k, []).extend(v)
+            else: extra.setdefault(k, v)
+    nm.update({k: v for k, v in extra.items() if k not in nm})
+    json.dump(nm, open(f"{out}/nearmiss.json", "w"), ensure_ascii=False)
+    print("deep:", {k: len(v) for k, v in nm.items() if isinstance(v, list)})

@@ -1,0 +1,395 @@
+<title>Physics app redesign</title>
+<meta name="claude:search" content="Studio design direction for a personal A level physics revision app: a home screen, a past questions workbench, a reading page for notes, a progress page with rings and a phone topic page, each in light and dark. Built from real past-paper statistics, with a panel listing which design idea came from which reference site. Resembles a UI mock-up board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#efeee9,#08090a);--ink:light-dark(#16181b,#eef0f3);--mute:light-dark(#61646b,#9ba1a9);--card:light-dark(#fff,#16171a);--line:light-dark(#e4e3de,#26282c);
+ /* Studio tokens */
+ --s-bg:light-dark(#f6f5f2,#0f1011);--s-side:light-dark(#efede8,#0b0c0d);--s-card:light-dark(#fff,#1a1b1d);--s-raise:light-dark(#fbfaf8,#212226);--s-ink:light-dark(#141518,#f2f2f0);--s-mute:light-dark(#65686f,#9a9ea6);--s-faint:light-dark(#9a9ca2,#62666d);--s-line:light-dark(#e6e4df,#2a2c30);
+ --gr:#29cc57;--grd:#15b441;--gr-ink:light-dark(#128a35,#5fe08a);--gr-soft:light-dark(#e5f8eb,#14301d);
+ --m14:#ff7043;--m5:#3d5afe;--m6:#8b5cf6;--p3:#00a37a;--warn:light-dark(#c2410c,#ff9a62);--warn-soft:light-dark(#fff1e8,#2c1a10);
+ --acc:light-dark(#2a3ed6,#9aa8ff);--acc-soft:light-dark(#ecefff,#1d2240);
+ /* Things layered shadow (light) / Raycast + Linear inset highlight (dark) */
+ --sh:light-dark(0 1px 2px -1px rgba(0,0,0,.06),0 2px 4px -2px rgba(0,0,0,.06)) ;
+ --sh-card:0 2px 4px -2px rgba(0,0,0,.06),0 4px 8px -2px rgba(0,0,0,.05),0 8px 16px -2px rgba(0,0,0,.04),0 0 0 1px rgba(0,0,0,.07);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--sh-card:0 30px 50px -20px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.07),inset 0 0 0 1px rgba(255,255,255,.06)}}
+:root[data-theme=dark]{--sh-card:0 30px 50px -20px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.07),inset 0 0 0 1px rgba(255,255,255,.06)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1440px;margin:0 auto}
+h1{font:500 clamp(32px,4.2vw,52px)/1.04 Newsreader,serif;margin:0 0 10px;letter-spacing:-.015em}
+h1 em{font-style:italic}
+.lede{color:var(--mute);max-width:70ch;margin:0 0 20px;font-size:17px}
+.bar0{display:flex;gap:12px;flex-wrap:wrap;align-items:center;position:sticky;top:0;z-index:5;padding:10px 0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+@media(max-width:700px){.bar0{position:static}}
+.seg{display:inline-flex;gap:4px;background:var(--card);border-radius:99px;padding:4px;box-shadow:var(--sh-card);flex-wrap:wrap}
+.seg button{all:unset;cursor:pointer;padding:8px 15px;border-radius:99px;font:600 14.5px Figtree,sans-serif;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.screen{margin-top:30px}
+.cap{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 12px}
+.cap b{font:600 22px Newsreader,serif}
+.cap span{color:var(--mute);font-size:14.5px}
+.from{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 0}
+.from span{font:600 12.5px Figtree;color:var(--mute);background:var(--card);box-shadow:var(--sh-card);border-radius:99px;padding:4px 10px}
+.from span i{font-style:normal;color:var(--ink)}
+.win{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(10,20,30,.25),var(--sh-card);container-type:inline-size;background:var(--s-bg)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+@media(max-width:1100px){.duo{grid-template-columns:minmax(0,1fr)}.phone{margin:0 auto}}
+.phone{width:340px;max-width:100%;border-radius:44px;padding:11px;background:#0b0c0e;box-shadow:0 30px 60px -20px rgba(10,20,30,.4)}
+.phone .scr{border-radius:34px;overflow:hidden;height:700px;display:flex;flex-direction:column;background:var(--s-bg);color:var(--s-ink)}
+.small{font-size:13.5px;color:var(--mute);margin-top:22px;max-width:90ch}
+
+/* ===== shared Studio components ===== */
+.S{background:var(--s-bg);color:var(--s-ink);font-family:Figtree,sans-serif;font-size:15px}
+.S .top{display:flex;align-items:center;gap:16px;padding:12px clamp(14px,2.4vw,28px);border-bottom:1px solid var(--s-line);background:var(--s-card)}
+.S .logo{font:600 21px Newsreader,serif;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.S .tabs{display:flex;gap:2px;margin-left:8px;flex-wrap:wrap}
+.S .tabs a{padding:7px 13px;border-radius:99px;color:var(--s-mute);text-decoration:none;font-weight:600;font-size:14.5px}
+.S .tabs a.on{background:var(--s-ink);color:var(--s-card)}
+.S .me{margin-left:auto;display:flex;gap:12px;align-items:center;font-weight:700;font-size:14px;white-space:nowrap}
+.S .me span{display:flex;align-items:center;gap:5px}
+.S .kbd{font:600 12px JetBrains Mono,monospace;color:var(--s-faint);border:1px solid var(--s-line);border-radius:6px;padding:1px 6px}
+.S .search{display:flex;align-items:center;gap:8px;border:1px solid var(--s-line);background:var(--s-bg);border-radius:10px;padding:6px 10px;color:var(--s-faint);font-size:14px;width:230px}
+@container (max-width:860px){.win.S .tabs,.win.S .search{display:none}}
+.S .card{background:var(--s-card);border-radius:18px;box-shadow:var(--sh-card);padding:18px 20px}
+.S .eyebrow{font:700 11.5px Figtree;letter-spacing:.09em;text-transform:uppercase;color:var(--s-faint)}
+.S h2{font:500 clamp(32px,4cqw,46px)/1.05 Newsreader,serif;margin:0 0 6px;letter-spacing:-.015em}
+.S h2 em{font-style:italic}
+.S h3{font:600 20px/1.2 Figtree;margin:4px 0 6px}
+.S h5{margin:0 0 12px;font:700 14px Figtree;color:var(--s-mute);display:flex;justify-content:space-between;gap:8px}
+.S h5 a{color:var(--s-faint);text-decoration:none;font-weight:600}
+.S .pill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:11px 22px;font:700 15px Figtree;cursor:pointer;background:var(--gr);color:#fff;box-shadow:0 4px 0 var(--grd);transition:transform .08s,box-shadow .08s}
+.S .pill.alt{background:var(--s-card);color:var(--s-ink);box-shadow:0 4px 0 var(--s-line),inset 0 0 0 1.5px var(--s-line)}
+.S .pill.sm{padding:7px 14px;font-size:13.5px;box-shadow:0 3px 0 var(--grd)}
+.S .pill.alt.sm{box-shadow:0 3px 0 var(--s-line),inset 0 0 0 1.5px var(--s-line)}
+.S .pill:active{transform:translateY(4px);box-shadow:none}
+.S .chip{display:inline-flex;align-items:center;gap:6px;font:600 12.5px Figtree;border-radius:99px;padding:3px 10px;background:var(--s-raise);box-shadow:inset 0 0 0 1px var(--s-line);color:var(--s-mute);white-space:nowrap}
+.S .chip i{width:7px;height:7px;border-radius:50%;background:var(--c,var(--s-faint))}
+.S .chip.g{background:var(--gr-soft);color:var(--gr-ink);box-shadow:none}
+.S .pie{width:var(--z,18px);height:var(--z,18px);border-radius:50%;flex:none;background:conic-gradient(var(--c) calc(var(--p)*1%),transparent 0);box-shadow:inset 0 0 0 1.6px var(--c);position:relative}
+.S .pie::after{content:"";position:absolute;inset:2.4px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),transparent 0)}
+.S .prog{height:6px;border-radius:9px;background:var(--s-line);overflow:hidden}
+.S .prog i{display:block;height:100%;background:var(--c,var(--gr));border-radius:9px}
+.S .num{font:500 42px/1 Newsreader,serif;letter-spacing:-.01em}
+
+/* ===== Home ===== */
+.home .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:26px;padding:32px clamp(14px,3cqw,40px) 40px;max-width:1180px;margin:0 auto}
+@container (max-width:900px){.win.home .wrap{grid-template-columns:minmax(0,1fr)}}
+.home .sub{color:var(--s-mute);margin:0 0 22px;font-size:16.5px}
+.home .hero{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:center;margin-bottom:28px;padding:20px}
+@container (max-width:560px){.win.home .hero{grid-template-columns:minmax(0,1fr)}}
+.home .art{border-radius:14px;background:var(--acc-soft);height:136px;display:grid;place-items:center}
+.home .hero p{margin:0 0 16px;color:var(--s-mute)}
+.home .hero .acts{display:flex;gap:10px;flex-wrap:wrap}
+.home .sect{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--s-line)}
+.home .sect b{font:600 15px Figtree;color:var(--acc)}
+.home .sect a{font-size:13.5px;color:var(--s-faint);text-decoration:none;font-weight:600}
+.home .mods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@container (max-width:640px){.win.home .mods{grid-template-columns:minmax(0,1fr)}}
+.home .mod{padding:16px 18px;display:grid;gap:10px}
+.home .mod .hd{display:flex;gap:12px;align-items:center}
+.home .mod .hd svg{width:42px;height:42px;flex:none}
+.home .mod b{font-size:16px;display:block}
+.home .mod small{color:var(--s-mute);font-size:13.5px}
+.home .mod ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.home .mod li{display:flex;align-items:center;gap:9px;font-size:14px}
+.home .mod li em{margin-left:auto;font-style:normal;color:var(--s-faint);font-size:12.5px;font-weight:600;white-space:nowrap}
+.home aside{display:flex;flex-direction:column;gap:14px}
+.home .week{display:flex;justify-content:space-between;margin-top:12px}
+.home .week span{display:grid;justify-items:center;gap:6px;font:600 12px Figtree;color:var(--s-faint)}
+.home .week i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--s-line);display:grid;place-items:center}
+.home .week i.done{background:var(--gr);box-shadow:none}
+.home .rows{display:grid;gap:9px}
+.home .rows div{display:flex;justify-content:space-between;gap:10px;font-size:14.5px}
+.home .rows em{font-style:normal;color:var(--s-mute);font-weight:600;white-space:nowrap}
+
+/* ===== Past questions ===== */
+.qb .app{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:640px}
+@container (max-width:900px){.win.qb .app{grid-template-columns:minmax(0,1fr)}.win.qb .side{display:none}}
+.qb .side{background:var(--s-side);border-right:1px solid var(--s-line);padding:16px 10px;display:flex;flex-direction:column;gap:2px}
+.qb .side .logo{padding:2px 10px 14px}
+.qb .side .grp{font:700 11px Figtree;letter-spacing:.09em;text-transform:uppercase;color:var(--s-faint);padding:12px 10px 4px}
+.qb .side a{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:9px;color:var(--s-mute);text-decoration:none;font-weight:600;font-size:14px}
+.qb .side a.on{background:var(--s-card);color:var(--s-ink);box-shadow:var(--sh-card)}
+.qb .side a em{margin-left:auto;font-style:normal;font-size:12px;color:var(--s-faint)}
+.qb .main{display:flex;flex-direction:column}
+.qb .filters{display:flex;gap:12px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--s-line);background:var(--s-card);flex-wrap:wrap}
+.qb .papers{display:inline-flex;background:var(--s-bg);border-radius:12px;padding:3px;box-shadow:inset 0 0 0 1px var(--s-line)}
+.qb .papers span{padding:6px 12px;border-radius:9px;font-weight:600;font-size:13.5px;color:var(--s-mute);white-space:nowrap}
+.qb .papers span.on{background:var(--s-card);color:var(--s-ink);box-shadow:var(--sh-card)}
+.qb .series{display:flex;gap:5px;flex-wrap:wrap}
+.qb .series span{display:grid;justify-items:center;padding:4px 9px;border-radius:9px;font:600 13px Figtree;color:var(--s-mute);box-shadow:inset 0 0 0 1px var(--s-line)}
+.qb .series span small{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--s-faint)}
+.qb .series span.on{background:var(--s-ink);color:var(--s-card);box-shadow:none}
+.qb .series span.on small{color:inherit;opacity:.7}
+.qb .body{display:grid;grid-template-columns:190px minmax(0,1fr);flex:1}
+@container (max-width:700px){.win.qb .body{grid-template-columns:minmax(0,1fr)}.win.qb .qlist{display:none}}
+.qb .qlist{border-right:1px solid var(--s-line);padding:14px 12px;display:flex;flex-direction:column;gap:4px}
+.qb .qgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin:6px 0 12px}
+.qb .qgrid span{aspect-ratio:1;display:grid;place-items:center;border-radius:8px;font:600 13px Figtree;color:var(--s-mute);position:relative}
+.qb .qgrid span.ok{color:var(--gr-ink);background:var(--gr-soft)}
+.qb .qgrid span.x{color:var(--warn);background:var(--warn-soft)}
+.qb .qgrid span.on{background:var(--s-ink);color:var(--s-card)}
+.qb .qrow{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;font-weight:600;font-size:14px;color:var(--s-mute)}
+.qb .qrow.on{background:var(--s-card);color:var(--s-ink);box-shadow:var(--sh-card)}
+.qb .qrow em{margin-left:auto;font:500 12px JetBrains Mono,monospace;color:var(--s-faint);font-style:normal}
+.qb .work{padding:20px clamp(14px,2.4cqw,30px);display:flex;flex-direction:column;gap:14px}
+.qb .qhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.qb .qhead h3{font:500 34px/1 Newsreader,serif;margin:0 8px 0 0}
+.qb .qhead .r{margin-left:auto;display:flex;gap:8px}
+.qb .cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+@container (max-width:980px){.win.qb .cols{grid-template-columns:minmax(0,1fr)}}
+.qb .paper{background:#fff;color:#111;border-radius:12px;padding:16px 18px;box-shadow:var(--sh-card);font:14px/1.5 "Times New Roman",serif}
+.qb .paper .q{display:flex;gap:10px}
+.qb .paper svg{display:block;margin:10px auto}
+.qb .paper .ans{display:flex;justify-content:flex-end;gap:8px;align-items:center;margin-top:8px}
+.qb .paper .ans span{border-bottom:1px dotted #444;width:120px;height:18px}
+.qb .reveal{border-radius:14px;padding:16px 18px;background:var(--s-card);box-shadow:var(--sh-card)}
+.qb .reveal .mk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 10px;margin:10px 0 0;font-size:14.5px}
+.qb .reveal .mk b{font:600 12.5px JetBrains Mono,monospace;color:var(--gr-ink);background:var(--gr-soft);border-radius:6px;padding:1px 6px;height:fit-content}
+.qb .trap{border-radius:12px;padding:12px 14px;background:var(--warn-soft);font-size:14px}
+.qb .trap b{color:var(--warn)}
+.qb .self{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qb .self span{font-size:13.5px;color:var(--s-mute);margin-right:4px}
+
+/* ===== Reading ===== */
+.rd .app{display:grid;grid-template-columns:220px minmax(0,1fr) 190px;min-height:620px}
+@container (max-width:1050px){.win.rd .app{grid-template-columns:220px minmax(0,1fr)}.win.rd .toc{display:none}}
+@container (max-width:720px){.win.rd .app{grid-template-columns:minmax(0,1fr)}.win.rd .nav{display:none}}
+.rd .nav{border-right:1px solid var(--s-line);padding:18px 12px;background:var(--s-side)}
+.rd .nav .grp{font:700 11px Figtree;letter-spacing:.09em;text-transform:uppercase;color:var(--s-faint);padding:14px 10px 4px}
+.rd .nav a{display:flex;align-items:center;gap:9px;padding:5px 10px;border-radius:8px;color:var(--s-mute);text-decoration:none;font-size:14px;font-weight:500}
+.rd .nav a.on{color:var(--acc);background:var(--acc-soft);font-weight:600}
+.rd article{padding:30px clamp(16px,4cqw,56px) 44px;max-width:720px}
+.rd .crumb{font-size:13.5px;color:var(--s-faint);margin-bottom:8px}
+.rd h2{margin-bottom:8px}
+.rd .deck{font:400 19px/1.5 Newsreader,serif;color:var(--s-mute);margin:0 0 16px}
+.rd .meta{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--s-line);margin-bottom:20px}
+.rd h4{font:600 22px Newsreader,serif;margin:26px 0 8px}
+.rd p{margin:0 0 12px;line-height:1.7;font-size:15.5px}
+.rd mark{background:light-dark(#fff2b8,#4a3d0f);color:inherit;border-radius:3px;padding:0 2px}
+.rd .def{border-left:3px solid var(--acc);background:var(--acc-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin:14px 0;font-size:15px}
+.rd .def b{display:block;font:700 11.5px Figtree;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:3px}
+.rd .eq{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.rd .eq div{font:500 20px Newsreader,serif;padding:10px 16px;border-radius:12px;background:var(--s-card);box-shadow:var(--sh-card)}
+.rd .eq small{display:block;font:500 12px Figtree;color:var(--s-faint)}
+.rd .tip{border-radius:12px;padding:12px 16px;background:var(--warn-soft);font-size:15px;margin:14px 0}
+.rd .tip b{color:var(--warn)}
+.rd .toc{padding:30px 16px;font-size:13.5px}
+.rd .toc a{display:block;color:var(--s-mute);text-decoration:none;padding:4px 0 4px 12px;border-left:2px solid var(--s-line)}
+.rd .toc a.on{color:var(--s-ink);border-color:var(--s-ink);font-weight:600}
+
+/* ===== Progress ===== */
+.pg .wrap{padding:30px clamp(14px,3cqw,40px) 40px;max-width:1180px;margin:0 auto;display:grid;gap:18px}
+.pg .row1{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+@container (max-width:860px){.win.pg .row1{grid-template-columns:minmax(0,1fr)}}
+.pg .rings{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center}
+@container (max-width:520px){.win.pg .rings{grid-template-columns:minmax(0,1fr);justify-items:center}}
+.pg .leg{display:grid;gap:12px}
+.pg .leg div{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:4px 10px;align-items:center}
+.pg .leg i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.pg .leg b{font-size:15px}
+.pg .leg em{font-style:normal;font:500 22px Newsreader,serif}
+.pg .leg small{grid-column:2/4;color:var(--s-mute);font-size:13px;margin-top:-4px}
+.pg .take{font:400 18px/1.45 Newsreader,serif;margin:0}
+.pg .take b{font-weight:600}
+.pg .bars{display:flex;align-items:flex-end;gap:6px;height:120px;margin-top:14px}
+.pg .bars span{flex:1;border-radius:6px 6px 3px 3px;background:var(--gr);opacity:.9;position:relative}
+.pg .bars span.lo{background:var(--s-line)}
+.pg .days{display:flex;gap:6px;margin-top:6px}
+.pg .days span{flex:1;text-align:center;font-size:11.5px;color:var(--s-faint);font-weight:600}
+.pg .tbl{display:grid;gap:2px}
+.pg .tr{display:grid;grid-template-columns:20px minmax(0,1fr) 90px 54px;gap:12px;align-items:center;padding:8px 6px;border-radius:9px;font-size:14.5px}
+.pg .tr:hover{background:var(--s-raise)}
+.pg .tr em{font-style:normal;color:var(--s-mute);font-size:13px;text-align:right;white-space:nowrap}
+.pg .tr.h{font:700 11px Figtree;letter-spacing:.08em;text-transform:uppercase;color:var(--s-faint)}
+
+/* ===== Phone ===== */
+.ph .hd{padding:18px 20px 6px}
+.ph .hd small{color:var(--s-mute);font-weight:600;font-size:13px}
+.ph .hd h3{font:500 31px/1.05 Newsreader,serif;margin:6px 0 4px}
+.ph .art{margin:6px 20px 0;border-radius:18px;background:var(--acc-soft);height:136px;display:grid;place-items:center}
+.ph .body{flex:1;overflow:auto;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+.ph .facts{display:flex;gap:6px;flex-wrap:wrap}
+.ph .lesson{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--s-card);box-shadow:var(--sh-card);border-radius:14px;padding:11px 13px}
+.ph .lesson i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 2px var(--s-line);font:700 13px Figtree;font-style:normal;color:var(--s-mute)}
+.ph .lesson i.done{background:var(--gr);box-shadow:none;color:#fff}
+.ph .lesson i.now{box-shadow:inset 0 0 0 2px var(--gr);color:var(--gr-ink)}
+.ph .lesson b{font-size:14.5px}
+.ph .lesson small{display:block;color:var(--s-mute);font-size:12.5px}
+.ph .lesson em{font-style:normal;font-size:12px;color:var(--gr-ink);font-weight:700}
+.ph .foot{padding:10px 18px 12px}
+.ph .foot .pill{width:100%;justify-content:center}
+.ph .tb{display:flex;justify-content:space-around;border-top:1px solid var(--s-line);padding:8px 6px 16px;background:var(--s-card)}
+.ph .tb span{display:grid;justify-items:center;gap:2px;font:600 10.5px Figtree;color:var(--s-faint)}
+.ph .tb span.on{color:var(--s-ink)}
+.ph .tb svg{width:22px;height:22px}
+
+/* ===== credits ===== */
+.credits{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
+.credits div{background:var(--card);border-radius:16px;box-shadow:var(--sh-card);padding:16px 18px}
+.credits b{display:block;font:600 19px Newsreader,serif;margin-bottom:4px}
+.credits p{margin:0;color:var(--mute);font-size:14.5px}
+.credits p+p{margin-top:6px;color:var(--ink);font-size:13.5px}
+</style>
+
+<div class="band">
+  <h1>Studio, <em>version two</em></h1>
+  <p class="lede">The direction you picked, now built from every site on the list, not just Brilliant and Duolingo. Five screens: Today, your Past questions workbench, a reading page, progress and a phone topic page. Switch to dark to see the Linear and Raycast surfaces. Topic numbers come from the 30 A level papers; your ticks, streak and scores are sample values.</p>
+  <div class="bar0">
+    <div class="seg" role="group" aria-label="Theme"><button data-t="light" aria-pressed="true">Light</button><button data-t="dark" aria-pressed="false">Dark</button></div>
+    <div class="seg" role="group" aria-label="Jump to screen"><button data-j="s1">Today</button><button data-j="s2">Past questions</button><button data-j="s3">Reading</button><button data-j="s4">Progress</button><button data-j="s6">Sources</button></div>
+  </div>
+
+  <section class="screen" id="s1">
+    <div class="cap"><b>Today</b><span>One next step, modules as calm cards, exams and streak on the side.</span></div>
+    <div class="duo"><div class="win S home" id="home"></div><div class="phone"><div class="scr S ph" id="phone"></div></div></div>
+    <div class="from"><span><i>Brilliant</i> serif greeting, green pressable pill, geometric module art</span><span><i>Things</i> progress pies, blue section rules, layered soft shadow</span><span><i>Linear</i> solid pill tabs</span><span><i>Duolingo</i> week streak dots</span></div>
+  </section>
+
+  <section class="screen" id="s2">
+    <div class="cap"><b>Past questions</b><span>Your favourite page keeps its exact layout: papers, sessions, question grid, question beside mark scheme. Only the skin changes.</span></div>
+    <div class="win S qb" id="qb"></div>
+    <div class="from"><span><i>Linear</i> sidebar, segmented control, status chips, mono timings</span><span><i>Raycast</i> keyboard hints, inset highlight cards in dark</span><span><i>Isaac Physics</i> mark points as small tagged rows</span><span><i>Duolingo</i> got it / not yet feedback colours</span></div>
+  </section>
+
+  <section class="screen" id="s3">
+    <div class="cap"><b>Reading</b><span>Notes, definitions and Words explained become proper reading pages.</span></div>
+    <div class="win S rd" id="rd"></div>
+    <div class="from"><span><i>Stripe Docs</i> three-column layout, left section tree, "on this page" rail</span><span><i>Readwise Reader</i> serif headings over a sans body, yellow highlights</span><span><i>Isaac Physics</i> definition and equation cards</span></div>
+  </section>
+
+  <section class="screen" id="s4">
+    <div class="cap"><b>Progress</b><span>Every chart leads with a one-line takeaway.</span></div>
+    <div class="win S pg" id="pg"></div>
+    <div class="from"><span><i>Apple Fitness</i> three concentric rings, one per paper</span><span><i>Things</i> pies in the topic table</span><span><i>Stripe</i> quiet hover rows</span></div>
+  </section>
+
+  <section class="screen" id="s6">
+    <div class="cap"><b>What came from where</b><span>Every site from the list, inspected with Firecrawl. Colours, radii and shadows were read from each site's live CSS.</span></div>
+    <div class="credits" id="credits"></div>
+  </section>
+  <p class="small">Fonts are free substitutes: Newsreader for Brilliant's serif, Figtree for its sans, JetBrains Mono for Raycast's Geist Mono. No logos, characters, illustrations or paid fonts are copied; every icon and drawing here is original. Path (direction A) has been dropped, as you preferred Studio.</p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const I={
+ check:(s=14)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></svg>`,
+ flame:'<svg width="18" height="18" viewBox="0 0 24 24"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z" fill="#ff9600"/><path d="M12 12c1 2 3 3 3 5a3 3 0 0 1-6 0c0-2 2-3 3-5z" fill="#ffc800"/></svg>',
+ search:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4" stroke-linecap="round"/></svg>',
+ logo:'<svg width="24" height="24" viewBox="0 0 64 64"><circle cx="26" cy="34" r="18" fill="#29cc57"/><circle cx="42" cy="22" r="12" fill="currentColor" opacity=".85"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9H4z"/></svg>',
+ learn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(-60 12 12)"/></svg>',
+ prac:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h4M9 16h5"/></svg>',
+ prog:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 19v-5M12 19V9M18 19V5"/></svg>',
+ lib:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4v16H5zM11 4h4v16h-4zM17 5l3 .8-3.6 14.4-3-.8"/></svg>'
+};
+const geo={
+ m5:'<svg viewBox="0 0 64 64"><circle cx="26" cy="34" r="18" fill="#3d5afe"/><circle cx="42" cy="22" r="12" fill="#8c9eff"/><path d="M26 16a18 18 0 0 1 16 26z" fill="#1a237e" opacity=".55"/></svg>',
+ m6:'<svg viewBox="0 0 64 64"><rect x="10" y="22" width="30" height="30" rx="4" fill="#8b5cf6" transform="rotate(-12 25 37)"/><rect x="30" y="10" width="24" height="24" rx="4" fill="#c4b5fd"/><path d="M30 22h12v12z" fill="#4c1d95" opacity=".5"/></svg>',
+ m14:'<svg viewBox="0 0 64 64"><path d="M8 50 32 10l24 40z" fill="#ff7043"/><circle cx="44" cy="42" r="12" fill="#ffab91"/><path d="M32 10 44 30a12 12 0 0 0-10 14z" fill="#bf360c" opacity=".45"/></svg>',
+ p3:'<svg viewBox="0 0 64 64"><path d="M6 36c8-16 14-16 20 0s14 16 20 0 10-10 12-6" fill="none" stroke="#00a37a" stroke-width="7" stroke-linecap="round"/><circle cx="46" cy="18" r="9" fill="#5fe3b9"/></svg>'
+};
+const pie=(p,c,z)=>`<span class="pie" style="--p:${p};--c:${c};${z?'--z:'+z+'px':''}"></span>`;
+const d0=new Date(),p1=new Date(2027,4,21);d0.setHours(0,0,0,0);const days=Math.max(0,Math.round((p1-d0)/864e5));
+const hr=new Date().getHours(),greet=hr<12?'Good morning':hr<18?'Good afternoon':'Good evening';
+const topTabs=on=>`<div class="top"><div class="logo">${I.logo}Physics</div><nav class="tabs">${['Today','Learn','Practise','Progress','Library'].map(t=>`<a href="#" onclick="return false" class="${t==on?'on':''}">${t}</a>`).join('')}</nav><div class="me"><span class="search">${I.search}Search<span class="kbd" style="margin-left:auto">⌘K</span></span><span>${I.flame}12</span></div></div>`;
+
+// ---------- Today ----------
+const mods=[
+ ["m5","Module 5","Newtonian world and astrophysics",24,"var(--m5)",[["Thermal properties",100],["Ideal gases",40],["Circular motion",0]],"25% of marks"],
+ ["m6","Module 6","Particles and medical physics",0,"var(--m6)",[["Capacitors",0],["Electric fields",0],["Radioactivity",0]],"26% of marks"],
+ ["m14","Modules 1 to 4","Repair the AS foundations",38,"var(--m14)",[["Forces and motion",60],["Waves",35],["Electricity",20]],"49% of marks"],
+ ["p3","Paper 3","Unified physics and practical",0,"var(--p3)",[["Graph and uncertainty",0],["Six-mark plans",0],["Synoptic",0]],"52% AS content"]];
+$('home').innerHTML=topTabs('Today')+`<div class="wrap"><div>
+ <h2>${greet}.<br><em>${days} days</em> to Paper 1.</h2>
+ <p class="sub">Module 5 first. Today: ideal gases, about 25 minutes.</p>
+ <div class="card hero"><div class="art">${geo.m5.replace('<svg','<svg width="100" height="100"')}</div>
+  <div><span class="eyebrow">Up next · 5.1.4</span><h3>Ideal gases</h3><p>In every one of the 10 sessions, about 9.5 marks a time. The most tested A level topic.</p><div class="acts"><button class="pill">Continue learning</button><button class="pill alt">Past questions</button></div></div></div>
+ <div class="sect"><b>Your course</b><a href="#" onclick="return false">See all</a></div>
+ <div class="mods">${mods.map(m=>`<div class="card mod"><div class="hd">${geo[m[0]]}<div><b>${m[1]}</b><small>${m[2]}</small></div><span style="margin-left:auto">${pie(m[3],m[4],26)}</span></div>
+  <ul>${m[5].map(t=>`<li>${pie(t[1],m[4])}${t[0]}<em>${t[1]?t[1]+'%':''}</em></li>`).join('')}</ul><span class="chip"><i style="--c:${m[4]}"></i>${m[6]}</span></div>`).join('')}</div>
+</div><aside>
+ <div class="card"><h5>This week</h5><div class="num">12 days</div><div class="week">${'MTWTFSS'.split('').map((w,i)=>`<span><i class="${i<4?'done':''}">${i<4?I.check():''}</i>${w}</span>`).join('')}</div></div>
+ <div class="card"><h5>Exams <a href="#" onclick="return false">2027</a></h5><div class="rows"><div><b>Paper 1</b><em>${days} days</em></div><div><b>Paper 2</b><em>${days+6} days</em></div><div><b>Paper 3</b><em>${days+18} days</em></div></div></div>
+ <div class="card"><h5>In every session</h5><div class="rows">${[["Ideal gases",9.5],["Radioactivity",9.1],["Electromagnetism",8.5],["Fission and fusion",7.4],["Light from stars",7.0]].map(h=>`<div><span>${h[0]}</span><em>${h[1]} marks</em></div>`).join('')}</div></div>
+</aside></div>`;
+
+// ---------- Phone ----------
+$('phone').innerHTML=`<div class="hd"><small>Module 5 · 5.1.4</small><h3>Ideal gases</h3></div>
+ <div class="art"><svg width="150" height="124" viewBox="0 0 150 130"><rect x="30" y="20" width="90" height="96" rx="16" fill="#3d5afe"/><rect x="30" y="20" width="90" height="40" rx="16" fill="#8c9eff"/><circle cx="58" cy="78" r="9" fill="#fff"/><circle cx="92" cy="92" r="7" fill="#c5cae9"/><circle cx="84" cy="64" r="6" fill="#fff"/><rect x="52" y="8" width="46" height="14" rx="6" fill="#29cc57"/></svg></div>
+ <div class="body"><div class="facts"><span class="chip g">10 of 10 sessions</span><span class="chip">9.5 marks a time</span><span class="chip">42 past parts</span></div>
+ ${[["done","Kinetic model of a gas","Lesson · 8 min"],["done","pV = nRT and pV = NkT","Lesson · 10 min"],["now","A gas cylinder, worked","Worked example · 3"],["","Past questions","42 parts · 4"],["","Topic check","5 questions · 5"]].map((l,i)=>`<div class="lesson"><i class="${l[0]}">${l[0]=='done'?I.check():i+1}</i><div><b>${l[1]}</b><small>${l[2]}</small></div><em>${l[0]=='now'?'NEXT':''}</em></div>`).join('')}</div>
+ <div class="foot"><button class="pill">Continue</button></div>
+ <div class="tb">${[['home','Today'],['learn','Learn',1],['prac','Practise'],['prog','Progress'],['lib','Library']].map(t=>`<span class="${t[2]?'on':''}">${I[t[0]]}${t[1]}</span>`).join('')}</div>`;
+
+// ---------- Past questions ----------
+const ser=[["SAM","spec"],["2017","June"],["2018","June"],["2019","June"],["2020","Nov"],["2021","Nov"],["2022","June"],["2023","June"],["2024","June"],["2025","June"]];
+const st=['ok','ok','x','ok','ok','','ok','x','','','','','','',''];
+$('qb').innerHTML=`<div class="app"><nav class="side"><div class="logo">${I.logo}Physics</div>
+ <a href="#" onclick="return false">${I.home.replace('<svg','<svg width="17" height="17"')}Today</a>
+ <div class="grp">Learn</div><a href="#" onclick="return false">Specification<em>399</em></a><a href="#" onclick="return false">Knowledge checklist</a><a href="#" onclick="return false">Words explained</a>
+ <div class="grp">Practise</div><a class="on" href="#" onclick="return false">Past questions</a><a href="#" onclick="return false">Near misses</a><a href="#" onclick="return false">Mock exam</a>
+ <div class="grp">Library</div><a href="#" onclick="return false">Full papers</a><a href="#" onclick="return false">Paper analysis</a></nav>
+ <div class="main"><div class="filters"><div class="papers"><span class="on">Paper 1</span><span>Paper 2</span><span>Paper 3</span></div>
+  <div class="series">${ser.map((s,i)=>`<span class="${i==8?'on':''}">${s[0]}<small>${s[1]}</small></span>`).join('')}</div></div>
+ <div class="body"><div class="qlist"><span class="eyebrow">Section A · multiple choice</span>
+  <div class="qgrid">${st.map((s,i)=>`<span class="${i==7?'on':s}">${i+1}</span>`).join('')}</div>
+  <span class="eyebrow">Section B</span>${[16,17,18,19,20,21,22,23].map((q,i)=>`<div class="qrow ${q==19?'on':''}">${pie([100,60,30,0,0,0,0,0][i],'var(--gr)',14)}Q${q}<em>${[12,8,11,6,13,14,14,7][i]}m</em></div>`).join('')}</div>
+ <div class="work"><div class="qhead"><h3>Question 19</h3><span class="chip">3 marks</span><span class="chip"><i style="--c:var(--m5)"></i>5.1.4 Ideal gases</span><span class="chip">Calculation</span><div class="r"><button class="pill alt sm">Practice mode</button><button class="pill alt sm">←</button><button class="pill alt sm">→</button></div></div>
+  <div class="cols"><div><div class="eyebrow" style="margin-bottom:8px">Question</div><div class="paper"><div class="q"><b>19</b><div>A sealed cylinder holds a fixed mass of gas at constant volume. The gas is heated and its pressure rises.<br><br><b>(a)</b> Calculate the new temperature of the gas.</div></div>
+   <svg width="220" height="110" viewBox="0 0 220 110"><rect x="40" y="16" width="110" height="80" rx="10" fill="none" stroke="#222" stroke-width="2"/><rect x="70" y="6" width="50" height="12" fill="none" stroke="#222" stroke-width="2"/><g fill="#222"><circle cx="70" cy="50" r="3"/><circle cx="100" cy="70" r="3"/><circle cx="120" cy="42" r="3"/><circle cx="84" cy="82" r="3"/><circle cx="130" cy="74" r="3"/></g><path d="M160 56h40" stroke="#222" stroke-width="1.5"/><text x="162" y="50" font-size="11" font-family="serif">gauge</text></svg>
+   <div class="ans">temperature = <span></span> K <b>[3]</b></div></div></div>
+  <div><div class="eyebrow" style="margin-bottom:8px">Mark scheme</div><div class="reveal"><b>Constant volume, so p/T stays the same</b><div class="mk"><b>C1</b><span>Uses p₁/T₁ = p₂/T₂</span><b>C1</b><span>Starting temperature in kelvin</span><b>A1</b><span>Final answer in K, 3 s.f.</span></div></div>
+   <div class="trap" style="margin-top:12px"><b>Near miss.</b> Using °C usually scores nothing for the whole part, even with perfect arithmetic. It comes up in 18 parts.</div>
+   <div class="self" style="margin-top:12px"><span>How did you do?</span><button class="pill sm">Got it</button><button class="pill alt sm">Partly</button><button class="pill alt sm">Not yet</button></div></div></div></div></div></div></div>`;
+
+// ---------- Reading ----------
+$('rd').innerHTML=topTabs('Learn')+`<div class="app"><nav class="nav"><div class="grp">Module 5</div>
+ <a href="#" onclick="return false">${pie(100,'var(--m5)',14)}Temperature</a><a href="#" onclick="return false">${pie(100,'var(--m5)',14)}Solid, liquid and gas</a><a href="#" onclick="return false">${pie(100,'var(--m5)',14)}Thermal properties</a><a class="on" href="#" onclick="return false">${pie(40,'var(--m5)',14)}Ideal gases</a><a href="#" onclick="return false">${pie(0,'var(--m5)',14)}Circular motion</a><a href="#" onclick="return false">${pie(0,'var(--m5)',14)}Oscillations</a><a href="#" onclick="return false">${pie(0,'var(--m5)',14)}Gravitational fields</a>
+ <div class="grp">Module 6</div><a href="#" onclick="return false">${pie(0,'var(--m6)',14)}Capacitors</a><a href="#" onclick="return false">${pie(0,'var(--m6)',14)}Electric fields</a></nav>
+ <article><div class="crumb">Learn · Module 5 · 5.1.4</div><h2>Ideal gases</h2><p class="deck">How a box of fast, tiny particles produces a steady pressure, and the one equation that ties pressure, volume and temperature together.</p>
+ <div class="meta"><span class="chip g">In 10 of 10 sessions</span><span class="chip">About 9.5 marks a time</span><span class="chip">10 min read</span></div>
+ <h4 id="r1">The model</h4><p>Treat the gas as a huge number of identical particles in random motion. <mark>Collisions with the walls and with each other are elastic</mark>, the particles take up a negligible volume, and there are no forces between them except during collisions.</p>
+ <div class="def"><b>Definition</b>Absolute zero is the temperature at which the particles of a substance have minimum internal energy.</div>
+ <h4 id="r2">The equations</h4><div class="eq"><div>pV = nRT<small>n in moles</small></div><div>pV = NkT<small>N particles</small></div><div>½m⟨c²⟩ = 3⁄2 kT<small>mean kinetic energy</small></div></div>
+ <div class="tip"><b>Exam trap.</b> Temperature must be in kelvin. Using Celsius usually loses every mark in the part, not just one.</div>
+ <p>Raising the temperature raises the mean square speed of the particles, so they hit the walls harder and more often.</p></article>
+ <aside class="toc"><div class="eyebrow" style="margin-bottom:8px">On this page</div><a class="on" href="#" onclick="return false">The model</a><a href="#" onclick="return false">The equations</a><a href="#" onclick="return false">r.m.s. speed</a><a href="#" onclick="return false">Past questions</a></aside></div>`;
+
+// ---------- Progress ----------
+const ring=(r,p,c)=>{const C=2*Math.PI*r;return `<circle cx="100" cy="100" r="${r}" fill="none" stroke="${c}" stroke-opacity=".18" stroke-width="18"/><circle cx="100" cy="100" r="${r}" fill="none" stroke="${c}" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C*p/100} ${C}" transform="rotate(-90 100 100)"/>`};
+const act=[40,65,20,80,55,0,30,70,90,45,60,10,75,85];
+const tp=[["5.1.4","Ideal gases",40,"var(--m5)","9.5"],["6.4.3","Radioactivity",0,"var(--m6)","9.1"],["6.3.3","Electromagnetism",0,"var(--m6)","8.5"],["5.1.3","Thermal properties",100,"var(--m5)","6.6"],["5.3.1","Simple harmonic motion",10,"var(--m5)","6.9"],["3.1.3","Linear motion",60,"var(--m14)","4.2"]];
+$('pg').innerHTML=topTabs('Progress')+`<div class="wrap"><div class="row1">
+ <div class="card"><h5>Paper readiness <a href="#" onclick="return false">sample</a></h5><div class="rings"><svg width="200" height="200" viewBox="0 0 200 200">${ring(84,46,'#3d5afe')}${ring(62,31,'#8b5cf6')}${ring(40,58,'#00a37a')}</svg>
+  <div class="leg"><div style="--c:#3d5afe"><i></i><b>Paper 1</b><em>46%</em><small>Modelling physics</small></div><div style="--c:#8b5cf6"><i></i><b>Paper 2</b><em>31%</em><small>Exploring physics</small></div><div style="--c:#00a37a"><i></i><b>Paper 3</b><em>58%</em><small>Unified physics</small></div></div></div></div>
+ <div class="card"><h5>Last 14 days</h5><p class="take"><b>Most marks this week came from Module 5.</b> Paper 2 is behind because Module 6 hasn't started.</p><div class="bars">${act.map(a=>`<span class="${a<15?'lo':''}" style="height:${Math.max(a,6)}%"></span>`).join('')}</div><div class="days">${act.map((_,i)=>`<span>${'MTWTFSS'[i%7]}</span>`).join('')}</div></div></div>
+ <div class="card"><h5>Topics that pay most <a href="#" onclick="return false">All 42</a></h5><div class="tbl"><div class="tr h"><span></span><span>Topic</span><em>Marks a time</em><em>Done</em></div>${tp.map(t=>`<div class="tr">${pie(t[2],t[3])}<span><span style="color:var(--s-faint);font-size:12.5px;margin-right:6px">${t[0]}</span>${t[1]}</span><em>${t[4]}</em><em>${t[2]}%</em></div>`).join('')}</div></div></div>`;
+
+// ---------- credits ----------
+const cr=[["Brilliant","The direction itself: serif headlines on an off-white page, white cards, one green call to action that presses down.","Green #29cc57 with a 4px lip, card radius 18, pill buttons."],
+["Duolingo","Streak dots, the satisfying press on every button, clear got it / not yet colours.","4px bottom lip on buttons, 12 to 16px radii."],
+["Things 3","Progress pies next to every topic, blue section headings with a rule under them, calm list rows, the soft layered shadow on every card.","Shadow stack of four 6% layers plus a 1px outline."],
+["Linear","Dark mode, sidebar groups, segmented paper switcher, status chips.","Background #0f1011, cards #1a1b1d, 1px inner highlight."],
+["Raycast","The ⌘K search, keyboard hints, the faint top highlight on dark cards, monospaced timings.","Inset 0 1px 0 white at 7 to 10%, Geist Mono swapped for JetBrains Mono."],
+["Stripe Docs","Reading layout: section tree on the left, article in the middle, on this page rail on the right.","Max line length about 70 characters, quiet grey rules."],
+["Readwise Reader","Serif headings over a sans body, yellow highlights inside notes.","Charter serif swapped for Newsreader."],
+["Isaac Physics","Physics content as cards: definitions, equations, exam tips as distinct boxes.","Card radius 16, soft 8% shadow."],
+["Apple Fitness","Three concentric rings, one per paper, with a plain legend.","Rings at 18px stroke with a faint track."],
+["Recent.design (godly) and Landbook","Checked for current trends: big serif type, filter pills, generous white space. Used as a sense check, nothing taken directly.","Mobbin needs a login, so it was not inspected."]];
+$('credits').innerHTML=cr.map(c=>`<div><b>${c[0]}</b><p>${c[1]}</p><p>${c[2]}</p></div>`).join('');
+
+// ---------- controls ----------
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{document.documentElement.dataset.theme=b.dataset.t;document.querySelectorAll('[data-t]').forEach(x=>x.setAttribute('aria-pressed',x==b))});
+const sys=matchMedia('(prefers-color-scheme: dark)').matches;if(sys){document.querySelector('[data-t=dark]').setAttribute('aria-pressed','true');document.querySelector('[data-t=light]').setAttribute('aria-pressed','false')}
+document.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>$(b.dataset.j).scrollIntoView({behavior:'smooth',block:'start'}));
+}
+</script>

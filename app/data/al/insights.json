@@ -1,0 +1,2805 @@
+{
+ "headline": "Across all 30 H556 papers (10 exam series, 1302 marked question parts, 2700 marks), Modules 5 and 6 carry 1378 marks, just over half of everything, so the new A level content decides your grade. The marks go to four things. First, clear working with SI values substituted: 96 of the 177 multi-step calculations are marked C1 C1 A1 (two method marks, then the answer mark), and an early slip is carried forward (ECF, error carried forward) rather than punished twice. Second, exact key words in definitions and explanations (rate of change of flux linkage, work done per unit mass from infinity, per unit mass at constant temperature). Third, exponentials and logs: 47 question parts use ln, lg or e to a power, and the standard move is to turn a curve into a straight line and read the unknown from the gradient or intercept. Fourth, the 60 six-mark answers marked by level, two on every paper including Paper 3, where the top level needs every bullet of the question covered, often with a calculated value.",
+ "types": [
+  {
+   "type": "mcq",
+   "label": "Multiple choice (Section A)",
+   "summary": "300 one-mark questions: 15 at the start of every Paper 1 and every Paper 2, none on Paper 3. That is 300 of 2700 marks (11%). Paper 2's questions lean on Module 6 (79) and Module 4 (59); Paper 1's on Module 5 (71) and Module 3 (51). The commonest kinds are recall of a fact or definition, a ratio or scaling question, and a short chain of two equations.",
+   "what_ms_wants": [
+    "One letter for one mark (B1). Working earns nothing, and two letters score zero even if one is right.",
+    "Many questions are proportion checks: how T changes with r for an orbit, how g scales with distance, how a capacitor's charge falls after one time constant.",
+    "Wrong options are built from known slips: dividing a Doppler shift by the observed wavelength, forgetting to square r in Coulomb's law, using the half-time instead of the time constant, leaving strain as a percentage, giving v² instead of v.",
+    "Exponential questions (decay, discharge, X-ray attenuation) expect e to the power, not a straight-line guess; 12 MCQs need an exponential step.",
+    "Very occasionally two options are equivalent and both are accepted (P1 Jun 2024 3), or the key is wrong (P2 Specimen 11, P2 Specimen 15); these are flagged in the app."
+   ],
+   "how_to_score": [
+    "Write the equation with every variable and change one factor at a time before choosing.",
+    "For exponentials, put numbers in: one time constant leaves 37%, one half-life leaves 50%, two leave 25%.",
+    "Check each option against the classic slips above and cross them out.",
+    "Never leave a blank and never give two letters. Budget about 80 seconds per mark (100 marks in 135 minutes), and less on the quick recall ones."
+   ],
+   "pitfalls": [
+    "Dividing the wavelength shift by the observed rather than the laboratory wavelength (P1 Jun 2019 15).",
+    "Measuring separation surface to surface instead of centre to centre, or not squaring r (P2 Jun 2019 2, P2 Jun 2019 8).",
+    "Taking the time to halve as the time constant (P2 Nov 2020 7).",
+    "Leaving strain as a percentage, or forgetting to square-root v² (P1 Jun 2019 12, P1 Jun 2019 7).",
+    "Adding percentage uncertainties without doubling the term for a squared diameter (P1 Jun 2019 3)."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "15"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "8"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "7"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "12"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "3"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "3"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "11"
+    }
+   ]
+  },
+  {
+   "type": "calculation-multi-step",
+   "label": "Multi-step calculations",
+   "summary": "The biggest written type: 177 question parts (505 marks), spread evenly over the papers (68 on Paper 1, 67 on Paper 2, 42 on Paper 3). Most are worth 3 marks (103). Nearly half are on Modules 5 and 6 (87): orbits, gas laws, capacitors, decay, binding energy, induction.",
+   "what_ms_wants": [
+    "The usual pattern is C1 C1 A1: a method mark for the first equation or in-between value, a second for the full substitution, then the answer mark. 96 of 177 parts are marked exactly like this, 46 are C1 A1 and 18 are C1 C1 C1 A1.",
+    "Method marks (C1) are compensatory: a correct final answer earns all of them even with little working, but a wrong answer with no working earns none.",
+    "Error carried forward (ECF) is used in 147 question parts across all types: a wrong value from an earlier part, used correctly, can still get full marks.",
+    "A level chains are longer than AS: for example activity to number of nuclei to mass, or orbit radius to speed to kinetic energy, or mass defect in u to kg to joules to energy per kilogram.",
+    "Mark schemes often name the part marks for a typical slip, such as forgetting the number of turns, leaving time in hours, or using °C in a gas law."
+   ],
+   "how_to_score": [
+    "Write each equation, then the same equation with numbers in SI units, then the result, one line per step.",
+    "Convert time to seconds whenever λ, CR, ω or an orbital period is involved; 31 question parts list a time conversion as the slip.",
+    "Keep at least 3 significant figures in in-between values, especially in mass defects where you subtract nearly equal numbers.",
+    "Check the size of the answer against something you know (an orbit radius bigger than the planet, a decay time longer than the half-life when activity falls below half)."
+   ],
+   "pitfalls": [
+    "Leaving the half-life in hours or years when finding N from A = λN (P2 Jun 2024 21(b)(i), P3 Nov 2021 3(c)(i)).",
+    "Using 24 instead of 86 400 s, or subtracting Earth's radius, for a geostationary orbit (P1 Jun 2024 22(a)(ii)).",
+    "Forgetting the incoming neutron or the number of nucleons per reaction in energy balances (P2 Jun 2023 21(b), P3 Specimen 7(b)(ii)).",
+    "Rounding atomic masses too early so the mass defect is wrong (P3 Jun 2023 5(c)).",
+    "Using °C instead of K in kinetic theory (P1 Jun 2019 21(d)(i))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(d)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "explain",
+   "label": "Explain",
+   "summary": "172 question parts (368 marks), the second biggest written type, with 49 on Paper 3. Module 6 has the most (58), then Module 5 (44). Most are worth 2 marks (90). Examiners judged 30 of the 119 they commented on as poorly answered, a higher share than any calculation type.",
+   "what_ms_wants": [
+    "Independent marks (B1), one per linked idea: 64 parts are B1 B1, 46 a single B1 and 27 B1 B1 B1.",
+    "17 parts are marked M1 A1: the reason (M1) must be there before the conclusion (A1) can score, so a bare 'it increases' gets nothing.",
+    "The marks name specific physics: change of flux linkage, a resultant force towards the centre, kinetic energy constant while potential energy rises, impedance mismatch.",
+    "Data or graphs in the stem should be used: quoting a value or gradient often carries the second mark.",
+    "Answers that contradict themselves score zero (CON)."
+   ],
+   "how_to_score": [
+    "Count the marks and give that many distinct, linked points: cause, then mechanism, then effect.",
+    "Name the law or equation you are using and say which quantity stays constant.",
+    "Use the exact A level words: flux linkage, centripetal, isochronous, binding energy per nucleon, acoustic impedance.",
+    "Finish with a direct answer to the question asked (greater, smaller, no effect)."
+   ],
+   "pitfalls": [
+    "Saying internal energy stays the same during melting because temperature is constant (P1 Jun 2022 19(a)).",
+    "Treating centripetal force as an extra force, or using centrifugal force (P3 Jun 2019 4(b)(ii)).",
+    "Saying the e.m.f. is largest when the flux is largest, instead of when its rate of change is largest (P2 Jun 2018 21(a)(i)).",
+    "Choosing L instead of T as the measurement to improve, missing that T is raised to the fourth power (P1 Jun 2022 22(a)).",
+    "Describing what happens without the causal link the M1 mark needs (P3 Jun 2017 6(d))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "21(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "17(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(iii)"
+    }
+   ]
+  },
+  {
+   "type": "calculation-single-step",
+   "label": "Single-step calculations",
+   "summary": "111 question parts (197 marks), mostly 2 marks (76) or 1 mark (30). Paper 1 has the most (46); Paper 3 has 33, often as the opening step of a synoptic question. Typical: E = V/d, Q = CV, p/T constant, Wien's law, F = mv²/r.",
+   "what_ms_wants": [
+    "One method mark (C1) for the substitution and one answer mark (A1). 69 of the 111 are marked exactly C1 A1.",
+    "1-mark versions give a single mark (B1 or A1) for the value; 17 are a lone B1.",
+    "A correct answer gets the method mark automatically.",
+    "Where the question fixes the number of significant figures, the answer mark needs exactly that number (P3 Jun 2022 1(a) wants 3 s.f.).",
+    "Ratio routes are accepted: p/T constant, T² ∝ r³, g ∝ 1/r² often replace the full equation."
+   ],
+   "how_to_score": [
+    "Write the equation, substitute in SI, then give the answer to 2 or 3 s.f.",
+    "Use kelvin in every gas law and kinetic theory equation.",
+    "Use ratios when only one quantity changes; it saves time and avoids constants.",
+    "Square-root or cube-root at the end when the unknown is r in Stefan's law or Kepler's law."
+   ],
+   "pitfalls": [
+    "Using °C in the pressure law (P1 Nov 2020 21(a)(ii), P1 Jun 2024 20(c)(ii)).",
+    "Using r² in a potential equation, which is the field formula (P2 Jun 2024 22(b)(i)).",
+    "Using 0.46² instead of 0.46³ for a cube's volume (P1 Nov 2020 21(a)(i)).",
+    "Doubling instead of multiplying by √2 when v² ∝ r (P1 Nov 2021 22(b)).",
+    "Missing a micro prefix on capacitance (P2 Jun 2023 20(b))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)(i)"
+    }
+   ]
+  },
+  {
+   "type": "show-that",
+   "label": "Show that",
+   "summary": "100 question parts (211 marks), more than on AS: 42 on Paper 1, 35 on Paper 3 and 23 on Paper 2. A third are on Module 5 (33). They give you a target value and the next part usually uses it, so getting stuck costs nothing later.",
+   "what_ms_wants": [
+    "All the credit is in the working. In 20 of the 100 mark schemes the final value is explicitly worth nothing (A0), and many others have only method marks.",
+    "21 are marked M1 A1: a method mark that must be seen (M1), then an answer mark for evaluating to more figures than printed.",
+    "Evaluate to at least one more significant figure than printed (for example 8.78 × 10¹⁵ when 8.8 × 10¹⁵ is printed); several mark schemes withhold the last mark for the bare printed value.",
+    "Algebra show-thats (T² = 4π²L/g, ½m⟨c²⟩ = (3/2)kT, orbital KE is half the size of the GPE) need every step and a clear statement of what is constant.",
+    "Comparison show-thats need the comparison done with numbers, for example T²/r³ for at least two orbits (P3 Jun 2023 1(b)(i))."
+   ],
+   "how_to_score": [
+    "Write the equation, substitute every value including constants, and give the result to one more significant figure than printed.",
+    "Never start from the printed answer and work backwards.",
+    "For algebra, write each line as an equation and name the substitution you make (ω = 2πf, n = m/M).",
+    "Use the printed value, not your own, in the next part."
+   ],
+   "pitfalls": [
+    "Giving only the printed 2 s.f. value without working or extra figures (P2 Nov 2021 24(a)(i), P2 Jun 2022 19(b)(i)).",
+    "Skipping the ω² = g/L comparison in the pendulum proof (P1 Jun 2017 19(a)(i)).",
+    "Using the surface temperature instead of the core temperature in 3/2 kT (P1 Jun 2023 23(b)(i)).",
+    "Using total upthrust instead of the extra upthrust for k (P1 Jun 2025 18(b)(i)).",
+    "Writing T² = r³ with no constant, or testing only one orbit (P3 Jun 2023 1(b)(i))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(a)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "define-state",
+   "label": "Define or state",
+   "summary": "84 question parts (97 marks), almost all 1 mark (71). Module 5 (28) and Module 6 (24) supply most of them, so the new A level definitions matter most. Examples: gravitational potential, internal energy, specific latent heat, Faraday's law, binding energy, time constant, Kepler's laws.",
+   "what_ms_wants": [
+    "A single independent mark (B1) in 73 of the 84 parts, given only when every key word is present.",
+    "Key words that decide the mark: 'from infinity' and 'per unit mass' (potential), 'random' kinetic and potential energies (internal energy), 'per unit mass' and 'no change in temperature' (latent heat), 'rate of change of flux linkage' (Faraday), 'minimum energy to separate all nucleons' (binding energy).",
+    "Equations are accepted only when every symbol is defined, and some definitions refuse an equation alone.",
+    "Particle answers must be exact: electron antineutrino (not neutrino) in β⁻ decay, positron and neutrino in β⁺ decay, uud and udd for nucleons."
+   ],
+   "how_to_score": [
+    "Learn each specification definition word for word, with its key qualifiers.",
+    "Use the quantity being defined (energy, work done, power) and never a vague 'amount'.",
+    "When asked to state one feature, give exactly one; extra features can contradict.",
+    "Read whether the question wants a name, a value, an equation or a law."
+   ],
+   "pitfalls": [
+    "Leaving out 'from infinity' or 'per unit mass' in gravitational potential (P1 Nov 2020 23(b)(i)).",
+    "Writing 'induced current' or leaving out 'rate of change' in Faraday's law (P2 Jun 2024 18(b)(i)).",
+    "Saying the time constant is when the value falls 'by' 37% (P3 Jun 2022 6(a)).",
+    "Using an antineutrino in β⁺ decay or a neutrino in β⁻ decay (P2 Jun 2024 20(d)(ii), P3 Jun 2022 3(a)).",
+    "Putting the Sun at the centre, not a focus, in Kepler's first law (P1 Jun 2025 22(b)(ii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(d)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(i)"
+    }
+   ]
+  },
+  {
+   "type": "level-of-response",
+   "label": "6-mark extended answers (marked by level)",
+   "summary": "60 question parts, all 6 marks (360 marks, 13% of the total). Unlike AS, they are on every paper: exactly two on each Paper 1, Paper 2 and Paper 3 in all 10 series. About 34 ask you to plan or evaluate an experiment; the rest ask you to explain and calculate (orbital energy, fission and fusion, stellar spectra, kinetic theory). About 20 need a correct calculated value to reach the top level. Examiners rated only 3 of the 48 they commented on as well answered.",
+   "what_ms_wants": [
+    "Marked as a whole answer by level: Level 3 is 5 to 6 marks, Level 2 is 3 to 4, Level 1 is 1 to 2. The science decides the level; the quality of reasoning decides the higher or lower mark in it.",
+    "Level 3 needs every area the question names done clearly, for example 'clear description and fully correct calculation'. Level 2 is one area clear and the other weak, or both partly done.",
+    "The 'indicative scientific points' list is a guide, not a checklist, but the top level needs the key ones: diagram, named instruments, what is varied and controlled, safety, the graph to plot and how the answer comes from it.",
+    "From Jun 2022 (Paper 1) and Jun 2023 (all papers) mark schemes tell examiners to start at the top level and work down; answers only just in a level get its bottom mark.",
+    "Purely qualitative answers to evaluation questions are capped at Level 1 (P1 Jun 2024 22(c)); describing the wrong experiment can cap you too (double slit instead of grating, P1 Jun 2024 19)."
+   ],
+   "how_to_score": [
+    "Underline each command in the question (describe, explain, calculate, evaluate) and give each its own paragraph, ideally with headings.",
+    "In experimental questions, draw a labelled diagram, name each instrument, say what you vary and keep constant, and give one specific safety step.",
+    "Rearrange the given relation into y = mx + c (taking ln or lg if needed), say what you plot, and how the gradient or intercept gives the unknown.",
+    "In explain-and-calculate questions, show every calculation stage labelled, then write a conclusion that uses the numbers.",
+    "Use any data or graph supplied; answers that ignore it rarely pass Level 2."
+   ],
+   "pitfalls": [
+    "Answering only one of two parts (only the description, or only the calculation) (P2 Jun 2023 21(b), P2 Jun 2023 17(b)).",
+    "Giving the gravitational potential energy as positive in a total orbital energy (P1 Nov 2021 20(b)).",
+    "Assuming the number of gas molecules is constant in an open oven (P3 Nov 2021 4(a)).",
+    "Not correcting for background count, or vague safety such as wearing a coat (P2 Jun 2024 21(d)).",
+    "Using a d.c. supply or one supply for both coils in a transformer experiment (P2 Jun 2024 18(a))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "19"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "20(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "21(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(c)"
+    }
+   ]
+  },
+  {
+   "type": "sketch-draw",
+   "label": "Sketch or draw",
+   "summary": "56 question parts (98 marks), almost equal across the papers (19, 19, 18). Spread over Modules 3 to 6; Module 6 has 16. Common: field line patterns, exponential decay curves, resonance curves, damped oscillations, e.m.f. against time, heating curves.",
+   "what_ms_wants": [
+    "Independent marks for named features: 24 parts are a single B1 and 19 are B1 B1.",
+    "Field patterns: radial lines with arrows inwards for gravity, perpendicular to surfaces for electric fields, equally spaced parallel lines between plates.",
+    "Exponential sketches must never touch the time axis and must keep the same halving time.",
+    "Resonance and damping: heavier damping lowers the peak at every frequency, shifts it slightly lower, and the curves do not cross.",
+    "Generator or flux graphs: amplitude ∝ frequency of rotation; flux linkage and e.m.f. are a quarter cycle apart."
+   ],
+   "how_to_score": [
+    "Mark key values on the axes (peak, period, start point) taken from the question.",
+    "Draw field lines with a ruler where they should be straight, with arrows on every line.",
+    "Keep the period constant in damped oscillations while the amplitude falls.",
+    "Check what changes and what stays the same when a variable doubles (e.g. faster rotation raises the amplitude and shortens the period)."
+   ],
+   "pitfalls": [
+    "Changing the period as a damped oscillation dies away (P1 Jun 2022 20(b)(ii)2).",
+    "An attenuation curve that touches the axis or starts at a new intensity (P2 Jun 2022 24(b)(iii)).",
+    "Changing only the period when a generator spins faster (P2 Jun 2025 21(b)).",
+    "Not showing negative current when a capacitor discharges (P3 Jun 2022 6(b)(iv)).",
+    "Arrows pointing outwards on a gravitational field (P1 Nov 2021 20(a)(i))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "20(b)(ii)2"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "21(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(iv)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "20(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "4(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "22(a)(i)"
+    }
+   ]
+  },
+  {
+   "type": "compare-suggest",
+   "label": "Compare or suggest",
+   "summary": "36 question parts (64 marks), mostly 1 or 2 marks; 18 on Paper 2, 14 on Paper 1, only 4 on Paper 3. Examples: why hydrogen lines are used in redshift, fission against fusion as a power source, limitations of a field model, ethics of access to PET.",
+   "what_ms_wants": [
+    "One mark (B1) per relevant, specific point; 20 parts are a single B1.",
+    "Suggestions must fit the context given (atmospheric probe orbit, gas bag pressure) and carry a physical reason.",
+    "Comparisons need both sides stated, or a comparative word with a reason.",
+    "Ethics questions want who gets access and why, not radiation risk."
+   ],
+   "how_to_score": [
+    "Use a fact from the stem and give a physics reason for each point.",
+    "For a comparison, write one sentence per item, or use '...er than' with the reason.",
+    "Give exactly the number of points asked for.",
+    "Avoid stock answers such as 'more accurate' or 'safer' with no explanation."
+   ],
+   "pitfalls": [
+    "Repeating a fact already in the stem as your point (P2 Jun 2023 21(c)).",
+    "Saying a measurement is simply wrong instead of explaining a blueshift (P1 Jun 2025 23(d)).",
+    "Discussing radiation risk when the question asks about fair access (P2 Specimen 23(c)).",
+    "Not mentioning the atmosphere when choosing an orbit for an atmospheric probe (P3 Jun 2023 1(b)(ii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "21(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "23(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(a)(iii)"
+    }
+   ]
+  },
+  {
+   "type": "describe",
+   "label": "Describe",
+   "summary": "34 question parts (98 marks), worth more per part than most types: 13 are worth 4 marks. 21 are on Paper 2, mostly Module 6 (17): PET scanning, the gamma camera, CAT scanners, Compton scattering, forces in the nucleus. Module 5 adds stellar evolution and the kinetic model.",
+   "what_ms_wants": [
+    "One independent mark (B1) per factual step, often 'any four from' a list.",
+    "Sequences matter: for PET, positron emitted, annihilates with an electron, two gamma photons in opposite directions, arrival time difference locates the source.",
+    "Named parts with their job: collimator lets through only photons along its axis, scintillator turns one gamma photon into many light photons.",
+    "For particle models, compare spacing, arrangement and motion, and say what happens to particle kinetic energy."
+   ],
+   "how_to_score": [
+    "Write one fact per line, in the order things happen.",
+    "Use the precise names: annihilation, scintillator, photomultiplier, Compton scattering, red supergiant, Chandrasekhar limit.",
+    "Match the number of points to the marks and add one more if unsure.",
+    "Avoid vague comparatives ('vibrates more') without saying what is compared."
+   ],
+   "pitfalls": [
+    "Saying the tracer emits gamma rays directly in PET, or leaving out opposite directions and timing (P2 Nov 2021 22, P2 Jun 2025 19(d)).",
+    "Mixing up the scintillator and photomultiplier roles (P2 Nov 2020 24(b)).",
+    "Describing a supernova for a Sun-like star (P1 Nov 2020 24(a)).",
+    "Describing photoelectric absorption when asked for Compton scattering (P2 Nov 2021 21(a))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "22"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "24(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "21(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "25(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "20(a)"
+    }
+   ]
+  },
+  {
+   "type": "graph-gradient",
+   "label": "Gradient of a graph",
+   "summary": "24 question parts (67 marks) in all 10 series, often worth 3 or 4 marks. Almost always the gradient is linked to a constant through a straight-line form: C from a ln V against t graph, k from T² against m, GM from V against 1/r, induced e.m.f. from a tangent.",
+   "what_ms_wants": [
+    "A best-fit line (B1) where you must draw it, a gradient inside the accepted range (C1), then the physical quantity from the gradient (C1 A1).",
+    "A large triangle on your line, with the axis multipliers included (10⁻², 10⁷ and so on).",
+    "On Paper 3 the gradient is usually followed by an uncertainty from a worst acceptable line through the error bars.",
+    "Tangent questions want the tangent drawn at the stated point, not a chord."
+   ],
+   "how_to_score": [
+    "Use points on your line at least half its length apart, and write down the readings you used.",
+    "Write gradient = (expression) from y = mx + c before calculating the unknown.",
+    "Check the axis labels for multipliers and units before dividing.",
+    "Keep the sign: a decay gradient is negative and λ or μ is minus the gradient."
+   ],
+   "pitfalls": [
+    "Ignoring axis multipliers (P1 Nov 2021 22(a)(ii), P1 Nov 2020 23(b)(iii)).",
+    "Using a single data point instead of the line (P1 Jun 2023 21(b)(iii)).",
+    "Forgetting ln 2 in a half-time relation (P2 Nov 2021 20(b)).",
+    "Not converting MΩ or µF before using the gradient (P2 Jun 2022 22(b)(ii)1)."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "20(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "22(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "21(a)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "graph-read",
+   "label": "Reading a graph",
+   "summary": "22 question parts (37 marks): reading a period, an intercept or a value from a curve and using it straight away. Paper 2 and Paper 3 have 8 each. Several are A level specific: the time constant from a Q against t curve, I₀ as e to the power of the intercept, a log-log intercept.",
+   "what_ms_wants": [
+    "Usually one mark (B1) for the reading, or C1 for the reading and A1 for what you calculate from it.",
+    "Readings must fall within half a small square of the true value.",
+    "For a log graph, the intercept is a log, so you must undo it (e to the power, or 10 to the power).",
+    "Time constant from a decay curve: read the time where the value has fallen to 37% of its start (1/e), not 50%."
+   ],
+   "how_to_score": [
+    "Draw construction lines on the graph to show your reading.",
+    "Read several cycles to get a period, then divide.",
+    "Write the reading with its unit and power of ten before using it.",
+    "Undo a log axis before quoting a physical value."
+   ],
+   "pitfalls": [
+    "Using 50% instead of 37% for the time constant (P3 Jun 2022 6(b)(ii)).",
+    "Quoting the intercept itself as I₀ instead of e to the intercept (P2 Jun 2023 23(b)(ii)).",
+    "Including pair production below its threshold energy (P2 Nov 2020 25(a)).",
+    "Not correcting a reading for a zero error (P3 Jun 2025 4(b)(i))."
+   ],
+   "example_refs": [
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "25(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(b)(i)"
+    }
+   ]
+  },
+  {
+   "type": "practical-method",
+   "label": "Practical method (short)",
+   "summary": "21 short method questions (58 marks), 1 to 4 marks each, outside the 6-mark answers. Paper 2 has 9. Examples: measuring a time constant, a current balance for B, testing a transformer, identifying beta radiation.",
+   "what_ms_wants": [
+    "One mark (B1) per specific, workable step, usually 'any n from' a list.",
+    "Named instruments with what they measure (micrometer for diameter, data logger or oscilloscope for fast changes).",
+    "How to improve the reading: several readings at different places, time many oscillations, wait for thermal equilibrium.",
+    "For radiation, say what you would observe that confirms the type (count rate drops to background with aluminium)."
+   ],
+   "how_to_score": [
+    "Say what you measure, with what, and how you process it.",
+    "Give a reason tied to this apparatus, not a general 'repeat and average'.",
+    "Use an a.c. supply and an oscilloscope for anything involving induction.",
+    "Name the graph you would plot if the question allows it."
+   ],
+   "pitfalls": [
+    "Stopping timing at 50% instead of 37% for a time constant (P2 Specimen 20(c)).",
+    "Using a d.c. supply on a transformer primary (P2 Nov 2020 22(b)(ii)).",
+    "Not saying what observation confirms beta radiation (P2 Jun 2018 24(b)(i)).",
+    "Generic answers that do not fit the gas flask apparatus (P1 Specimen 20(a))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "20(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "20(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "2(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "20(d)"
+    }
+   ]
+  },
+  {
+   "type": "graph-plot",
+   "label": "Plotting points and lines",
+   "summary": "21 question parts (33 marks), mostly 1 mark (12), mostly Module 1 practical skills (15). Paper 3 Question 2 includes plotting in most series, often with error bars and a worst acceptable line.",
+   "what_ms_wants": [
+    "Points within half a small square (B1).",
+    "A line of best fit with roughly equal numbers of points above and below it (B1); a worst acceptable line passing through all the error bars.",
+    "Sometimes marks for axis labels with units and a sensible scale (P3 Jun 2024 2(d)(i))."
+   ],
+   "how_to_score": [
+    "Use a sharp pencil and small crosses.",
+    "Draw error bars to the same scale as the axis.",
+    "Draw the worst line as the steepest or shallowest line that still passes through every error bar.",
+    "Label axes as quantity / unit, including ln or lg where used."
+   ],
+   "pitfalls": [
+    "Joining points dot to dot (P1 Jun 2018 17(b)(ii)1).",
+    "A worst line that misses an error bar (P3 Jun 2025 2(c)(i)).",
+    "Misreading a negative log scale (P1 Jun 2018 17(b)(ii)1)."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)3"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(a)(iii)"
+    }
+   ]
+  },
+  {
+   "type": "derivation",
+   "label": "Derivations",
+   "summary": "21 question parts (49 marks), 7 on each paper. This is far more algebra than at AS: Kepler's third law, KE equals half the size of GPE in orbit, gas density from pV = nRT, ½m⟨c²⟩ = (3/2)kT, half-time of an RC circuit, Q ∝ 1/d.",
+   "what_ms_wants": [
+    "Method marks that must be seen (M1): 8 parts are M1 A1 and 5 are M1 M1 A1. Missing a step loses the A1 that depends on it.",
+    "Start from a named law (gravitational force equals centripetal force, pV = NkT equals ⅓Nm⟨c²⟩).",
+    "Make the substitution explicit (v = 2πr/T, n = m/M, total C and R in series and parallel).",
+    "Finish with the required form and say what is constant."
+   ],
+   "how_to_score": [
+    "Write the starting equations on separate lines, then substitute, then rearrange.",
+    "Do not skip lines, even simple ones.",
+    "Use the symbols in the question.",
+    "Box the final result and compare it with what was printed."
+   ],
+   "pitfalls": [
+    "Not saying that 4π²/GM is constant in Kepler's law (P1 Jun 2022 23(a)).",
+    "Not introducing the ½ to make kinetic energy (P1 Jun 2024 20(a)(ii)).",
+    "Setting n = 1 in the gas density derivation (P1 Jun 2023 20(a)).",
+    "Using D instead of D/2 for a binary orbit radius, or the wrong sign on GPE (P3 Jun 2025 6(b)(ii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "22(a)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "uncertainty-error",
+   "label": "Uncertainty calculations",
+   "summary": "21 question parts (60 marks), heavily on Paper 3 (11). They are worth more than at AS (7 parts are 4 marks) and usually come from a worst acceptable line or from combining percentage uncertainties.",
+   "what_ms_wants": [
+    "Percentage uncertainties add; a squared quantity doubles its share and a fourth power quadruples it.",
+    "From a graph: uncertainty = difference between the best and worst gradient (or intercept), often as a percentage of the best.",
+    "Log quantities: the absolute uncertainty in ln x is about Δx/x.",
+    "Quote the uncertainty to 1 or 2 s.f. and the value to the same decimal place."
+   ],
+   "how_to_score": [
+    "Write the percentage for each measured quantity, multiply by its power, then add.",
+    "Draw the worst line through all error bars and calculate its gradient clearly.",
+    "Convert back to an absolute uncertainty at the end.",
+    "State the result as value ± uncertainty with a unit."
+   ],
+   "pitfalls": [
+    "Not doubling the radius term when g = GM/r² (P1 Nov 2021 23(a)).",
+    "Ignoring that d ∝ √L halves the percentage uncertainty (P1 Jun 2024 21(c)).",
+    "Value and uncertainty given to different decimal places (P3 Jun 2017 3(b)(iii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "19(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "practical-evaluate",
+   "label": "Evaluating a practical",
+   "summary": "18 question parts (41 marks), 6 on each paper, all Module 1. Examiners called a third of those they reviewed poorly answered, the worst record of any type. Typical: the effect of a zero error on a gradient or intercept, whether results are precise or accurate, improving an experiment.",
+   "what_ms_wants": [
+    "A chain: what the error does to the readings, what that does to the graph, what that does to the result (B1 B1 B1 or M1 M1 A1).",
+    "A zero error shifts a line but leaves the gradient unchanged, so only intercept-based results change.",
+    "Precision is about the spread of repeats; accuracy is closeness to the true value, judged by comparing the percentage difference with the percentage uncertainty.",
+    "Improvements must be specific and say what they improve."
+   ],
+   "how_to_score": [
+    "Say whether each reading is too big or too small, then follow it through to the final answer.",
+    "Back up 'precise' with a range or uncertainty from the data.",
+    "Compare percentage difference with percentage uncertainty before calling a value accurate.",
+    "Link each improvement to a reduced uncertainty."
+   ],
+   "pitfalls": [
+    "Claiming a zero error changes the gradient (P2 Jun 2019 18(c)(iv)).",
+    "Calling results precise without quoting any spread (P3 Jun 2024 2(b)).",
+    "Getting the direction of the effect wrong for a tilted card (P3 Jun 2018 4(d))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "18(c)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(d)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(d)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(iv)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "17(e)"
+    }
+   ]
+  },
+  {
+   "type": "estimate",
+   "label": "Estimates",
+   "summary": "13 question parts (34 marks) with the command word Estimate or a rough model. More than half are Modules 5 and 6: age of the universe from 1/H₀, energy from a fuel rod, gravitational force between galaxies, latent heat energy balance.",
+   "what_ms_wants": [
+    "Method marks for a sensible model (C1 C1 A1 or C1 A1) and a final value in a wide accepted range.",
+    "Unit conversions still count: parsecs and light-years to metres, u to kg, MeV to J.",
+    "Every stage of an energy balance must be included (both latent heats, all heating stages)."
+   ],
+   "how_to_score": [
+    "State any value you assume (a diameter, a mass).",
+    "Write the model as an equation first.",
+    "Give the answer to 1 or 2 significant figures.",
+    "Check the order of magnitude makes sense."
+   ],
+   "pitfalls": [
+    "Using one latent heat when the vapour condenses and then freezes (P1 Jun 2022 19(b)(iv)).",
+    "Forgetting the 3% fraction of U-235 or the u to kg conversion (P2 Jun 2019 21(b)(iii)).",
+    "Not converting Mpc to metres (P1 Specimen 23(b)(i))."
+   ],
+   "example_refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(b)(iv)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)"
+    }
+   ]
+  },
+  {
+   "type": "other",
+   "label": "Other (nuclear equations and tables)",
+   "summary": "7 question parts: 5 completing nuclear or quark decay equations, one table of energy changes during melting, and one choice of generator coil position.",
+   "what_ms_wants": [
+    "One mark (B1) per correct entry: nucleon numbers, proton numbers and the right lepton.",
+    "β⁻ decay: a d quark becomes a u quark with an electron and an electron antineutrino; β⁺ decay gives a positron and a neutrino.",
+    "Nucleon and proton numbers must balance on both sides."
+   ],
+   "how_to_score": [
+    "Check A and Z totals on both sides before moving on.",
+    "Write the antineutrino with its bar and 0/0 numbers.",
+    "For tables, fill each row from the same rule (KE follows temperature, PE changes in phase changes)."
+   ],
+   "pitfalls": [
+    "Neutrino instead of antineutrino in β⁻ decay (P2 Jun 2018 24(a)(ii), P3 Jun 2019 2(a)).",
+    "Writing an electron instead of a positron in β⁺ decay (P2 Jun 2023 22(a)).",
+    "Saying KE rises during melting (P1 Nov 2021 18(b)(ii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "24(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "22(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(e)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(b)(ii)"
+    }
+   ]
+  },
+  {
+   "type": "graph-area",
+   "label": "Area under a graph",
+   "summary": "4 question parts (9 marks): impulse from a force against time graph (3 on Paper 1) and energy from a power against time graph (P3 Jun 2023 3(c)(i)).",
+   "what_ms_wants": [
+    "C1 for the area with its unit, A1 for what follows (change in velocity or momentum, energy).",
+    "Count squares or use triangles, including axis multipliers."
+   ],
+   "how_to_score": [
+    "Work out what one square is worth before counting.",
+    "Keep the sign of an impulse when momentum reverses."
+   ],
+   "pitfalls": [
+    "Ignoring axis multipliers when counting squares (P3 Jun 2023 3(c)(i)).",
+    "Dropping the sign of the impulse (P1 Nov 2021 16(b)(ii))."
+   ],
+   "example_refs": [
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(c)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "16(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "19(a)"
+    }
+   ]
+  }
+ ],
+ "patterns": [
+  {
+   "title": "Ideal gas equation and the gas laws",
+   "topic": "5.1.4 Ideal gases",
+   "detail": "In all 10 series, almost always on Paper 1. A fixed container (flask, tank, balloon, gas bag) where you find moles, mass or a new pressure, or use a p against θ graph to find absolute zero. Paper 3 uses it inside synoptic contexts (trapped air expanding, P3 Jun 2019 1).",
+   "ms_expects": [
+    "pV = nRT with T in kelvin and V in m³ (litres × 10⁻³); °C is the slip listed in nearly every part.",
+    "p/T constant at fixed volume, pV constant at fixed temperature; ratio routes earn the method mark.",
+    "Mass = n × molar mass (kg mol⁻¹); density ρ = pM/RT derived by substituting n = m/M.",
+    "Absolute zero from extrapolating p against θ to p = 0, using y = mx + c when the axis does not reach −273 °C."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "21(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19(d)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "1(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "20(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "17(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "20(b)(ii)1"
+    }
+   ]
+  },
+  {
+   "title": "Kinetic theory: mean kinetic energy and r.m.s. speed",
+   "topic": "5.1.4 Ideal gases",
+   "detail": "In all 10 series. ½m⟨c²⟩ = (3/2)kT used to find an r.m.s. speed, a molar mass or a total internal energy, and to compare speeds with escape velocity. Paper 3 and Paper 1 both set 6-mark versions (P1 Jun 2018 22(b), P3 Nov 2021 4(a)).",
+   "ms_expects": [
+    "½m⟨c²⟩ = (3/2)kT per molecule, or the molar form with R and molar mass M in kg; mixing k with M is penalised.",
+    "Internal energy of an ideal monatomic gas = N × (3/2)kT (no potential energy).",
+    "r.m.s. speed: square, average, then square-root (not the plain mean).",
+    "Derivation: equate pV = NkT with pV = ⅓Nm⟨c²⟩ and introduce the ½.",
+    "Escaping atmospheres: compare speeds with escape velocity and use the spread of speeds, so the fastest molecules escape over time."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(d)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "21(d)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "20(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "5(a)(ii)2"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "22(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "4(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(iii)"
+    }
+   ]
+  },
+  {
+   "title": "Specific heat capacity, latent heat and internal energy",
+   "topic": "5.1.3 Thermal properties of materials",
+   "detail": "In all 10 series. Heating and change of state from a power and a time, often read from a temperature against time graph, plus a 1-mark internal energy definition and a 2-mark particle explanation of melting or boiling.",
+   "ms_expects": [
+    "E = mcΔθ with Δθ (a change, in K or °C) and E = mL for a change of state; E = Pt with time in seconds.",
+    "Every stage added: heat to the boiling point, then vaporise; vapour condenses and then freezes.",
+    "Internal energy = sum of the random kinetic and potential energies of the particles.",
+    "During a change of state: kinetic energy constant (temperature constant), potential energy rises, so internal energy rises.",
+    "From a graph, a smaller gradient on heating means a larger specific heat capacity."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "18(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "19(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "22(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "19(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "17(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "3(c)"
+    }
+   ]
+  },
+  {
+   "title": "Circular motion: what provides the centripetal force",
+   "topic": "5.2 Circular motion",
+   "detail": "In 9 of 10 series, with more parts on Paper 3 (15) than Paper 1 (13). Conical pendulums, fairground rides, banked bends, a ball at the top of a loop, charged particles; often with a period in minutes or hours.",
+   "ms_expects": [
+    "F = mv²/r = mrω² with ω = 2π/T and v = 2πr/T, times in seconds.",
+    "Resolve a tension: T sin θ = mrω² horizontally, T cos θ = mg vertically.",
+    "At the top of a loop, contact lost when mg alone provides mv²/r.",
+    "Explanations: the resultant force is towards the centre and is supplied by a named real force (friction, tension, normal force); never a separate 'centripetal force' or centrifugal force."
+   ],
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "6(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "21(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "4(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "6(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "17(a)(iv)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "22(a)(iii)"
+    }
+   ]
+  },
+  {
+   "title": "Simple harmonic motion: a = −ω²x and its equations",
+   "topic": "5.3.1 Simple harmonic oscillations",
+   "detail": "In all 10 series: 40 parts. Mass on springs, pendulums, floating buoys and even oscillating electrons. A show-that for ω or T, then x = A cos ωt, v max = ωA or a max = ω²A, with conditions for SHM as a 2-mark definition.",
+   "ms_expects": [
+    "Conditions: acceleration (or resultant force) proportional to displacement and directed towards the equilibrium point.",
+    "ω = 2πf = 2π/T; ω² = k/m for springs, g/L for pendulums.",
+    "x = A cos ωt if released from maximum displacement; calculator in radians.",
+    "v max = ωA, a max = ω²A; f and ω must not be swapped.",
+    "Period is independent of amplitude (isochronous); energy moves between kinetic and potential, with KE peaking twice a cycle."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "19(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "21(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "5(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "21(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "21(c)"
+    }
+   ]
+  },
+  {
+   "title": "Damping, forced oscillations and resonance",
+   "topic": "5.3.3 Damping",
+   "detail": "In all 10 series (written parts in 7): sketch a resonance curve, show the effect of more damping, sketch a damped oscillation, explain a footbridge or tuned mass damper. Jun 2025 set a 6-mark resonance test of wave-energy designs.",
+   "ms_expects": [
+    "Resonance: driving frequency equals natural frequency, giving maximum amplitude (maximum energy transfer).",
+    "More damping: lower peak at every frequency, peak slightly lower in frequency, broader; curves never cross.",
+    "Damped oscillation sketch: constant period, amplitude falling; starts at the stated displacement.",
+    "Forced oscillator vibrates at the driving frequency, not its natural frequency."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(c)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "18(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "20(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "4(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "2(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "4(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "18(c)"
+    }
+   ]
+  },
+  {
+   "title": "Gravitational field strength and the inverse square law",
+   "topic": "5.4.1 to 5.4.2 Gravitational fields",
+   "detail": "In 9 of 10 series. g = GM/r² for a planet's surface or an orbit height, null points between two bodies, density of a planet, and a log-log graph to prove the inverse square law (P1 Jun 2018).",
+   "ms_expects": [
+    "r is measured from the centre: add the planet's radius to the altitude.",
+    "Scaling: g ∝ 1/r², so the ratio of distances is squared.",
+    "M = gr²/G, then ρ = M/(4/3 πr³).",
+    "Log graph: lg g = lg GM − 2 lg r, so the gradient is −2.",
+    "Field lines: radial, inwards, evenly spaced around a sphere."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "22(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "4(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "1(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "17(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(c)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(b)(ii)3"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(a)"
+    }
+   ]
+  },
+  {
+   "title": "Orbits: Kepler's laws and geostationary satellites",
+   "topic": "5.4.3 Planetary motion",
+   "detail": "In 9 of 10 series. Derive Kepler's third law, find a geostationary radius, a planet's mass from a moon's orbit, or a period by ratio in AU and years. Kepler's first and second laws appear as 1 to 2 mark statements.",
+   "ms_expects": [
+    "GMm/r² = mv²/r with v = 2πr/T gives T² = (4π²/GM)r³; say 4π²/GM is constant.",
+    "Geostationary: T = 86 400 s, equatorial, same direction as Earth's spin; r ≈ 4.2 × 10⁷ m (radius, not height).",
+    "Ratios: T² ∝ r³ in any consistent units (years and AU).",
+    "First law: ellipse with the Sun at one focus. Second law: equal areas in equal times, so fastest when closest."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(a)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "1(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "3(a)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Gravitational potential, negative energy and escape",
+   "topic": "5.4.4 Gravitational potential and energy",
+   "detail": "In 9 of 10 series. Define potential, find energy to change orbit, escape velocity, total orbital energy (KE is half the size of GPE), or energy from a potential graph. Two 6-mark questions build on it (P1 Nov 2021 20(b), P1 Jun 2024 22(c)), and P3 Jun 2025 6(b) applies it to a binary system.",
+   "ms_expects": [
+    "V = −GM/r and E = −GMm/r: negative, with r not r².",
+    "Definition: work done per unit mass to bring a small mass from infinity to the point.",
+    "Energy change = GMm(1/r₁ − 1/r₂) or m × ΔV; escape velocity v = √(2GM/r).",
+    "In orbit, KE = ½GMm/r, so total energy = −½GMm/r (negative); adding magnitudes is penalised.",
+    "Potential against 1/r has gradient −GM."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "23(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "20(b)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "22(c)"
+    }
+   ]
+  },
+  {
+   "title": "Stellar evolution and the H-R diagram",
+   "topic": "5.5.1 Stars",
+   "detail": "In 9 of 10 series, almost all Paper 1. Describe the life of a Sun-like star or a massive star, place stars on an H-R diagram, and state properties of white dwarfs, neutron stars and black holes. Jun 2023 set a 6-mark H-R and spectra question.",
+   "ms_expects": [
+    "Sun-like: red giant, planetary nebula, white dwarf (below the Chandrasekhar limit, about 1.4 solar masses).",
+    "Massive: red supergiant, supernova, neutron star or black hole.",
+    "Collapse begins when fusion pressure no longer balances gravity.",
+    "H-R diagram: temperature increases to the left; main sequence diagonal.",
+    "Black hole: escape velocity at least the speed of light."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "21(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(a)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "19(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2023",
+     "q": "22"
+    }
+   ]
+  },
+  {
+   "title": "Wien's law, Stefan's law and stellar spectra",
+   "topic": "5.5.2 Electromagnetic radiation from stars",
+   "detail": "In all 10 series. Temperature from the peak wavelength, radius or luminosity from L = 4πr²σT⁴, intensity and distance from the inverse square law, and absorption lines from energy levels. Two 6-mark questions (Jun 2019, Jun 2025) and a log-graph one (Jun 2022).",
+   "ms_expects": [
+    "λmax T = constant: an inverse relation, often as a ratio with the Sun (500 nm, 5800 K).",
+    "L = 4πr²σT⁴: raise T to the fourth power, square-root at the end for r; ratios cancel σ and 4π.",
+    "I = L/(4πd²), with light-years or parsecs converted to metres.",
+    "Absorption lines: continuous spectrum passes through a cooler gas; photons with energy equal to a level gap are absorbed; ΔE = hc/λ.",
+    "Percentage uncertainty in T counts four times in L."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "24(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "3(a)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2021",
+     "q": "23(b)(v)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2022",
+     "q": "22(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "21"
+    }
+   ]
+  },
+  {
+   "title": "Cosmology: redshift, Hubble's law and the Big Bang",
+   "topic": "5.5.3 Cosmology",
+   "detail": "In all 10 series (17 of its 40 parts are MCQs). Recession speed from a Doppler shift read from a spectrum, distance or age from H₀, and evidence for the Big Bang (CMB, redshift). The specimen set a 6-mark CMB and redshift explanation.",
+   "ms_expects": [
+    "Δλ/λ = v/c with λ the laboratory (emitted) wavelength as the denominator.",
+    "v = H₀d with consistent units; age ≈ 1/H₀ in seconds.",
+    "CMB: radiation from the hot early universe, stretched by expansion to microwaves (about 2.7 K).",
+    "Evidence named correctly: redshift and the CMB are evidence; the Big Bang is the theory.",
+    "Parallax: d (pc) = 1/p (arcsec), with the six-month shift equal to 2p."
+   ],
+   "refs": [
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2024",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2017",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2025",
+     "q": "23(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "4(a)"
+    },
+    {
+     "paper": 1,
+     "slug": "specimen",
+     "q": "23(c)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2019",
+     "q": "24(a)(i)"
+    }
+   ]
+  },
+  {
+   "title": "Capacitor discharge: exponentials and the time constant",
+   "topic": "6.1.3 Charging and discharging capacitors",
+   "detail": "In all 10 series, on Paper 2 (20 parts) and Paper 3 (9). Time to fall to a value, time constant from a graph, a ln V against t straight line, charging to a given p.d., and Jun 2025's 6-mark iterative spreadsheet model.",
+   "ms_expects": [
+    "τ = CR; V = V₀e^(−t/CR) for discharge, V = V₀(1 − e^(−t/CR)) for charging.",
+    "Solve with natural logs: t = −CR ln(V/V₀); log base 10 is wrong.",
+    "Time constant = time to fall to 1/e (37%) of the start, not by 37% and not 50%.",
+    "ln V = ln V₀ − t/CR, gradient −1/CR; half-time = CR ln 2.",
+    "Current from a tangent to a Q against t graph."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "20(e)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "20(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "22(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "6(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "20(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "22(d)"
+    }
+   ]
+  },
+  {
+   "title": "Capacitance, combinations and energy stored",
+   "topic": "6.1.1 to 6.1.2 Capacitors and energy",
+   "detail": "In 9 of 10 series. Combine capacitors (rules opposite to resistors), Q = CV, C = ε₀εᵣA/d, and energy ½QV = ½CV² from the area under a Q against V graph.",
+   "ms_expects": [
+    "Parallel: C = C₁ + C₂; series: 1/C = 1/C₁ + 1/C₂.",
+    "C = εA/d with A in m² and d in m; permittivity in F m⁻¹ (not relative permittivity).",
+    "W = ½QV = ½CV² = Q²/2C; energy change uses ½C(V₁² − V₂²), not ½C(ΔV)².",
+    "Charge sharing: total charge conserved, capacitors in parallel."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "20(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "21(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "22(a)(iv)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "22(c)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "20(e)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "22(b)"
+    }
+   ]
+  },
+  {
+   "title": "Electric fields: uniform plates, Coulomb force and potential",
+   "topic": "6.2 Electric fields",
+   "detail": "In all 10 series: 41 parts. Charged particles between plates (force, acceleration, deflection, work done), field line drawings, Coulomb forces between protons or on alpha particles, and potential around a charged sphere.",
+   "ms_expects": [
+    "E = V/d and F = EQ between plates; a = F/m, then suvat for deflection.",
+    "Work done = QV = Fd; a decelerated electron loses that much KE.",
+    "F = Qq/4πε₀r² with r centre to centre, squared; resolve and add forces as vectors.",
+    "V = Q/4πε₀r (no square); potential definition is work done per unit positive charge from infinity.",
+    "Field lines meet conductors at right angles; uniform field lines are parallel and equally spaced."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(a)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "19(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(a)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "21(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "23(a)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "20(a)"
+    }
+   ]
+  },
+  {
+   "title": "Charged particles and currents in magnetic fields",
+   "topic": "6.3.1 to 6.3.2 Magnetic fields and charged particles",
+   "detail": "In all 10 series. Circular paths (B from radius), velocity selectors, the Hall voltage, current balances for F = BIL, and Paper 3's combined electric and magnetic field problem (Jun 2024).",
+   "ms_expects": [
+    "BQv = mv²/r gives r = mv/BQ.",
+    "Magnetic force is perpendicular to velocity, so no work is done and speed is constant.",
+    "Velocity selector: E and B perpendicular, EQ = BQv, so only v = E/B passes undeflected.",
+    "F = BIL with force from a balance reading × g, mass in kg and length in m.",
+    "Use Fleming's left-hand rule for force; conventional current is opposite to electron flow."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "22(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "20(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "24(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "2(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "6(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "19(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "22(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "1(c)"
+    }
+   ]
+  },
+  {
+   "title": "Electromagnetic induction, Faraday's law and transformers",
+   "topic": "6.3.3 Electromagnetism",
+   "detail": "In all 10 series: 40 parts and three 6-mark questions (Specimen and Jun 2018 Paper 3, Jun 2024 Paper 2). Generators, falling magnets, induction hobs, transformers and flux linkage calculations.",
+   "ms_expects": [
+    "Faraday's law: induced e.m.f. equals the rate of change of magnetic flux linkage; Lenz's law gives the direction opposing the change.",
+    "Flux linkage NΦ = NBA cos θ; average e.m.f. = Δ(NΦ)/Δt with N counted once.",
+    "e.m.f. is largest when flux linkage changes fastest (flux zero), and zero when flux is largest.",
+    "Transformer: Ns/Np = Vs/Vp = Ip/Is; needs an a.c. supply because only changing flux induces an e.m.f.",
+    "Faster rotation raises both the frequency and the peak e.m.f."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "21(c)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "21(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "21(a)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "5(a)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "22(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "21(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "3(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "18(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "5(a)"
+    }
+   ]
+  },
+  {
+   "title": "Radioactive decay: A = λN and exponential decay",
+   "topic": "6.4.3 Radioactivity",
+   "detail": "In 9 of 10 series. Decay constant from half-life, number of nuclei or mass from activity, time for activity to fall, carbon dating, power of a radioisotope generator, and Jun 2024's 6-mark half-life from a ln(count rate) graph.",
+   "ms_expects": [
+    "λ = ln 2 / t½, with λ and t in the same time unit (s⁻¹ with A in Bq).",
+    "A = λN; N = (mass/molar mass) × N_A.",
+    "A = A₀e^(−λt) or N = N₀e^(−λt); solve with ln, keeping signs.",
+    "Fraction remaining, not fraction decayed, goes into the exponential (0.03 left, not 0.97).",
+    "Count rates are corrected for background before use."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "21(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "20(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "24(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "3(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "23(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "21(d)"
+    }
+   ]
+  },
+  {
+   "title": "Binding energy, mass defect, fission and fusion",
+   "topic": "6.4.4 Nuclear fission and fusion",
+   "detail": "In all 10 series, with four 6-mark questions (Specimen and Nov 2020 Paper 3, Nov 2021 and Jun 2023 Paper 2). Mass defect to energy, binding energy per nucleon graphs, energy per kilogram for fission against fusion, and reactor parts.",
+   "ms_expects": [
+    "Δm = total mass of separate nucleons (or reactants) minus mass of nucleus (or products); u × 1.661 × 10⁻²⁷ kg; E = Δmc².",
+    "Binding energy = minimum energy to separate all nucleons; total BE = A × BE per nucleon.",
+    "Energy released = BE of products minus BE of reactants; MeV × 1.6 × 10⁻¹³ to get J.",
+    "Energy per kg: number of nuclei = (1/molar mass) × N_A, divided by the nuclei used per reaction.",
+    "Control rods absorb neutrons; the moderator slows them; fusion needs high temperature to overcome Coulomb repulsion."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "25(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "5(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "21(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "7(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "23(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "23(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "21(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "3(b)"
+    }
+   ]
+  },
+  {
+   "title": "Quarks, leptons and decay equations",
+   "topic": "6.4.2 Fundamental particles",
+   "detail": "In all 10 series: 37 parts. Quark make-up of nucleons, β⁻ and β⁺ at quark level, balancing nuclear equations, annihilation and pair production thresholds, and a 6-mark decay and density question (Jun 2022).",
+   "ms_expects": [
+    "Proton uud, neutron udd; β⁻: d → u + e⁻ + electron antineutrino; β⁺: u → d + e⁺ + electron neutrino.",
+    "A and Z conserved; lepton number conserved.",
+    "Annihilation: each photon has energy mc² of one electron; pair production needs at least 2mc².",
+    "Hadrons feel the strong force and are made of quarks; leptons are fundamental and do not."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2024",
+     "q": "20(e)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "3(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "20(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "22(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "22(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "21(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "20(b)"
+    }
+   ]
+  },
+  {
+   "title": "Nuclear radius and nuclear density",
+   "topic": "6.4.1 The nuclear atom",
+   "detail": "In 9 of 10 series, often as MCQs; written in 5. r = r₀A^(1/3) showing density is constant, alpha scattering evidence, forces between nucleons, neutron star density compared with a nucleus. Nov 2020 set a 6-mark version.",
+   "ms_expects": [
+    "Mass ∝ A and volume ∝ r³ ∝ A, so density is constant (about 10¹⁷ kg m⁻³).",
+    "Volume 4/3 πr³ with fm converted to m.",
+    "Alpha scattering: most pass straight through (mostly empty space), a few bounce back (small, dense, positive nucleus).",
+    "Strong force: repulsive below about 0.5 fm, attractive to about 3 fm."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "23(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "21(c)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "3(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "23(a)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "20(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "6(a)"
+    }
+   ]
+  },
+  {
+   "title": "X-rays: production, attenuation and CAT scans",
+   "topic": "6.5.1 Using X-rays",
+   "detail": "In 9 of 10 series, almost all Paper 2. The X-ray tube, Compton, photoelectric and pair production, I = I₀e^(−μx) calculations, and CAT scanning. Jun 2025 Paper 3 set a 6-mark gamma against X-ray comparison.",
+   "ms_expects": [
+    "Tube: heated filament, high p.d., electrons hit a metal target; rotating anode for cooling.",
+    "Compton: photon scattered with lower energy and an electron removed; pair production needs at least 1.02 MeV.",
+    "I = I₀e^(−μx) with x and μ in matching units; μ = −ln(I/I₀)/x.",
+    "CAT: rotating thin fan beam, many slices, 3D image, better soft tissue contrast."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "18(e)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "21(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(b)(iii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "23(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2018",
+     "q": "25(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "25(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "5(b)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Nuclear medicine: tracers, gamma camera and PET",
+   "topic": "6.5.2 Diagnostic methods in medicine",
+   "detail": "In 9 of 10 series. Why technetium-99m or fluorine-18 is used, gamma camera parts, how PET locates a tracer, and ethics of access. Jun 2023 Paper 3 set a 6-mark CAT and PET risk-benefit question.",
+   "ms_expects": [
+    "Tracer: emits gamma (penetrates, little ionisation), short half-life, so low dose.",
+    "Gamma camera: collimator passes photons along its axis; scintillator turns one gamma photon into many light photons; photomultiplier turns light into an electrical pulse.",
+    "PET: positron annihilates with an electron; two gamma photons in opposite directions; difference in arrival times locates the source.",
+    "Ethics: who gets the scan and unequal access."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "nov2021",
+     "q": "22"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2025",
+     "q": "19(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2017",
+     "q": "25(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "24(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "22(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2022",
+     "q": "23(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "6(c)(ii)"
+    }
+   ]
+  },
+  {
+   "title": "Ultrasound: acoustic impedance and Doppler",
+   "topic": "6.5.3 Using ultrasound",
+   "detail": "In 9 of 10 series (written in 4, plus MCQs). The piezoelectric transducer, coupling gel, reflection at boundaries, A-scans for thickness, and Doppler blood flow. Jun 2023 set a 6-mark transducer and gel question.",
+   "ms_expects": [
+    "Z = ρc; reflected fraction = (Z₂ − Z₁)²/(Z₂ + Z₁)², so matching impedances give little reflection.",
+    "Gel has an impedance close to skin and removes air, so most ultrasound enters the body.",
+    "Piezoelectric crystal: an alternating p.d. makes it vibrate (emitter); returning waves make a p.d. (receiver).",
+    "Doppler: Δf = 2fv cos θ/c, with the factor 2 and the probe at an angle.",
+    "Thickness = speed × time ÷ 2 for there and back."
+   ],
+   "refs": [
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2019",
+     "q": "24(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "16(a)"
+    },
+    {
+     "paper": 2,
+     "slug": "nov2020",
+     "q": "16(b)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "17(d)"
+    },
+    {
+     "paper": 2,
+     "slug": "specimen",
+     "q": "24(c)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "17(b)"
+    }
+   ]
+  },
+  {
+   "title": "Paper 3 synoptic data analysis: linearise, plot, gradient and worst line",
+   "topic": "1.1.3 Analysis with 2.2.1 Uncertainties",
+   "detail": "In all 10 series Paper 3 has a full graph-analysis question (Question 2 in 7 series; Question 3 in Jun 2017, 4 in Jun 2018, 5 in Nov 2021), set in another module's context: capacitors (Jun 2017, Nov 2020, Jun 2024), beta absorption by lead (Jun 2019), a resonance tube (Nov 2021), resistivity and internal resistance (Jun 2023). Papers 1 and 2 use the same moves: ln V against t, ln I against x, lg-lg for power laws.",
+   "ms_expects": [
+    "Rearrange into y = mx + c, taking ln for an exponential (ln V = ln V₀ − t/CR) or lg for a power law, and say what the gradient and intercept equal.",
+    "Uncertainty in ln x is about Δx/x; error bars plotted to scale.",
+    "Best-fit and worst acceptable lines through all error bars; uncertainty = |worst − best|, often as a percentage.",
+    "Undo logs at the end (I₀ = e^intercept).",
+    "Accuracy judged by comparing the percentage difference from a known value with the percentage uncertainty."
+   ],
+   "refs": [
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(a)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2017",
+     "q": "3(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)1"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2019",
+     "q": "2(b)(ii)4"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(i)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2020",
+     "q": "2(b)(iii)"
+    },
+    {
+     "paper": 3,
+     "slug": "specimen",
+     "q": "2(c)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2024",
+     "q": "2(d)(iv)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2025",
+     "q": "2(c)(ii)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(b)(i)"
+    },
+    {
+     "paper": 2,
+     "slug": "jun2023",
+     "q": "23(b)(ii)"
+    },
+    {
+     "paper": 1,
+     "slug": "jun2018",
+     "q": "17(b)(ii)3"
+    },
+    {
+     "paper": 1,
+     "slug": "nov2020",
+     "q": "20(b)"
+    },
+    {
+     "paper": 3,
+     "slug": "nov2021",
+     "q": "5(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2022",
+     "q": "2(b)(ii)"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2023",
+     "q": "2(b)(ii)2"
+    },
+    {
+     "paper": 3,
+     "slug": "jun2018",
+     "q": "4(c)(ii)"
+    }
+   ]
+  }
+ ],
+ "command_words": [
+  {
+   "word": "Which/What",
+   "ms_expects": "Used only for the 300 multiple-choice questions on Papers 1 and 2 (15 per paper): one letter for one mark (B1); two letters score zero."
+  },
+  {
+   "word": "Calculate",
+   "ms_expects": "The commonest written command (255 question parts, 632 marks, on all three papers). A numerical answer: method marks (C1) for each correct substitution or in-between value and an answer mark (A1) for the final value. Units only score when a separate unit mark is listed."
+  },
+  {
+   "word": "Explain",
+   "ms_expects": "155 question parts, including 10 six-mark answers. A chain of linked physics reasons, one independent mark (B1) per link, or a reason (M1) that must come before the conclusion (A1). Use the data given."
+  },
+  {
+   "word": "Show (that)",
+   "ms_expects": "125 question parts, mostly show-thats (100) and derivations (19). All the credit is in the working: substitute every value, give the result to more figures than printed, and never work back from the answer. The bare printed value is worth nothing (A0)."
+  },
+  {
+   "word": "Describe",
+   "ms_expects": "81 question parts carrying 308 marks, because 26 of them are 6-mark answers. For experiments: apparatus, what is measured and how, controls, safety, then the analysis. For processes (PET, stellar evolution): facts in order, one per mark."
+  },
+  {
+   "word": "State / Name",
+   "ms_expects": "73 short answers worth 89 marks. One exact fact, name or definition; the key words carry the mark and no reasoning is needed."
+  },
+  {
+   "word": "Determine",
+   "ms_expects": "63 question parts, often from a graph (gradient, intercept, reading) or an earlier answer. Show the readings you used; they must fall inside the range the mark scheme accepts."
+  },
+  {
+   "word": "Draw / Sketch",
+   "ms_expects": "61 question parts. Marks for named features: arrows and spacing of field lines, shape and key values of curves (exponential never reaching zero, constant period while damped)."
+  },
+  {
+   "word": "Suggest",
+   "ms_expects": "43 question parts, mostly 1 mark. A reasonable idea that fits this situation with its physics reason; a stock phrase earns nothing."
+  },
+  {
+   "word": "Complete",
+   "ms_expects": "24 question parts: fill a table, equation or diagram consistently (same decimal places, balanced A and Z)."
+  },
+  {
+   "word": "Estimate",
+   "ms_expects": "23 question parts, 11 on Paper 3. A sensible model with stated assumptions; the answer may sit in a wide range but conversions still count."
+  },
+  {
+   "word": "Describe and explain (combined commands)",
+   "ms_expects": "22 question parts with two commands, 6 of them 6-mark answers. Both parts must be answered for the top marks; mark schemes cap answers that do only one."
+  },
+  {
+   "word": "Discuss",
+   "ms_expects": "12 question parts, mostly 3 or more marks: points for and against with reasons, ending in a judgement."
+  },
+  {
+   "word": "Plot",
+   "ms_expects": "11 question parts: points within half a small square and a best-fit line with even scatter."
+  },
+  {
+   "word": "Define",
+   "ms_expects": "11 question parts: the specification definition with every qualifier (per unit mass, from infinity, at constant temperature)."
+  },
+  {
+   "word": "Evaluate / Compare",
+   "ms_expects": "10 question parts: a judgement backed by numbers. For evaluation, quantitative comparison is needed for the top level (qualitative only is capped at Level 1 in P1 Jun 2024 22(c))."
+  }
+ ],
+ "conventions": [
+  {
+   "code": "B1",
+   "meaning": "An independent mark for a specific point that must be seen; it does not depend on any other mark. Used for definitions, explanations and sketches."
+  },
+  {
+   "code": "M1",
+   "meaning": "A method mark that must be seen. If you miss it, the answer mark (A) that depends on it cannot be given, which is why show-thats and derivations need every step."
+  },
+  {
+   "code": "C1",
+   "meaning": "A compensatory method mark: given for a correct step, and also given automatically when the final answer is correct, even if that step is not written."
+  },
+  {
+   "code": "A1",
+   "meaning": "The answer (accuracy) mark for the final value or conclusion; it depends on the matching M or C marks."
+  },
+  {
+   "code": "A0",
+   "meaning": "Used on show-that questions: the printed value itself earns nothing. It appears in 20 of the 100 show-that mark schemes."
+  },
+  {
+   "code": "ECF",
+   "meaning": "Error carried forward: a wrong value from earlier, used correctly, can still earn full marks later. It can follow arithmetic (AE), transcription (TE) and power-of-ten (POT) errors within a question, but not wrong physics (XP)."
+  },
+  {
+   "code": "AE",
+   "meaning": "Arithmetic error: you lose the mark where the slip happens, then error carried forward (ECF) applies if there are no more errors."
+  },
+  {
+   "code": "TE",
+   "meaning": "Transcription error, copying a value wrongly from the question, a graph, the data booklet or an earlier answer: you lose that mark only, then error carried forward (ECF) applies."
+  },
+  {
+   "code": "POT",
+   "meaning": "Power-of-ten error, usually an SI prefix slip (µF, kΩ, MeV, km): you lose the mark where it happens, then error carried forward (ECF) applies."
+  },
+  {
+   "code": "XP",
+   "meaning": "Wrong physics or wrong equation, such as r² in a potential or the discharge equation for charging: no error carried forward follows, even if the number looks right."
+  },
+  {
+   "code": "SF",
+   "meaning": "If data are given to 2 significant figures (s.f.), answers to 2 or more s.f. are accepted. Fewer than 2 s.f. is penalised once only per paper, unless the question asks for a set number of s.f., when the answer mark needs exactly that."
+  },
+  {
+   "code": "Special case / max",
+   "meaning": "Mark schemes list special cases that earn part marks for a known slip (for example 'allow 1 mark max' for using g = 10, or a set score for a common wrong route). These appear in 9 of the 30 mark schemes."
+  },
+  {
+   "code": "any subject",
+   "meaning": "For a substitution mark you may rearrange the equation to make any quantity the subject, unless the mark scheme says otherwise."
+  },
+  {
+   "code": "AW / ORA",
+   "meaning": "Alternative wording with the same meaning is accepted (AW); arguing the opposite case correctly is also credited (ORA, or reverse argument). Both appear in all 30 mark schemes."
+  },
+  {
+   "code": "allow / not (reject) / ignore",
+   "meaning": "'Allow' lists other accepted answers; 'not' or 'reject' lists answers worth nothing; 'ignore' covers extra material that neither gains nor loses marks."
+  },
+  {
+   "code": "( ) and underlining",
+   "meaning": "Words in brackets are not needed for the mark; underlined words must be present; a slash separates acceptable alternatives."
+  },
+  {
+   "code": "CON",
+   "meaning": "Contradiction: if an answer says two things that clash, the mark is lost even if one is right. In list questions only the number of answers asked for is marked, from the left."
+  },
+  {
+   "code": "BOD",
+   "meaning": "Benefit of the doubt: given when an answer is not perfectly put but shows enough of the right idea."
+  },
+  {
+   "code": "^ (omission)",
+   "meaning": "Marks the place where more was needed: what is written is not wrong, but it is not enough for the mark."
+  },
+  {
+   "code": "L1 / L2 / L3 (B1 x 6)",
+   "meaning": "The levels for the 6-mark questions: L1 is 1 to 2 marks, L2 is 3 to 4 and L3 is 5 to 6. A caret (L2^) means the lower mark of that level. The mark column shows these as 'B1 x 6'."
+  },
+  {
+   "code": "Indicative scientific points",
+   "meaning": "The list under each 6-mark question of physics the examiner expects to see. It is a guide, not a checklist; the level depends on how fully each area of the question is covered, and the mark within a level on how clear and logical the reasoning is."
+  },
+  {
+   "code": "Communication statement (*)",
+   "meaning": "The specimen and Jun 2022 mark schemes put the quality of reasoning in italics under each level: the science sets the level and the communication statement decides the higher or lower mark."
+  },
+  {
+   "code": "Top down",
+   "meaning": "From Jun 2022 (Paper 1) and Jun 2023 (all papers), examiners begin with Level 3 and move down a level at a time until the answer matches, giving the bottom mark of a level to borderline answers."
+  },
+  {
+   "code": "NR / 0",
+   "meaning": "NR (no response) is used when nothing is written; 0 is given when something is written but earns nothing. Two letters on a multiple-choice question score 0."
+  }
+ ],
+ "golden_rules": [
+  "Revise Modules 5 and 6 hardest. They carry 1378 of the 2700 marks across the 30 papers (51%): 509 of Paper 1's 1000 marks are Module 5, 532 of Paper 2's 1000 are Module 6, and 336 of Paper 3's 700 are one or the other.",
+  "Show the substitution in every calculation. 96 of the 177 multi-step calculations are marked C1 C1 A1 and 18 more are C1 C1 C1 A1, so correct working keeps most of the marks even when the answer is wrong, and error carried forward (named in 147 mark schemes) only works if the examiner can see your working.",
+  "In a show-that, substitute every value and give one more significant figure than printed. In 20 of the 100 show-that mark schemes the printed value alone earns nothing (A0).",
+  "Use kelvin in every gas law and kinetic theory equation. Using °C is listed as the slip in 18 question parts, including the 6-mark kinetic theory answers.",
+  "Master exponentials and natural logs. 47 question parts in all 10 series use ln, lg or e to a power (capacitors, decay, X-ray attenuation). Use ln with e, λ = ln 2 / t½, τ = CR, and put the fraction remaining, not the fraction lost, into the exponential.",
+  "Convert time to seconds before using λ, CR, ω or an orbital period. A time conversion (hours, days, years, minutes) is the listed slip in 31 question parts across 10 different topics.",
+  "Gravitational potential and potential energy are negative. In 8 question parts on gravitational fields the listed slip is a missing minus sign or adding magnitudes; total orbital energy is −½GMm/r.",
+  "Treat the 6-mark questions as six-part answers. There are 60 of them, two on every paper including Paper 3 (360 marks). Cover every command in the question with headings; about 20 need a calculated value for Level 3, and purely descriptive evaluations are capped at Level 1.",
+  "Turn every curve into a straight line. Rearrange into y = mx + c (taking ln or lg first), say what you plot, and what the gradient and intercept give. Paper 3 has a full straight-line analysis question in all 10 series, and 14 mark schemes or pitfalls name the y = mx + c comparison directly.",
+  "Watch the powers. Forgetting to square, or to raise T to the fourth power, is the listed slip in 28 question parts, and forgetting the final square root or cube root (Stefan's law, Kepler's law, r.m.s. speed) in 20.",
+  "Measure from centres and halve diameters. Diameter used as radius is a listed slip in 31 question parts, and orbit and field questions want the distance from the centre of the planet, not the height.",
+  "Learn definitions with every qualifier. 73 of the 84 define-or-state questions are a single mark that needs every key word: from infinity, per unit mass, rate of change of flux linkage, minimum energy to separate all nucleons, constant temperature.",
+  "Get the particles exactly right. β⁻ gives an electron and an electron antineutrino, β⁺ a positron and a neutrino; swapping them is the listed slip in 7 question parts, and A and Z must balance.",
+  "Take gradients from a large triangle on your line and read the axis multipliers. Paper 3 then wants a worst acceptable line through every error bar and the uncertainty as |worst − best|; 21 question parts are uncertainty calculations, 11 of them on Paper 3.",
+  "Never leave a multiple-choice question blank or give two letters. There are 300 of them (11% of all marks), 15 on each Paper 1 and Paper 2, and examiners describe 33 of the 172 they commented on as poorly answered or challenging, usually because of one classic slip in the options."
+ ]
+}

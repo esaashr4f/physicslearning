@@ -4,7 +4,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
 <style>
 /* Layout: an exam-room bench. Graph-paper ground, question paper on the left, examiner's red-pen mark scheme on the right,
    question index as a strip of tabs between them. Insights is a long-form report on the same paper. */
@@ -1161,6 +1161,151 @@ pre.model {
 .al-tbl td:first-child { white-space: normal; min-width: 180px; }
 .al-an .seg { display: flex; flex-wrap: wrap; }
 .msnote{margin:8px 0;padding:8px 12px;border-left:3px solid #c2410c;background:color-mix(in srgb,#c2410c 8%,transparent);border-radius:6px;font-size:14px;line-height:1.45}.msnote b{color:#c2410c;margin-right:4px}
+/* ===================== STUDIO THEME (v2 redesign) =====================
+   Brilliant-style calm studio: warm off-white page, white cards with a soft layered shadow (Things),
+   serif display headings (Newsreader), Figtree body, JetBrains Mono labels, one green pressable call to action.
+   Dark mode uses Linear/Raycast surfaces with a faint inner highlight. Layout is unchanged. */
+:root {
+  --paper: #F6F5F2; --surface: #FFFFFF; --surface-2: #FBFAF8;
+  --ink: #141518; --ink-2: #55585F; --ink-3: #8A8D94; --rule: #E6E4DF; --grid: transparent;
+  --accent: #2A3ED6; --accent-soft: rgba(42, 62, 214, .08);
+  --pen: #CF3B2C; --pen-soft: rgba(207, 59, 44, .08);
+  --go: #29CC57; --go-lip: #15B441; --go-ink: #128A35; --go-soft: #E5F8EB;
+  --side-bg: #EFEDE8; --hover: rgba(20, 21, 24, .045); --sel: rgba(42, 62, 214, .16);
+  --shadow: 0 2px 4px -2px rgba(0,0,0,.06), 0 4px 8px -2px rgba(0,0,0,.05), 0 8px 16px -2px rgba(0,0,0,.04), 0 0 0 1px rgba(0,0,0,.065);
+  --card-sh: var(--shadow);
+  --page-shadow: 0 1px 2px rgba(0,0,0,.08), 0 12px 30px -14px rgba(0,0,0,.25);
+  --f-display: "Figtree", system-ui, sans-serif;
+  --f-serif: "Newsreader", Georgia, serif;
+  --f-body: "Figtree", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --r: 14px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #0F1011; --surface: #1A1B1D; --surface-2: #151618; --ink: #F2F2F0; --ink-2: #A3A7AE; --ink-3: #6E7279; --rule: #2A2C30;
+  --accent: #9AA8FF; --accent-soft: rgba(154, 168, 255, .12); --pen: #FF7A6B; --pen-soft: rgba(255, 122, 107, .12);
+  --go-ink: #5FE08A; --go-soft: #14301D; --side-bg: #0B0C0D; --hover: rgba(255,255,255,.05); --sel: rgba(154,168,255,.25);
+  --shadow: 0 24px 40px -24px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06), inset 0 0 0 1px rgba(255,255,255,.06);
+  --page-shadow: 0 1px 2px rgba(0,0,0,.5), 0 14px 40px -16px rgba(0,0,0,.8);
+} }
+:root[data-theme="dark"] {
+  --paper: #0F1011; --surface: #1A1B1D; --surface-2: #151618; --ink: #F2F2F0; --ink-2: #A3A7AE; --ink-3: #6E7279; --rule: #2A2C30;
+  --accent: #9AA8FF; --accent-soft: rgba(154, 168, 255, .12); --pen: #FF7A6B; --pen-soft: rgba(255, 122, 107, .12);
+  --go-ink: #5FE08A; --go-soft: #14301D; --side-bg: #0B0C0D; --hover: rgba(255,255,255,.05); --sel: rgba(154,168,255,.25);
+  --shadow: 0 24px 40px -24px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06), inset 0 0 0 1px rgba(255,255,255,.06);
+  --page-shadow: 0 1px 2px rgba(0,0,0,.5), 0 14px 40px -16px rgba(0,0,0,.8);
+}
+body { background-image: none; font-size: 14.5px; }
+
+/* serif display headings */
+.hero h2, .page-head h1, .qhead h2, .lesson h3, .chooser h1, .chooser h2, .ins h1, .al-h, .pb-hero h2 { font-family: var(--f-serif) !important; font-weight: 500 !important; letter-spacing: -.015em !important; }
+.hero h2 em { font-style: italic; color: inherit; }
+.page-head h1 { font-size: clamp(30px, 3.2vw, 42px); line-height: 1.05; }
+.qhead h2 { font-size: clamp(28px, 3vw, 38px); }
+.al-h { font-size: 24px; }
+.panel h4, .pane-title b { font-family: var(--f-body); font-weight: 700; }
+.brand .name { font: 600 20px/1 var(--f-serif); letter-spacing: -.01em; }
+.brand .code { border-radius: 6px; border-width: 1.2px; }
+
+/* sidebar */
+.sidenav { border-right-color: var(--rule); gap: 16px; }
+.navgroup h2 { font: 700 10.5px/1.2 var(--f-body); letter-spacing: .09em; color: var(--ink-3); }
+.navitem { border-radius: 10px; font-size: 14px; }
+.navitem[aria-current="page"] { box-shadow: var(--shadow); background: var(--surface); }
+.navitem[aria-current="page"] .ico { color: var(--ink); }
+.side-search, .searchbtn { border-radius: 10px; }
+.searchbtn { background: var(--paper); }
+.course-sw { border-radius: 12px !important; box-shadow: var(--shadow); border: 0 !important; background: var(--surface) !important; }
+
+/* top bar and rail */
+.topbar { background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); }
+.rail { background: var(--surface); border-bottom: 1px solid var(--rule); }
+
+/* cards: no hard borders, soft layered shadow */
+.panel, .pane, .side-card, .tcard, .dd-card, .choice, .al-exam, .al-phases > li, .al-built > button, .oc, .worked, .ideal, .hub-list > *, .must, .prac, .note {
+  border-color: transparent !important; box-shadow: var(--shadow); border-radius: 16px;
+}
+.pane { background: var(--surface-2); }
+.pane-bar { background: var(--surface); }
+.page { border-radius: 6px; }
+
+/* segmented controls: Linear style */
+.seg { border: 0; background: var(--paper); border-radius: 12px; padding: 3px; gap: 2px; box-shadow: inset 0 0 0 1px var(--rule); }
+.seg button { border-radius: 9px; }
+.seg button + button { border-left: 0; }
+.seg button[aria-pressed="true"] { background: var(--surface); box-shadow: var(--shadow); }
+.seg button[aria-pressed="true"] b { color: var(--ink); }
+
+/* series chips */
+.chip { border-radius: 10px; }
+.chip:not(.ext):not(.cov)[aria-pressed="true"] { background: var(--ink) !important; border-color: var(--ink) !important; color: var(--surface) !important; }
+.chip:not(.ext):not(.cov)[aria-pressed="true"] .m, .chip:not(.ext):not(.cov)[aria-pressed="true"] .y { color: inherit !important; }
+
+/* question grid */
+.qbtn { border-radius: 9px; }
+.qbtn.on { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+/* pills / tags */
+.pill { border-radius: 99px; font: 600 11.5px/1 var(--f-body); padding: 5px 10px; background: var(--surface); }
+
+/* buttons: pill with a soft press (Brilliant) */
+.btn { border-radius: 99px; padding: 9px 18px; font-weight: 700; box-shadow: 0 3px 0 color-mix(in srgb, var(--ink) 55%, #000); transition: transform .08s, box-shadow .08s; }
+.btn:active { transform: translateY(3px); box-shadow: none; }
+.btn.ghost { background: var(--surface); color: var(--ink); box-shadow: 0 3px 0 var(--rule), inset 0 0 0 1.5px var(--rule); }
+.btn.ghost:active { box-shadow: inset 0 0 0 1.5px var(--rule); }
+.btn.go, .btn.primary { background: var(--go); color: #fff; box-shadow: 0 3px 0 var(--go-lip); }
+.btn.pen { box-shadow: 0 3px 0 color-mix(in srgb, var(--pen) 70%, #000); }
+
+/* tables */
+.dtab th, .qnav .grp > span, .eyebrow { letter-spacing: .09em; }
+
+/* theme switch in sidebar */
+.theme-sw { display: flex; gap: 2px; padding: 3px; margin: 0 2px; background: var(--paper); border-radius: 10px; box-shadow: inset 0 0 0 1px var(--rule); }
+.theme-sw button { flex: 1; border: 0; background: none; padding: 5px 0; border-radius: 8px; font: 600 12.5px var(--f-body); color: var(--ink-3); cursor: pointer; }
+.theme-sw button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
+
+/* ---------- A level Today (Studio home) ---------- */
+.st-home { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 26px; align-items: start; }
+@media (max-width: 1000px) { .st-home { grid-template-columns: minmax(0, 1fr); } }
+.st-greet { font: 500 clamp(34px, 4.4vw, 52px)/1.03 var(--f-serif); letter-spacing: -.018em; margin: 0 0 8px; }
+.st-greet em { font-style: italic; }
+.st-sub { color: var(--ink-2); font-size: 16.5px; margin: 0 0 22px; }
+.st-card { background: var(--surface); border-radius: 18px; box-shadow: var(--shadow); padding: 18px 20px; min-width: 0; }
+.st-hero { display: grid; grid-template-columns: 140px minmax(0, 1fr); gap: 22px; align-items: center; margin-bottom: 28px; }
+@media (max-width: 560px) { .st-hero { grid-template-columns: minmax(0, 1fr); } .st-art { height: 92px; } }
+.st-art { border-radius: 14px; background: var(--accent-soft); height: 128px; display: grid; place-items: center; }
+.st-eyebrow { font: 700 11px/1.2 var(--f-body); letter-spacing: .09em; text-transform: uppercase; color: var(--ink-3); }
+.st-hero h3 { font: 700 21px/1.2 var(--f-body); margin: 6px 0; }
+.st-hero p { margin: 0 0 16px; color: var(--ink-2); }
+.st-acts { display: flex; gap: 10px; flex-wrap: wrap; }
+.st-sect { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.st-sect b { font: 700 15px var(--f-body); color: var(--accent); }
+.st-sect span { font-size: 13px; color: var(--ink-3); }
+.st-mods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 28px; }
+@media (max-width: 640px) { .st-mods { grid-template-columns: minmax(0, 1fr); } }
+.st-mod { display: grid; gap: 10px; text-align: left; border: 0; font: inherit; color: inherit; cursor: pointer; }
+.st-mod .hd { display: flex; gap: 12px; align-items: center; }
+.st-mod .hd svg { width: 40px; height: 40px; flex: none; }
+.st-mod b { display: block; font-size: 16px; }
+.st-mod small { color: var(--ink-2); font-size: 13.5px; }
+.st-mod ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.st-mod li { display: flex; align-items: center; gap: 9px; font-size: 14px; }
+.st-mod li em { margin-left: auto; font-style: normal; color: var(--ink-3); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.st-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--c); flex: none; }
+.st-tag { display: inline-flex; align-items: center; gap: 6px; font: 600 12px var(--f-body); border-radius: 99px; padding: 3px 10px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--rule); color: var(--ink-2); width: fit-content; }
+.st-side { display: grid; gap: 14px; }
+.st-side h5 { margin: 0 0 12px; font: 700 13.5px var(--f-body); color: var(--ink-2); display: flex; justify-content: space-between; }
+.st-rows { display: grid; gap: 9px; }
+.st-rows div { display: flex; justify-content: space-between; gap: 10px; font-size: 14.5px; }
+.st-rows em { font-style: normal; color: var(--ink-2); font-weight: 600; white-space: nowrap; }
+.st-num { font: 500 40px/1 var(--f-serif); letter-spacing: -.01em; }
+.st-phases { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.st-phases li { display: grid; grid-template-columns: 12px minmax(0, 1fr); gap: 4px 12px; }
+.st-phases li::before { content: ""; width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; box-shadow: inset 0 0 0 2px var(--c); }
+.st-phases li.now::before { background: var(--c); }
+.st-phases b { font-size: 15px; } .st-phases small { grid-column: 2; color: var(--ink-3); font-size: 12.5px; margin-top: -4px; }
+.st-phases p { grid-column: 2; margin: 0; color: var(--ink-2); font-size: 14px; }
+
 </style>
 
 <div id="root"></div>
@@ -1179,7 +1324,7 @@ const COURSE = (() => { try { const v = JSON.parse(localStorage.getItem("physics
 const AL = COURSE === "al";
 const setCourse = c => { try { if (c) localStorage.setItem("physics:course", JSON.stringify(c)); else localStorage.removeItem("physics:course"); } catch {} try { history.replaceState(null, "", location.pathname + location.search); } catch {} location.reload(); };
 const DATA = AL ? "data/al/" : "data/", PDF = AL ? "pdf/al/" : "pdf/";
-const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills"]);
+const AL_HAVE = new Set(["questions", "regions", "spec", "playbook", "examiners", "knowledge", "subskills", "insights", "nearmiss", "rootcause"]);
 
 const SESSIONS = AL ? [
   { slug: "specimen", y: "SAM", m: "Specimen", label: "Specimen" },
@@ -1603,7 +1748,7 @@ function buildQuestions(reg, parts) {
   });
 }
 
-const RC_LABEL = { "misread-question": "Misread the question", "incomplete-explanation": "Incomplete explanation", "misconception": "Misconception", "imprecise-wording": "Imprecise wording", "vector-sign": "Vectors and signs", "proportional-reasoning": "Proportional reasoning", "unit-conversion": "Unit conversion", "wrong-equation": "Wrong equation or quantity", "graph-skill": "Graph skill", "practical-knowledge": "Practical knowledge", "uncertainty-handling": "Uncertainty", "unfamiliar-context": "Unfamiliar context", "multi-step-breakdown": "Lost the thread in a long chain" };
+const RC_LABEL = { "misread-question": "Misread the question", "incomplete-explanation": "Incomplete explanation", "misconception": "Misconception", "imprecise-wording": "Imprecise wording", "vector-sign": "Vectors and signs", "proportional-reasoning": "Proportional reasoning", "unit-conversion": "Unit conversion", "wrong-equation": "Wrong equation or quantity", "graph-skill": "Graph skill", "practical-knowledge": "Practical knowledge", "uncertainty-handling": "Uncertainty", "unfamiliar-context": "Unfamiliar context", "multi-step-breakdown": "Lost the thread in a long chain", "field-reasoning": "Field reasoning", "exponential-log-handling": "Exponentials and logs" };
 function erFor(ex, p) {
   const rep = ex?.[`p${p.paper}-${p.slug}`]; if (!rep) return null;
   let l = p.q.replace(/\)\d+$/, ")");
@@ -3550,7 +3695,7 @@ function Icon({ n, size = 18 }) {
 }
 const NAV = AL ? [
   { group: null, items: [["home", "Today"]] },
-  { group: "Learn", items: [["spec", "Specification"], ["knowledge", "Knowledge checklist"], ["skills", "Maths and practical skills"]] },
+  { group: "Learn", items: [["spec", "Specification"], ["guide", "Question guide"], ["knowledge", "Knowledge checklist"], ["skills", "Maths and practical skills"]] },
   { group: "Practise", items: [["questions", "Past questions"]] },
   { group: "Reference", items: [["papers", "Full papers"], ["analysis", "Paper analysis"]] },
 ] : [
@@ -3815,26 +3960,66 @@ function CourseChooser({ combined }) {
       <span class="code">${o.code}</span><b>${o.title}</b><span class="txt">${o.text}</span><small>${o.meta}</small></button>`)}</div>
   </div></div>`;
 }
+const THEME0 = (() => { try { const t = JSON.parse(localStorage.getItem("physics:theme")); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; return t || "auto"; } catch { return "auto"; } })();
+function ThemeSwitch() {
+  const [t, setT] = useState(THEME0);
+  const pick = v => { setT(v); try { localStorage.setItem("physics:theme", JSON.stringify(v)); } catch {} if (v === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = v; };
+  return html`<div class="theme-sw" role="group" aria-label="Theme">${[["auto", "Auto"], ["light", "Light"], ["dark", "Dark"]].map(([v, l]) => html`<button key=${v} aria-pressed=${t === v} onClick=${() => pick(v)}>${l}</button>`)}</div>`;
+}
+const ST_ART = {
+  M5: '<svg viewBox="0 0 64 64" width="40" height="40"><circle cx="26" cy="34" r="18" fill="#3d5afe"/><circle cx="42" cy="22" r="12" fill="#8c9eff"/><path d="M26 16a18 18 0 0 1 16 26z" fill="#1a237e" opacity=".55"/></svg>',
+  M6: '<svg viewBox="0 0 64 64" width="40" height="40"><rect x="10" y="22" width="30" height="30" rx="4" fill="#8b5cf6" transform="rotate(-12 25 37)"/><rect x="30" y="10" width="24" height="24" rx="4" fill="#c4b5fd"/><path d="M30 22h12v12z" fill="#4c1d95" opacity=".5"/></svg>',
+  AS: '<svg viewBox="0 0 64 64" width="40" height="40"><path d="M8 50 32 10l24 40z" fill="#ff7043"/><circle cx="44" cy="42" r="12" fill="#ffab91"/><path d="M32 10 44 30a12 12 0 0 0-10 14z" fill="#bf360c" opacity=".45"/></svg>',
+  P3: '<svg viewBox="0 0 64 64" width="40" height="40"><path d="M6 36c8-16 14-16 20 0s14 16 20 0 10-10 12-6" fill="none" stroke="#00a37a" stroke-width="7" stroke-linecap="round"/><circle cx="46" cy="18" r="9" fill="#5fe3b9"/></svg>',
+};
 function ALHome({ data, nav }) {
   const now = new Date();
-  const left = EXAMS_AL.map(e => ({ ...e, days: Math.ceil((new Date(e.d) - now) / 864e5) }));
-  const weeks = Math.max(0, Math.floor(left[0].days / 7));
+  const left = EXAMS_AL.map(e => ({ ...e, days: Math.max(0, Math.ceil((new Date(e.d) - now) / 864e5)) }));
   const parts = data.all.filter(q => !q.withdrawn);
-  const byP = PAPER_IDS.map(p => ({ p, n: parts.filter(q => q.paper === p).length, sess: new Set(parts.filter(q => q.paper === p).map(q => q.slug)).size }));
-  const phases = [
-    { w: "Now to mid February", t: "Module 5", d: "Thermal physics and ideal gases first (least AS background needed), then circular motion, gravitational fields, oscillations and astrophysics. Repair the Module 1 to 4 topics each one builds on just before it." },
-    { w: "Mid February to late March", t: "Module 6", d: "Electric fields side by side with your Module 5 gravitational fields notes (the equations have the same shape), then electromagnetism, then the three exponential topics as one block: capacitors, radioactive decay, X-ray attenuation. Particle physics and medical imaging on lighter days." },
-    { w: "April to the exams", t: "Full papers", d: "Timed A level papers, marked against the real mark schemes, then fix the weakest topics. Paper 3 practice last, since it mixes everything." },
+  const nSer = new Set(parts.map(q => q.slug)).size || 1;
+  const total = parts.reduce((a, q) => a + (q.marks || 0), 0) || 1;
+  const topics = {};
+  for (const q of parts) { const t = q.topic || ""; const code = t.split(" ")[0]; if (!/^\d/.test(code)) continue;
+    const o = topics[code] ||= { code, name: t.slice(code.length + 1), marks: 0, parts: 0, ser: new Set() }; o.marks += q.marks || 0; o.parts++; o.ser.add(q.slug); }
+  const T = Object.values(topics).map(o => ({ ...o, per: o.marks / nSer, n: o.ser.size }));
+  const modOf = c => +c.split(".")[0];
+  const share = f => Math.round(parts.filter(f).reduce((a, q) => a + (q.marks || 0), 0) / total * 100);
+  const top = (f, k = 3) => T.filter(f).sort((a, b) => b.per - a.per).slice(0, k);
+  const p3 = parts.filter(q => q.paper === 3), p3as = p3.filter(q => modOf((q.topic || "9").split(" ")[0]) <= 4);
+  const mods = [
+    { k: "M5", t: "Module 5", s: "Newtonian world and astrophysics", c: "#3d5afe", share: share(q => modOf((q.topic || "0").split(" ")[0]) === 5), top: top(o => modOf(o.code) === 5) },
+    { k: "M6", t: "Module 6", s: "Particles and medical physics", c: "#8b5cf6", share: share(q => modOf((q.topic || "0").split(" ")[0]) === 6), top: top(o => modOf(o.code) === 6) },
+    { k: "AS", t: "Modules 1 to 4", s: "The AS foundations, still tested", c: "#ff7043", share: share(q => modOf((q.topic || "9").split(" ")[0]) <= 4), top: top(o => modOf(o.code) <= 4) },
+    { k: "P3", t: "Paper 3", s: "Unified physics, every module", c: "#00a37a", tag: `${Math.round(p3as.reduce((a, q) => a + q.marks, 0) / Math.max(1, p3.reduce((a, q) => a + q.marks, 0)) * 100)}% AS content`, top: [] },
   ];
-  return html`<div class="ins"><div class="ins-inner pg">
-    <header class="page-head"><h1>A level Physics</h1><p>OCR A (H556). ${weeks} weeks until Paper 1.</p></header>
-    <section class="al-exams">${left.map(e => html`<div class="panel al-exam" key=${e.p}><small>${PAPERS[e.p].name} · ${PAPERS[e.p].sub}</small><b>${e.days} days</b><span>${e.when}</span><span class="muted">${PAPERS[e.p].total} marks · ${PAPERS[e.p].mins === 135 ? "2 h 15" : "1 h 30"}</span></div>`)}</section>
-    <section><h2 class="al-h">Plan</h2><ol class="al-phases">${phases.map((ph, i) => html`<li key=${i} class="panel"><small>${ph.w}</small><b>${ph.t}</b><p>${ph.d}</p></li>`)}</ol></section>
-    <section><h2 class="al-h">In the app so far</h2>
-      <div class="al-built">${byP.map(x => html`<button class="panel" key=${x.p} onClick=${() => { dispatchEvent(new CustomEvent("h156-open", { detail: { paper: x.p, slug: SESSIONS[SESSIONS.length - 1].slug, q: null } })); }}><b>${PAPERS[x.p].name}</b><span>${x.n ? `${x.n} question parts from ${x.sess} exam series` : "Being analysed"}</span></button>`)}</div>
-      <p class="muted">Past questions, full papers, the specification and the paper analysis work now. Topics, definitions, Claude Papers, mock exams and progress tracking for A level are on the way.</p>
-    </section>
-  </div></div>`;
+  const phases = [
+    { w: "Now to mid February", end: "2027-02-15", t: "Module 5", c: "#3d5afe", d: "Thermal physics and ideal gases first, then circular motion, oscillations, gravitational fields and astrophysics. Repair the Module 1 to 4 topics each one builds on just before it.", first: "5.1.4" },
+    { w: "Mid February to late March", end: "2027-03-28", t: "Module 6", c: "#8b5cf6", d: "Electric fields next to your gravitational fields notes, then electromagnetism, then capacitors, radioactive decay and X-ray attenuation as one exponential block.", first: "6.1.3" },
+    { w: "April to the exams", end: "2027-06-09", t: "Full papers", c: "#00a37a", d: "Timed papers marked against the real mark schemes, then fix the weakest topics. Paper 3 last, since it mixes everything.", first: null },
+  ];
+  const cur = Math.max(0, phases.findIndex(ph => now < new Date(ph.end)));
+  const ph = phases[cur];
+  const nextT = T.find(o => o.code === ph.first) || top(() => true, 1)[0];
+  const every = T.filter(o => o.n === nSer && modOf(o.code) >= 5).sort((a, b) => b.per - a.per).slice(0, 6);
+  const h = now.getHours(), greet = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+  const openQ = () => nav("questions");
+  return html`<div class="ins"><div class="ins-inner pg"><div class="st-home"><div>
+    <h1 class="st-greet">${greet}.<br /><em>${left[0].days} days</em> to Paper 1.</h1>
+    <p class="st-sub">${ph.t} now. ${ph.w}.</p>
+    ${nextT ? html`<div class="st-card st-hero"><div class="st-art" dangerouslySetInnerHTML=${{ __html: ST_ART[modOf(nextT.code) === 6 ? "M6" : modOf(nextT.code) === 5 ? "M5" : "P3"].replace(/width="40" height="40"/, 'width="96" height="96"') }}></div>
+      <div><span class="st-eyebrow">Up next · ${nextT.code}</span><h3>${nextT.name}</h3>
+      <p>In ${nextT.n} of the ${nSer} exam series, about ${nextT.per.toFixed(1)} marks a time, across ${nextT.parts} past question parts.</p>
+      <div class="st-acts"><button class="btn go" onClick=${openQ}>Practise past questions</button><button class="btn ghost" onClick=${() => nav("spec")}>Specification</button></div></div></div>` : null}
+    <div class="st-sect"><b>Your course</b><span>Share of all ${total} marks in ${nSer} series</span></div>
+    <div class="st-mods">${mods.map(m => html`<button class="st-card st-mod" key=${m.k} onClick=${() => m.k === "P3" ? openQ() : nav("spec")}>
+      <div class="hd"><span dangerouslySetInnerHTML=${{ __html: ST_ART[m.k] }}></span><div><b>${m.t}</b><small>${m.s}</small></div></div>
+      ${m.top.length ? html`<ul>${m.top.map(o => html`<li key=${o.code}><span class="st-dot" style=${{ "--c": m.c }}></span>${o.name}<em>${o.per.toFixed(1)} marks</em></li>`)}</ul>` : html`<ul><li><span class="st-dot" style=${{ "--c": m.c }}></span>Graph and uncertainty analysis</li><li><span class="st-dot" style=${{ "--c": m.c }}></span>Two six-mark answers</li><li><span class="st-dot" style=${{ "--c": m.c }}></span>Synoptic questions</li></ul>`}
+      <span class="st-tag"><span class="st-dot" style=${{ "--c": m.c }}></span>${m.tag || `${m.share}% of marks`}</span></button>`)}</div>
+  </div><aside class="st-side">
+    <div class="st-card"><h5>Exams</h5><div class="st-rows">${left.map(e => html`<div key=${e.p} title=${e.when}><b>${PAPERS[e.p].name}</b><em>${e.days} days</em></div>`)}</div></div>
+    <div class="st-card"><h5>Plan</h5><ol class="st-phases">${phases.map((x, i) => html`<li key=${i} class=${i === cur ? "now" : ""} style=${{ "--c": x.c }}><b>${x.t}</b><small>${x.w}</small>${i === cur ? html`<p>${x.d}</p>` : null}</li>`)}</ol></div>
+    <div class="st-card"><h5>In every series</h5><div class="st-rows">${every.map(o => html`<div key=${o.code}><span>${o.name}</span><em>${o.per.toFixed(1)} marks</em></div>`)}</div></div>
+  </aside></div></div></div>`;
 }
 const MODS_AL = { M1: "Practical skills", M2: "Foundations", M3: "Forces and motion", M4: "Electrons, waves and photons", M5: "Newtonian world and astrophysics", M6: "Particles and medical physics" };
 const pctOf = (v, t) => t ? Math.round(v / t * 100) : 0;
@@ -3997,6 +4182,7 @@ function App() {
               <${Icon} n=${id} /><span>${label}</span>${counts[id] ? html`<small>${counts[id]}</small>` : null}</a>`)}
           </div>`)}
         </nav>
+        <${ThemeSwitch} />
         <p class="side-foot">${AL ? html`OCR A · A level Physics (H556) · ${SESSIONS.length * 3} papers` : html`OCR A · AS Physics (H156) · ${SESSIONS.length * 2} papers`}</p>
         <button class="course-sw" onClick=${() => setCourse(null)}>Switch course<small>${AL ? "A level" : "AS level"} · change</small></button>
       </aside>
