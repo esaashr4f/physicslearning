@@ -412,7 +412,7 @@
      "working": [
       "h = 336 sin18.0° = 103.8 m",
       "ΔEp = mgh = 6200 × 9.81 × 103.8 = 6.32 × 10⁶ J",
-      "percentage = 6.32 × 10⁶ / 1.05 × 10⁷ × 100 = 60%"
+      "percentage = 6.32 × 10⁶ / (1.05 × 10⁷) × 100 = 60%"
      ],
      "type": "calculation-multi-step",
      "command_word": "Determine",
@@ -527,7 +527,7 @@
      "working": [
       "Straight section: k = 280/0.200 = 1400 N m⁻¹",
       "A = 310 mm² = 3.10 × 10⁻⁴ m²",
-      "E = kL/A = 1400 × 0.400 / 3.10 × 10⁻⁴ = 1.81 × 10⁶ Pa"
+      "E = kL/A = 1400 × 0.400 / (3.10 × 10⁻⁴) = 1.81 × 10⁶ Pa"
      ],
      "type": "graph-gradient",
      "command_word": "Determine",
@@ -711,7 +711,7 @@
       {
        "answer": "Area under the graph up to <i>x</i> = 0.40 m attempted, e.g. ½ × 0.24 × 336 + ½ × (336 + 515) × 0.16 <b>or</b> counting squares",
        "mark": "C1",
-       "guidance": "<b>Not</b> ½ × 515 × 0.40 (= 103 J) on its own — the graph is not a straight line through the origin<br>Allow a single trapezium or counting squares with a stated value per square"
+       "guidance": "<b>Not</b> ½ × 515 × 0.40 (= 103 J) on its own: the graph is not a straight line through the origin<br>Allow a single trapezium or counting squares with a stated value per square"
       },
       {
        "answer": "energy = 110 (J)",
@@ -1013,11 +1013,11 @@
      "type": "level-of-response",
      "command_word": "Describe",
      "context": "Plan to test an unfamiliar drain-time equation t = (D²/Cd²)√(2H/g) by varying hole diameter and find C.",
-     "answer": "Measure d (calipers), t (stopwatch), fixed H and D; plot t against 1/d² — straight line through origin; C = D²√(2H/g)/gradient.",
+     "answer": "Measure d (calipers), t (stopwatch), fixed H and D; plot t against 1/d²: straight line through origin; C = D²√(2H/g)/gradient.",
      "marking_points": [
-      "L3: clear measurement method with control of H and clear t vs 1/d² analysis giving C",
-      "L2: some method and some analysis",
-      "L1: limited method or analysis"
+      "Measurements and control: Measure d for each hole with vernier calipers (or a travelling microscope); repeat across different diameters and average; Measure D (internal) with vernier calipers or a ruler; measure H with a metre rule / ruler fixed to the side of the container; Cover the hole (e.g. finger or tape), fill to a marked line so H is the same every time; Start a stopwatch when the hole is uncovered; stop it when the flow stops (or film with a timer in view and use frame-by-frame playback); Repeat each time measurement and calculate a mean; discard anomalies; Use at least five different hole diameters over a wide range (e.g. 2 mm to 8 mm); Control: same H, same container (same D), same water at the same temperature, container base horizontal",
+      "Safety: Stand the container in a tray / over a sink so water does not spill; wipe up spills (slippery floor); Keep water away from electrical sockets / mains equipment",
+      "Analysis: Plot a graph of t (y-axis) against 1/d² (x-axis); The relationship is valid if the graph is a straight line through the origin; gradient = (D²/C)√(2H/g); C = D²√(2H/g) / gradient; or plot lg t against lg d: straight line of gradient −2 confirms the relationship; y-intercept = lg[(D²/C)√(2H/g)] gives C; Use a large gradient triangle; worst-fit line to estimate the uncertainty in C"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -1228,14 +1228,14 @@
      "marks": 3,
      "ms": [
       {
-       "answer": "<i>R</i> = 2.8 × 10<sup>−8</sup> × 32 × 10<sup>3</sup> / 3.80 × 10<sup>−4</sup> = 2.36 (Ω)",
+       "answer": "<i>R</i> = 2.8 × 10<sup>−8</sup> × 32 × 10<sup>3</sup> / (3.80 × 10<sup>−4</sup>) = 2.36 (Ω)",
        "mark": "C1",
        "guidance": "Allow ecf for area from (a)"
       },
       {
        "answer": "<i>P</i> = 400<sup>2</sup> × 2.36 = 3.77 × 10<sup>5</sup> (W)",
        "mark": "C1",
-       "guidance": "<b>Not</b> <i>P</i> = <i>V</i><sup>2</sup>/<i>R</i> or <i>VI</i> using 132 kV — this is not the p.d. across the conductor"
+       "guidance": "<b>Not</b> <i>P</i> = <i>V</i><sup>2</sup>/<i>R</i> or <i>VI</i> using 132 kV: this is not the p.d. across the conductor"
       },
       {
        "answer": "energy = 377 × 24 = 9.1 × 10<sup>3</sup> (kW h)",
@@ -1244,7 +1244,7 @@
       }
      ],
      "working": [
-      "R = ρL/A = 2.8 × 10⁻⁸ × 32 000 / 3.80 × 10⁻⁴ = 2.36 Ω",
+      "R = ρL/A = 2.8 × 10⁻⁸ × 32 000 / (3.80 × 10⁻⁴) = 2.36 Ω",
       "P = I²R = 400² × 2.36 = 3.77 × 10⁵ W = 377 kW",
       "E = Pt = 377 kW × 24 h = 9.05 × 10³ kW h"
      ],
@@ -1432,8 +1432,8 @@
       }
      ],
      "working": [
-      "Same R per metre: ρ/A same → A_Cu = A_Al × 1.7/2.8 = 0.607 A_Al",
-      "v = I/(nAe), same I: v_Cu/v_Al = (n_Al A_Al)/(n_Cu A_Cu) = (1.8 × 10²⁹/8.5 × 10²⁸) × (2.8/1.7)",
+      "Same R per metre: ρ/A same → A_{Cu} = A_{Al} × 1.7/2.8 = 0.607 A_{Al}",
+      "v = I/(nAe), same I: v_{Cu}/v_{Al} = (n_{Al} A_{Al})/(n_{Cu} A_{Cu}) = (1.8 × 10²⁹/(8.5 × 10²⁸)) × (2.8/1.7)",
       "= 2.118 × 1.647 = 3.49 ≈ 3.5"
      ],
      "type": "calculation-multi-step",
@@ -1441,7 +1441,7 @@
      "context": "Ratio of drift velocities in copper and aluminium conductors with equal resistance per metre and equal current.",
      "answer": "3.5",
      "marking_points": [
-      "C1: A_Cu/A_Al = ρ_Cu/ρ_Al = 0.61",
+      "C1: A_{Cu}/A_{Al} = ρ_{Cu}/ρ_{Al} = 0.61",
       "C1: v ∝ 1/nA with values",
       "A1: 3.5"
      ],
@@ -1802,7 +1802,7 @@
      "working": [
       "Large triangle on the best-fit line, e.g. (0.40, 1.20) to (2.80, 6.39): gradient = (6.39 − 1.20)/(2.80 − 0.40) = 2.16 mm m⁻¹ = 2.16 × 10⁻³",
       "x = (λ/a)D + c → gradient = λ/a",
-      "a = 6.50 × 10⁻⁷ / 2.16 × 10⁻³ = 3.0 × 10⁻⁴ m"
+      "a = 6.50 × 10⁻⁷ / (2.16 × 10⁻³) = 3.0 × 10⁻⁴ m"
      ],
      "type": "graph-gradient",
      "command_word": "Determine",
@@ -1896,7 +1896,7 @@
       }
      ],
      "working": [
-      "x = λ(D_measured + 0.15)/a: intercept at D = 0 is +0.33 mm → measured D is 0.15 m short of the true D for every reading",
+      "x = λ(D_{measured} + 0.15)/a: intercept at D = 0 is +0.33 mm → measured D is 0.15 m short of the true D for every reading",
       "Constant offset shifts the line, gradient unchanged → a unaffected"
      ],
      "type": "practical-evaluate",
@@ -2003,7 +2003,7 @@
        "Same current in both (negligible input current), so <i>R</i>/5.0 = 6.0/3.0 → <i>R</i> = 10 kΩ",
        "Check: at 1000 lux <i>V</i><sub>out</sub> = 9.0 × 0.30/10.3 = 0.26 V (lamp off); at 1 lux <i>V</i><sub>out</sub> = 9.0 × 50/60 = 7.5 V (lamp on)",
        "e.g. fixed 4.7 kΩ + variable resistor set to 5.3 kΩ, or the variable resistor alone set to 10 kΩ",
-       "Current at 20 lux = 9.0/15 kΩ = 0.60 mA — small, so little power is wasted"
+       "Current at 20 lux = 9.0/15 kΩ = 0.60 mA: small, so little power is wasted"
       ],
       "Operation and adjustment": [
        "As illuminance falls, the LDR resistance increases",
@@ -2014,19 +2014,19 @@
       ]
      },
      "working": [
-      "LDR in lower arm, V_out across LDR",
+      "LDR in lower arm, V_{out} across LDR",
       "At 20 lux: 3.0 = 9.0 × 5.0/(5.0 + R) → R = 10 kΩ",
-      "1000 lux: V_out = 0.26 V; 1 lux: V_out = 7.5 V",
+      "1000 lux: V_{out} = 0.26 V; 1 lux: V_{out} = 7.5 V",
       "Larger R → switches at lower illuminance"
      ],
      "type": "level-of-response",
      "command_word": "Design",
      "context": "Design an LDR potential divider so a path lamp switches on below 20 lux at a 3.0 V threshold from a 9.0 V supply.",
-     "answer": "LDR across output, 10 kΩ (fixed + variable) in upper arm; V_out rises as light falls; adjust with variable resistor.",
+     "answer": "LDR across output, 10 kΩ (fixed + variable) in upper arm; V_{out} rises as light falls; adjust with variable resistor.",
      "marking_points": [
-      "L3: correct circuit, R = 10 kΩ from 20 lux data, clear operation and adjustment",
-      "L2: correct circuit with some calculation and explanation",
-      "L1: divider with LDR or limited explanation"
+      "Circuit: LDR in series with the fixed resistor (and/or variable resistor) across the 9.0 V supply; V_{out} taken across the LDR, i.e. LDR between the output and 0 V; Variable resistor in series with (or instead of part of) the fixed resistor in the upper arm; Correct circuit symbols for LDR, resistor and variable resistor",
+      "Calculations: At 20 lux R_{LDR} = 5.0 kΩ and V_{out} must be 3.0 V; p.d. across upper resistor = 9.0 − 3.0 = 6.0 V (Kirchhoff's second law); Same current in both (negligible input current), so R/5.0 = 6.0/3.0 → R = 10 kΩ; Check: at 1000 lux V_{out} = 9.0 × 0.30/10.3 = 0.26 V (lamp off); at 1 lux V_{out} = 9.0 × 50/60 = 7.5 V (lamp on); e.g. fixed 4.7 kΩ + variable resistor set to 5.3 kΩ, or the variable resistor alone set to 10 kΩ; Current at 20 lux = 9.0/15 kΩ = 0.60 mA: small, so little power is wasted",
+      "Operation and adjustment: As illuminance falls, the LDR resistance increases; The LDR takes a larger share of the 9.0 V (V_{out} = R_{LDR}/(R_{LDR} + R) × 9.0), so V_{out} rises; When V_{out} exceeds 3.0 V (illuminance below 20 lux) the lamp switches on; If the LDR were in the upper arm, V_{out} would fall in the dark (wrong behaviour); Increasing the variable resistance means a larger R_{LDR} (darker conditions) is needed to reach 3.0 V, so the lamp switches on at a lower illuminance; decreasing it makes the lamp switch on at a higher illuminance"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2091,8 +2091,8 @@
       "really": "Potential divider design: pick the sensor position and use the divider equation at the switching point.",
       "cues": "'switch on when … falls below 20 lux', 'greater than 3.0 V', LDR table, 'Design'.",
       "route": [
-       "Decide: V_out must rise in the dark → output across the LDR",
-       "Read R_LDR at the switching illuminance (5.0 kΩ)",
+       "Decide: V_{out} must rise in the dark → output across the LDR",
+       "Read R_{LDR} at the switching illuminance (5.0 kΩ)",
        "Divider ratio: R/5.0 = 6.0/3.0 → R = 10 kΩ",
        "Explain operation and adjustment with the variable resistor"
       ],
@@ -2203,7 +2203,7 @@
       }
      ],
      "working": [
-      "eV = ½mv² → v = √(2eV/m) = √(2 × 1.60 × 10⁻¹⁹ × 18 000 / 9.11 × 10⁻³¹)",
+      "eV = ½mv² → v = √(2eV/m) = √(2 × 1.60 × 10⁻¹⁹ × 18 000 / (9.11 × 10⁻³¹))",
       "= √(6.32 × 10¹⁵) = 7.95 × 10⁷ m s⁻¹"
      ],
      "type": "show-that",
@@ -2287,14 +2287,14 @@
        "guidance": "Allow <i>v</i> = 8.0 × 10<sup>7</sup> m s<sup>−1</sup>"
       },
       {
-       "answer": "λ = 6.63 × 10<sup>−34</sup> / 7.24 × 10<sup>−23</sup> = 9.2 × 10<sup>−12</sup> (m)",
+       "answer": "λ = 6.63 × 10<sup>−34</sup> / (7.24 × 10<sup>−23</sup>) = 9.2 × 10<sup>−12</sup> (m)",
        "mark": "A1",
        "guidance": "Allow 9.1 × 10<sup>−12</sup> m (from 8.0 × 10<sup>7</sup> m s<sup>−1</sup>)"
       }
      ],
      "working": [
       "p = mv = 9.11 × 10⁻³¹ × 7.95 × 10⁷ = 7.24 × 10⁻²³ kg m s⁻¹",
-      "λ = h/p = 6.63 × 10⁻³⁴ / 7.24 × 10⁻²³ = 9.15 × 10⁻¹² m"
+      "λ = h/p = 6.63 × 10⁻³⁴ / (7.24 × 10⁻²³) = 9.15 × 10⁻¹² m"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
@@ -2372,13 +2372,13 @@
      "marks": 1,
      "ms": [
       {
-       "answer": "40.0 × 10<sup>−6</sup> / 1.60 × 10<sup>−19</sup> = 2.5 × 10<sup>14</sup> (s<sup>−1</sup>)",
+       "answer": "40.0 × 10<sup>−6</sup> / (1.60 × 10<sup>−19</sup>) = 2.5 × 10<sup>14</sup> (s<sup>−1</sup>)",
        "mark": "B1",
        "guidance": "<b>Not</b> 2.5 × 10<sup>8</sup> (μ not converted)"
       }
      ],
      "working": [
-      "N/t = I/e = 40.0 × 10⁻⁶ / 1.60 × 10⁻¹⁹ = 2.5 × 10¹⁴ s⁻¹"
+      "N/t = I/e = 40.0 × 10⁻⁶ / (1.60 × 10⁻¹⁹) = 2.5 × 10¹⁴ s⁻¹"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
@@ -2457,7 +2457,7 @@
       }
      ],
      "working": [
-      "λ_e ≈ 9 × 10⁻¹² m vs λ_light ≈ 5 × 10⁻⁷ m",
+      "λ_{e} ≈ 9 × 10⁻¹² m vs λ_{light} ≈ 5 × 10⁻⁷ m",
       "Detail comparable to λ causes significant diffraction blurring; much smaller λ → much finer detail resolved"
      ],
      "type": "explain",
@@ -2513,7 +2513,7 @@
       "really": "Wave–particle duality applied: resolution limited by diffraction, which depends on λ.",
       "cues": "'finer detail', 'visible light', wavelength from (b)(ii).",
       "route": [
-       "Compare λ_electron with λ_light",
+       "Compare λ_{electron} with λ_{light}",
        "Diffraction matters when detail ~ λ",
        "Smaller λ → less diffraction → finer detail"
       ],
@@ -2623,7 +2623,7 @@
      "marks": 2,
      "ms": [
       {
-       "answer": "<i>E</i> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / 9.15 × 10<sup>−12</sup> = 2.2 × 10<sup>−14</sup> (J) <b>or</b> 1.4 × 10<sup>5</sup> (eV)",
+       "answer": "<i>E</i> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / (9.15 × 10<sup>−12</sup>) = 2.2 × 10<sup>−14</sup> (J) <b>or</b> 1.4 × 10<sup>5</sup> (eV)",
        "mark": "C1",
        "guidance": "Allow ecf from (b)(ii)"
       },
@@ -2634,9 +2634,9 @@
       }
      ],
      "working": [
-      "E_photon = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 9.15 × 10⁻¹² = 2.17 × 10⁻¹⁴ J (= 136 keV)",
-      "E_k = eV = 1.60 × 10⁻¹⁹ × 18 000 = 2.88 × 10⁻¹⁵ J",
-      "ratio = 2.17 × 10⁻¹⁴ / 2.88 × 10⁻¹⁵ = 7.5"
+      "E_{photon} = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / (9.15 × 10⁻¹²) = 2.17 × 10⁻¹⁴ J (= 136 keV)",
+      "E_{k} = eV = 1.60 × 10⁻¹⁹ × 18 000 = 2.88 × 10⁻¹⁵ J",
+      "ratio = 2.17 × 10⁻¹⁴ / (2.88 × 10⁻¹⁵) = 7.5"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",

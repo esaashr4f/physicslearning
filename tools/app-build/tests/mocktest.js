@@ -1,0 +1,19 @@
+// node mocktest.js <al|as> "Paper 2" <slug> <section all|A|B> <w>
+const { chromium } = require('playwright'),http=require('http'),fs=require('fs'),path=require('path'),root=path.join(__dirname,'site'),[,,course,paper,slug,sec,w]=process.argv;
+const T={'.html':'text/html; charset=utf-8','.json':'application/json','.pdf':'application/pdf'};const ok=(c,m)=>console.log(c?'PASS':'FAIL',m);
+const srv=http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u==='/')u='/index.html';fs.readFile(path.join(root,u),(e,d)=>{if(e){r.writeHead(404);r.end();}else{r.setHeader('Content-Type',T[path.extname(u)]||'application/octet-stream');r.end(d);}});}).listen(0,async()=>{
+const U=`http://localhost:${srv.address().port}/`,b=await chromium.launch(),errs=[],p=await(await b.newContext({viewport:{width:+w,height:850}})).newPage();p.on('pageerror',e=>errs.push(e.message));
+await p.addInitScript(c=>localStorage.setItem('physics:course',JSON.stringify(c)),course);await p.goto(U+'#mock');await p.waitForSelector('.mk-pick');
+const label=await p.evaluate(()=>1);await p.locator('.mk-pick .seg button',{hasText:paper}).click();
+if(+w<900)await p.selectOption('.mk-pick select',slug);else await p.locator('.mk-opt',{hasText:{cover:/^Claude Paper|Unseen/,jun2019:'June 2019',jun2022:'June 2022'}[slug]}).first().click();
+if(sec!=='all')await p.locator('.mk-len button',{hasText:'Section '+sec}).click();
+const max=+(await p.locator('.mk-facts dd').first().textContent());await p.locator('.mk-pick .btn.go').last().click();await p.waitForSelector('.mock-time');await p.waitForTimeout(2200);
+const t1=await p.locator('.mock-time').textContent();await p.reload();await p.waitForTimeout(1500);if(await p.locator('.mock-time').count()===0)await p.locator('.btn',{hasText:/Carry on/}).first().click();await p.waitForTimeout(1500);
+ok(await p.locator('.mock-time').count()===1,'mock survives a reload '+t1+' -> '+await p.locator('.mock-time').textContent());
+ok(await p.locator('.crop').count()>0&&await p.locator('.score-btns').count()===0,'no marking while sitting');
+await p.locator('.btn,.ib',{hasText:'Pause'}).first().click();await p.waitForTimeout(400);const a=await p.locator('.mock-time').textContent();await p.waitForTimeout(2200);ok(a===await p.locator('.mock-time').textContent(),'pause stops the clock');await p.locator('.btn,.ib',{hasText:/Resume|Carry on/}).first().click();
+if(+w<900){await p.locator('.mock-bar .dots').click();await p.waitForTimeout(200);await p.locator('.toolsheet .ib',{hasText:'Finish and mark'}).click();}else await p.locator('.btn',{hasText:'Finish and mark'}).first().click();await p.waitForTimeout(600);const yes=p.locator('.askbar .btn');if(await yes.count())await yes.first().click();await p.waitForSelector('.score-btns');await p.waitForTimeout(800);
+const sum=await p.evaluate(()=>[...document.querySelectorAll('.mk-live .score-btns')].reduce((t,g)=>{const b=[...g.querySelectorAll('button')].pop();b.click();return t+ +b.textContent;},0));await p.waitForTimeout(500);
+const sc=await p.locator('.mock-score').textContent();ok(sum===max,`marks on offer ${sum} equal the ${max} advertised`);ok(sc.replace(/\D+/g,' ').trim().startsWith(max+' '+max)||sc.includes(max),'score '+sc);
+await p.locator('.btn',{hasText:'Save'}).first().click();await p.waitForTimeout(700);const st=await p.evaluate(c=>{const k=c==='al'?'h556:':'h156:';return [JSON.parse(localStorage.getItem(k+'attempts')||'[]').length,Object.keys(JSON.parse(localStorage.getItem(k+'marks')||'{}')).length,localStorage.getItem(k+'mock-draft')]},course);
+ok(st[0]===1&&st[1]>0,'saved '+JSON.stringify(st).slice(0,60));await p.goto(U+'#progress');await p.reload();await p.waitForTimeout(1500);console.log((await p.locator('.att li').first().innerText()).replace(/\n/g,' | '));ok(!errs.length,'no errors '+errs);await b.close();srv.close();});

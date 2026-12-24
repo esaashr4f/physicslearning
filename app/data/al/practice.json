@@ -1,1 +1,3052 @@
-{"questions": [{"id": "apq1", "style": "six-mark", "topic": "6.1.3", "title": "Plan: capacitance from a ln V graph", "stem": "A student has an unlabelled capacitor, thought to be about 1000 μF, a 100 kΩ resistor of known value, a 9 V d.c. supply, a two-way switch, a voltmeter and a data-logger.\nWhen the capacitor discharges through the resistor, the p.d. across it is V = V₀e^(−t/CR).\nDescribe how the student could determine the capacitance C using a graphical method. Include a circuit diagram, how the data are collected, how the graph is analysed and how the uncertainty in C could be kept small.", "marks": 6, "answer": "Charge C to V₀, switch to discharge through R, log V against t (τ ≈ 100 s, so record for about 300 s); plot ln V against t; straight line of gradient −1/CR, so C = −1/(R × gradient).", "scheme": [{"code": "B1", "point": "Circuit: supply, two-way switch, capacitor; switch connects the capacitor either to the supply (charge) or across R (discharge); voltmeter or data-logger across C", "guidance": "Not one switch in series with C: it cannot both charge and discharge the capacitor"}, {"code": "B1", "point": "Charge fully, then move the switch to discharge and start timing/logging at the same moment", "guidance": "procedure"}, {"code": "B1", "point": "Record V at regular times, e.g. every 10 s for about 300 s (τ = CR ≈ 100 s); a data-logger avoids reaction-time errors", "guidance": "Not \"human error\" as the reason for a logger: say reaction time is large compared with the interval, or the logger samples quickly"}, {"code": "B1", "point": "ln V = ln V₀ − t/CR; compare with y = mx + c: plot ln V (y) against t (x)", "guidance": "Not ln(V/V₀) = −t/CR compared with y = mx; Not the charging equation"}, {"code": "B1", "point": "gradient = −1/CR, so C = −1/(R × gradient)", "guidance": "must include the minus sign, or say magnitude of gradient = 1/CR"}, {"code": "B1", "point": "Allow: time constant from the time for V to fall to 0.37V₀, but a graph through many points is better", "guidance": "Not \"time for V to fall BY 37%\""}, {"code": "B1", "point": "Small uncertainty: large gradient triangle on the best-fit line; repeat and average; measure R with an ohmmeter; high-resistance voltmeter so it does not discharge C", "guidance": "any one, explained"}], "levels": {"L3": "5–6: circuit that both charges and discharges, V against t collected over several time constants, AND ln V against t analysis with C from the gradient, including the sign. Uncertainty addressed.", "L2": "3–4: workable circuit and data collection AND some analysis (e.g. ln V against t stated but C not found, or C from one time-constant reading).", "L1": "1–2: limited method (charge and discharge described) with no valid analysis.", "0": "No response or nothing creditworthy."}, "working": ["ln V = ln V₀ − (1/CR)t ⇒ y = mx + c with m = −1/CR, c = ln V₀", "Expected τ = 100 × 10³ × 1000 × 10⁻⁶ = 100 s, so sample over about 300 s", "C = −1/(R × gradient)"], "why": "Capacitor discharge is the commonest exponential context in Paper 2 planning. nearmiss.json flags three traps used here: a one-switch circuit, comparing ln(V/V₀) = −t/CR with y = mx, and calling τ the time to fall by 37%."}, {"id": "apq2", "style": "six-mark", "topic": "5.1.3", "title": "Plan: latent heat of vaporisation, two powers", "stem": "An electric immersion heater keeps water boiling in an insulated beaker standing on a top-pan balance. Some energy is always lost to the surroundings at a constant rate.\nDescribe how to determine the specific latent heat of vaporisation L of water so that the effect of the energy loss is removed. Include the measurements, the equation used and how the result is calculated.\nTypical results: at 60.0 W, 13.8 g boils away in 600 s; at 40.0 W, 8.5 g boils away in 600 s.", "marks": 6, "answer": "Heat at two powers with the water already boiling; measure the mass lost in the same time; (P₁ − P₂)t = (m₁ − m₂)L, so L = 2.26 × 10⁶ J kg⁻¹.", "scheme": [{"code": "B1", "point": "Heater in water on balance; joulemeter, or ammeter and voltmeter with P = VI; stopwatch", "guidance": "procedure"}, {"code": "B1", "point": "Wait until the water boils steadily before timing, so all the energy goes into vaporisation (and losses)", "guidance": "Not starting from cold water"}, {"code": "B1", "point": "Record balance readings at the start and end of a fixed time t (e.g. 600 s) to find the mass boiled away m", "guidance": "measurement"}, {"code": "B1", "point": "Repeat at a second, different power for the same time t, same beaker and room", "guidance": "control"}, {"code": "B1", "point": "Pt = mL + E_loss, where E_loss = ht is the same in both runs", "guidance": "Not \"insulate the beaker\" as the whole answer: the question asks you to remove the loss"}, {"code": "B1", "point": "Subtract: (P₁ − P₂)t = (m₁ − m₂)L, so L = (P₁ − P₂)t/(m₁ − m₂)", "guidance": "analysis"}, {"code": "B1", "point": "L = 20.0 × 600 / (5.3 × 10⁻³) = 2.26 × 10⁶ J kg⁻¹", "guidance": "Not using one run only; convert g to kg"}], "levels": {"L3": "5–6: clear method with the water already boiling, two powers for the same time, AND the subtraction that removes the loss, with a correct value of L.", "L2": "3–4: measurements of P, t and m AND L = Pt/m from one run, or two runs without a correct subtraction.", "L1": "1–2: limited method; E = mL stated only.", "0": "No response or nothing creditworthy."}, "working": ["Data made with h = 8 W: m₁ = 52/L × 600 = 13.8 g; m₂ = 32/L × 600 = 8.5 g", "L = 20.0 × 600 / 0.0053 = 2.264e+06 J kg⁻¹"], "why": "Paper 1 rewards removing a systematic loss, not just reducing it. nearmiss.json records students who used all the ice melted in a heated funnel without the control run, and the answer 'insulate it'."}, {"id": "apq3", "style": "six-mark", "topic": "5.3.3", "title": "Resonance curves with and without damping", "stem": "A mass hangs on a spring below a vibration generator driven by a signal generator. The natural frequency of the mass–spring system is about 2 Hz.\nDescribe how you would investigate how the amplitude of the mass depends on the driving frequency, with and without a light card disc attached to the mass. Sketch the graphs you expect and explain their shapes.", "marks": 6, "answer": "Vary f from about 0.5 Hz to 4 Hz, smaller steps near 2 Hz; wait for steady oscillation; measure amplitude against a fixed ruler; plot A against f. One peak at the natural frequency (maximum energy transfer). With the card: lower, broader peak at a slightly lower frequency, below the undamped curve at every f.", "scheme": [{"code": "B1", "point": "Vary the driving frequency on the signal generator in steps, with smaller steps near 2 Hz", "guidance": "independent variable"}, {"code": "B1", "point": "Wait for steady forced oscillations each time; amplitude = half the peak-to-peak distance against a vertical metre rule, or video with a scale", "guidance": "dependent variable"}, {"code": "B1", "point": "Keep driver amplitude (signal generator output), mass and spring the same; repeat with the card disc", "guidance": "control"}, {"code": "B1", "point": "Sketch: one peak at f₀ ≈ 2 Hz; small amplitude at low f, tending to zero at high f", "guidance": "Not more than one peak"}, {"code": "B1", "point": "Resonance: driving frequency = natural frequency, so maximum energy transfer from driver to oscillator and maximum amplitude", "guidance": "Not just \"resonance happens\""}, {"code": "B1", "point": "Damped curve: lower, broader peak, at a slightly lower frequency; below the undamped curve at all frequencies", "guidance": "Not a damped curve that crosses above the undamped one"}, {"code": "B1", "point": "Air resistance on the card removes energy each cycle, so a smaller steady amplitude is reached where energy in per cycle = energy lost per cycle", "guidance": "explanation"}], "levels": {"L3": "5–6: clear method with steady amplitude measured over a suitable range, AND correctly shaped sketches for both cases, AND resonance and damping explained in energy terms.", "L2": "3–4: method with some detail AND at least one correct sketch with some explanation; or full sketches and explanation with a thin method.", "L1": "1–2: limited method or one rough sketch; little explanation.", "0": "No response or nothing creditworthy."}, "working": ["No calculation. Peak of each curve at or just below f₀", "Damped peak is lower AND broader; the curves never cross"], "why": "Resonance curves are a repeat sketch trap: nearmiss.json flags multiple peaks, damped curves crossing the undamped one, and describing only how the amplitude changes."}, {"id": "apq4", "style": "six-mark", "topic": "6.3.3", "title": "How a transformer works, and a test", "stem": "A student winds two coils, P and S, on a laminated iron C-core. P is connected to a low-voltage alternating supply.\nExplain how an e.m.f. is induced in S, and why the transformer would not work from a battery. Then describe how the student could test whether V_S/V_P = N_S/N_P using coils of different numbers of turns, including what graph to plot.", "marks": 6, "answer": "Alternating current in P makes alternating flux in the core; the core links it through S; changing flux linkage induces an e.m.f. (Faraday). D.c. gives constant flux, so no e.m.f. Keep N_P and V_P fixed, vary N_S, measure V_S with an a.c. voltmeter or oscilloscope; V_S against N_S is a straight line through the origin, gradient V_P/N_P.", "scheme": [{"code": "B1", "point": "Alternating current in P produces an alternating magnetic flux in the iron core", "guidance": "Not \"changing supply\" or \"variable supply\": write alternating"}, {"code": "B1", "point": "The core links this flux through S, so the flux linkage of S changes", "guidance": "Not flux \"cutting\" the secondary"}, {"code": "B1", "point": "Faraday’s law: induced e.m.f. = rate of change of flux linkage", "guidance": "Not \"induced current is proportional to the rate of change of flux\""}, {"code": "B1", "point": "Battery: steady current, constant flux, no change in flux linkage, so no e.m.f. (except when switching)", "guidance": "explanation"}, {"code": "B1", "point": "Keep V_P and N_P constant; use several values of N_S, e.g. 10 to 60 turns", "guidance": "Not a d.c. supply, or one supply across both coils"}, {"code": "B1", "point": "Measure V_S and V_P with an a.c. voltmeter or an oscilloscope (same type of value each time)", "guidance": "measurement"}, {"code": "B1", "point": "Plot V_S against N_S: straight line through the origin, gradient V_P/N_P, supports the relationship", "guidance": "Not \"plot I against N and say inverse\""}], "levels": {"L3": "5–6: explanation using alternating flux, flux linkage and Faraday’s law, with the d.c. case, AND a controlled test with a correct graph and criterion.", "L2": "3–4: partial explanation (changing flux induces e.m.f.) AND a test with some control; or full explanation with a weak test.", "L1": "1–2: limited explanation or a test with no graph.", "0": "No response or nothing creditworthy."}, "working": ["V_S = (V_P/N_P) × N_S ⇒ y = mx through the origin", "gradient = V_P/N_P"], "why": "Faraday’s-law explanations are a big Paper 2 near-miss family. nearmiss.json flags quoting ε = −d(NΦ)/dt alone, 'changing' for alternating, flux 'cutting' the secondary and d.c. supplies in transformer plans."}, {"id": "apq5", "style": "six-mark", "topic": "5.4.4", "title": "Orbit decay: faster as energy is lost", "stem": "A satellite of mass 850 kg orbits the Earth (mass 5.97 × 10²⁴ kg). Thin air drag slowly lowers its circular orbit from radius 7.20 × 10⁶ m to 6.90 × 10⁶ m.\nShow that the total energy of a satellite in a circular orbit is −GMm/2r. Use this to calculate the changes in kinetic energy, gravitational potential energy and total energy, and explain why the satellite speeds up even though drag acts against its motion.", "marks": 6, "answer": "E = ½mv² − GMm/r with mv²/r = GMm/r² gives E = −GMm/2r. ΔE_k = +1.02 × 10⁹ J, ΔE_p = −2.04 × 10⁹ J, ΔE = −1.02 × 10⁹ J. Drag lowers the total energy, so r falls; GPE falls by twice the KE gain, so v rises (7440 → 7600 m s⁻¹).", "scheme": [{"code": "B1", "point": "GMm/r² = mv²/r ⇒ ½mv² = GMm/2r", "guidance": "derivation"}, {"code": "B1", "point": "E = GMm/2r − GMm/r = −GMm/2r", "guidance": "Not E = +GMm/2r: total orbital energy is negative"}, {"code": "B1", "point": "ΔE_k = (GMm/2)(1/r₂ − 1/r₁) = +1.02 × 10⁹ J", "guidance": "calculation"}, {"code": "B1", "point": "ΔE_p = −GMm(1/r₂ − 1/r₁) = −2.04 × 10⁹ J", "guidance": "the minus sign is required for GPE and total energy"}, {"code": "B1", "point": "ΔE = −1.02 × 10⁹ J, equal to the work done against drag", "guidance": "Not adding the sizes of KE and GPE"}, {"code": "B1", "point": "Drag does negative work, so total energy becomes more negative, so r must decrease", "guidance": "explanation"}, {"code": "B1", "point": "v² = GM/r, so smaller r means larger v: half the GPE lost becomes KE, half is transferred by drag", "guidance": "explanation"}], "levels": {"L3": "5–6: derivation of −GMm/2r, all three changes correct with signs, AND an explanation linking energy loss to falling r and rising v.", "L2": "3–4: some correct changes AND some explanation; or derivation and explanation with arithmetic slips.", "L1": "1–2: one correct change or 'lower orbits are faster' stated.", "0": "No response or nothing creditworthy."}, "working": ["ΔE_k = 1.022e+09 J; ΔE_p = −2.044e+09 J; ΔE = −1.022e+09 J", "v₁ = √(GM/r₁) = 7436.8 m s⁻¹; v₂ = 7596.7 m s⁻¹"], "why": "Orbit-energy six-markers mix calculation and explanation. nearmiss.json records full KE and GPE working that ended with a positive total energy; the leniency notes say GPE and total orbital energy are where the minus sign is required."}, {"id": "apq6", "style": "six-mark", "topic": "6.4.3", "title": "Plan: absorption of gamma rays by lead", "stem": "A sealed gamma source, a Geiger–Muller tube with counter, a set of lead sheets of different thickness and a micrometer are available.\nThe count rate C after passing through lead of thickness x is expected to follow C = C₀e^(−μx).\nDescribe how to test this relationship and determine μ. Include how the data are corrected and analysed, and the safety precautions.", "marks": 6, "answer": "Measure background first; fix the source–tube distance; add lead (x by micrometer) and count for several minutes each time; subtract background; plot ln(corrected C) against x: a straight line of gradient −μ confirms the relationship.", "scheme": [{"code": "B1", "point": "Measure background count rate with the source away, over a long time (e.g. 10 min)", "guidance": "Not missing background: corrected C = measured − background"}, {"code": "B1", "point": "Source and GM tube clamped at a fixed separation; lead placed between them", "guidance": "control"}, {"code": "B1", "point": "Thickness x measured with a micrometer at several places and averaged; at least 6 thicknesses", "guidance": "measurement"}, {"code": "B1", "point": "Count for a long time (e.g. 5 min) at each x, and repeat, because decay is random", "guidance": "procedure"}, {"code": "B1", "point": "ln C = ln C₀ − μx: plot ln(corrected C) against x; a straight line confirms the exponential", "guidance": "Not taking logs of values already logged; Not C against x called \"exponential\" by eye"}, {"code": "B1", "point": "gradient = −μ", "guidance": "analysis"}, {"code": "B1", "point": "Safety: long tongs, hold at arm’s length, minimise time out of the lead box, never point at people", "guidance": "Not \"wear a lab coat\" or \"gloves\" alone"}], "levels": {"L3": "5–6: method with background correction, fixed geometry and long counts, AND ln C against x with μ from the gradient; specific safety.", "L2": "3–4: method with some control AND some analysis (e.g. ln C against x with no background); or full analysis with a thin method.", "L1": "1–2: limited method; no valid analysis or only vague safety.", "0": "No response or nothing creditworthy."}, "working": ["ln C = −μx + ln C₀ ⇒ gradient −μ, intercept ln C₀", "Subtract background before taking ln"], "why": "Radioactivity practicals appear in Paper 2 planning. nearmiss.json lists vague safety, no background count and logging values twice as the costly slips; all three are scored here."}, {"id": "apq7", "style": "six-mark", "topic": "5.5.3", "title": "From spectra to the age of the universe", "stem": "A hydrogen absorption line at 656.3 nm in the laboratory is observed at 671.4 nm in the spectrum of a distant galaxy 95 Mpc away.\nExplain how such observations, for many galaxies, support an expanding universe. Use the data to estimate the Hubble constant in km s⁻¹ Mpc⁻¹ and in s⁻¹, and the age of the universe. State one other piece of evidence for the Big Bang.\n1 Mpc = 3.09 × 10²² m; 1 year = 3.16 × 10⁷ s.", "marks": 6, "answer": "v = cΔλ/λ = 6.90 × 10⁶ m s⁻¹; H₀ = 73 km s⁻¹ Mpc⁻¹ = 2.4 × 10⁻¹⁸ s⁻¹; age ≈ 1/H₀ = 4.3 × 10¹⁷ s ≈ 13 × 10⁹ years. Red shift increases with distance (v ∝ d), so space is expanding from a common start. The 2.7 K CMB is further evidence.", "scheme": [{"code": "B1", "point": "Lines from known elements are at longer wavelengths than in the lab: red shift, so the galaxy is receding", "guidance": "Not \"red shift\" alone as evidence: link it to recession"}, {"code": "B1", "point": "For many galaxies recession speed ∝ distance (Hubble’s law), so the universe is expanding; running it back gives a single start", "guidance": "explanation"}, {"code": "B1", "point": "v = (15.1/656.3) × 3.00 × 10⁸ = 6.90 × 10⁶ m s⁻¹", "guidance": "Not dividing Δλ by the observed wavelength"}, {"code": "B1", "point": "H₀ = 6900 km s⁻¹ / 95 Mpc = 73 km s⁻¹ Mpc⁻¹", "guidance": "calculation"}, {"code": "B1", "point": "H₀ = 6.90 × 10⁶ / (95 × 3.09 × 10²²) = 2.4 × 10⁻¹⁸ s⁻¹", "guidance": "unit conversion"}, {"code": "B1", "point": "age ≈ 1/H₀ = 4.3 × 10¹⁷ s ≈ 13 × 10⁹ years", "guidance": "allow 13–14 × 10⁹ years"}, {"code": "B1", "point": "CMB: uniform black-body microwave radiation at 2.7 K, radiation from the hot early universe stretched by expansion", "guidance": "Not \"radiation from stars\"; Not \"the photons cooled down\""}], "levels": {"L3": "5–6: clear chain red shift → recession → v ∝ d → expansion, AND H₀ in both units with the age, AND CMB correctly described.", "L2": "3–4: v and H₀ in one unit with some explanation; or full explanation with incomplete calculation.", "L1": "1–2: red shift or CMB mentioned with little explanation, or one correct calculation step.", "0": "No response or nothing creditworthy."}, "working": ["Δλ = 15.1 nm; v = 6.902e+06 m s⁻¹", "H₀ = 6902/95 = 72.7 km s⁻¹ Mpc⁻¹ = 2.35e-18 s⁻¹", "t = 4.25e+17 s = 1.35e+10 years"], "why": "Cosmology explanations lose marks on vague words. nearmiss.json flags 'red shift' or 'Doppler effect' alone as Big Bang evidence, CMB 'from stars', and dividing Δλ by the observed wavelength."}, {"id": "apq8", "style": "six-mark", "topic": "6.5.3", "title": "Ultrasound A-scan and coupling gel", "stem": "An ultrasound transducer is placed on a patient’s skin to measure the depth of an organ boundary.\nAcoustic impedances: air 430 kg m⁻² s⁻¹, gel 1.60 × 10⁶ kg m⁻² s⁻¹, skin 1.70 × 10⁶ kg m⁻² s⁻¹. Speed of ultrasound in soft tissue 1540 m s⁻¹.\nExplain how the transducer produces and detects ultrasound pulses, why gel is needed (use calculations), and how an A-scan gives the depth of a boundary. An echo returns 65 μs after the pulse is sent: find the depth.", "marks": 6, "answer": "Alternating p.d. makes a piezoelectric crystal vibrate (emits); the echo vibrates the crystal, giving a p.d. Air–skin reflects 99.9% of the intensity; gel–skin only 0.092%. Depth = ct/2 = 5.0 cm.", "scheme": [{"code": "B1", "point": "Alternating p.d. across a piezoelectric crystal makes it vibrate (at its resonant frequency) and emit ultrasound", "guidance": "Not \"a voltage makes the crystal vibrate\" without alternating"}, {"code": "B1", "point": "The returning echo makes the crystal vibrate, producing an alternating p.d.; short pulses let the same crystal receive between pulses", "guidance": "explanation"}, {"code": "B1", "point": "Air–skin: I_r/I₀ = (Z₂ − Z₁)²/(Z₂ + Z₁)² = 0.9990, almost all reflected", "guidance": "Not \"it depends on the density\": it depends on the difference in Z"}, {"code": "B1", "point": "Gel–skin: I_r/I₀ = 9.2 × 10⁻⁴, so almost all transmitted (impedance matching)", "guidance": "calculation"}, {"code": "B1", "point": "A-scan: echo amplitude against time; each peak is a boundary", "guidance": "explanation"}, {"code": "B1", "point": "Depth = speed × time / 2 because the pulse goes there and back", "guidance": "Not forgetting the factor 2"}, {"code": "B1", "point": "d = 1540 × 65 × 10⁻⁶ / 2 = 0.050 m", "guidance": "calculation"}], "levels": {"L3": "5–6: correct piezoelectric account, both reflection fractions with an impedance-matching conclusion, AND depth with the factor 2.", "L2": "3–4: two of the three strands done well, or all three in part.", "L1": "1–2: limited description (e.g. gel removes air) with no calculation.", "0": "No response or nothing creditworthy."}, "working": ["air–skin: ((1.70×10⁶ − 430)/(1.70×10⁶ + 430))² = 0.99899", "gel–skin: (0.10/3.30)² = 9.183e-04", "d = 1540 × 65 × 10⁻⁶ / 2 = 0.0500 m"], "why": "Medical imaging carries many Paper 2 marks. nearmiss.json flags 'depends on the density', writing just Z or ρc, and 'a voltage makes the crystal vibrate'."}, {"id": "apq9", "style": "six-mark", "topic": "4.4.3", "title": "Two-source microwave interference", "stem": "Two microwave transmitters driven from the same oscillator face a line along which a receiver is moved. The receiver reading rises and falls in a regular pattern.\nExplain the pattern in terms of phase difference and path difference. Then describe how the wavelength could be found accurately from measurements along the line, and state the conditions needed for a clear pattern.", "marks": 6, "answer": "Coherent sources. Path difference nλ: waves arrive in phase, constructive superposition (maximum). Path difference (n + ½)λ: antiphase (180°), destructive (minimum). Measure the distance from each transmitter to the n-th maximum (large n) with a metre rule; λ = path difference/n.", "scheme": [{"code": "B1", "point": "Sources are coherent: constant phase difference (same oscillator)", "guidance": "Not \"coherent means in phase\" or \"same frequency\" alone"}, {"code": "B1", "point": "Maximum: path difference = nλ, so waves arrive in phase and superpose constructively", "guidance": "Not \"a phase difference of one wavelength\": phase is in degrees or radians"}, {"code": "B1", "point": "Minimum: path difference = (n + ½)λ, so waves arrive in antiphase (180° or π rad) and superpose destructively", "guidance": "Not \"out of phase\" alone; Not \"deconstructive\""}, {"code": "B1", "point": "Find the central maximum and the n-th maximum; measure each transmitter-to-receiver distance with a metre rule", "guidance": "measurement"}, {"code": "B1", "point": "λ = path difference / n; a large n (e.g. 5) reduces the percentage uncertainty", "guidance": "analysis"}, {"code": "B1", "point": "Allow: fringe spacing over several fringes and λ = ax/D, valid only when D ≫ a", "guidance": "allow"}, {"code": "B1", "point": "Conditions: coherent, similar amplitudes at the receiver (clear minima), same polarisation", "guidance": "Not nodes and antinodes: two sources do not make a stationary wave"}], "levels": {"L3": "5–6: correct phase AND path explanation of maxima and minima, AND a precise method with a reason for large n, AND conditions.", "L2": "3–4: correct explanation using phase or path AND a method; or full explanation with a vague method.", "L1": "1–2: 'waves add and cancel' with little else.", "0": "No response or nothing creditworthy."}, "working": ["max: path difference nλ ⇔ phase difference 360°n", "min: path difference (n + ½)λ ⇔ phase difference 180° + 360°n"], "why": "Paper 3 six-markers here reward exact phase language. nearmiss.json flags 'cancel out', 'out of phase', 'phase difference of one wavelength' and stationary-wave words for two sources."}, {"id": "apq10", "style": "uncertainty", "topic": "6.1.3", "title": "Error bars on a ln V graph", "stem": "A capacitor discharges through a resistor. Each voltmeter reading has an absolute uncertainty of ± 0.05 V. The student plots ln V against time t.", "marks": 4, "parts": [{"label": "(a)", "text": "For V = 3.30 V, calculate ln V and its absolute uncertainty.", "marks": 2}, {"label": "(b)", "text": "Repeat for V = 0.80 V.", "marks": 1}, {"label": "(c)", "text": "Explain what this means for the error bars on the graph and for drawing the best-fit line.", "marks": 1}], "answer": "(a) 1.194 ± 0.015 (b) −0.223 ± 0.063 (c) error bars grow as V falls (about 4× longer at 0.80 V), so late points are less certain; the best-fit line should pass close to the early, short-error-bar points.", "scheme": [{"code": "C1", "point": "Δ(ln V) = ΔV/V (fractional uncertainty), or half the range ½[ln 3.35 − ln 3.25]", "guidance": "Not ln 0.05; Not ln of the absolute uncertainty"}, {"code": "A1", "point": "ln 3.30 = 1.194 ± 0.015", "guidance": "allow ± 0.02; ln values have no unit"}, {"code": "B1", "point": "ln 0.80 = −0.223 ± 0.063 (0.05/0.80 = 0.0625)", "guidance": "allow ± 0.06; sign of ln V must be negative"}, {"code": "B1", "point": "Error bars on ln V get longer as V gets smaller; the line should be judged mainly against the early points / worst line limited by them", "guidance": "Allow: later points carry less weight"}], "working": ["ln 3.30 = 1.1939; 0.05/3.30 = 0.0152", "check: ½(ln 3.35 − ln 3.25) = 0.0152", "ln 0.80 = −0.2231; 0.05/0.80 = 0.0625"], "why": "Uncertainty in a logarithm is new at A level. nearmiss.json flags taking ln of the absolute uncertainty and quoting 40/300 with no reason; here the ratio ΔV/V is the whole point."}, {"id": "apq11", "style": "uncertainty", "topic": "5.1.4", "title": "Amount of gas from p, V and T", "stem": "A sealed syringe contains air. The student records:\npressure p = 152 ± 2 kPa\nvolume V = (2.40 ± 0.05) × 10⁻³ m³\ntemperature θ = 21.0 ± 0.5 °C", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate the amount of gas n in moles.", "marks": 2}, {"label": "(b)", "text": "Determine the absolute uncertainty in n.", "marks": 2}], "answer": "(a) 0.149 mol (b) ± 0.005 mol (3.6%)", "scheme": [{"code": "C1", "point": "T = 21.0 + 273 = 294 K; n = pV/RT", "guidance": "Not T = 21 in pV = nRT"}, {"code": "A1", "point": "n = 152 × 10³ × 2.40 × 10⁻³ / (8.31 × 294) = 0.149 mol", "guidance": ""}, {"code": "C1", "point": "% uncertainties: p 1.3%, V 2.1%, T 0.17% (0.5/294)", "guidance": "Not 0.5/21 = 2.4%: the % uncertainty in T must use kelvin"}, {"code": "A1", "point": "total 3.6% so Δn = ± 0.005 mol", "guidance": "allow ± 0.0053; quote to 1 or 2 s.f."}], "working": ["T = 294.15 K; n = 0.1492 mol", "%p = 1.316; %V = 2.083; %T = 0.170; total = 3.569%", "Δn = 0.00533 mol", "Celsius error would give %T = 2.38%"], "why": "nearmiss.json flags Celsius in pV = nRT as a repeat Paper 1 slip; the same trap hides in the percentage uncertainty of T."}, {"id": "apq12", "style": "uncertainty", "topic": "5.4.3", "title": "Planet mass from its moon’s orbit", "stem": "A moon orbits a distant planet in a circular orbit of radius r = 3.85 × 10⁸ m (± 2.0%) with period T = 9.60 days (± 1.0%).", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate the mass of the planet.", "marks": 2}, {"label": "(b)", "text": "Calculate the absolute uncertainty in the mass.", "marks": 2}], "answer": "(a) 4.91 × 10²⁵ kg (b) ± 4 × 10²⁴ kg (8%)", "scheme": [{"code": "C1", "point": "GMm/r² = m(4π²/T²)r ⇒ M = 4π²r³/(GT²) with T in seconds", "guidance": "Not T in days"}, {"code": "A1", "point": "M = 4.91 × 10²⁵ kg", "guidance": ""}, {"code": "C1", "point": "% in M = 3 × 2.0% + 2 × 1.0%", "guidance": "Not 2.0% + 1.0%: multiply each by its power"}, {"code": "A1", "point": "= 8%, so ΔM = ± 4 × 10²⁴ kg", "guidance": "ecf from (a)"}], "working": ["T = 9.60 × 86400 = 8.294e+05 s", "M = 4π² × (3.85×10⁸)³ / (6.67×10⁻¹¹ × 8.294e+05²) = 4.91e+25 kg", "%M = 6 + 2 = 8%; ΔM = 3.93e+24 kg"], "why": "Kepler problems combine powers with time conversion. nearmiss.json flags days left unconverted and the wrong powers in T² ∝ r³."}, {"id": "apq13", "style": "uncertainty", "topic": "5.3.1", "title": "Spring constant from a worst-fit line", "stem": "A student times oscillations of masses m on a spring and plots T² against m. The best-fit line has gradient 1.58 s² kg⁻¹. The steepest acceptable line through the error bars has gradient 1.70 s² kg⁻¹.\nT = 2π√(m/k).", "marks": 4, "parts": [{"label": "(a)", "text": "Determine the spring constant k.", "marks": 2}, {"label": "(b)", "text": "Determine the absolute uncertainty in k and write k with its uncertainty.", "marks": 2}], "answer": "(a) 25.0 N m⁻¹ (b) ± 1.9 N m⁻¹; k = 25.0 ± 1.9 N m⁻¹", "scheme": [{"code": "C1", "point": "T² = (4π²/k)m so gradient = 4π²/k", "guidance": "Not gradient = k"}, {"code": "A1", "point": "k = 4π²/1.58 = 25.0 N m⁻¹", "guidance": ""}, {"code": "C1", "point": "% uncertainty = (1.70 − 1.58)/1.58 × 100 = 7.6%", "guidance": "Not dividing by the worst gradient; allow using k from the worst line: |{sf(kb,3)} − {sf(kw,3)}|"}, {"code": "A1", "point": "Δk = ± 1.9 N m⁻¹; k = 25.0 ± 1.9 N m⁻¹", "guidance": "value and uncertainty to the same decimal places"}], "working": ["k = 4π²/1.58 = 24.986 N m⁻¹", "worst k = 4π²/1.70 = 23.223", "%Δ = 0.12/1.58 = 7.59%; Δk = 1.898"], "why": "Paper 3 asks for uncertainty from a worst line almost every series. nearmiss.json flags dividing by the worst gradient and quoting value and uncertainty to different decimal places."}, {"id": "apq14", "style": "uncertainty", "topic": "4.4.3", "title": "Wavelength from a double slit", "stem": "Laser light passes through a double slit of separation a = 0.50 ± 0.01 mm onto a screen D = 2.400 ± 0.005 m away. The distance across 10 fringe spacings is 28.6 ± 0.5 mm.", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate the wavelength.", "marks": 2}, {"label": "(b)", "text": "Calculate the absolute uncertainty in the wavelength.", "marks": 2}], "answer": "(a) 596 nm (b) ± 24 nm", "scheme": [{"code": "C1", "point": "x = 28.6/10 = 2.86 mm; λ = ax/D", "guidance": "Not using 28.6 mm as x; Not 28.6/11 (11 fringes span 10 spacings)"}, {"code": "A1", "point": "λ = 5.96 × 10⁻⁷ m (596 nm)", "guidance": ""}, {"code": "C1", "point": "% = 2.0% + 0.21% + 1.75% = 4.0%", "guidance": "the % uncertainty in x equals that in 10x"}, {"code": "A1", "point": "Δλ = ± 24 nm", "guidance": "allow ± 20 nm"}], "working": ["λ = 0.50×10⁻³ × 2.86×10⁻³ / 2.400 = 5.9583e-07 m", "% = 2.00 + 0.208 + 1.748 = 3.957%", "Δλ = 23.57 nm"], "why": "Measuring across many fringes is the standard way to cut uncertainty. nearmiss.json flags using the distance to a named fringe as x and miscounting fringes."}, {"id": "apq15", "style": "uncertainty", "topic": "3.1.2", "title": "Does the measured g agree?", "stem": "A steel ball is released from rest and falls h = 1.200 ± 0.002 m. An electronic timer gives a mean fall time t = 0.497 ± 0.005 s.", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate g and its absolute uncertainty.", "marks": 3}, {"label": "(b)", "text": "State whether the result agrees with 9.81 m s⁻², with a reason.", "marks": 1}], "answer": "(a) g = 9.72 ± 0.21 m s⁻² (b) Yes: the range 9.51 to 9.93 m s⁻² includes 9.81.", "scheme": [{"code": "A1", "point": "g = 2h/t² = 9.72 m s⁻²", "guidance": ""}, {"code": "C1", "point": "% in g = 0.17% + 2 × 1.0% = 2.2%", "guidance": "Not adding 1% once for t: t is squared"}, {"code": "A1", "point": "Δg = ± 0.21 m s⁻²", "guidance": "allow ± 0.2"}, {"code": "B1", "point": "9.81 lies inside g ± Δg, so the result agrees", "guidance": "Not a percentage difference alone: compare with the uncertainty range"}], "working": ["g = 2 × 1.200 / 0.497² = 9.7162", "% = 0.167 + 2 × 1.006 = 2.179%", "Δg = 0.212; range 9.505 to 9.928"], "why": "Paper 3 asks whether a result 'agrees'. nearmiss.json flags calling the gap between two values the uncertainty, and judging accuracy by 'close to'."}, {"id": "apq16", "style": "linearise", "topic": "6.1.3", "title": "Capacitance from ln V against t", "stem": "A capacitor discharges through a 47.0 kΩ resistor.\nt / s: 0, 10, 20, 30, 40, 50, 60\nV / V: 8.86, 6.45, 4.71, 3.42, 2.51, 1.84, 1.35", "marks": 5, "parts": [{"label": "(a)", "text": "Show that a graph of ln V against t should be a straight line, and state what its gradient represents.", "marks": 2}, {"label": "(b)", "text": "Use the data to determine the capacitance C.", "marks": 3}], "answer": "(a) ln V = ln V₀ − t/CR, gradient = −1/CR (b) gradient ≈ −0.0314 s⁻¹, C ≈ 680 μF", "scheme": [{"code": "B1", "point": "V = V₀e^(−t/CR) ⇒ ln V = −(1/CR)t + ln V₀, compared with y = mx + c", "guidance": "Not comparing with y = mx; Not starting from the charging equation"}, {"code": "B1", "point": "gradient = −1/CR; intercept = ln V₀", "guidance": "must state the minus sign"}, {"code": "C1", "point": "ln V values: 2.182, 1.864, 1.550, 1.230, 0.920, 0.610, 0.300", "guidance": "allow 2 d.p."}, {"code": "C1", "point": "gradient from a large triangle on the line ≈ −0.0314 s⁻¹ (range −0.0305 to −0.0320)", "guidance": "Not gradient from two table rows"}, {"code": "A1", "point": "C = −1/(gradient × 47.0 × 10³) = 680 μF (660 to 700 μF)", "guidance": "ecf from gradient"}], "working": ["ln V: 2.1815, 1.8641, 1.5497, 1.2296, 0.9203, 0.6098, 0.3001", "least-squares gradient = −0.03137 s⁻¹, intercept = 2.1774", "C = 1/(0.03137 × 47 000) = 6.7834e-04 F"], "why": "Linearising an exponential is new at A level and worth up to 5 marks. nearmiss.json flags dropping the minus sign, comparing with y = mx and taking the gradient from table rows."}, {"id": "apq17", "style": "linearise", "topic": "5.4.3", "title": "lg T against lg r for five moons", "stem": "Five moons orbit the same planet in circular orbits.\nr / m: 1.8 × 10⁸, 2.9 × 10⁸, 4.4 × 10⁸, 6.5 × 10⁸, 9.7 × 10⁸\nT / s: 6.57 × 10⁴, 1.34 × 10⁵, 2.51 × 10⁵, 4.51 × 10⁵, 8.22 × 10⁵\nIt is suggested that T = kr^n.", "marks": 5, "parts": [{"label": "(a)", "text": "Explain why a graph of lg(T/s) against lg(r/m) is a straight line and what its gradient and intercept give.", "marks": 2}, {"label": "(b)", "text": "Determine n.", "marks": 1}, {"label": "(c)", "text": "Given k = 2π/√(GM), determine the mass M of the planet.", "marks": 2}], "answer": "(a) lg T = n lg r + lg k; gradient n, intercept lg k (b) n = 1.50 ≈ 1.5 (c) k = 10^(−7.57); M ≈ 8.2 × 10²⁶ kg", "scheme": [{"code": "B1", "point": "lg T = n lg r + lg k compared with y = mx + c", "guidance": "Not ln on one axis and lg on the other"}, {"code": "B1", "point": "gradient = n; y-intercept = lg k", "guidance": "allow intercept found by substituting a point, since the axis does not reach 0"}, {"code": "B1", "point": "n = 1.50 (1.48 to 1.52)", "guidance": "Not 2/3: the gradient is lg T over lg r"}, {"code": "C1", "point": "lg k = −7.57, so k = 10^−7.57 = 2.7 × 10⁻⁸ s m⁻¹·⁵", "guidance": "Not k = e^intercept: these are lg axes"}, {"code": "A1", "point": "M = 4π²/(Gk²) = 8.2 × 10²⁶ kg", "guidance": "allow 7.6 to 8.4 × 10²⁶ kg"}], "working": ["lg r: 8.255, 8.462, 8.643, 8.813, 8.987", "lg T: 4.818, 5.127, 5.400, 5.654, 5.915", "gradient = 1.5007; intercept = −7.5719", "k = 2.6800e-08; M = 8.2410e+26 kg"], "why": "Power-law graphs on lg axes appear across all three papers. nearmiss.json flags using e for the anti-log of a lg intercept and quoting the intercept itself as the constant."}, {"id": "apq18", "style": "linearise", "topic": "6.4.3", "title": "Half-life from a corrected ln graph", "stem": "A Geiger–Muller tube measures the count rate C from a short-lived source. The background count rate is 0.40 s⁻¹.\nt / s: 0, 60, 120, 180, 240, 300, 360\nC / s⁻¹: 12.32, 9.49, 7.26, 5.55, 4.39, 3.43, 2.71", "marks": 5, "parts": [{"label": "(a)", "text": "Explain why the background must be subtracted before taking logs.", "marks": 1}, {"label": "(b)", "text": "Plot ln(corrected count rate) against t and use it to find the decay constant and the half-life.", "marks": 3}, {"label": "(c)", "text": "Use the intercept to find the corrected count rate at t = 0.", "marks": 1}], "answer": "(a) Only the source count decays exponentially; ln(C) of the total is not linear (b) λ ≈ 4.6 × 10⁻³ s⁻¹, t½ ≈ 150 s (c) ≈ 11.9 s⁻¹", "scheme": [{"code": "B1", "point": "Background is constant and is not part of the decay; ln(C_source + B) is not linear in t", "guidance": "Not \"for accuracy\" alone"}, {"code": "C1", "point": "Corrected C: 11.92, 9.09, 6.86, 5.15, 3.99, 3.03, 2.31; ln values 2.478, 2.207, 1.926, 1.639, 1.384, 1.109, 0.837", "guidance": "Not ln of the uncorrected count"}, {"code": "C1", "point": "gradient = −λ ≈ −0.00456 s⁻¹", "guidance": "from a large triangle"}, {"code": "A1", "point": "λ = 4.6 × 10⁻³ s⁻¹; t½ = ln 2/λ = 150 s (145 to 155 s)", "guidance": "ecf"}, {"code": "B1", "point": "intercept ≈ 2.48, C₀ = e^2.48 = 11.9 s⁻¹", "guidance": "Not quoting the intercept 2.48 itself as C₀"}], "working": ["ln(C − 0.40): 2.4782, 2.2072, 1.9257, 1.6390, 1.3838, 1.1086, 0.8372", "gradient = −0.004561; intercept = 2.4752", "λ = 4.5607e-03 s⁻¹; t½ = 151.98 s; C₀ = 11.884 s⁻¹"], "why": "Real radioactivity data always need the background removed. nearmiss.json flags missing background, logging values twice and quoting the y-intercept itself as I₀."}, {"id": "apq19", "style": "linearise", "topic": "4.4.4", "title": "Speed of sound with an end correction", "stem": "A tube closed at the bottom is raised out of water until the air column resonates in its fundamental mode with a tuning fork of frequency f. The length of air column L is recorded.\nf / Hz: 256, 320, 384, 448, 512\nL / m: 0.323, 0.256, 0.211, 0.179, 0.155\nThe antinode forms a distance e above the open end, so λ/4 = L + e.", "marks": 5, "parts": [{"label": "(a)", "text": "Show that L = v/(4f) − e and state which graph to plot.", "marks": 2}, {"label": "(b)", "text": "Determine the speed of sound v and the end correction e.", "marks": 3}], "answer": "(a) λ = v/f and λ/4 = L + e ⇒ L = (v/4)(1/f) − e; plot L against 1/f (b) v ≈ 344 m s⁻¹, e ≈ 13 mm", "scheme": [{"code": "B1", "point": "v = fλ and λ = 4(L + e) ⇒ L = (v/4)(1/f) − e", "guidance": "Not λ = L or λ = 2L for the fundamental of a closed tube"}, {"code": "B1", "point": "Plot L (y) against 1/f (x): gradient v/4, intercept −e", "guidance": "Not L against f"}, {"code": "C1", "point": "1/f values: 0.00391, 0.00313, 0.00260, 0.00223, 0.00195 s", "guidance": "power of ten on the axis must be handled"}, {"code": "A1", "point": "gradient ≈ 86.0 m s⁻¹ so v = 4 × gradient = 344 m s⁻¹", "guidance": "allow 335 to 350"}, {"code": "A1", "point": "e = −intercept ≈ 0.013 m", "guidance": "allow 0.010 to 0.014 m"}], "working": ["1/f: 0.003906, 0.003125, 0.002604, 0.002232, 0.001953", "gradient = 86.046; intercept = −0.01304", "v = 344.18 m s⁻¹; e = 0.0130 m"], "why": "Resonance-tube work is a named practical (4.4.4(e)(ii)). nearmiss.json flags taking the tube length as λ and node-to-node as a full wavelength."}, {"id": "apq20", "style": "linearise", "topic": "6.3.2", "title": "e/m from a fine-beam tube", "stem": "Electrons accelerated through p.d. V move in a circle of radius r in a uniform magnetic field of flux density 1.20 mT.\nV / V: 150, 200, 250, 300, 350\nr / cm: 3.44, 3.98, 4.45, 4.87, 5.26", "marks": 5, "parts": [{"label": "(a)", "text": "Show that r² = (2m/eB²)V.", "marks": 2}, {"label": "(b)", "text": "Plot a suitable graph and determine the specific charge e/m of the electron.", "marks": 3}], "answer": "(a) eV = ½mv², Bev = mv²/r ⇒ r = mv/Be ⇒ r² = 2mV/(eB²) (b) gradient ≈ 7.91 × 10⁻⁶ m² V⁻¹, e/m ≈ 1.76 × 10¹¹ C kg⁻¹", "scheme": [{"code": "M1", "point": "eV = ½mv² so v² = 2eV/m", "guidance": "Not ½mv² = V"}, {"code": "A1", "point": "Bev = mv²/r ⇒ r = mv/(Be) ⇒ r² = m²v²/(B²e²) = 2mV/(eB²)", "guidance": "show-that: every step needed"}, {"code": "C1", "point": "Plot r² (in m²) against V; r² values 1.18e−03, 1.58e−03, 1.98e−03, 2.37e−03, 2.77e−03", "guidance": "Not r in cm squared as if in m²"}, {"code": "C1", "point": "gradient ≈ 7.91 × 10⁻⁶ m² V⁻¹", "guidance": ""}, {"code": "A1", "point": "e/m = 2/(B² × gradient) = 1.76 × 10¹¹ C kg⁻¹", "guidance": "allow 1.70 to 1.82 × 10¹¹"}], "working": ["r² / m²: 1.1834e−03, 1.5840e−03, 1.9803e−03, 2.3717e−03, 2.7668e−03", "gradient = 7.9089e-06; intercept = −5.00e-09", "e/m = 2/((1.20×10⁻³)² × 7.9089e-06) = 1.7561e+11 C kg⁻¹"], "why": "Charged particles in fields link two Module 6 formulae. nearmiss.json flags putting the accelerating p.d. straight into ½mv² and choosing the wrong formula for the field."}, {"id": "apq21", "style": "ratio", "topic": "5.4.3", "title": "Two satellites, radius r and 4r", "stem": "Satellite A orbits a planet in a circular orbit of radius r. Satellite B orbits the same planet at radius 4r.", "marks": 3, "parts": [{"label": "(a)", "text": "Calculate T_B/T_A.", "marks": 1}, {"label": "(b)", "text": "Calculate v_B/v_A.", "marks": 1}, {"label": "(c)", "text": "Calculate the ratio of gravitational field strengths g_B/g_A.", "marks": 1}], "answer": "(a) 8 (b) 0.5 (c) 1/16 = 0.0625", "scheme": [{"code": "B1", "point": "T² ∝ r³ ⇒ T_B/T_A = 4^(3/2) = 8", "guidance": "Not 4^(2/3) = 2.5 (cube root and square swapped); Not 64 (not square-rooted)"}, {"code": "B1", "point": "v² = GM/r ⇒ v ∝ r^(−1/2) ⇒ v_B/v_A = 1/2", "guidance": "Not 2 (reciprocal) or 1/4 (not square-rooted)"}, {"code": "B1", "point": "g = GM/r² ⇒ g_B/g_A = 1/16", "guidance": "Not 1/4"}], "working": ["T_B/T_A = (4)^1.5 = 8", "v_B/v_A = 4^−0.5 = 0.5", "check: v = 2πr/T ⇒ ratio = 4/8 = 0.5", "g_B/g_A = 1/4² = 0.0625"], "why": "Ratio questions on orbits are routine in Paper 1. nearmiss.json flags ratios left un-square-rooted or given as the reciprocal, and square root used for Kepler's cube root."}, {"id": "apq22", "style": "ratio", "topic": "5.1.4", "title": "r.m.s. speeds: helium and oxygen", "stem": "A container holds a mixture of helium (molar mass 4.0 g mol⁻¹) and oxygen (molar mass 32 g mol⁻¹) at 27 °C.", "marks": 3, "parts": [{"label": "(a)", "text": "Calculate (r.m.s. speed of helium atoms)/(r.m.s. speed of oxygen molecules).", "marks": 1}, {"label": "(b)", "text": "The mixture is heated to 327 °C. Calculate (new r.m.s. speed of helium)/(old r.m.s. speed of helium).", "marks": 2}], "answer": "(a) 2.83 (b) 1.41", "scheme": [{"code": "B1", "point": "Same T so same mean KE: ½mc² equal ⇒ c ∝ 1/√m ⇒ √(32/4.0) = 2.83", "guidance": "Not 8 (not square-rooted); Not 0.354 (reciprocal)"}, {"code": "C1", "point": "c_rms ∝ √T with T in kelvin: 300 K and 600 K", "guidance": "Not √(327/27) = 3.48: kelvin needed"}, {"code": "A1", "point": "ratio = √(600/300) = 1.41", "guidance": "allow √2"}], "working": ["√8 = 2.8284", "√(600.15/300.15) = 1.4140", "Celsius slip: √(327/27) = 3.480"], "why": "nearmiss.json flags Celsius in kinetic theory and mean square versus r.m.s. as two of the most common Module 5 slips; both are built into this ratio."}, {"id": "apq23", "style": "ratio", "topic": "6.1.2", "title": "Sharing charge between two capacitors", "stem": "A 220 μF capacitor is charged to 12.0 V, disconnected from the supply, then connected across an identical uncharged 220 μF capacitor.", "marks": 4, "parts": [{"label": "(a)", "text": "State the final p.d. across each capacitor, with a reason.", "marks": 1}, {"label": "(b)", "text": "Calculate (total energy stored after)/(energy stored before).", "marks": 2}, {"label": "(c)", "text": "Suggest what happened to the missing energy.", "marks": 1}], "answer": "(a) 6.0 V: charge 2.64 × 10⁻³ C is conserved and shared over 440 μF (b) 7.92 mJ / 15.84 mJ = 0.50 (c) transferred as heat in the connecting wires (and some as e.m. radiation) as charge flowed", "scheme": [{"code": "B1", "point": "Q = CV = 2.64 × 10⁻³ C is conserved; parallel C = 440 μF so V = Q/C = 6.0 V", "guidance": "Not combining capacitors with resistor rules"}, {"code": "C1", "point": "before: ½ × 220 × 10⁻⁶ × 12.0² = 15.84 mJ; after: 2 × ½ × 220 × 10⁻⁶ × 6.0² = 7.92 mJ", "guidance": "Not ½C(ΔV)² with ΔV = 6.0 V"}, {"code": "A1", "point": "ratio = 0.50", "guidance": ""}, {"code": "B1", "point": "Energy dissipated (thermal) in the resistance of the wires as current flowed", "guidance": "allow radiated as electromagnetic waves"}], "working": ["Q = 2.640e-03 C; V = Q/(2C) = 6.0 V", "E₁ = 1.5840e-02 J; E₂ = 7.9200e-03 J; ratio = 0.50"], "why": "Capacitor energy uses ½CV² with the actual p.d., not the change. nearmiss.json flags putting ΔV into ½CV² and using resistor rules for capacitors."}, {"id": "apq24", "style": "ratio", "topic": "6.2.4", "title": "Closest approach: alpha versus proton", "stem": "Alpha particles of kinetic energy 5.0 MeV are fired head-on at gold nuclei (Z = 79) and at silver nuclei (Z = 47).", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate (distance of closest approach to gold)/(distance of closest approach to silver).", "marks": 1}, {"label": "(b)", "text": "Protons of the same kinetic energy are fired at gold. Calculate (closest approach for protons)/(closest approach for alphas).", "marks": 1}, {"label": "(c)", "text": "Calculate the distance of closest approach of the alpha particles to a gold nucleus.", "marks": 2}], "answer": "(a) 1.68 (b) 0.5 (c) 4.5 × 10⁻¹⁴ m", "scheme": [{"code": "B1", "point": "KE = Qq/4πε₀d so d ∝ Q (nuclear charge) ⇒ 79/47 = 1.68", "guidance": "Not using mass numbers"}, {"code": "B1", "point": "d ∝ q of the projectile: proton charge e, alpha 2e ⇒ ratio 1/2", "guidance": "Not giving the alpha a charge of e"}, {"code": "C1", "point": "5.0 MeV = 5.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 8.0 × 10⁻¹³ J; d = (2e)(79e)/(4πε₀ KE)", "guidance": "Not r² in the potential energy"}, {"code": "A1", "point": "d = 4.5 × 10⁻¹⁴ m", "guidance": ""}], "working": ["79/47 = 1.6809", "KE = 8.000e-13 J", "d = 2 × 79 × (1.60×10⁻¹⁹)² / (4π × 8.85×10⁻¹² × 8.000e-13) = 4.5463e-14 m"], "why": "nearmiss.json flags r² instead of r, Z = 1 for the alpha, and the alpha charge as e in closest-approach problems; each sits in one part here."}, {"id": "apq25", "style": "ratio", "topic": "4.4.1", "title": "Intensity and amplitude of a spreading wave", "stem": "A small loudspeaker emits sound equally in all directions in open air. Ignore absorption.", "marks": 3, "parts": [{"label": "(a)", "text": "Calculate (intensity at 6.0 m)/(intensity at 2.0 m).", "marks": 1}, {"label": "(b)", "text": "Calculate (amplitude at 6.0 m)/(amplitude at 2.0 m).", "marks": 1}, {"label": "(c)", "text": "The power is doubled. Calculate the new amplitude at 2.0 m as a multiple of the old.", "marks": 1}], "answer": "(a) 1/9 ≈ 0.111 (b) 1/3 ≈ 0.333 (c) √2 ≈ 1.41", "scheme": [{"code": "B1", "point": "I = P/4πr² ⇒ I ∝ 1/r² ⇒ (2/6)² = 1/9", "guidance": "Not πr² for the area"}, {"code": "B1", "point": "I ∝ A² ⇒ A ∝ 1/r ⇒ 1/3", "guidance": "Not 1/9 for amplitude"}, {"code": "B1", "point": "I doubles so A increases by √2", "guidance": "Not doubling the amplitude to double the intensity"}], "working": ["(2.0/6.0)² = 0.1111", "√(0.1111) = 0.3333", "√2 = 1.414"], "why": "nearmiss.json flags 'double the intensity by doubling the amplitude' and πr² for a sphere as repeat Module 4 slips that Paper 3 reuses."}, {"id": "apq26", "style": "show-that", "topic": "5.4.3", "title": "A stationary orbit around Mars", "stem": "Mars has mass 6.42 × 10²³ kg and rotates once every 88 640 s.\nShow that a satellite that stays above one point on the Martian equator must orbit at a radius of about 2.0 × 10⁷ m.", "marks": 3, "answer": "r = 2.04 × 10⁷ m", "scheme": [{"code": "M1", "point": "GMm/r² = m(2π/T)²r ⇒ r³ = GMT²/4π²", "guidance": "Not T = one Mars year; period must equal Mars’s rotation period"}, {"code": "C1", "point": "T = 88 640 s substituted correctly", "guidance": "Not hours or days"}, {"code": "A1", "point": "r = (6.67 × 10⁻¹¹ × 6.42 × 10²³ × 88 640² / 4π²)^(1/3) = 2.04 × 10⁷ m", "guidance": "must give more s.f. than 2.0; Not square root instead of cube root"}], "working": ["r³ = 8.5224e+21 m³", "r = 2.0426e+07 m"], "why": "Stationary-orbit show-thats appear in Paper 1. nearmiss.json flags square root for cube root, one year for one day, and show-that answers given to the printed figures."}, {"id": "apq27", "style": "show-that", "topic": "6.4.4", "title": "Binding energy per nucleon of lithium-7", "stem": "Mass of a ⁷₃Li nucleus = 7.014357 u; proton mass = 1.007276 u; neutron mass = 1.008665 u; 1 u is equivalent to 931.5 MeV.\nShow that the binding energy per nucleon of lithium-7 is about 5.6 MeV.", "marks": 3, "answer": "Δm = 0.042131 u; BE = 39.25 MeV; per nucleon = 5.61 MeV", "scheme": [{"code": "C1", "point": "Δm = 3(1.007276) + 4(1.008665) − 7.014357 = 0.042131 u", "guidance": "Not rounding the masses before subtracting"}, {"code": "C1", "point": "BE = 0.042131 × 931.5 = 39.25 MeV", "guidance": "allow via kg and c² then convert"}, {"code": "A1", "point": "BE per nucleon = 39.25/7 = 5.61 MeV", "guidance": "Not dividing by 3 (protons only); must show more s.f. than 5.6"}], "working": ["3 × 1.007276 = 3.021828; 4 × 1.008665 = 4.034660", "Δm = 0.042131 u; BE = 39.245 MeV; /7 = 5.6064 MeV"], "why": "Mass-defect calculations lose marks on early rounding: nearmiss.json flags rounding masses before subtracting, and forgetting to divide (or multiply) by the nucleon number."}, {"id": "apq28", "style": "show-that", "topic": "5.3.1", "title": "Speed of a tuning-fork prong", "stem": "The tip of a prong of a 440 Hz tuning fork moves with simple harmonic motion of amplitude 0.50 mm.", "marks": 4, "parts": [{"label": "(a)", "text": "Show that the maximum speed of the tip is about 1.4 m s⁻¹.", "marks": 2}, {"label": "(b)", "text": "Calculate the maximum acceleration of the tip.", "marks": 2}], "answer": "(a) 1.38 m s⁻¹ (b) 3.8 × 10³ m s⁻²", "scheme": [{"code": "C1", "point": "ω = 2πf = 2765 rad s⁻¹", "guidance": "Not using f in place of ω"}, {"code": "A1", "point": "v_max = ωA = 2765 × 0.50 × 10⁻³ = 1.38 m s⁻¹", "guidance": "Not A in mm; must show 1.38"}, {"code": "C1", "point": "a_max = ω²A", "guidance": "Not forgetting to square ω"}, {"code": "A1", "point": "a_max = 3.8 × 10³ m s⁻²", "guidance": ""}], "working": ["ω = 2764.60 rad s⁻¹", "v = 1.3823 m s⁻¹", "a = 3.8215e+03 m s⁻²"], "why": "nearmiss.json flags forgetting to square ω, using f for ω, and amplitude left in mm as repeat SHM slips."}, {"id": "apq29", "style": "show-that", "topic": "3.5.1", "title": "Force from a water jet on a wall", "stem": "A hose delivers a horizontal jet of water of diameter 1.8 cm at 12 m s⁻¹. The water hits a wall and runs down it with no horizontal speed. Density of water = 1000 kg m⁻³.\nShow that the force of the jet on the wall is about 37 N.", "marks": 3, "answer": "mass per second = 3.05 kg s⁻¹; F = (Δm/Δt)v = 36.6 N", "scheme": [{"code": "C1", "point": "A = π(0.009)² = 2.54 × 10⁻⁴ m²", "guidance": "Not using the diameter as the radius"}, {"code": "C1", "point": "mass per second = ρAv = 3.05 kg s⁻¹", "guidance": ""}, {"code": "A1", "point": "F = rate of change of momentum = 3.05 × 12 = 36.6 N", "guidance": "Not F = ma with the mass flow rate; must show more s.f. than 37"}], "working": ["A = 2.5447e-04 m²", "ṁ = 1000 × 2.5447e-04 × 12 = 3.0536 kg s⁻¹", "F = 36.644 N"], "why": "Force as rate of change of momentum is a classic Module 3 trap that Paper 3 reuses. nearmiss.json flags F = ma with the mass flow rate, and the diameter used as the radius."}, {"id": "apq30", "style": "show-that", "topic": "4.3.3", "title": "Thermistor resistance in a sensor", "stem": "A thermistor and a 2.2 kΩ fixed resistor are in series across a 5.0 V supply of negligible internal resistance. The output is taken across the fixed resistor.\nShow that the output is 3.0 V when the thermistor resistance is about 1.5 kΩ, and state whether the output rises or falls as the thermistor warms (NTC).", "marks": 3, "answer": "R_th = 1470 Ω; output rises as temperature rises", "scheme": [{"code": "C1", "point": "p.d. across thermistor = 5.0 − 3.0 = 2.0 V; I = 3.0/2200", "guidance": "or ratio: R_th/2200 = 2.0/3.0"}, {"code": "A1", "point": "R_th = 2.0/1.364e-03 = 1470 Ω", "guidance": "must show 1470 or 1.47 kΩ"}, {"code": "B1", "point": "NTC: R_th falls when warmed, so it takes a smaller share of the p.d. and the output across the fixed resistor rises", "guidance": "Not \"more current flows\" as the whole reason"}], "working": ["I = 1.3636e-03 A", "R_th = 1466.7 Ω"], "why": "nearmiss.json flags potential-divider answers that say 'more current flows' without saying which resistance changes; show-that convention needs 1.47 kΩ, not 1.5."}, {"id": "apq31", "style": "mcq", "topic": "5.2.2", "title": "Contact force at the bottom of a loop", "stem": "A 60 kg passenger in a roller-coaster car passes the lowest point of a vertical circular loop of radius 8.0 m at 14.0 m s⁻¹.\nWhat is the normal contact force of the seat on the passenger?", "marks": 1, "options": ["A 589 N", "B 1470 N", "C 2060 N", "D 881 N"], "answer": "C", "scheme": [{"code": "B1", "point": "C", "guidance": "N − mg = mv²/r ⇒ N = 60(9.81 + 14.0²/8.0) = 2060 N; Not N = mv²/r alone"}], "working": ["mg = 588.6 N; mv²/r = 1470.0 N; N = 2058.6 N", "Distractors: A = weight only, B = centripetal force taken as the contact force, D = sign error"], "why": "nearmiss.json flags equating the contact force to mω²r alone at the bottom of a circle; the centripetal force is the resultant, not an extra force."}, {"id": "apq32", "style": "mcq", "topic": "6.2.1", "title": "Field midway between +Q and −Q", "stem": "Point charges +Q and −Q are a distance 2d apart in a vacuum.\nWhat is the electric field strength at the midpoint between them?", "marks": 1, "options": ["A zero", "B Q/(4πε₀d²) towards −Q", "C 2Q/(4πε₀d²) towards −Q", "D 2Q/(4πε₀d²) towards +Q"], "answer": "C", "scheme": [{"code": "B1", "point": "C", "guidance": "both fields point away from +Q and towards −Q, so they add; Not zero (that is the case for two equal like charges or two equal masses)"}], "working": ["E from each = Q/(4πε₀d²), both directed towards −Q", "E = 2Q/(4πε₀d²)"], "why": "nearmiss.json records students expecting zero field midway between opposite charges, as with gravity between two equal masses."}, {"id": "apq33", "style": "mcq", "topic": "6.4.2", "title": "Beta-minus decay at quark level", "stem": "Which describes beta-minus decay at the quark level?", "marks": 1, "options": ["A u → d + e⁻ + ν̄", "B d → u + e⁻ + ν", "C d → u + e⁻ + ν̄", "D d → u + e⁺ + ν"], "answer": "C", "scheme": [{"code": "B1", "point": "C", "guidance": "charge: −⅓ = +⅔ − 1; lepton number 0 = +1 − 1 so an antineutrino; Not a neutrino; Not up → down"}], "working": ["charge: d (−⅓) → u (+⅔) + e⁻ (−1): balances", "lepton number: 0 → 1 + (−1): needs ν̄", "A has charge +⅔ → −⅓ − 1 (fails); B lepton number 0 → 2 (fails); D has charge −⅓ → +⅔ + 1 (fails)"], "why": "nearmiss.json flags 'an up quark changes to a down quark' and a neutrino instead of an antineutrino in beta-minus decay."}, {"id": "apq34", "style": "mcq", "topic": "5.5.2", "title": "Star temperature from Wien’s law", "stem": "The Sun (surface temperature 5800 K) has a peak emission wavelength of 500 nm. Star X has a peak wavelength of 290 nm.\nWhat is the surface temperature of star X?", "marks": 1, "options": ["A 3400 K", "B 10000 K", "C 17200 K", "D 7620 K"], "answer": "B", "scheme": [{"code": "B1", "point": "B", "guidance": "λ_max ∝ 1/T ⇒ T = 5800 × 500/290 = 10000 K; Not λ_max ∝ T (A)"}], "working": ["T = 5800 × 500/290 = 10000 K", "A assumes λ ∝ T; C squares the ratio; D square-roots it"], "why": "nearmiss.json flags assuming peak wavelength is proportional to temperature in Wien’s law questions."}, {"id": "apq35", "style": "mcq", "topic": "6.3.3", "title": "When is a generator e.m.f. largest?", "stem": "A flat rectangular coil rotates at constant angular speed in a uniform magnetic field, about an axis perpendicular to the field.\nWhen is the induced e.m.f. greatest?", "marks": 1, "options": ["A when the plane of the coil is perpendicular to the field", "B when the plane of the coil is parallel to the field", "C when the plane of the coil is at 45° to the field", "D the e.m.f. is the same at all positions"], "answer": "B", "scheme": [{"code": "B1", "point": "B", "guidance": "flux linkage is zero here but changing fastest (gradient of NΦ against t is greatest); Not A, where flux linkage is largest but momentarily not changing"}], "working": ["NΦ = BAN cos ωt; ε = BANω sin ωt", "ε is maximum when cos ωt = 0, i.e. when the coil plane is parallel to B"], "why": "nearmiss.json flags 'the e.m.f. is largest when the flux linkage is largest': e.m.f. depends on the rate of change of flux linkage."}, {"id": "apq36", "style": "mcq", "topic": "2.1.2", "title": "Base units of the permittivity of free space", "stem": "What are the S.I. base units of ε₀?", "marks": 1, "options": ["A kg⁻¹ m⁻³ s⁴ A²", "B kg⁻¹ m⁻² s⁴ A²", "C kg m³ s⁻⁴ A⁻²", "D kg⁻¹ m⁻³ s² A²"], "answer": "A", "scheme": [{"code": "B1", "point": "A", "guidance": "F = Qq/4πε₀r² ⇒ ε₀ = Qq/(Fr²) = A²s²/(kg m s⁻² × m²); Not stopping at the farad (B)"}], "working": ["ε₀ unit = C² N⁻¹ m⁻²", "C² = A² s²; N = kg m s⁻²", "A² s² / (kg m s⁻² m²) = kg⁻¹ m⁻³ s⁴ A²", "B = farad only (F m⁻¹ without the m⁻¹); C = reciprocal; D drops s² from the newton"], "why": "Base-unit MCQs appear in nearly every Section A. nearmiss.json flags answers that stop at derived units such as J s or F."}, {"id": "apq37", "style": "mcq", "topic": "4.5.1", "title": "Photons per second from a laser", "stem": "A laser pointer emits light of wavelength 650 nm with an output power of 1.0 mW.\nHow many photons does it emit per second?", "marks": 1, "options": ["A 3.1 × 10⁻¹⁹", "B 4.6 × 10¹⁴", "C 3.3 × 10¹⁵", "D 3.3 × 10¹⁸"], "answer": "C", "scheme": [{"code": "B1", "point": "C", "guidance": "E = hc/λ = 3.06 × 10⁻¹⁹ J; N = P/E = 3.3 × 10¹⁵ s⁻¹; Not the photon frequency (B) as the number per second"}], "working": ["E = 6.63×10⁻³⁴ × 3.00×10⁸ / 650×10⁻⁹ = 3.060e-19 J", "N = 1.0×10⁻³ / 3.060e-19 = 3.268e+15 s⁻¹", "A = energy of one photon; B = frequency; D = mW treated as W"], "why": "nearmiss.json flags writing the photon frequency as the number of photons per second, and not using the power."}, {"id": "apq38", "style": "exponential", "topic": "6.4.3", "title": "Carbon dating a wooden tool", "stem": "Living wood has a carbon-14 activity of 0.250 Bq per gram of carbon. Carbon from an ancient wooden tool has an activity of 0.105 Bq per gram. The half-life of carbon-14 is 5730 years. 1 year = 3.16 × 10⁷ s.", "marks": 5, "parts": [{"label": "(a)", "text": "Calculate the decay constant of carbon-14 in s⁻¹.", "marks": 1}, {"label": "(b)", "text": "Calculate the number of carbon-14 nuclei in 1.0 g of carbon from living wood.", "marks": 2}, {"label": "(c)", "text": "Calculate the age of the tool in years.", "marks": 2}], "answer": "(a) 3.83 × 10⁻¹² s⁻¹ (b) 6.5 × 10¹⁰ (c) 7170 years", "scheme": [{"code": "B1", "point": "λ = ln 2/(5730 × 3.16 × 10⁷) = 3.83 × 10⁻¹² s⁻¹", "guidance": "Not λ in years⁻¹ when A is in Bq"}, {"code": "C1", "point": "A = λN ⇒ N = A/λ", "guidance": "λ must be in s⁻¹ because Bq = s⁻¹"}, {"code": "A1", "point": "N = 0.250/3.83 × 10⁻¹² = 6.5 × 10¹⁰", "guidance": ""}, {"code": "C1", "point": "A = A₀e^(−λt) ⇒ t = ln(A₀/A)/λ", "guidance": "Not ln(A/A₀) with the minus sign dropped; Not dividing logs instead of subtracting"}, {"code": "A1", "point": "t = ln(0.250/0.105) × 5730/ln 2 = 7170 years", "guidance": "allow from λ in s⁻¹ then converted: 2.27e+11 s"}], "working": ["λ = 0.6931/1.8107e+11 = 3.8281e-12 s⁻¹", "N = 6.5306e+10", "ln(0.250/0.105) = 0.8675; t = 0.8675/0.6931 × 5730 = 7171.3 years"], "why": "Exponential decay is worth 116 marks across the 30 A level papers (stats from al/questions.json moves). nearmiss.json flags λ in hours or years used with A in Bq, and ages left in seconds."}, {"id": "apq39", "style": "exponential", "topic": "6.1.3", "title": "Charging to 90%", "stem": "An uncharged 470 μF capacitor is connected in series with a 22 kΩ resistor and a 6.0 V supply of negligible internal resistance at t = 0.", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate the time constant.", "marks": 1}, {"label": "(b)", "text": "Calculate the time for the p.d. across the capacitor to reach 5.4 V.", "marks": 2}, {"label": "(c)", "text": "Calculate the current at that moment.", "marks": 1}], "answer": "(a) 10.3 s (b) 23.8 s (c) 27 μA", "scheme": [{"code": "B1", "point": "τ = CR = 10.3 s", "guidance": ""}, {"code": "C1", "point": "V = V₀(1 − e^(−t/CR)) ⇒ 5.4/6.0 = 1 − e^(−t/τ) ⇒ e^(−t/τ) = 0.10", "guidance": "Not V = V₀e^(−t/CR) for a charging capacitor; Not 0.9 inside the exponential"}, {"code": "A1", "point": "t = τ ln 10 = 23.8 s", "guidance": ""}, {"code": "B1", "point": "p.d. across R = 6.0 − 5.4 = 0.6 V; I = 0.6/22 000 = 27 μA", "guidance": "Not 5.4/22 000: that uses the capacitor p.d. as the resistor p.d."}], "working": ["τ = 10.3400 s", "t = 10.3400 × ln 10 = 23.809 s", "I = 0.60/22000 = 2.727e-05 A"], "why": "nearmiss.json flags using the discharge equation while charging, and taking the resistor p.d. for the capacitor p.d."}, {"id": "apq40", "style": "exponential", "topic": "6.4.3", "title": "Spreadsheet model of decay", "stem": "A spreadsheet models a sample of 1.00 × 10⁶ nuclei with decay constant 0.020 s⁻¹ using time steps Δt = 5.0 s. Each row uses ΔN = −λNΔt to find the number left.", "marks": 5, "parts": [{"label": "(a)", "text": "Complete the model to find N at t = 5.0 s, 10.0 s and 15.0 s.", "marks": 2}, {"label": "(b)", "text": "Calculate the exact value of N at t = 15.0 s.", "marks": 1}, {"label": "(c)", "text": "Explain why the model gives a smaller value than the exact one and state how to improve it.", "marks": 2}], "answer": "(a) 900 000; 810 000; 729 000 (b) 740 818 (c) The model uses N at the start of each step for the whole step, but N (and so the decay rate) falls during the step, so it overestimates the number decayed. Use a smaller Δt.", "scheme": [{"code": "C1", "point": "First step: ΔN = −0.020 × 1.00 × 10⁶ × 5.0 = −1.00 × 10⁵, so N = 9.00 × 10⁵", "guidance": "Not subtracting the same 1.00 × 10⁵ every step"}, {"code": "A1", "point": "N = 8.100e+05 at 10 s and 7.290e+05 at 15 s", "guidance": "each step recalculates ΔN from the new N"}, {"code": "B1", "point": "N = N₀e^(−λt) = 1.00 × 10⁶ e^(−0.30) = 7.408e+05", "guidance": ""}, {"code": "B1", "point": "Rate of decay falls during each step, but the model uses the larger starting value for the whole step, so too many decay", "guidance": "explanation"}, {"code": "B1", "point": "Use a smaller time step (e.g. 1.0 s or less)", "guidance": "Not \"use a bigger sample\""}], "working": ["N: 1000000 → 900000 → 810000 → 729000", "exact: 740818.2", "difference 11818 (1.6%)"], "why": "Spreadsheet modelling is named in the specification (6.4.3(g), 6.1.3(d)). nearmiss.json flags subtracting the same amount every step instead of a fixed fraction."}, {"id": "apq41", "style": "exponential", "topic": "6.5.1", "title": "X-rays: falls to or falls by?", "stem": "X-rays of a certain energy have an attenuation coefficient of 0.18 cm⁻¹ in soft tissue.", "marks": 4, "parts": [{"label": "(a)", "text": "Calculate the fraction of the intensity transmitted through 4.0 cm of tissue.", "marks": 1}, {"label": "(b)", "text": "Calculate the thickness of tissue that reduces the intensity by 90%.", "marks": 2}, {"label": "(c)", "text": "Calculate the half-value thickness.", "marks": 1}], "answer": "(a) 0.49 (b) 12.8 cm (c) 3.85 cm", "scheme": [{"code": "B1", "point": "I/I₀ = e^(−0.18 × 4.0) = 0.487", "guidance": "Not e^(−0.18/4.0)"}, {"code": "C1", "point": "reduced BY 90% means I/I₀ = 0.10, so 0.10 = e^(−0.18x)", "guidance": "Not I/I₀ = 0.90 (that is reduced TO 90%)"}, {"code": "A1", "point": "x = ln 10/0.18 = 12.8 cm", "guidance": "x = 0.59 cm from 0.90 scores C0"}, {"code": "B1", "point": "x½ = ln 2/0.18 = 3.85 cm", "guidance": ""}], "working": ["e^(−0.72) = 0.4868", "ln 10/0.18 = 12.792 cm (wrong reading 0.90: 0.585 cm)", "ln 2/0.18 = 3.851 cm"], "why": "nearmiss.json flags 'falls to' read as 'falls by' (0.97 for 3%, 0.70 for 30%) as a repeat Paper 2 slip in decay and attenuation."}, {"id": "apq42", "style": "synoptic", "topic": "4.5.3", "title": "Electron gun to diffraction rings", "stem": "Electrons are accelerated from rest through a p.d. of 3.0 kV in an electron gun, then pass through a thin graphite film whose atomic planes are 2.13 × 10⁻¹⁰ m apart. Rings appear on a fluorescent screen.\n(Links Module 6 electric fields with Module 4 wave–particle duality.)", "marks": 6, "parts": [{"label": "(a)", "text": "Calculate the speed of the electrons.", "marks": 2}, {"label": "(b)", "text": "Calculate their de Broglie wavelength.", "marks": 2}, {"label": "(c)", "text": "Treating the planes like a grating, estimate the angle of the first ring (d sin θ = λ).", "marks": 1}, {"label": "(d)", "text": "State and explain what happens to the rings when the p.d. is increased.", "marks": 1}], "answer": "(a) 3.2 × 10⁷ m s⁻¹ (b) 2.2 × 10⁻¹¹ m (c) 6.0° (d) rings get smaller: higher speed, larger momentum, shorter λ, smaller diffraction angle", "scheme": [{"code": "C1", "point": "eV = ½mv²", "guidance": "Not ½mv² = V"}, {"code": "A1", "point": "v = √(2 × 1.60 × 10⁻¹⁹ × 3000 / 9.11 × 10⁻³¹) = 3.2 × 10⁷ m s⁻¹", "guidance": "well below c, so non-relativistic is fine"}, {"code": "C1", "point": "p = mv = 3.0 × 10⁻²³ kg m s⁻¹", "guidance": "Not v = c; Not the proton mass"}, {"code": "A1", "point": "λ = h/p = 2.2 × 10⁻¹¹ m", "guidance": ""}, {"code": "B1", "point": "sin θ = 2.242e-11/2.13 × 10⁻¹⁰ ⇒ θ = 6.0°", "guidance": "calculator in degrees"}, {"code": "B1", "point": "Larger V ⇒ larger p ⇒ smaller λ = h/p ⇒ smaller angles, so rings shrink", "guidance": "Not \"electrons have more energy so rings get bigger\""}], "working": ["v = 3.2462e+07 m s⁻¹ (10.8% of c)", "p = 2.9573e-23; λ = 2.2419e-11 m", "θ = 6.042°"], "why": "Paper 3 joins modules in one context. nearmiss.json flags v = c or the proton mass in λ = h/mv, and accelerating p.d. used directly as kinetic energy."}, {"id": "apq43", "style": "synoptic", "topic": "4.2.4", "title": "Kettle element and boiling water", "stem": "A 230 V, 2.0 kW kettle element is a nichrome wire of diameter 0.40 mm and resistivity 1.10 × 10⁻⁶ Ω m. The kettle holds 0.80 kg of water at 15 °C. Specific heat capacity of water 4180 J kg⁻¹ K⁻¹; specific latent heat of vaporisation 2.26 × 10⁶ J kg⁻¹. Assume all the electrical energy goes into the water.\n(Links Module 4 electricity with Module 5 thermal physics.)", "marks": 6, "parts": [{"label": "(a)", "text": "Calculate the length of wire in the element.", "marks": 3}, {"label": "(b)", "text": "Calculate the time to bring the water to the boil.", "marks": 2}, {"label": "(c)", "text": "The kettle fails to switch off. Calculate the extra time for 0.10 kg of water to boil away.", "marks": 1}], "answer": "(a) 3.0 m (b) 142 s (c) 113 s", "scheme": [{"code": "C1", "point": "R = V²/P = 26.4 Ω", "guidance": ""}, {"code": "C1", "point": "A = π(0.20 × 10⁻³)² = 1.26 × 10⁻⁷ m²", "guidance": "Not using the diameter as the radius"}, {"code": "A1", "point": "L = RA/ρ = 3.0 m", "guidance": ""}, {"code": "C1", "point": "Pt = mcΔθ with Δθ = 85 K", "guidance": ""}, {"code": "A1", "point": "t = 0.80 × 4180 × 85 / 2000 = 142 s", "guidance": ""}, {"code": "B1", "point": "t = mL/P = 0.10 × 2.26 × 10⁶ / 2000 = 113 s", "guidance": "Not using c for the phase change"}], "working": ["R = 26.450 Ω; A = 1.2566e-07 m²; L = 3.022 m", "t₁ = 142.1 s", "t₂ = 113.0 s"], "why": "Paper 3 regularly joins electrical power with heating. nearmiss.json flags diameter used as radius and latent heat with two phase changes as repeat slips."}, {"id": "apq44", "style": "synoptic", "topic": "3.5.2", "title": "Sharing energy in alpha decay", "stem": "A stationary polonium-210 nucleus decays to lead-206 by emitting an alpha particle. The energy released is 5.41 MeV, shared as kinetic energy between the alpha particle and the recoiling lead nucleus. Mass of an alpha particle = 6.64 × 10⁻²⁷ kg.\n(Links Module 3 momentum with Module 6 nuclear physics.)", "marks": 5, "parts": [{"label": "(a)", "text": "Explain why the two particles move off in opposite directions with momenta of equal size.", "marks": 1}, {"label": "(b)", "text": "Show that the kinetic energy of the alpha particle is about 5.3 MeV.", "marks": 2}, {"label": "(c)", "text": "Calculate the speed of the alpha particle.", "marks": 1}, {"label": "(d)", "text": "Explain why all the alpha particles from this decay have the same range in air.", "marks": 1}], "answer": "(a) momentum conserved; initial momentum zero (b) KE_α = 5.41 × 206/210 = 5.31 MeV (c) 1.6 × 10⁷ m s⁻¹ (d) two-body decay: momentum conservation fixes the share, so every alpha has the same KE", "scheme": [{"code": "B1", "point": "Total momentum is zero before, so it is zero after: equal and opposite momenta", "guidance": "Not \"action and reaction\" alone"}, {"code": "M1", "point": "E_k = p²/2m with equal p ⇒ E_k ∝ 1/m ⇒ KE_α/KE_Pb = 206/4", "guidance": "Not E_k = ½pv with the wrong v"}, {"code": "A1", "point": "KE_α = 5.41 × 206/210 = 5.31 MeV (recoil 0.10 MeV)", "guidance": "must show more s.f. than 5.3"}, {"code": "B1", "point": "v = √(2 × 5.31 × 10⁶ × 1.60 × 10⁻¹⁹ / 6.64 × 10⁻²⁷) = 1.6 × 10⁷ m s⁻¹", "guidance": "Not MeV used without converting to J"}, {"code": "B1", "point": "Only two products, so the energy split is fixed: same KE, same range", "guidance": "allow monoenergetic"}], "working": ["KE_α = 5.3070 MeV; KE_Pb = 0.1030 MeV", "v = 1.5992e+07 m s⁻¹"], "why": "P3-style questions join conservation laws to nuclear decay. nearmiss.json flags E_k = ½pv and electronvolts not converted to joules."}, {"id": "apq45", "style": "synoptic", "topic": "6.2.3", "title": "Charged sphere hanging between plates", "stem": "A small conducting sphere of mass 0.20 g hangs on an insulating thread between two vertical parallel plates 6.0 cm apart. With a p.d. of 3.0 kV across the plates, the thread hangs at 8.0° to the vertical.\n(Links Module 3 equilibrium with Module 6 uniform electric fields.)", "marks": 5, "parts": [{"label": "(a)", "text": "Calculate the electric field strength between the plates.", "marks": 1}, {"label": "(b)", "text": "Draw a force triangle and calculate the charge on the sphere.", "marks": 3}, {"label": "(c)", "text": "Calculate the tension in the thread.", "marks": 1}], "answer": "(a) 5.0 × 10⁴ V m⁻¹ (b) 5.5 × 10⁻⁹ C (c) 1.98 × 10⁻³ N", "scheme": [{"code": "B1", "point": "E = V/d = 3000/0.060 = 5.0 × 10⁴ V m⁻¹", "guidance": "Not Coulomb’s law for charge between parallel plates"}, {"code": "C1", "point": "Weight, tension, electric force form a closed triangle: tan 8.0° = qE/mg", "guidance": "Not qE = mg sin 8.0° (gives 5.5 × 10⁻⁹)"}, {"code": "C1", "point": "qE = 0.20 × 10⁻³ × 9.81 × tan 8.0° = 2.76 × 10⁻⁴ N", "guidance": "convert g to kg"}, {"code": "A1", "point": "q = 5.5 × 10⁻⁹ C", "guidance": ""}, {"code": "B1", "point": "T = mg/cos 8.0° = 1.98 × 10⁻³ N", "guidance": "allow √((mg)² + (qE)²)"}], "working": ["E = 5.000e+04 V m⁻¹", "qE = 2.7574e-04 N; q = 5.5148e-09 C", "T = 1.9813e-03 N"], "why": "Force triangles with fields are a P3 favourite. nearmiss.json flags electric force = weight × sin 4° (or cos 86°) and Coulomb’s law used between parallel plates."}]}
+{
+ "questions": [
+  {
+   "id": "apq1",
+   "style": "six-mark",
+   "topic": "6.3.1",
+   "title": "Plan: flux density between two magnets",
+   "stem": "Two flat magnets are fixed inside a steel yoke that stands on a digital balance reading to 0.01 g. A stiff copper wire can be clamped so that it passes between the poles, at right angles to the field, without touching the yoke.\nDescribe how to determine the magnetic flux density B between the magnets using a graphical method. Include a circuit diagram, the measurements, how the graph is used, and how the uncertainty in B can be kept small.",
+   "marks": 6,
+   "answer": "Pass a current I through the clamped wire and record the change in balance reading m. The force on the magnets is mg = BIL, so a graph of m against I has gradient BL/g and B = g × gradient/L.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Circuit: d.c. supply, variable resistor, ammeter and the clamped wire, all in series",
+     "guidance": "Not an alternating supply"
+    },
+    {
+     "code": "",
+     "point": "Clamp the wire so that it cannot move, at right angles to the field, and zero the balance with no current",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "With a current the wire feels a force BIL, so the magnets feel an equal and opposite force and the balance reading changes",
+     "guidance": "Newton’s third law: the balance reads the force on the magnets"
+    },
+    {
+     "code": "",
+     "point": "Record the change in reading m for at least six currents, e.g. 0.5 A to 5.0 A; repeat and find a mean",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Measure L, the length of wire inside the field, with a ruler or calipers",
+     "guidance": "Not the whole length of the wire"
+    },
+    {
+     "code": "",
+     "point": "mg = BIL, so plot m (y) against I (x): a straight line through the origin with gradient BL/g",
+     "guidance": "m must be in kg; allow F against I with gradient BL"
+    },
+    {
+     "code": "",
+     "point": "B = g × gradient/L",
+     "guidance": "Not B = gradient"
+    },
+    {
+     "code": "",
+     "point": "Small uncertainty: use large currents so the change in reading is large; reverse the current and average; use a large gradient triangle",
+     "guidance": "switch off between readings so the wire does not get hot"
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: a clear circuit and method with L measured, AND the graph of m against I with B found from the gradient. A sensible way to reduce the uncertainty is given.",
+    "Level 2": "3–4 marks: a workable method AND some analysis, e.g. B from a single reading, or a graph with no use of the gradient.",
+    "Level 1": "1–2 marks: a limited method, or F = BIL stated with little else.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "mg = BIL, so m = (BL/g) × I. Compare with y = mx",
+    "gradient = BL/g, so B = g × gradient/L",
+    "For example, a gradient of 4.33 × 10⁻⁴ kg A⁻¹ with L = 0.050 m gives B = 9.81 × 4.33 × 10⁻⁴/0.050 = 0.085 T"
+   ],
+   "why": "State which quantity goes on each axis, write the gradient as a formula, and then rearrange it for the quantity you want."
+  },
+  {
+   "id": "apq2",
+   "style": "six-mark",
+   "topic": "5.1.4",
+   "title": "Plan: amount of gas in a syringe",
+   "stem": "A gas syringe is joined to a pressure gauge by a short plastic tube. The volume of air V can be read from the syringe, but the volume V₀ of air in the tube is not known.\nDescribe how to determine the amount of air n that is trapped, in moles, using a graph that also gives V₀. Include the measurements, what is kept constant, and how the graph is used.\nIn one experiment at 293 K the graph has a gradient of 5.45 Pa m³ and a y-intercept of −4.0 × 10⁻⁶ m³. Calculate n and V₀.",
+   "marks": 6,
+   "answer": "p(V + V₀) = nRT, so V = nRT/p − V₀. Plot V against 1/p: gradient nRT, y-intercept −V₀. n = 5.45/(8.31 × 293) = 2.24 × 10⁻³ mol and V₀ = 4.0 × 10⁻⁶ m³ (4.0 cm³).",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Change V with the plunger in at least six steps and read p from the gauge each time",
+     "guidance": "p must be the total pressure, so add atmospheric pressure if the gauge reads zero in air"
+    },
+    {
+     "code": "",
+     "point": "Move the plunger slowly, or wait after each change, so that the air returns to room temperature",
+     "guidance": "the temperature must stay constant"
+    },
+    {
+     "code": "",
+     "point": "Keep the mass of gas constant: check the joints for leaks by going back to the first volume at the end",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Measure the room temperature and change it to kelvin",
+     "guidance": "Not °C in pV = nRT"
+    },
+    {
+     "code": "",
+     "point": "p(V + V₀) = nRT, so V = nRT × (1/p) − V₀, compared with y = mx + c",
+     "guidance": "Not pV = nRT with V₀ ignored"
+    },
+    {
+     "code": "",
+     "point": "Plot V (y) against 1/p (x): gradient = nRT, y-intercept = −V₀",
+     "guidance": "Not V against p, which is a curve"
+    },
+    {
+     "code": "",
+     "point": "n = gradient/(RT) = 5.45/(8.31 × 293) = 2.24 × 10⁻³ mol",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "V₀ = 4.0 × 10⁻⁶ m³, or 4.0 cm³",
+     "guidance": ""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: a clear method with temperature and mass of gas controlled, AND a correct straight-line graph with the meaning of its gradient and intercept, AND n correct.",
+    "Level 2": "3–4 marks: a method with some control AND some analysis, e.g. n from one reading, or the right graph with V₀ missed.",
+    "Level 1": "1–2 marks: a limited method, or pV = nRT stated with little else.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "V = nRT × (1/p) − V₀",
+    "n = 5.45/(8.31 × 293) = 2.238 × 10⁻³ mol",
+    "V₀ = 4.0 × 10⁻⁶ m³"
+   ],
+   "why": "If part of a quantity is hidden, such as air in a tube, look for a graph where it becomes the intercept."
+  },
+  {
+   "id": "apq3",
+   "style": "six-mark",
+   "topic": "5.3.3",
+   "title": "Resonance curves with and without damping",
+   "stem": "A mass hangs on a spring below a vibration generator driven by a signal generator. The natural frequency of the mass–spring system is about 2 Hz.\nDescribe how you would investigate how the amplitude of the mass depends on the driving frequency, with and without a light card disc attached to the mass. Sketch the graphs you expect and explain their shapes.",
+   "marks": 6,
+   "answer": "Vary f from about 0.5 Hz to 4 Hz, smaller steps near 2 Hz; wait for steady oscillation; measure amplitude against a fixed ruler; plot A against f. One peak at the natural frequency (maximum energy transfer). With the card: lower, broader peak at a slightly lower frequency, below the undamped curve at every f.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Vary the driving frequency on the signal generator in steps, with smaller steps near 2 Hz",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Wait for steady forced oscillations each time; amplitude = half the peak-to-peak distance against a vertical metre rule, or video with a scale",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Keep driver amplitude (signal generator output), mass and spring the same; repeat with the card disc",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Sketch: one peak at f₀ ≈ 2 Hz; small amplitude at low f, tending to zero at high f",
+     "guidance": "Not more than one peak"
+    },
+    {
+     "code": "",
+     "point": "Resonance: driving frequency = natural frequency, so maximum energy transfer from driver to oscillator and maximum amplitude",
+     "guidance": "Not just \"resonance happens\""
+    },
+    {
+     "code": "",
+     "point": "Damped curve: lower, broader peak, at a slightly lower frequency; below the undamped curve at all frequencies",
+     "guidance": "Not a damped curve that crosses above the undamped one"
+    },
+    {
+     "code": "",
+     "point": "Air resistance on the card removes energy each cycle, so a smaller steady amplitude is reached where energy in per cycle = energy lost per cycle",
+     "guidance": ""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: clear method with steady amplitude measured over a suitable range, AND correctly shaped sketches for both cases, AND resonance and damping explained in energy terms.",
+    "Level 2": "3–4 marks: method with some detail AND at least one correct sketch with some explanation; or full sketches and explanation with a thin method.",
+    "Level 1": "1–2 marks: limited method or one rough sketch; little explanation.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "No calculation. Peak of each curve at or just below f₀",
+    "Damped peak is lower AND broader; the curves never cross"
+   ],
+   "why": "Say how the amplitude changes and also where the peak moves: with more damping it is lower, broader and at a slightly lower frequency."
+  },
+  {
+   "id": "apq4",
+   "style": "six-mark",
+   "topic": "6.3.3",
+   "title": "How a transformer works, and a test",
+   "stem": "A student winds two coils, P and S, on a laminated iron C-core. P is connected to a low-voltage alternating supply.\nExplain how an e.m.f. is induced in S, and why the transformer would not work from a battery. Then describe how the student could test whether V_{S}/V_{P} = N_{S}/N_{P} using coils of different numbers of turns, including what graph to plot.",
+   "marks": 6,
+   "answer": "Alternating current in P makes alternating flux in the core; the core links it through S; changing flux linkage induces an e.m.f. (Faraday). D.c. gives constant flux, so no e.m.f. Keep N_{P} and V_{P} fixed, vary N_{S}, measure V_{S} with an a.c. voltmeter or oscilloscope; V_{S} against N_{S} is a straight line through the origin, gradient V_{P}/N_{P}.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Alternating current in P produces an alternating magnetic flux in the iron core",
+     "guidance": "Not \"changing supply\" or \"variable supply\": write alternating"
+    },
+    {
+     "code": "",
+     "point": "The core links this flux through S, so the flux linkage of S changes",
+     "guidance": "Not flux \"cutting\" the secondary"
+    },
+    {
+     "code": "",
+     "point": "Faraday’s law: induced e.m.f. = rate of change of flux linkage",
+     "guidance": "Not \"induced current is proportional to the rate of change of flux\""
+    },
+    {
+     "code": "",
+     "point": "Battery: steady current, constant flux, no change in flux linkage, so no e.m.f. (except when switching)",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Keep V_{P} and N_{P} constant; use several values of N_{S}, e.g. 10 to 60 turns",
+     "guidance": "Not a d.c. supply, or one supply across both coils"
+    },
+    {
+     "code": "",
+     "point": "Measure V_{S} and V_{P} with an a.c. voltmeter or an oscilloscope (same type of value each time)",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Plot V_{S} against N_{S}: straight line through the origin, gradient V_{P}/N_{P}, supports the relationship",
+     "guidance": "Not \"plot I against N and say inverse\""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: explanation using alternating flux, flux linkage and Faraday’s law, with the d.c. case, AND a controlled test with a correct graph and criterion.",
+    "Level 2": "3–4 marks: partial explanation (changing flux induces e.m.f.) AND a test with some control; or full explanation with a weak test.",
+    "Level 1": "1–2 marks: limited explanation or a test with no graph.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "V_{S} = (V_{P}/N_{P}) × N_{S} ⇒ y = mx through the origin",
+    "gradient = V_{P}/N_{P}"
+   ],
+   "why": "Write \"alternating\" and \"flux linkage\" every time; \"changing supply\" and \"flux cutting the coil\" are too loose."
+  },
+  {
+   "id": "apq5",
+   "style": "six-mark",
+   "topic": "5.4.4",
+   "title": "A satellite in a falling orbit",
+   "stem": "A satellite of mass 850 kg orbits the Earth (mass 5.97 × 10²⁴ kg). Thin air drag slowly lowers its circular orbit from radius 7.20 × 10⁶ m to 6.90 × 10⁶ m.\nShow that the total energy of a satellite in a circular orbit is −GMm/2r. Use this to calculate the changes in kinetic energy, gravitational potential energy and total energy, and explain why the satellite speeds up even though drag acts against its motion.",
+   "marks": 6,
+   "answer": "E = ½mv² − GMm/r with mv²/r = GMm/r² gives E = −GMm/2r. ΔE_{k} = +1.02 × 10⁹ J, ΔE_{p} = −2.04 × 10⁹ J, ΔE = −1.02 × 10⁹ J. Drag lowers the total energy, so r falls; GPE falls by twice the KE gain, so v rises (7440 → 7600 m s⁻¹).",
+   "scheme": [
+    {
+     "code": "",
+     "point": "GMm/r² = mv²/r ⇒ ½mv² = GMm/2r",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "E = GMm/2r − GMm/r = −GMm/2r",
+     "guidance": "Not E = +GMm/2r: total orbital energy is negative"
+    },
+    {
+     "code": "",
+     "point": "ΔE_{k} = (GMm/2)(1/r₂ − 1/r₁) = +1.02 × 10⁹ J",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "ΔE_{p} = −GMm(1/r₂ − 1/r₁) = −2.04 × 10⁹ J",
+     "guidance": "the minus sign is required for GPE and total energy"
+    },
+    {
+     "code": "",
+     "point": "ΔE = −1.02 × 10⁹ J, equal to the work done against drag",
+     "guidance": "Not adding the sizes of KE and GPE"
+    },
+    {
+     "code": "",
+     "point": "Drag does negative work, so total energy becomes more negative, so r must decrease",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "v² = GM/r, so smaller r means larger v: half the GPE lost becomes KE, half is transferred by drag",
+     "guidance": ""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: derivation of −GMm/2r, all three changes correct with signs, AND an explanation linking energy loss to falling r and rising v.",
+    "Level 2": "3–4 marks: some correct changes AND some explanation; or derivation and explanation with arithmetic slips.",
+    "Level 1": "1–2 marks: one correct change or 'lower orbits are faster' stated.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "ΔE_{k} = +1.02 × 10⁹ J; ΔE_{p} = −2.04 × 10⁹ J; ΔE = −1.02 × 10⁹ J",
+    "v₁ = √(GM/r₁) = 7440 m s⁻¹; v₂ = 7600 m s⁻¹"
+   ],
+   "why": "Keep the minus signs on potential energy and total energy from the first line to the last."
+  },
+  {
+   "id": "apq6",
+   "style": "six-mark",
+   "topic": "6.4.3",
+   "title": "Plan: absorption of gamma rays by lead",
+   "stem": "A sealed gamma source, a Geiger–Muller tube with counter, a set of lead sheets of different thickness and a micrometer are available.\nThe count rate C after passing through lead of thickness x is expected to follow C = C₀e^(−μx).\nDescribe how to test this relationship and determine μ. Include how the data are corrected and analysed, and the safety precautions.",
+   "marks": 6,
+   "answer": "Measure background first; fix the source–tube distance; add lead (x by micrometer) and count for several minutes each time; subtract background; plot ln(corrected C) against x: a straight line of gradient −μ confirms the relationship.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Measure background count rate with the source away, over a long time (e.g. 10 min)",
+     "guidance": "Not missing background: corrected C = measured − background"
+    },
+    {
+     "code": "",
+     "point": "Source and GM tube clamped at a fixed separation; lead placed between them",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Thickness x measured with a micrometer at several places and averaged; at least 6 thicknesses",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Count for a long time (e.g. 5 min) at each x, and repeat, because decay is random",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "ln C = ln C₀ − μx: plot ln(corrected C) against x; a straight line confirms the exponential",
+     "guidance": "Not taking logs of values already logged; Not C against x called \"exponential\" by eye"
+    },
+    {
+     "code": "",
+     "point": "gradient = −μ",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Safety: long tongs, hold at arm’s length, minimise time out of the lead box, never point at people",
+     "guidance": "Not \"wear a lab coat\" or \"gloves\" alone"
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: method with background correction, fixed geometry and long counts, AND ln C against x with μ from the gradient; specific safety.",
+    "Level 2": "3–4 marks: method with some control AND some analysis (e.g. ln C against x with no background); or full analysis with a thin method.",
+    "Level 1": "1–2 marks: limited method; no valid analysis or only vague safety.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "ln C = −μx + ln C₀ ⇒ gradient −μ, intercept ln C₀",
+    "Subtract background before taking ln"
+   ],
+   "why": "Subtract the background count before you take logs, and give a safety step that belongs to a gamma source."
+  },
+  {
+   "id": "apq7",
+   "style": "six-mark",
+   "topic": "5.5.3",
+   "title": "From spectra to the age of the universe",
+   "stem": "A hydrogen absorption line at 656.3 nm in the laboratory is observed at 671.4 nm in the spectrum of a distant galaxy 95 Mpc away.\nExplain how such observations, for many galaxies, support an expanding universe. Use the data to estimate the Hubble constant in km s⁻¹ Mpc⁻¹ and in s⁻¹, and the age of the universe. State one other piece of evidence for the Big Bang.\n1 Mpc = 3.09 × 10²² m; 1 year = 3.16 × 10⁷ s.",
+   "marks": 6,
+   "answer": "v = cΔλ/λ = 6.90 × 10⁶ m s⁻¹; H₀ = 73 km s⁻¹ Mpc⁻¹ = 2.4 × 10⁻¹⁸ s⁻¹; age ≈ 1/H₀ = 4.3 × 10¹⁷ s ≈ 13 × 10⁹ years. Red shift increases with distance (v ∝ d), so space is expanding from a common start. The 2.7 K CMB is further evidence.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Lines from known elements are at longer wavelengths than in the lab: red shift, so the galaxy is receding",
+     "guidance": "Not \"red shift\" alone as evidence: link it to recession"
+    },
+    {
+     "code": "",
+     "point": "For many galaxies recession speed ∝ distance (Hubble’s law), so the universe is expanding; running it back gives a single start",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "v = (15.1/656.3) × 3.00 × 10⁸ = 6.90 × 10⁶ m s⁻¹",
+     "guidance": "Not dividing Δλ by the observed wavelength"
+    },
+    {
+     "code": "",
+     "point": "H₀ = 6900 km s⁻¹ / 95 Mpc = 73 km s⁻¹ Mpc⁻¹",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "H₀ = 6.90 × 10⁶ / (95 × 3.09 × 10²²) = 2.4 × 10⁻¹⁸ s⁻¹",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "age ≈ 1/H₀ = 4.3 × 10¹⁷ s ≈ 13 × 10⁹ years",
+     "guidance": "allow 13–14 × 10⁹ years"
+    },
+    {
+     "code": "",
+     "point": "CMB: uniform black-body microwave radiation at 2.7 K, radiation from the hot early universe stretched by expansion",
+     "guidance": "Not \"radiation from stars\"; Not \"the photons cooled down\""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: clear chain red shift → recession → v ∝ d → expansion, AND H₀ in both units with the age, AND CMB correctly described.",
+    "Level 2": "3–4 marks: v and H₀ in one unit with some explanation; or full explanation with incomplete calculation.",
+    "Level 1": "1–2 marks: red shift or CMB mentioned with little explanation, or one correct calculation step.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "Δλ = 15.1 nm; v = 6.902 × 10⁶ m s⁻¹",
+    "H₀ = 6902/95 = 72.7 km s⁻¹ Mpc⁻¹ = 2.35 × 10⁻¹⁸ s⁻¹",
+    "t = 4.25 × 10¹⁷ s = 1.35 × 10¹⁰ years"
+   ],
+   "why": "Always link red shift to galaxies moving away; \"red shift\" on its own does not explain an expanding universe."
+  },
+  {
+   "id": "apq8",
+   "style": "six-mark",
+   "topic": "6.5.3",
+   "title": "Ultrasound A-scan and coupling gel",
+   "stem": "An ultrasound transducer is placed on a patient’s skin to measure the depth of an organ boundary.\nAcoustic impedances: air 430 kg m⁻² s⁻¹, gel 1.60 × 10⁶ kg m⁻² s⁻¹, skin 1.70 × 10⁶ kg m⁻² s⁻¹. Speed of ultrasound in soft tissue 1540 m s⁻¹.\nExplain how the transducer produces and detects ultrasound pulses, why gel is needed (use calculations), and how an A-scan gives the depth of a boundary. An echo returns 65 μs after the pulse is sent: find the depth.",
+   "marks": 6,
+   "answer": "Alternating p.d. makes a piezoelectric crystal vibrate (emits); the echo vibrates the crystal, giving a p.d. Air–skin reflects 99.9% of the intensity; gel–skin only 0.092%. Depth = ct/2 = 5.0 cm.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Alternating p.d. across a piezoelectric crystal makes it vibrate (at its resonant frequency) and emit ultrasound",
+     "guidance": "Not \"a voltage makes the crystal vibrate\" without alternating"
+    },
+    {
+     "code": "",
+     "point": "The returning echo makes the crystal vibrate, producing an alternating p.d.; short pulses let the same crystal receive between pulses",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Air–skin: I_{r}/I₀ = (Z₂ − Z₁)²/(Z₂ + Z₁)² = 0.9990, almost all reflected",
+     "guidance": "Not \"it depends on the density\": it depends on the difference in Z"
+    },
+    {
+     "code": "",
+     "point": "Gel–skin: I_{r}/I₀ = 9.2 × 10⁻⁴, so almost all transmitted (impedance matching)",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "A-scan: echo amplitude against time; each peak is a boundary",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Depth = speed × time / 2 because the pulse goes there and back",
+     "guidance": "Not forgetting the factor 2"
+    },
+    {
+     "code": "",
+     "point": "d = 1540 × 65 × 10⁻⁶ / 2 = 0.050 m",
+     "guidance": ""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: correct piezoelectric account, both reflection fractions with an impedance-matching conclusion, AND depth with the factor 2.",
+    "Level 2": "3–4 marks: two of the three strands done well, or all three in part.",
+    "Level 1": "1–2 marks: limited description (e.g. gel removes air) with no calculation.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "air–skin: ((1.70 × 10⁶ − 430)/(1.70 × 10⁶ + 430))² = 0.99899",
+    "gel–skin: (0.10/3.30)² = 9.183 × 10⁻⁴",
+    "d = 1540 × 65 × 10⁻⁶ / 2 = 0.0500 m"
+   ],
+   "why": "Compare the acoustic impedances, not just the densities, and halve the distance because the pulse goes there and back."
+  },
+  {
+   "id": "apq9",
+   "style": "six-mark",
+   "topic": "4.4.3",
+   "title": "Two-source microwave interference",
+   "stem": "Two microwave transmitters driven from the same oscillator face a line along which a receiver is moved. The receiver reading rises and falls in a regular pattern.\nExplain the pattern in terms of phase difference and path difference. Then describe how the wavelength could be found accurately from measurements along the line, and state the conditions needed for a clear pattern.",
+   "marks": 6,
+   "answer": "Coherent sources. Path difference nλ: waves arrive in phase, constructive superposition (maximum). Path difference (n + ½)λ: antiphase (180°), destructive (minimum). Measure the distance from each transmitter to the n-th maximum (large n) with a metre rule; λ = path difference/n.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Sources are coherent: constant phase difference (same oscillator)",
+     "guidance": "Not \"coherent means in phase\" or \"same frequency\" alone"
+    },
+    {
+     "code": "",
+     "point": "Maximum: path difference = nλ, so waves arrive in phase and superpose constructively",
+     "guidance": "Not \"a phase difference of one wavelength\": phase is in degrees or radians"
+    },
+    {
+     "code": "",
+     "point": "Minimum: path difference = (n + ½)λ, so waves arrive in antiphase (180° or π rad) and superpose destructively",
+     "guidance": "Not \"out of phase\" alone; Not \"deconstructive\""
+    },
+    {
+     "code": "",
+     "point": "Find the central maximum and the n-th maximum; measure each transmitter-to-receiver distance with a metre rule",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "λ = path difference / n; a large n (e.g. 5) reduces the percentage uncertainty",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Another route: measure across several fringes, find the spacing x, and λ = ax/D, valid only when D ≫ a",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Conditions: coherent, similar amplitudes at the receiver (clear minima), same polarisation",
+     "guidance": "Not nodes and antinodes: two sources do not make a stationary wave"
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: correct phase AND path explanation of maxima and minima, AND a precise method with a reason for large n, AND conditions.",
+    "Level 2": "3–4 marks: correct explanation using phase or path AND a method; or full explanation with a vague method.",
+    "Level 1": "1–2 marks: 'waves add and cancel' with little else.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "max: path difference nλ ⇔ phase difference 360°n",
+    "min: path difference (n + ½)λ ⇔ phase difference 180° + 360°n"
+   ],
+   "why": "Give phase difference in degrees or radians and path difference in wavelengths, and never swap them."
+  },
+  {
+   "id": "apq10",
+   "style": "uncertainty",
+   "topic": "6.1.3",
+   "title": "Error bars on a ln V graph",
+   "stem": "A capacitor discharges through a resistor. Each voltmeter reading has an absolute uncertainty of ± 0.05 V. The student plots ln V against time t.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "For V = 3.30 V, calculate ln V and its absolute uncertainty.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Repeat for V = 0.80 V.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain what this means for the error bars on the graph and for drawing the best-fit line.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 1.194 ± 0.015 (b) −0.223 ± 0.063 (c) error bars grow as V falls (about 4× longer at 0.80 V), so late points are less certain; the best-fit line should pass close to the early, short-error-bar points.",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "Δ(ln V) = ΔV/V (fractional uncertainty), or half the range ½[ln 3.35 − ln 3.25]",
+     "guidance": "Not ln 0.05; Not ln of the absolute uncertainty"
+    },
+    {
+     "code": "A1",
+     "point": "ln 3.30 = 1.194 ± 0.015",
+     "guidance": "allow ± 0.02; ln values have no unit"
+    },
+    {
+     "code": "B1",
+     "point": "ln 0.80 = −0.223 ± 0.063 (0.05/0.80 = 0.0625)",
+     "guidance": "allow ± 0.06; sign of ln V must be negative"
+    },
+    {
+     "code": "B1",
+     "point": "Error bars on ln V get longer as V gets smaller; the line should be judged mainly against the early points / worst line limited by them",
+     "guidance": "Allow: later points carry less weight"
+    }
+   ],
+   "working": [
+    "ln 3.30 = 1.1939; 0.05/3.30 = 0.0152",
+    "check: ½(ln 3.35 − ln 3.25) = 0.0152",
+    "ln 0.80 = −0.2231; 0.05/0.80 = 0.0625"
+   ],
+   "why": "The absolute uncertainty in ln V is ΔV/V, so check whether the error bars get longer or shorter along the graph."
+  },
+  {
+   "id": "apq11",
+   "style": "uncertainty",
+   "topic": "5.1.4",
+   "title": "Amount of gas from p, V and T",
+   "stem": "A sealed syringe contains air. The student records:\npressure p = 152 ± 2 kPa\nvolume V = (2.40 ± 0.05) × 10⁻³ m³\ntemperature θ = 21.0 ± 0.5 °C",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the amount of gas n in moles.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the absolute uncertainty in n.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 0.149 mol (b) ± 0.005 mol (3.6%)",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "T = 21.0 + 273 = 294 K; n = pV/RT",
+     "guidance": "Not T = 21 in pV = nRT"
+    },
+    {
+     "code": "A1",
+     "point": "n = 152 × 10³ × 2.40 × 10⁻³ / (8.31 × 294) = 0.149 mol",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "% uncertainties: p 1.3%, V 2.1%, T 0.17% (0.5/294)",
+     "guidance": "Not 0.5/21 = 2.4%: the % uncertainty in T must use kelvin"
+    },
+    {
+     "code": "A1",
+     "point": "total 3.6% so Δn = ± 0.005 mol",
+     "guidance": "allow ± 0.0053; quote to 1 or 2 s.f."
+    }
+   ],
+   "working": [
+    "T = 294.15 K; n = 0.1492 mol",
+    "%p = 1.316; %V = 2.083; %T = 0.170; total = 3.569%",
+    "Δn = 0.00533 mol",
+    "Celsius error would give %T = 2.38%"
+   ],
+   "why": "Turn the temperature into kelvin before you find its percentage uncertainty."
+  },
+  {
+   "id": "apq12",
+   "style": "uncertainty",
+   "topic": "5.4.3",
+   "title": "Planet mass from its moon’s orbit",
+   "stem": "A moon orbits a distant planet in a circular orbit of radius r = 3.85 × 10⁸ m (± 2.0%) with period T = 9.60 days (± 1.0%).",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the mass of the planet.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the absolute uncertainty in the mass.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 4.91 × 10²⁵ kg (b) ± 4 × 10²⁴ kg (8%)",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "GMm/r² = m(4π²/T²)r ⇒ M = 4π²r³/(GT²) with T in seconds",
+     "guidance": "Not T in days"
+    },
+    {
+     "code": "A1",
+     "point": "M = 4.91 × 10²⁵ kg",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "% in M = 3 × 2.0% + 2 × 1.0%",
+     "guidance": "Not 2.0% + 1.0%: multiply each by its power"
+    },
+    {
+     "code": "A1",
+     "point": "= 8%, so ΔM = ± 4 × 10²⁴ kg",
+     "guidance": "ecf from (a)"
+    }
+   ],
+   "working": [
+    "T = 9.60 × 86 400 = 8.294 × 10⁵ s",
+    "M = 4π² × (3.85 × 10⁸)³ / (6.67 × 10⁻¹¹ × (8.294 × 10⁵)²) = 4.91 × 10²⁵ kg",
+    "%M = 6 + 2 = 8%; ΔM = 3.93 × 10²⁴ kg"
+   ],
+   "why": "Multiply each percentage uncertainty by the power of that quantity, then add them."
+  },
+  {
+   "id": "apq13",
+   "style": "uncertainty",
+   "topic": "5.3.1",
+   "title": "Spring constant from a worst-fit line",
+   "stem": "A student times oscillations of masses m on a spring and plots T² against m. The best-fit line has gradient 1.58 s² kg⁻¹. The steepest acceptable line through the error bars has gradient 1.70 s² kg⁻¹.\nT = 2π√(m/k).",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Determine the spring constant k.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the absolute uncertainty in k and write k with its uncertainty.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 25.0 N m⁻¹ (b) ± 1.9 N m⁻¹; k = 25.0 ± 1.9 N m⁻¹",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "T² = (4π²/k)m so gradient = 4π²/k",
+     "guidance": "Not gradient = k"
+    },
+    {
+     "code": "A1",
+     "point": "k = 4π²/1.58 = 25.0 N m⁻¹",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "% uncertainty = (1.70 − 1.58)/1.58 × 100 = 7.6%",
+     "guidance": "Not dividing by the worst gradient; allow using k from the worst line: 25.0 − 23.2 = 1.8 N m⁻¹"
+    },
+    {
+     "code": "A1",
+     "point": "Δk = ± 1.9 N m⁻¹; k = 25.0 ± 1.9 N m⁻¹",
+     "guidance": "value and uncertainty to the same decimal places"
+    }
+   ],
+   "working": [
+    "k = 4π²/1.58 = 24.986 N m⁻¹",
+    "worst k = 4π²/1.70 = 23.223",
+    "%Δ = 0.12/1.58 = 7.59%; Δk = 1.898"
+   ],
+   "why": "Divide the difference between the gradients by the best gradient, not by the worst one."
+  },
+  {
+   "id": "apq14",
+   "style": "uncertainty",
+   "topic": "4.4.3",
+   "title": "Wavelength from a double slit",
+   "stem": "Laser light passes through a double slit of separation a = 0.50 ± 0.01 mm onto a screen D = 2.400 ± 0.005 m away. The distance across 10 fringe spacings is 28.6 ± 0.5 mm.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the wavelength.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the absolute uncertainty in the wavelength.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 596 nm (b) ± 24 nm",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "x = 28.6/10 = 2.86 mm; λ = ax/D",
+     "guidance": "Not using 28.6 mm as x; Not 28.6/11 (11 fringes span 10 spacings)"
+    },
+    {
+     "code": "A1",
+     "point": "λ = 5.96 × 10⁻⁷ m (596 nm)",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "% = 2.0% + 0.21% + 1.75% = 4.0%",
+     "guidance": "the % uncertainty in x equals that in 10x"
+    },
+    {
+     "code": "A1",
+     "point": "Δλ = ± 24 nm",
+     "guidance": "allow ± 20 nm"
+    }
+   ],
+   "working": [
+    "λ = 0.50 × 10⁻³ × 2.86 × 10⁻³ / 2.400 = 5.958 × 10⁻⁷ m",
+    "% = 2.00 + 0.208 + 1.748 = 3.957%",
+    "Δλ = 23.57 nm"
+   ],
+   "why": "Count the gaps between fringes, not the fringes themselves."
+  },
+  {
+   "id": "apq15",
+   "style": "uncertainty",
+   "topic": "3.1.2",
+   "title": "Does the measured g agree?",
+   "stem": "A steel ball is released from rest and falls h = 1.200 ± 0.002 m. An electronic timer gives a mean fall time t = 0.497 ± 0.005 s.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate g and its absolute uncertainty.",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "text": "State whether the result agrees with 9.81 m s⁻², with a reason.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) g = 9.72 ± 0.21 m s⁻² (b) Yes: the range 9.51 to 9.93 m s⁻² includes 9.81.",
+   "scheme": [
+    {
+     "code": "A1",
+     "point": "g = 2h/t² = 9.72 m s⁻²",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "% in g = 0.17% + 2 × 1.0% = 2.2%",
+     "guidance": "Not adding 1% once for t: t is squared"
+    },
+    {
+     "code": "A1",
+     "point": "Δg = ± 0.21 m s⁻²",
+     "guidance": "allow ± 0.2"
+    },
+    {
+     "code": "B1",
+     "point": "9.81 lies inside g ± Δg, so the result agrees",
+     "guidance": "Not a percentage difference alone: compare with the uncertainty range"
+    }
+   ],
+   "working": [
+    "g = 2 × 1.200 / 0.497² = 9.7162",
+    "% = 0.167 + 2 × 1.006 = 2.179%",
+    "Δg = 0.212; range 9.505 to 9.928"
+   ],
+   "why": "To say whether a value agrees, check whether it lies inside your range of uncertainty."
+  },
+  {
+   "id": "apq16",
+   "style": "linearise",
+   "topic": "6.1.3",
+   "title": "A discharging capacitor",
+   "stem": "A capacitor discharges through a 47.0 kΩ resistor.\nt / s: 0, 10, 20, 30, 40, 50, 60\nV / V: 8.86, 6.45, 4.71, 3.42, 2.51, 1.84, 1.35",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable straight-line graph, and what its gradient and y-intercept give.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Use the data to determine the capacitance C.",
+     "marks": 3
+    }
+   ],
+   "answer": "(a) ln V = ln V₀ − t/CR, gradient = −1/CR (b) gradient ≈ −0.0314 s⁻¹, C ≈ 680 μF",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "V = V₀e^(−t/CR) ⇒ ln V = −(1/CR)t + ln V₀, compared with y = mx + c",
+     "guidance": "Not comparing with y = mx; Not starting from the charging equation"
+    },
+    {
+     "code": "B1",
+     "point": "gradient = −1/CR; intercept = ln V₀",
+     "guidance": "must state the minus sign"
+    },
+    {
+     "code": "C1",
+     "point": "ln V values: 2.182, 1.864, 1.550, 1.230, 0.920, 0.610, 0.300",
+     "guidance": "allow 2 d.p."
+    },
+    {
+     "code": "C1",
+     "point": "gradient from a large triangle on the line ≈ −0.0314 s⁻¹ (range −0.0305 to −0.0320)",
+     "guidance": "Not gradient from two table rows"
+    },
+    {
+     "code": "A1",
+     "point": "C = −1/(gradient × 47.0 × 10³) = 680 μF (660 to 700 μF)",
+     "guidance": "ecf from gradient"
+    }
+   ],
+   "working": [
+    "ln V: 2.1815, 1.8641, 1.5497, 1.2296, 0.9203, 0.6098, 0.3001",
+    "least-squares gradient = −0.03137 s⁻¹, intercept = 2.1774",
+    "C = 1/(0.03137 × 47 000) = 6.783 × 10⁻⁴ F"
+   ],
+   "why": "Write your equation directly above y = mx + c, so you do not lose the minus sign in the gradient."
+  },
+  {
+   "id": "apq17",
+   "style": "linearise",
+   "topic": "5.4.3",
+   "title": "Five moons",
+   "stem": "Five moons orbit the same planet in circular orbits.\nr / m: 1.8 × 10⁸, 2.9 × 10⁸, 4.4 × 10⁸, 6.5 × 10⁸, 9.7 × 10⁸\nT / s: 6.57 × 10⁴, 1.34 × 10⁵, 2.51 × 10⁵, 4.51 × 10⁵, 8.22 × 10⁵\nIt is suggested that T = krⁿ.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable straight-line graph, and what its gradient and y-intercept give.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine n.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Given k = 2π/√(GM), determine the mass M of the planet.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) lg T = n lg r + lg k; gradient n, intercept lg k (b) n = 1.50 ≈ 1.5 (c) k = 10^(−7.57); M ≈ 8.2 × 10²⁶ kg",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "lg T = n lg r + lg k compared with y = mx + c",
+     "guidance": "Not ln on one axis and lg on the other"
+    },
+    {
+     "code": "B1",
+     "point": "gradient = n; y-intercept = lg k",
+     "guidance": "allow intercept found by substituting a point, since the axis does not reach 0"
+    },
+    {
+     "code": "B1",
+     "point": "n = 1.50 (1.48 to 1.52)",
+     "guidance": "Not 2/3: the gradient is lg T over lg r"
+    },
+    {
+     "code": "C1",
+     "point": "lg k = −7.57, so k = 10^(−7.57) = 2.7 × 10⁻⁸ (unit s m^(−3/2))",
+     "guidance": "Not k = e^(intercept): these are lg axes"
+    },
+    {
+     "code": "A1",
+     "point": "M = 4π²/(Gk²) = 8.2 × 10²⁶ kg",
+     "guidance": "allow 7.6 to 8.4 × 10²⁶ kg"
+    }
+   ],
+   "working": [
+    "lg r: 8.255, 8.462, 8.643, 8.813, 8.987",
+    "lg T: 4.818, 5.127, 5.400, 5.654, 5.915",
+    "gradient = 1.5007; intercept = −7.5719",
+    "k = 2.680 × 10⁻⁸; M = 8.241 × 10²⁶ kg"
+   ],
+   "why": "If you took lg, undo it with 10 to the power, not with e to the power."
+  },
+  {
+   "id": "apq18",
+   "style": "linearise",
+   "topic": "6.4.3",
+   "title": "Count rate from a short-lived source",
+   "stem": "A Geiger–Muller tube measures the count rate C from a short-lived source. The background count rate is 0.40 s⁻¹.\nt / s: 0, 60, 120, 180, 240, 300, 360\nC / s⁻¹: 12.32, 9.49, 7.26, 5.55, 4.39, 3.43, 2.71",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the background must be subtracted before taking logs.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Plot a suitable straight-line graph and use it to find the decay constant and the half-life.",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Use the intercept to find the corrected count rate at t = 0.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) Only the source count decays exponentially; ln(C) of the total is not linear (b) λ ≈ 4.6 × 10⁻³ s⁻¹, t½ ≈ 150 s (c) ≈ 11.9 s⁻¹",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "Background is constant and is not part of the decay; ln(C_{source} + B) is not linear in t",
+     "guidance": "Not \"for accuracy\" alone"
+    },
+    {
+     "code": "C1",
+     "point": "Corrected C: 11.92, 9.09, 6.86, 5.15, 3.99, 3.03, 2.31; ln values 2.478, 2.207, 1.926, 1.639, 1.384, 1.109, 0.837",
+     "guidance": "Not ln of the uncorrected count"
+    },
+    {
+     "code": "C1",
+     "point": "gradient = −λ ≈ −0.00456 s⁻¹",
+     "guidance": "from a large triangle"
+    },
+    {
+     "code": "A1",
+     "point": "λ = 4.6 × 10⁻³ s⁻¹; t½ = ln 2/λ = 150 s (145 to 155 s)",
+     "guidance": "ecf"
+    },
+    {
+     "code": "B1",
+     "point": "intercept ≈ 2.48, C₀ = e^(2.48) = 11.9 s⁻¹",
+     "guidance": "Not quoting the intercept 2.48 itself as C₀"
+    }
+   ],
+   "working": [
+    "ln(C − 0.40): 2.4782, 2.2072, 1.9257, 1.6390, 1.3838, 1.1086, 0.8372",
+    "gradient = −0.004561; intercept = 2.4752",
+    "λ = 4.561 × 10⁻³ s⁻¹; t½ = 151.98 s; C₀ = 11.884 s⁻¹"
+   ],
+   "why": "Take off the background first, then the logs, then use e to the power of the intercept to get the starting count rate."
+  },
+  {
+   "id": "apq19",
+   "style": "linearise",
+   "topic": "4.4.4",
+   "title": "A resonance tube",
+   "stem": "A tube closed at the bottom is raised out of water until the air column resonates in its fundamental mode with a tuning fork of frequency f. The length of air column L is recorded.\nf / Hz: 256, 320, 384, 448, 512\nL / m: 0.323, 0.256, 0.211, 0.179, 0.155\nThe antinode forms a distance e above the open end, so λ/4 = L + e.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that L = v/(4f) − e and state which graph to plot.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the speed of sound v and the end correction e.",
+     "marks": 3
+    }
+   ],
+   "answer": "(a) λ = v/f and λ/4 = L + e ⇒ L = (v/4)(1/f) − e; plot L against 1/f (b) v ≈ 344 m s⁻¹, e ≈ 13 mm",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "v = fλ and λ = 4(L + e) ⇒ L = (v/4)(1/f) − e",
+     "guidance": "Not λ = L or λ = 2L for the fundamental of a closed tube"
+    },
+    {
+     "code": "B1",
+     "point": "Plot L (y) against 1/f (x): gradient v/4, intercept −e",
+     "guidance": "Not L against f"
+    },
+    {
+     "code": "C1",
+     "point": "1/f values: 0.00391, 0.00313, 0.00260, 0.00223, 0.00195 s",
+     "guidance": "power of ten on the axis must be handled"
+    },
+    {
+     "code": "A1",
+     "point": "gradient ≈ 86.0 m s⁻¹ so v = 4 × gradient = 344 m s⁻¹",
+     "guidance": "allow 335 to 350"
+    },
+    {
+     "code": "A1",
+     "point": "e = −intercept ≈ 0.013 m",
+     "guidance": "allow 0.010 to 0.014 m"
+    }
+   ],
+   "working": [
+    "1/f: 0.003906, 0.003125, 0.002604, 0.002232, 0.001953",
+    "gradient = 86.046; intercept = −0.01304",
+    "v = 344.18 m s⁻¹; e = 0.0130 m"
+   ],
+   "why": "Draw the fundamental first: a tube closed at one end holds a quarter of a wavelength."
+  },
+  {
+   "id": "apq20",
+   "style": "linearise",
+   "topic": "6.3.2",
+   "title": "Electrons in a fine-beam tube",
+   "stem": "Electrons accelerated through p.d. V move in a circle of radius r in a uniform magnetic field of flux density 1.20 mT.\nV / V: 150, 200, 250, 300, 350\nr / cm: 3.44, 3.98, 4.45, 4.87, 5.26",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use the physics of the acceleration and the circular path to find a suitable straight-line graph, and show what its gradient gives.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Plot a suitable graph and determine the specific charge e/m of the electron.",
+     "marks": 3
+    }
+   ],
+   "answer": "(a) eV = ½mv², Bev = mv²/r ⇒ r = mv/Be ⇒ r² = 2mV/(eB²) (b) gradient ≈ 7.91 × 10⁻⁶ m² V⁻¹, e/m ≈ 1.76 × 10¹¹ C kg⁻¹",
+   "scheme": [
+    {
+     "code": "M1",
+     "point": "eV = ½mv² so v² = 2eV/m",
+     "guidance": "Not ½mv² = V"
+    },
+    {
+     "code": "A1",
+     "point": "Bev = mv²/r ⇒ r = mv/(Be) ⇒ r² = m²v²/(B²e²) = 2mV/(eB²)",
+     "guidance": "every step needed; gradient = 2m/(eB²)"
+    },
+    {
+     "code": "C1",
+     "point": "Plot r² (in m²) against V; r² values 1.18 × 10⁻³, 1.58 × 10⁻³, 1.98 × 10⁻³, 2.37 × 10⁻³, 2.77 × 10⁻³",
+     "guidance": "Not r in cm squared as if in m²"
+    },
+    {
+     "code": "C1",
+     "point": "gradient ≈ 7.91 × 10⁻⁶ m² V⁻¹",
+     "guidance": ""
+    },
+    {
+     "code": "A1",
+     "point": "e/m = 2/(B² × gradient) = 1.76 × 10¹¹ C kg⁻¹",
+     "guidance": "allow 1.70 to 1.82 × 10¹¹"
+    }
+   ],
+   "working": [
+    "r² / m²: 1.183 × 10⁻³, 1.584 × 10⁻³, 1.980 × 10⁻³, 2.372 × 10⁻³, 2.767 × 10⁻³",
+    "gradient = 7.909 × 10⁻⁶; intercept = −5.00 × 10⁻⁹",
+    "e/m = 2/((1.20 × 10⁻³)² × 7.909 × 10⁻⁶) = 1.756 × 10¹¹ C kg⁻¹"
+   ],
+   "why": "Start from eV = ½mv² for the acceleration and Bev = mv²/r for the circle, then get rid of v."
+  },
+  {
+   "id": "apq21",
+   "style": "ratio",
+   "topic": "5.4.3",
+   "title": "Two satellites",
+   "stem": "Satellite A orbits a planet in a circular orbit of radius r. Satellite B orbits the same planet at radius 9r.",
+   "marks": 3,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate T_{B}/T_{A}.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate v_{B}/v_{A}.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the ratio of gravitational field strengths g_{B}/g_{A}.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 27 (b) 1/3 ≈ 0.333 (c) 1/81 ≈ 0.0123",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "T² ∝ r³ ⇒ T_{B}/T_{A} = 9^(3/2) = 27",
+     "guidance": "Not 9^(2/3) = 4.3 (cube root and square swapped); Not 729 (not square-rooted)"
+    },
+    {
+     "code": "B1",
+     "point": "v² = GM/r ⇒ v ∝ 1/√r ⇒ v_{B}/v_{A} = 1/3",
+     "guidance": "Not 3 (upside down); Not 1/9 (not square-rooted)"
+    },
+    {
+     "code": "B1",
+     "point": "g = GM/r² ⇒ g_{B}/g_{A} = 1/81",
+     "guidance": "Not 1/9"
+    }
+   ],
+   "working": [
+    "T_{B}/T_{A} = 9^(1.5) = 27",
+    "v_{B}/v_{A} = 9^(−0.5) = 0.333",
+    "Check: v = 2πr/T, so the ratio is 9/27 = 1/3",
+    "g_{B}/g_{A} = 1/9² = 0.0123"
+   ],
+   "why": "Write the proportionality first (T² ∝ r³ or v² ∝ 1/r), then put the ratio in and finish the square root."
+  },
+  {
+   "id": "apq22",
+   "style": "ratio",
+   "topic": "5.1.4",
+   "title": "r.m.s. speeds: helium and oxygen",
+   "stem": "A container holds a mixture of helium (molar mass 4.0 g mol⁻¹) and oxygen (molar mass 32 g mol⁻¹) at 27 °C.",
+   "marks": 3,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate (r.m.s. speed of helium atoms)/(r.m.s. speed of oxygen molecules).",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "The mixture is heated to 327 °C. Calculate (new r.m.s. speed of helium)/(old r.m.s. speed of helium).",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 2.83 (b) 1.41",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "Same T so same mean KE: ½mc² equal ⇒ c ∝ 1/√m ⇒ √(32/4.0) = 2.83",
+     "guidance": "Not 8 (not square-rooted); Not 0.354 (reciprocal)"
+    },
+    {
+     "code": "C1",
+     "point": "c_{rms} ∝ √T with T in kelvin: 300 K and 600 K",
+     "guidance": "Not √(327/27) = 3.48: kelvin needed"
+    },
+    {
+     "code": "A1",
+     "point": "ratio = √(600/300) = 1.41",
+     "guidance": "allow √2"
+    }
+   ],
+   "working": [
+    "√8 = 2.8284",
+    "√(600.15/300.15) = 1.4140",
+    "Celsius slip: √(327/27) = 3.480"
+   ],
+   "why": "Use kelvin, and take the square root to go from mean square speed to r.m.s. speed."
+  },
+  {
+   "id": "apq23",
+   "style": "ratio",
+   "topic": "6.1.2",
+   "title": "Sharing charge between two capacitors",
+   "stem": "A 220 μF capacitor is charged to 12.0 V, disconnected from the supply, then connected across an identical uncharged 220 μF capacitor.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State the final p.d. across each capacitor, with a reason.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate (total energy stored after)/(energy stored before).",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Suggest what happened to the missing energy.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 6.0 V: charge 2.64 × 10⁻³ C is conserved and shared over 440 μF (b) 7.92 mJ / 15.84 mJ = 0.50 (c) transferred as heat in the connecting wires (and some as e.m. radiation) as charge flowed",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "Q = CV = 2.64 × 10⁻³ C is conserved; parallel C = 440 μF so V = Q/C = 6.0 V",
+     "guidance": "Not combining capacitors with resistor rules"
+    },
+    {
+     "code": "C1",
+     "point": "before: ½ × 220 × 10⁻⁶ × 12.0² = 15.84 mJ; after: 2 × ½ × 220 × 10⁻⁶ × 6.0² = 7.92 mJ",
+     "guidance": "Not ½C(ΔV)² with ΔV = 6.0 V"
+    },
+    {
+     "code": "A1",
+     "point": "ratio = 0.50",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "Energy dissipated (thermal) in the resistance of the wires as current flowed",
+     "guidance": "allow radiated as electromagnetic waves"
+    }
+   ],
+   "working": [
+    "Q = 2.640 × 10⁻³ C; V = Q/(2C) = 6.0 V",
+    "E₁ = 1.584 × 10⁻² J; E₂ = 7.920 × 10⁻³ J; ratio = 0.50"
+   ],
+   "why": "Use the actual p.d. in ½CV², never the change in p.d."
+  },
+  {
+   "id": "apq24",
+   "style": "ratio",
+   "topic": "6.2.4",
+   "title": "Closest approach: alpha versus proton",
+   "stem": "Alpha particles of kinetic energy 5.0 MeV are fired head-on at gold nuclei (Z = 79) and at silver nuclei (Z = 47).",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate (distance of closest approach to gold)/(distance of closest approach to silver).",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Protons of the same kinetic energy are fired at gold. Calculate (closest approach for protons)/(closest approach for alphas).",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "In another experiment, alpha particles of kinetic energy 4.0 MeV are fired head-on at silver nuclei. Calculate their distance of closest approach.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 1.68 (b) 0.5 (c) 3.4 × 10⁻¹⁴ m",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "KE = Qq/4πε₀d so d ∝ Q (nuclear charge) ⇒ 79/47 = 1.68",
+     "guidance": "Not using mass numbers"
+    },
+    {
+     "code": "B1",
+     "point": "d ∝ q of the projectile: proton charge e, alpha 2e ⇒ ratio 1/2",
+     "guidance": "Not giving the alpha a charge of e"
+    },
+    {
+     "code": "C1",
+     "point": "4.0 MeV = 4.0 × 10⁶ × 1.60 × 10⁻¹⁹ = 6.4 × 10⁻¹³ J; d = (2e)(47e)/(4πε₀ × KE)",
+     "guidance": "Not r² in the potential energy"
+    },
+    {
+     "code": "A1",
+     "point": "d = 3.4 × 10⁻¹⁴ m",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "79/47 = 1.681",
+    "KE = 6.40 × 10⁻¹³ J",
+    "d = 2 × 47 × (1.60 × 10⁻¹⁹)² / (4π × 8.85 × 10⁻¹² × 6.40 × 10⁻¹³) = 3.38 × 10⁻¹⁴ m"
+   ],
+   "why": "For closest approach use the potential energy equation, which has r and not r², and give the alpha particle a charge of 2e."
+  },
+  {
+   "id": "apq25",
+   "style": "ratio",
+   "topic": "4.4.1",
+   "title": "Intensity and amplitude of a spreading wave",
+   "stem": "A small loudspeaker emits sound equally in all directions in open air. Ignore absorption.",
+   "marks": 3,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate (intensity at 6.0 m)/(intensity at 2.0 m).",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate (amplitude at 6.0 m)/(amplitude at 2.0 m).",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "The power is doubled. Calculate the new amplitude at 2.0 m as a multiple of the old.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 1/9 ≈ 0.111 (b) 1/3 ≈ 0.333 (c) √2 ≈ 1.41",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "I = P/4πr² ⇒ I ∝ 1/r² ⇒ (2/6)² = 1/9",
+     "guidance": "Not πr² for the area"
+    },
+    {
+     "code": "B1",
+     "point": "I ∝ A² ⇒ A ∝ 1/r ⇒ 1/3",
+     "guidance": "Not 1/9 for amplitude"
+    },
+    {
+     "code": "B1",
+     "point": "I doubles so A increases by √2",
+     "guidance": "Doubling the amplitude would make the intensity four times as big"
+    }
+   ],
+   "working": [
+    "(2.0/6.0)² = 0.1111",
+    "√(0.1111) = 0.3333",
+    "√2 = 1.414"
+   ],
+   "why": "Intensity goes as amplitude squared, so double the intensity needs only √2 times the amplitude."
+  },
+  {
+   "id": "apq26",
+   "style": "show-that",
+   "topic": "5.4.3",
+   "title": "A stationary orbit around Mars",
+   "stem": "Mars has mass 6.42 × 10²³ kg and rotates once every 88 640 s.\nShow that a satellite that stays above one point on the Martian equator must orbit at a radius of about 2.0 × 10⁷ m.",
+   "marks": 3,
+   "answer": "r = 2.04 × 10⁷ m",
+   "scheme": [
+    {
+     "code": "M1",
+     "point": "GMm/r² = m(2π/T)²r ⇒ r³ = GMT²/4π²",
+     "guidance": "Not T = one Mars year; period must equal Mars’s rotation period"
+    },
+    {
+     "code": "C1",
+     "point": "T = 88 640 s substituted correctly",
+     "guidance": "Not hours or days"
+    },
+    {
+     "code": "A1",
+     "point": "r = (6.67 × 10⁻¹¹ × 6.42 × 10²³ × 88 640² / 4π²)^(1/3) = 2.04 × 10⁷ m",
+     "guidance": "must give more s.f. than 2.0; Not square root instead of cube root"
+    }
+   ],
+   "working": [
+    "r³ = 8.522 × 10²¹ m³",
+    "r = 2.043 × 10⁷ m"
+   ],
+   "why": "Take a cube root at the end, and use the time for one rotation of the planet, not its year."
+  },
+  {
+   "id": "apq27",
+   "style": "show-that",
+   "topic": "6.4.4",
+   "title": "Binding energy per nucleon of lithium-7",
+   "stem": "Mass of a ⁷₃Li nucleus = 7.014357 u; proton mass = 1.007276 u; neutron mass = 1.008665 u; 1 u is equivalent to 931.5 MeV.\nShow that the binding energy per nucleon of lithium-7 is about 5.6 MeV.",
+   "marks": 3,
+   "answer": "Δm = 0.042131 u; BE = 39.25 MeV; per nucleon = 5.61 MeV",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "Δm = 3(1.007276) + 4(1.008665) − 7.014357 = 0.042131 u",
+     "guidance": "Not rounding the masses before subtracting"
+    },
+    {
+     "code": "C1",
+     "point": "BE = 0.042131 × 931.5 = 39.25 MeV",
+     "guidance": "allow via kg and c² then convert"
+    },
+    {
+     "code": "A1",
+     "point": "BE per nucleon = 39.25/7 = 5.61 MeV",
+     "guidance": "Not dividing by 3 (protons only); must show more s.f. than 5.6"
+    }
+   ],
+   "working": [
+    "3 × 1.007276 = 3.021828; 4 × 1.008665 = 4.034660",
+    "Δm = 0.042131 u; BE = 39.245 MeV; /7 = 5.6064 MeV"
+   ],
+   "why": "Keep every decimal place until you have subtracted the masses."
+  },
+  {
+   "id": "apq28",
+   "style": "show-that",
+   "topic": "5.3.1",
+   "title": "Speed of a tuning-fork prong",
+   "stem": "The tip of a prong of a 440 Hz tuning fork moves with simple harmonic motion of amplitude 0.50 mm.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the maximum speed of the tip is about 1.4 m s⁻¹.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the maximum acceleration of the tip.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 1.38 m s⁻¹ (b) 3.8 × 10³ m s⁻²",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "ω = 2πf = 2765 rad s⁻¹",
+     "guidance": "Not using f in place of ω"
+    },
+    {
+     "code": "A1",
+     "point": "v_{max} = ωA = 2765 × 0.50 × 10⁻³ = 1.38 m s⁻¹",
+     "guidance": "Not A in mm; must show 1.38"
+    },
+    {
+     "code": "C1",
+     "point": "a_{max} = ω²A",
+     "guidance": "Not forgetting to square ω"
+    },
+    {
+     "code": "A1",
+     "point": "a_{max} = 3.8 × 10³ m s⁻²",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "ω = 2764.60 rad s⁻¹",
+    "v = 1.3823 m s⁻¹",
+    "a = 3.821 × 10³ m s⁻²"
+   ],
+   "why": "Square ω for acceleration but not for speed, and change mm to m first."
+  },
+  {
+   "id": "apq29",
+   "style": "show-that",
+   "topic": "3.5.1",
+   "title": "Force from a water jet on a wall",
+   "stem": "A hose delivers a horizontal jet of water of diameter 1.8 cm at 12 m s⁻¹. The water hits a wall and runs down it with no horizontal speed. Density of water = 1000 kg m⁻³.\nShow that the force of the jet on the wall is about 37 N.",
+   "marks": 3,
+   "answer": "mass per second = 3.05 kg s⁻¹; F = (Δm/Δt)v = 36.6 N",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "A = π(0.009)² = 2.54 × 10⁻⁴ m²",
+     "guidance": "Not using the diameter as the radius"
+    },
+    {
+     "code": "C1",
+     "point": "mass per second = ρAv = 3.05 kg s⁻¹",
+     "guidance": ""
+    },
+    {
+     "code": "A1",
+     "point": "F = rate of change of momentum = 3.05 × 12 = 36.6 N",
+     "guidance": "Not F = ma with the mass flow rate; must show more s.f. than 37"
+    }
+   ],
+   "working": [
+    "A = 2.545 × 10⁻⁴ m²",
+    "ṁ = 1000 × 2.545 × 10⁻⁴ × 12 = 3.0536 kg s⁻¹",
+    "F = 36.644 N"
+   ],
+   "why": "When matter flows, find the mass per second and multiply by the change in velocity."
+  },
+  {
+   "id": "apq30",
+   "style": "show-that",
+   "topic": "4.3.3",
+   "title": "Thermistor resistance in a sensor",
+   "stem": "A thermistor and a 2.2 kΩ fixed resistor are in series across a 5.0 V supply of negligible internal resistance. The output is taken across the fixed resistor.\nShow that the output is 3.0 V when the thermistor resistance is about 1.5 kΩ, and state whether the output rises or falls as the thermistor warms (NTC).",
+   "marks": 3,
+   "answer": "R_{th} = 1470 Ω; output rises as temperature rises",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "p.d. across thermistor = 5.0 − 3.0 = 2.0 V; I = 3.0/2200",
+     "guidance": "or ratio: R_{th}/2200 = 2.0/3.0"
+    },
+    {
+     "code": "A1",
+     "point": "R_{th} = 2.0/(1.364 × 10⁻³) = 1470 Ω",
+     "guidance": "must show 1470 or 1.47 kΩ"
+    },
+    {
+     "code": "B1",
+     "point": "NTC: R_{th} falls when warmed, so it takes a smaller share of the p.d. and the output across the fixed resistor rises",
+     "guidance": "Not \"more current flows\" as the whole reason"
+    }
+   ],
+   "working": [
+    "I = 1.364 × 10⁻³ A",
+    "R_{th} = 1466.7 Ω"
+   ],
+   "why": "Say which resistance changes and how the share of the p.d. changes, not just that the current goes up."
+  },
+  {
+   "id": "apq31",
+   "style": "mcq",
+   "topic": "5.2.2",
+   "title": "Contact force at the bottom of a loop",
+   "stem": "A 60 kg passenger in a roller-coaster car passes the lowest point of a vertical circular loop of radius 8.0 m at 14.0 m s⁻¹.\nWhat is the normal contact force of the seat on the passenger?",
+   "marks": 1,
+   "options": [
+    "A 589 N",
+    "B 881 N",
+    "C 1470 N",
+    "D 2060 N"
+   ],
+   "answer": "D",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "D",
+     "guidance": "N − mg = mv²/r ⇒ N = 60(9.81 + 14.0²/8.0) = 2060 N; Not N = mv²/r alone"
+    }
+   ],
+   "working": [
+    "mg = 60 × 9.81 = 589 N",
+    "mv²/r = 60 × 14.0²/8.0 = 1470 N",
+    "N = 1470 + 589 = 2060 N"
+   ],
+   "explain": "D is right: the resultant N − mg points up towards the centre, so N = mv²/r + mg = 2060 N. A is only the weight. B is mv²/r − mg, a sign error that would be right at the top of the loop. C is the centripetal force alone, which leaves out the weight.",
+   "why": "At the bottom of a circle the contact force must hold up the weight and also provide the centripetal force."
+  },
+  {
+   "id": "apq32",
+   "style": "mcq",
+   "topic": "6.2.1",
+   "title": "Field midway between +Q and −Q",
+   "stem": "Point charges +Q and −Q are a distance 2d apart in a vacuum.\nWhat is the electric field strength at the midpoint between them?",
+   "marks": 1,
+   "options": [
+    "A zero",
+    "B Q/(4πε₀d²) towards −Q",
+    "C 2Q/(4πε₀d²) towards +Q",
+    "D 2Q/(4πε₀d²) towards −Q"
+   ],
+   "answer": "D",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "D",
+     "guidance": "both fields point away from +Q and towards −Q, so they add; Not zero (that is the case for two equal like charges or two equal masses)"
+    }
+   ],
+   "working": [
+    "Field from each charge = Q/(4πε₀d²), and both point towards −Q",
+    "E = 2 × Q/(4πε₀d²)"
+   ],
+   "explain": "D is right: the field points away from +Q and towards −Q, so the two fields are in the same direction and add. A is true midway between two equal like charges. B counts only one of the charges. C has the right size, but a positive test charge would be pushed away from +Q.",
+   "why": "Draw both field arrows at the point before you decide whether they add or cancel."
+  },
+  {
+   "id": "apq33",
+   "style": "mcq",
+   "topic": "6.4.2",
+   "title": "Beta-minus decay at quark level",
+   "stem": "Which describes beta-minus decay at the quark level?",
+   "marks": 1,
+   "options": [
+    "A u → d + e⁻ + ν̄",
+    "B d → u + e⁻ + ν̄",
+    "C d → u + e⁻ + ν",
+    "D d → u + e⁺ + ν"
+   ],
+   "answer": "B",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "B",
+     "guidance": "charge: −⅓ = +⅔ − 1; lepton number: 0 = +1 − 1, so it is an antineutrino"
+    }
+   ],
+   "working": [
+    "Charge: −⅓ = +⅔ − 1, so it balances",
+    "Lepton number: 0 = +1 − 1, so an antineutrino is needed"
+   ],
+   "explain": "B is right: a down quark becomes an up quark, and both charge and lepton number balance. A starts from an up quark, so charge is not conserved. C has a neutrino, which makes the lepton number +2 instead of 0. D emits a positron, so charge is not conserved.",
+   "why": "Check charge first and lepton number second."
+  },
+  {
+   "id": "apq34",
+   "style": "mcq",
+   "topic": "5.5.2",
+   "title": "Star temperature from Wien’s law",
+   "stem": "The Sun (surface temperature 5800 K) has a peak emission wavelength of 500 nm. Star X has a peak wavelength of 290 nm.\nWhat is the surface temperature of star X?",
+   "marks": 1,
+   "options": [
+    "A 3400 K",
+    "B 7620 K",
+    "C 10 000 K",
+    "D 17 200 K"
+   ],
+   "answer": "C",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "C",
+     "guidance": "λ_{max} ∝ 1/T, so T = 5800 × 500/290 = 10 000 K"
+    }
+   ],
+   "working": [
+    "T = 5800 × 500/290 = 10 000 K"
+   ],
+   "explain": "C is right: λ_{max}T is constant, so T = 5800 × 500/290 = 10 000 K. A turns the ratio upside down, as if a hotter star had a longer peak wavelength. B takes the square root of the ratio. D squares it.",
+   "why": "A hotter star peaks at a shorter wavelength, so check that your answer goes the right way."
+  },
+  {
+   "id": "apq35",
+   "style": "mcq",
+   "topic": "6.3.3",
+   "title": "When is a generator e.m.f. largest?",
+   "stem": "A flat rectangular coil rotates at constant angular speed in a uniform magnetic field, about an axis perpendicular to the field.\nWhen is the induced e.m.f. greatest?",
+   "marks": 1,
+   "options": [
+    "A when the plane of the coil is parallel to the field",
+    "B when the plane of the coil is perpendicular to the field",
+    "C when the plane of the coil is at 45° to the field",
+    "D the e.m.f. is the same at all positions"
+   ],
+   "answer": "A",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "A",
+     "guidance": "flux linkage is zero but changing at its greatest rate; Not B, where the flux linkage is greatest but the e.m.f. is zero"
+    }
+   ],
+   "working": [
+    "Nφ = BAN cos ωt and ε = BANω sin ωt",
+    "ε is greatest when cos ωt = 0, which is when the plane of the coil is parallel to the field"
+   ],
+   "explain": "A is right: the flux linkage is zero at this moment, but it is changing fastest. B is the common trap: the flux linkage is greatest there, but for a moment it is not changing, so the e.m.f. is zero. C is part way between the two. D would need the flux linkage to change at a steady rate, but it follows a cosine curve.",
+   "why": "E.m.f. depends on how fast the flux linkage changes, not on how big it is."
+  },
+  {
+   "id": "apq36",
+   "style": "mcq",
+   "topic": "2.1.2",
+   "title": "Base units of G",
+   "stem": "What are the S.I. base units of the gravitational constant G?",
+   "marks": 1,
+   "options": [
+    "A kg m³ s⁻²",
+    "B kg⁻¹ m³ s⁻²",
+    "C kg⁻² m³ s⁻²",
+    "D kg⁻¹ m² s⁻²"
+   ],
+   "answer": "B",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "B",
+     "guidance": "G = Fr²/(Mm), so the unit is (kg m s⁻²)(m²)/(kg²)"
+    }
+   ],
+   "working": [
+    "F = GMm/r², so G = Fr²/(Mm)",
+    "Unit: (kg m s⁻²) × m² ÷ kg²",
+    "= kg⁻¹ m³ s⁻²"
+   ],
+   "explain": "B is right: G = Fr²/(Mm) has the unit N m² kg⁻², and N = kg m s⁻². A divides by one mass and not two. C forgets the kg inside the newton. D leaves out the m inside the newton.",
+   "why": "Rearrange an equation you know for the constant, then replace every unit with base units."
+  },
+  {
+   "id": "apq37",
+   "style": "mcq",
+   "topic": "4.5.1",
+   "title": "Photons per second from a laser",
+   "stem": "A laser pointer emits light of wavelength 650 nm with an output power of 1.0 mW.\nHow many photons does it emit per second?",
+   "marks": 1,
+   "options": [
+    "A 3.1 × 10⁻¹⁹",
+    "B 4.6 × 10¹⁴",
+    "C 3.3 × 10¹⁵",
+    "D 3.3 × 10¹⁸"
+   ],
+   "answer": "C",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "C",
+     "guidance": "E = hc/λ = 3.06 × 10⁻¹⁹ J; N = P/E = 3.3 × 10¹⁵ s⁻¹; Not the photon frequency (B) as the number per second"
+    }
+   ],
+   "working": [
+    "E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸/(650 × 10⁻⁹) = 3.06 × 10⁻¹⁹ J",
+    "number per second = 1.0 × 10⁻³/(3.06 × 10⁻¹⁹) = 3.27 × 10¹⁵"
+   ],
+   "explain": "C is right: divide the power by the energy of one photon. A is the energy of one photon in joules. B is the frequency of the light, not a number of photons. D uses 1.0 W instead of 1.0 mW.",
+   "why": "Find the energy of one photon first, then divide the power by it."
+  },
+  {
+   "id": "apq38",
+   "style": "exponential",
+   "topic": "6.4.3",
+   "title": "Carbon dating a wooden tool",
+   "stem": "Living wood has a carbon-14 activity of 0.250 Bq per gram of carbon. Carbon from an ancient wooden tool has an activity of 0.105 Bq per gram. The half-life of carbon-14 is 5730 years. 1 year = 3.16 × 10⁷ s.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the decay constant of carbon-14 in s⁻¹.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the number of carbon-14 nuclei in 1.0 g of carbon from living wood.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the age of the tool in years.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 3.83 × 10⁻¹² s⁻¹ (b) 6.5 × 10¹⁰ (c) 7170 years",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "λ = ln 2/(5730 × 3.16 × 10⁷) = 3.83 × 10⁻¹² s⁻¹",
+     "guidance": "Not λ in years⁻¹ when A is in Bq"
+    },
+    {
+     "code": "C1",
+     "point": "A = λN ⇒ N = A/λ",
+     "guidance": "λ must be in s⁻¹ because Bq = s⁻¹"
+    },
+    {
+     "code": "A1",
+     "point": "N = 0.250/(3.83 × 10⁻¹²) = 6.5 × 10¹⁰",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "A = A₀e^(−λt) ⇒ t = ln(A₀/A)/λ",
+     "guidance": "Not ln(A/A₀) with the minus sign dropped; Not dividing logs instead of subtracting"
+    },
+    {
+     "code": "A1",
+     "point": "t = ln(0.250/0.105) × 5730/ln 2 = 7170 years",
+     "guidance": "allow from λ in s⁻¹ then converted: 2.27 × 10¹¹ s"
+    }
+   ],
+   "working": [
+    "λ = 0.6931/(1.811 × 10¹¹) = 3.828 × 10⁻¹² s⁻¹",
+    "N = 6.531 × 10¹⁰",
+    "ln(0.250/0.105) = 0.8675; t = 0.8675/0.6931 × 5730 = 7170 years"
+   ],
+   "why": "Use λ in s⁻¹ whenever the activity is in Bq, and change the age to years at the end."
+  },
+  {
+   "id": "apq39",
+   "style": "exponential",
+   "topic": "6.1.3",
+   "title": "Charging to 90%",
+   "stem": "An uncharged 470 μF capacitor is connected in series with a 22 kΩ resistor and a 6.0 V supply of negligible internal resistance at t = 0.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the time constant.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the time for the p.d. across the capacitor to reach 5.4 V.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the current at that moment.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 10.3 s (b) 23.8 s (c) 27 μA",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "τ = CR = 10.3 s",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "V = V₀(1 − e^(−t/CR)) ⇒ 5.4/6.0 = 1 − e^(−t/τ) ⇒ e^(−t/τ) = 0.10",
+     "guidance": "Not V = V₀e^(−t/CR) for a charging capacitor; Not 0.9 inside the exponential"
+    },
+    {
+     "code": "A1",
+     "point": "t = τ ln 10 = 23.8 s",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "p.d. across R = 6.0 − 5.4 = 0.6 V; I = 0.6/22 000 = 27 μA",
+     "guidance": "Not 5.4/22 000: that uses the capacitor p.d. as the resistor p.d."
+    }
+   ],
+   "working": [
+    "τ = 10.3400 s",
+    "t = 10.3400 × ln 10 = 23.809 s",
+    "I = 0.60/22000 = 2.727 × 10⁻⁵ A"
+   ],
+   "why": "For charging, find the p.d. across the resistor by subtraction before you find the current."
+  },
+  {
+   "id": "apq40",
+   "style": "exponential",
+   "topic": "6.4.3",
+   "title": "Spreadsheet model of decay",
+   "stem": "A spreadsheet models a sample of 1.00 × 10⁶ nuclei with decay constant 0.020 s⁻¹ using time steps Δt = 5.0 s. Each row uses ΔN = −λNΔt to find the number left.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Complete the model to find N at t = 5.0 s, 10.0 s and 15.0 s.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the exact value of N at t = 15.0 s.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the model gives a smaller value than the exact one and state how to improve it.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 900 000; 810 000; 729 000 (b) 740 818 (c) The model uses N at the start of each step for the whole step, but N (and so the decay rate) falls during the step, so it overestimates the number decayed. Use a smaller Δt.",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "First step: ΔN = −0.020 × 1.00 × 10⁶ × 5.0 = −1.00 × 10⁵, so N = 9.00 × 10⁵",
+     "guidance": "Not subtracting the same 1.00 × 10⁵ every step"
+    },
+    {
+     "code": "A1",
+     "point": "N = 810 000 at 10.0 s and 729 000 at 15.0 s",
+     "guidance": "each step recalculates ΔN from the new N"
+    },
+    {
+     "code": "B1",
+     "point": "N = N₀e^(−λt) = 1.00 × 10⁶ × e^(−0.30) = 7.41 × 10⁵",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "Rate of decay falls during each step, but the model uses the larger starting value for the whole step, so too many decay",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "Use a smaller time step (e.g. 1.0 s or less)",
+     "guidance": "Not \"use a bigger sample\""
+    }
+   ],
+   "working": [
+    "N: 1 000 000 → 900 000 → 810 000 → 729 000",
+    "exact: 740 818",
+    "difference 11 800 (1.6%)"
+   ],
+   "why": "Work out the change again from the new N in every row; do not take off the same number each time."
+  },
+  {
+   "id": "apq41",
+   "style": "exponential",
+   "topic": "6.5.1",
+   "title": "X-rays in soft tissue",
+   "stem": "X-rays of a certain energy have an attenuation coefficient of 0.18 cm⁻¹ in soft tissue.",
+   "marks": 4,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the fraction of the intensity transmitted through 4.0 cm of tissue.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the thickness of tissue that reduces the intensity by 90%.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the half-value thickness.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 0.49 (b) 12.8 cm (c) 3.85 cm",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "I/I₀ = e^(−0.18 × 4.0) = 0.487",
+     "guidance": "Not e^(−0.18/4.0)"
+    },
+    {
+     "code": "C1",
+     "point": "reduced BY 90% means I/I₀ = 0.10, so 0.10 = e^(−0.18x)",
+     "guidance": "Not I/I₀ = 0.90 (that is reduced TO 90%)"
+    },
+    {
+     "code": "A1",
+     "point": "x = ln 10/0.18 = 12.8 cm",
+     "guidance": "x = 0.59 cm from 0.90 earns no mark here"
+    },
+    {
+     "code": "B1",
+     "point": "x½ = ln 2/0.18 = 3.85 cm",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "e^(−0.72) = 0.4868",
+    "ln 10/0.18 = 12.792 cm (wrong reading 0.90: 0.585 cm)",
+    "ln 2/0.18 = 3.851 cm"
+   ],
+   "why": "Read \"reduced by 90%\" as \"10% is left\" before you put it in the equation."
+  },
+  {
+   "id": "apq42",
+   "style": "synoptic",
+   "topic": "4.5.3",
+   "title": "Electron gun to diffraction rings",
+   "stem": "Electrons are accelerated from rest through a p.d. of 3.0 kV in an electron gun, then pass through a thin graphite film whose atomic planes are 2.13 × 10⁻¹⁰ m apart. Rings appear on a fluorescent screen.\n(Links Module 6 electric fields with Module 4 wave–particle duality.)",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the speed of the electrons.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate their de Broglie wavelength.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Treating the planes like a grating, estimate the angle of the first ring (d sin θ = λ).",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "text": "State and explain what happens to the rings when the p.d. is increased.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 3.2 × 10⁷ m s⁻¹ (b) 2.2 × 10⁻¹¹ m (c) 6.0° (d) rings get smaller: higher speed, larger momentum, shorter λ, smaller diffraction angle",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "eV = ½mv²",
+     "guidance": "Not ½mv² = V"
+    },
+    {
+     "code": "A1",
+     "point": "v = √(2 × 1.60 × 10⁻¹⁹ × 3000/(9.11 × 10⁻³¹)) = 3.2 × 10⁷ m s⁻¹",
+     "guidance": "well below c, so non-relativistic is fine"
+    },
+    {
+     "code": "C1",
+     "point": "p = mv = 3.0 × 10⁻²³ kg m s⁻¹",
+     "guidance": "Not v = c; Not the proton mass"
+    },
+    {
+     "code": "A1",
+     "point": "λ = h/p = 2.2 × 10⁻¹¹ m",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "sin θ = 2.242 × 10⁻¹¹/(2.13 × 10⁻¹⁰) ⇒ θ = 6.0°",
+     "guidance": "calculator in degrees"
+    },
+    {
+     "code": "B1",
+     "point": "Larger V ⇒ larger p ⇒ smaller λ = h/p ⇒ smaller angles, so rings shrink",
+     "guidance": "Not \"electrons have more energy so rings get bigger\""
+    }
+   ],
+   "working": [
+    "v = 3.246 × 10⁷ m s⁻¹ (10.8% of c)",
+    "p = 2.957 × 10⁻²³; λ = 2.242 × 10⁻¹¹ m",
+    "θ = 6.042°"
+   ],
+   "why": "Find the speed or momentum from eV = ½mv² first, then use λ = h/p."
+  },
+  {
+   "id": "apq43",
+   "style": "synoptic",
+   "topic": "4.2.4",
+   "title": "Kettle element and boiling water",
+   "stem": "A 230 V, 2.0 kW kettle element is a nichrome wire of diameter 0.40 mm and resistivity 1.10 × 10⁻⁶ Ω m. The kettle holds 0.80 kg of water at 15 °C. Specific heat capacity of water 4180 J kg⁻¹ K⁻¹; specific latent heat of vaporisation 2.26 × 10⁶ J kg⁻¹. Assume all the electrical energy goes into the water.\n(Links Module 4 electricity with Module 5 thermal physics.)",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the length of wire in the element.",
+     "marks": 3
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the time to bring the water to the boil.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "The kettle fails to switch off. Calculate the extra time for 0.10 kg of water to boil away.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 3.0 m (b) 142 s (c) 113 s",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "R = V²/P = 26.5 Ω",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "A = π(0.20 × 10⁻³)² = 1.26 × 10⁻⁷ m²",
+     "guidance": "Not using the diameter as the radius"
+    },
+    {
+     "code": "A1",
+     "point": "L = RA/ρ = 3.0 m",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "Pt = mcΔθ with Δθ = 85 K",
+     "guidance": ""
+    },
+    {
+     "code": "A1",
+     "point": "t = 0.80 × 4180 × 85 / 2000 = 142 s",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "t = mL/P = 0.10 × 2.26 × 10⁶ / 2000 = 113 s",
+     "guidance": "Not using c for the phase change"
+    }
+   ],
+   "working": [
+    "R = 26.450 Ω; A = 1.257 × 10⁻⁷ m²; L = 3.022 m",
+    "t₁ = 142.1 s",
+    "t₂ = 113.0 s"
+   ],
+   "why": "Halve the diameter to get the radius, and use L, not c, once the water is boiling."
+  },
+  {
+   "id": "apq44",
+   "style": "synoptic",
+   "topic": "3.5.2",
+   "title": "Sharing energy in alpha decay",
+   "stem": "A stationary polonium-210 nucleus decays to lead-206 by emitting an alpha particle. The energy released is 5.41 MeV, shared as kinetic energy between the alpha particle and the recoiling lead nucleus. Mass of an alpha particle = 6.64 × 10⁻²⁷ kg.\n(Links Module 3 momentum with Module 6 nuclear physics.)",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why the two particles move off in opposite directions with momenta of equal size.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Show that the kinetic energy of the alpha particle is about 5.3 MeV.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the speed of the alpha particle.",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Explain why all the alpha particles from this decay have the same range in air.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) momentum conserved; initial momentum zero (b) KE_{α} = 5.41 × 206/210 = 5.31 MeV (c) 1.6 × 10⁷ m s⁻¹ (d) two-body decay: momentum conservation fixes the share, so every alpha has the same KE",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "Total momentum is zero before, so it is zero after: equal and opposite momenta",
+     "guidance": "Not \"action and reaction\" alone"
+    },
+    {
+     "code": "M1",
+     "point": "E_{k} = p²/2m with equal p ⇒ E_{k} ∝ 1/m ⇒ KE_{α}/KE_{Pb} = 206/4",
+     "guidance": "Not E_{k} = ½pv with the wrong v"
+    },
+    {
+     "code": "A1",
+     "point": "KE_{α} = 5.41 × 206/210 = 5.31 MeV (recoil 0.10 MeV)",
+     "guidance": "must show more s.f. than 5.3"
+    },
+    {
+     "code": "B1",
+     "point": "v = √(2 × 5.31 × 10⁶ × 1.60 × 10⁻¹⁹/(6.64 × 10⁻²⁷)) = 1.6 × 10⁷ m s⁻¹",
+     "guidance": "Not MeV used without converting to J"
+    },
+    {
+     "code": "B1",
+     "point": "Only two products, so the energy split is fixed: same KE, same range",
+     "guidance": "allow monoenergetic"
+    }
+   ],
+   "working": [
+    "KE_{α} = 5.3070 MeV; KE_{Pb} = 0.1030 MeV",
+    "v = 1.599 × 10⁷ m s⁻¹"
+   ],
+   "why": "When two objects fly apart from rest their momenta are equal in size, so the lighter one gets more of the kinetic energy."
+  },
+  {
+   "id": "apq45",
+   "style": "synoptic",
+   "topic": "6.2.3",
+   "title": "Charged sphere hanging between plates",
+   "stem": "A small conducting sphere of mass 0.20 g hangs on an insulating thread between two vertical parallel plates 6.0 cm apart. With a p.d. of 3.0 kV across the plates, the thread hangs at 20° to the vertical.\n(Links Module 3 equilibrium with Module 6 uniform electric fields.)",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the electric field strength between the plates.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Draw a force triangle and calculate the charge on the sphere.",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the tension in the thread.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 5.0 × 10⁴ V m⁻¹ (b) 1.4 × 10⁻⁸ C (c) 2.1 × 10⁻³ N",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "E = V/d = 3000/0.060 = 5.0 × 10⁴ V m⁻¹",
+     "guidance": "Not Coulomb’s law for charge between parallel plates"
+    },
+    {
+     "code": "C1",
+     "point": "Weight, tension and electric force form a closed triangle: tan 20° = qE/mg",
+     "guidance": "Not qE = mg sin 20°, which gives 1.3 × 10⁻⁸ C"
+    },
+    {
+     "code": "C1",
+     "point": "qE = 0.20 × 10⁻³ × 9.81 × tan 20° = 7.14 × 10⁻⁴ N",
+     "guidance": "convert g to kg"
+    },
+    {
+     "code": "A1",
+     "point": "q = 1.4 × 10⁻⁸ C",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "T = mg/cos 20° = 2.1 × 10⁻³ N",
+     "guidance": "allow √((mg)² + (qE)²)"
+    }
+   ],
+   "working": [
+    "E = 5.0 × 10⁴ V m⁻¹",
+    "qE = 7.14 × 10⁻⁴ N; q = 7.14 × 10⁻⁴/(5.0 × 10⁴) = 1.43 × 10⁻⁸ C",
+    "T = 1.962 × 10⁻³/cos 20° = 2.09 × 10⁻³ N"
+   ],
+   "why": "Draw the three forces as a closed triangle and mark the angle before you choose sin, cos or tan."
+  },
+  {
+   "id": "apq46",
+   "style": "linearise",
+   "topic": "4.4.3",
+   "title": "Several orders from one grating",
+   "stem": "Light from a laser passes at right angles through a diffraction grating that has 300 lines per millimetre. The angle θ between the central beam and each order n is measured.\nn: 1, 2, 3, 4\nθ / °: 11.0, 22.4, 34.8, 49.7",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable straight-line graph, and what its gradient gives.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine the wavelength of the light.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why there is no sixth order.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) sin θ against n; gradient λ/d (b) 6.35 × 10⁻⁷ m (c) sin θ would have to be greater than 1",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "d sin θ = nλ, so sin θ = (λ/d) × n: plot sin θ (y) against n (x)",
+     "guidance": "Not θ against n; allow n against sin θ with gradient d/λ"
+    },
+    {
+     "code": "B1",
+     "point": "gradient = λ/d",
+     "guidance": "straight line through the origin"
+    },
+    {
+     "code": "C1",
+     "point": "sin θ values 0.191, 0.381, 0.571, 0.763; gradient = 0.191",
+     "guidance": "allow 0.189 to 0.192"
+    },
+    {
+     "code": "A1",
+     "point": "d = 1/(300 × 10³) = 3.33 × 10⁻⁶ m, so λ = 0.191 × 3.33 × 10⁻⁶ = 6.35 × 10⁻⁷ m",
+     "guidance": "allow 6.30 to 6.40 × 10⁻⁷ m; Not d = 1/300"
+    },
+    {
+     "code": "B1",
+     "point": "n = 6 needs sin θ = 6 × 0.191 = 1.14, and sin θ cannot be greater than 1",
+     "guidance": "allow d/λ = 5.2, so the highest order is 5"
+    }
+   ],
+   "working": [
+    "sin θ: 0.191, 0.381, 0.571, 0.763",
+    "gradient = 0.1905",
+    "d = 1.00 × 10⁻³/300 = 3.33 × 10⁻⁶ m",
+    "λ = 0.1905 × 3.33 × 10⁻⁶ = 6.35 × 10⁻⁷ m"
+   ],
+   "why": "Turn lines per millimetre into a spacing in metres before anything else: d = 1/(number of lines per metre)."
+  },
+  {
+   "id": "apq47",
+   "style": "mcq",
+   "topic": "4.4.3",
+   "title": "How many beams from a grating?",
+   "stem": "Light of wavelength 589 nm shines at right angles onto a diffraction grating with 500 lines per millimetre.\nHow many bright beams come out of the grating altogether?",
+   "marks": 1,
+   "options": [
+    "A 3",
+    "B 4",
+    "C 6",
+    "D 7"
+   ],
+   "answer": "D",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "D",
+     "guidance": "d = 2.00 × 10⁻⁶ m; d/λ = 3.4, so n = 0, 1, 2, 3 on both sides gives 7"
+    }
+   ],
+   "working": [
+    "d = 1.00 × 10⁻³/500 = 2.00 × 10⁻⁶ m",
+    "largest n < d/λ = 2.00 × 10⁻⁶/(589 × 10⁻⁹) = 3.40, so n = 3",
+    "number of beams = 3 + 3 + 1 = 7"
+   ],
+   "explain": "D is right: orders 1, 2 and 3 appear on each side, plus the central beam. A is the highest order, on one side only. B adds the central beam but counts one side only. C counts both sides but forgets the central beam.",
+   "why": "Round d/λ down to get the highest order, double it for the two sides, then add one for the centre."
+  },
+  {
+   "id": "apq48",
+   "style": "show-that",
+   "topic": "4.3.1",
+   "title": "Two batteries, one resistor",
+   "stem": "A 12.0 V battery in series with a 10 Ω resistor, and a 9.0 V battery in series with a 5.0 Ω resistor, are connected in parallel with each other and with a 20 Ω resistor. The positive terminals of the batteries are on the same side. The batteries have negligible internal resistance. The current from the 12.0 V battery is I₁ and the current from the 9.0 V battery is I₂.",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Use Kirchhoff’s laws to write one equation for each loop that contains a battery and the 20 Ω resistor.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Show that the current in the 20 Ω resistor is about 0.43 A.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "The 9.0 V battery is replaced by one with a different e.m.f., and I₂ becomes zero. Calculate the new e.m.f.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 12.0 = 10I₁ + 20(I₁ + I₂) and 9.0 = 5.0I₂ + 20(I₁ + I₂) (b) I₁ = 0.343 A, I₂ = 0.086 A, total 0.429 A (c) 8.0 V",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "12.0 = 10I₁ + 20(I₁ + I₂)",
+     "guidance": "the current in the 20 Ω resistor is I₁ + I₂ by the first law"
+    },
+    {
+     "code": "B1",
+     "point": "9.0 = 5.0I₂ + 20(I₁ + I₂)",
+     "guidance": "allow a correct equation for the outer loop: 12.0 − 9.0 = 10I₁ − 5.0I₂"
+    },
+    {
+     "code": "C1",
+     "point": "Solves the two equations: I₁ = 0.343 A or I₂ = 0.0857 A",
+     "guidance": "allow a method using the p.d. V across the 20 Ω resistor"
+    },
+    {
+     "code": "A1",
+     "point": "I₁ + I₂ = 0.429 A",
+     "guidance": "must show more s.f. than 0.43"
+    },
+    {
+     "code": "C1",
+     "point": "I₂ = 0, so the 12.0 V battery drives the 10 Ω and 20 Ω resistors in series: I = 12.0/30 = 0.40 A",
+     "guidance": "no p.d. across the 5.0 Ω resistor"
+    },
+    {
+     "code": "A1",
+     "point": "e.m.f. = p.d. across the 20 Ω resistor = 0.40 × 20 = 8.0 V",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "30I₁ + 20I₂ = 12.0 and 20I₁ + 25I₂ = 9.0",
+    "I₁ = (12.0 × 25 − 20 × 9.0)/(30 × 25 − 20 × 20) = 120/350 = 0.343 A",
+    "I₂ = (30 × 9.0 − 20 × 12.0)/350 = 30/350 = 0.0857 A",
+    "Check: 0.429 × 20 = 8.57 V, and 12.0 − 10 × 0.343 = 8.57 V",
+    "New e.m.f. = 12.0 × 20/30 = 8.0 V"
+   ],
+   "why": "Mark the currents on the diagram first, use the first law to name the shared current, then go once round each loop."
+  },
+  {
+   "id": "apq49",
+   "style": "six-mark",
+   "topic": "6.4.3",
+   "title": "Which radiations does it emit?",
+   "stem": "A sealed source may emit alpha, beta and gamma radiation, in any combination. A Geiger–Müller tube is fixed 2 cm from the source, and absorbers are placed between them. The background count is 25 counts per minute.\nno absorber: 860 counts per minute\nthin card: 315 counts per minute\n3 mm of aluminium: 118 counts per minute\n2 cm of lead: 58 counts per minute\nExplain what the results show about the radiations from the source. Describe how to make sure that the readings are valid, and give the safety precautions needed.",
+   "marks": 6,
+   "answer": "Corrected counts: 835, 290, 93 and 33 per minute. Card cuts the count sharply, so alpha is present. Aluminium cuts it again, so beta is present. Some still gets through 3 mm of aluminium and is only reduced by lead, so gamma is present. The source emits all three.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Subtract the background from each count: 835, 290, 93, 33 per minute",
+     "guidance": "Not using the raw counts as if they came only from the source"
+    },
+    {
+     "code": "",
+     "point": "Card stops alpha particles; the count falls by 545 per minute, so alpha is emitted",
+     "guidance": "alpha has the strongest ionising effect and the shortest range"
+    },
+    {
+     "code": "",
+     "point": "A few millimetres of aluminium stop beta; the count falls by another 197 per minute, so beta is emitted",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "93 counts per minute still pass through the aluminium, well above background, so gamma is emitted",
+     "guidance": "Not \"gamma goes through everything\": lead reduces it but does not stop it all"
+    },
+    {
+     "code": "",
+     "point": "Lead cuts the gamma count to 33 per minute; gamma falls exponentially with thickness",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Keep the distance between source and tube the same; the tube must be close, because alpha travels only a few centimetres in air",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Count for several minutes and repeat, because decay is random; measure the background with the source far away",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Safety: handle the source with long tongs, keep it pointing away from people, and return it to its lead-lined box straight after use",
+     "guidance": "Not just \"wear gloves\""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: all three radiations identified with reasons based on corrected counts, AND a valid method that deals with background, distance and randomness, AND a specific safety step.",
+    "Level 2": "3–4 marks: at least two radiations identified with reasons AND some detail of method or safety.",
+    "Level 1": "1–2 marks: one correct link between an absorber and a radiation, or a limited method.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "860 − 25 = 835; 315 − 25 = 290; 118 − 25 = 93; 58 − 25 = 33",
+    "Fall due to card: 835 − 290 = 545",
+    "Fall due to aluminium: 290 − 93 = 197"
+   ],
+   "why": "Take each absorber in turn, and say what fell, by how much and which radiation that means."
+  },
+  {
+   "id": "apq50",
+   "style": "exponential",
+   "topic": "6.4.3",
+   "title": "Lead shielding for a gamma source",
+   "stem": "Gamma rays from a source are absorbed by lead. For these gamma rays the intensity is I = I₀e^(−μx), where the coefficient μ = 0.66 cm⁻¹.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the thickness of lead that lets through only 1.0% of the gamma rays.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the thickness that halves the intensity.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Behind 3.0 cm of lead a detector records 67.0 counts per second. The background is 0.5 counts per second. Calculate the count rate from the source alone if the lead is taken away.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) 7.0 cm (b) 1.05 cm (c) 480 s⁻¹",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "0.010 = e^(−0.66x), so 0.66x = ln 100",
+     "guidance": "Not 0.99 in place of 0.010"
+    },
+    {
+     "code": "A1",
+     "point": "x = ln 100/0.66 = 7.0 cm",
+     "guidance": ""
+    },
+    {
+     "code": "B1",
+     "point": "x = ln 2/0.66 = 1.05 cm",
+     "guidance": "allow 1.1 cm"
+    },
+    {
+     "code": "C1",
+     "point": "corrected count rate = 67.0 − 0.5 = 66.5 s⁻¹",
+     "guidance": "subtract the background before using the exponential"
+    },
+    {
+     "code": "A1",
+     "point": "C₀ = 66.5 × e^(0.66 × 3.0) = 480 s⁻¹",
+     "guidance": "Not 66.5 × e^(−1.98); allow 481 or 482"
+    }
+   ],
+   "working": [
+    "x = 4.605/0.66 = 6.98 cm",
+    "x = 0.693/0.66 = 1.05 cm",
+    "C₀ = 66.5 × e^(1.98) = 66.5 × 7.243 = 482 s⁻¹"
+   ],
+   "why": "Keep μ and x in matching units: if μ is in cm⁻¹, x must be in cm."
+  },
+  {
+   "id": "apq51",
+   "style": "show-that",
+   "topic": "6.5.3",
+   "title": "Speed of blood in an artery",
+   "stem": "A probe sends ultrasound of frequency 4.0 MHz into an artery at 60° to the direction of blood flow. The reflected ultrasound differs in frequency by 1.5 kHz. The speed of ultrasound in blood is 1570 m s⁻¹. The internal diameter of the artery is 6.0 mm.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the speed of the blood is about 0.6 m s⁻¹.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the volume of blood that passes through the artery each second.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why the probe must not be held at right angles to the artery.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 0.589 m s⁻¹ (b) 1.7 × 10⁻⁵ m³ s⁻¹ (c) cos 90° = 0, so there is no change in frequency to measure",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "Δf/f = 2v cos θ/c, so v = cΔf/(2f cos θ)",
+     "guidance": "Not without the factor of 2; Not sin θ"
+    },
+    {
+     "code": "A1",
+     "point": "v = 1570 × 1.5 × 10³/(2 × 4.0 × 10⁶ × cos 60°) = 0.589 m s⁻¹",
+     "guidance": "must show more s.f. than 0.6"
+    },
+    {
+     "code": "C1",
+     "point": "A = π × (3.0 × 10⁻³)² = 2.83 × 10⁻⁵ m²",
+     "guidance": "Not the diameter used as the radius"
+    },
+    {
+     "code": "A1",
+     "point": "volume per second = Av = 1.7 × 10⁻⁵ m³ s⁻¹",
+     "guidance": "allow use of 0.6 m s⁻¹"
+    },
+    {
+     "code": "B1",
+     "point": "At 90° the blood has no component of velocity towards or away from the probe (cos 90° = 0), so Δf = 0",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "v = 2.355 × 10⁶/(4.0 × 10⁶) = 0.589 m s⁻¹",
+    "A = 2.827 × 10⁻⁵ m²",
+    "Av = 1.66 × 10⁻⁵ m³ s⁻¹, about 1 litre per minute"
+   ],
+   "why": "θ is the angle between the ultrasound beam and the blood flow, so check which angle the diagram gives you."
+  },
+  {
+   "id": "apq52",
+   "style": "mcq",
+   "topic": "6.5.3",
+   "title": "Doubling a Doppler shift",
+   "stem": "An ultrasound probe is used to measure the speed of blood in an artery. The angle between the beam and the blood flow is 60°. The change in frequency is Δf.\nWhich single change would double Δf?",
+   "marks": 1,
+   "options": [
+    "A using ultrasound of twice the frequency",
+    "B moving the probe so that the angle is 30°",
+    "C using ultrasound of twice the amplitude",
+    "D using ultrasound of twice the wavelength"
+   ],
+   "answer": "A",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "A",
+     "guidance": "Δf = 2fv cos θ/c, so Δf ∝ f"
+    }
+   ],
+   "working": [
+    "Δf = 2fv cos θ/c",
+    "cos 30°/cos 60° = 0.866/0.500 = 1.73, not 2"
+   ],
+   "explain": "A is right: Δf is directly proportional to the frequency sent out. B looks right because the angle is halved, but Δf depends on cos θ and goes up only 1.73 times. C makes the echo stronger but does not change its frequency. D halves the frequency at the same wave speed, so Δf halves.",
+   "why": "Write the equation and look at how each quantity comes into it; halving an angle does not double its cosine."
+  },
+  {
+   "id": "apq53",
+   "style": "linearise",
+   "topic": "4.2.3",
+   "title": "Current in a filament lamp",
+   "stem": "The current I in a filament lamp is measured for different potential differences V.\nV / V: 1.00, 2.00, 4.00, 6.00, 9.00, 12.0\nI / A: 0.618, 0.915, 1.35, 1.69, 2.13, 2.48\nIt is suggested that I = kVⁿ, where k and n are constants.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State a suitable straight-line graph, and what its gradient and y-intercept give.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Determine n and k.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Use your value of n to explain what happens to the resistance of the lamp as V increases.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) lg I against lg V; gradient n, y-intercept lg k (b) n = 0.56, k = 0.62 (c) I rises less than in proportion to V, so R = V/I increases",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "lg I = n lg V + lg k: plot lg I (y) against lg V (x)",
+     "guidance": "allow ln on both axes; Not lg on one axis and ln on the other"
+    },
+    {
+     "code": "B1",
+     "point": "gradient = n; y-intercept = lg k",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "gradient = [0.394 − (−0.209)]/(1.079 − 0) = 0.56, so n = 0.56",
+     "guidance": "allow 0.54 to 0.58"
+    },
+    {
+     "code": "A1",
+     "point": "y-intercept = −0.208, so k = 10^(−0.208) = 0.62",
+     "guidance": "allow 0.60 to 0.64; Not k = −0.208; Not e^(−0.208)"
+    },
+    {
+     "code": "B1",
+     "point": "n < 1, so I increases less than in proportion to V, and R = V/I increases",
+     "guidance": "allow R ∝ V^(0.44)"
+    }
+   ],
+   "working": [
+    "lg V: 0, 0.301, 0.602, 0.778, 0.954, 1.079",
+    "lg I: −0.209, −0.039, 0.130, 0.228, 0.328, 0.394",
+    "gradient = 0.560; y-intercept = −0.208",
+    "k = 10^(−0.208) = 0.620",
+    "Check: R = 1.00/0.618 = 1.62 Ω at 1.00 V, and 12.0/2.48 = 4.84 Ω at 12.0 V"
+   ],
+   "why": "On a log–log graph the gradient is the power and the intercept is the log of the constant, so you still have to undo the log."
+  },
+  {
+   "id": "apq54",
+   "style": "uncertainty",
+   "topic": "1.1.3",
+   "title": "Force between two magnets",
+   "stem": "The force F between two small magnets is measured at different separations d.\nd / cm: 2.00, 2.50, 3.00, 4.00, 5.00\nF / N: 2.07, 1.06, 0.593, 0.243, 0.124\nIt is suggested that F = kdⁿ, where k and n are constants. The steepest acceptable line through the error bars on a graph of lg F against lg d has a gradient of −3.30.",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "State what the gradient of the graph of lg F against lg d represents.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Determine n.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Determine the absolute uncertainty in n, and decide whether the results support n = −3.",
+     "marks": 2
+    }
+   ],
+   "answer": "(a) n (b) −3.08 (c) ± 0.22; the range −3.30 to −2.86 includes −3, so the results support it",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "lg F = n lg d + lg k, so the gradient is n",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "lg d: 0.301, 0.398, 0.477, 0.602, 0.699 and lg F: 0.316, 0.025, −0.227, −0.614, −0.907",
+     "guidance": "at least 2 decimal places"
+    },
+    {
+     "code": "A1",
+     "point": "n = (−0.907 − 0.316)/(0.699 − 0.301) = −3.07",
+     "guidance": "allow −3.00 to −3.15; the minus sign is needed"
+    },
+    {
+     "code": "C1",
+     "point": "uncertainty = 3.30 − 3.08 = 0.22",
+     "guidance": "allow ecf from the gradient in (b)"
+    },
+    {
+     "code": "A1",
+     "point": "−3 lies within n ± 0.22, so the results support n = −3",
+     "guidance": "a conclusion with no range earns no mark here"
+    }
+   ],
+   "working": [
+    "Best-fit gradient = −3.08 using all five points",
+    "From the two end points: −1.223/0.398 = −3.07",
+    "Uncertainty = |−3.30 − (−3.08)| = 0.22, about 7%",
+    "Range: −3.30 to −2.86"
+   ],
+   "why": "To test a power, give the range of your value and say whether the suggested value is inside it."
+  },
+  {
+   "id": "apq55",
+   "style": "show-that",
+   "topic": "5.1.3",
+   "title": "Heating a solid until it melts",
+   "stem": "A heater transfers energy at 50 W to 0.20 kg of a solid in an insulated container. The temperature θ is recorded against time t.\nt = 0: θ = 20 °C\nt = 340 s: θ = 60 °C, and melting starts\nt = 1140 s: θ = 60 °C, and melting ends\nt = 1340 s: θ = 80 °C",
+   "marks": 5,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Show that the specific heat capacity of the solid is about 2100 J kg⁻¹ K⁻¹.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the specific latent heat of fusion.",
+     "marks": 1
+    },
+    {
+     "label": "(c)",
+     "text": "Without calculating it, state and explain whether the specific heat capacity of the liquid is larger or smaller than that of the solid.",
+     "marks": 1
+    },
+    {
+     "label": "(d)",
+     "text": "Some energy is lost to the surroundings. State and explain the effect on the calculated latent heat.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) 2125 J kg⁻¹ K⁻¹ (b) 2.0 × 10⁵ J kg⁻¹ (c) larger: the liquid warms more slowly (d) the calculated value is too large",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "Pt = mcΔθ: 50 × 340 = 0.20 × c × 40",
+     "guidance": ""
+    },
+    {
+     "code": "A1",
+     "point": "c = 2125 J kg⁻¹ K⁻¹",
+     "guidance": "must show more s.f. than 2100"
+    },
+    {
+     "code": "B1",
+     "point": "L = Pt/m = 50 × 800/0.20 = 2.0 × 10⁵ J kg⁻¹",
+     "guidance": "the melting time is 1140 − 340 = 800 s, not 1140 s"
+    },
+    {
+     "code": "B1",
+     "point": "Larger: the graph is less steep for the liquid, and with the same mass and power a smaller gradient means a larger c",
+     "guidance": "gradients: 0.12 K s⁻¹ for the solid, 0.10 K s⁻¹ for the liquid"
+    },
+    {
+     "code": "B1",
+     "point": "Too large: less than 50 W goes into melting, so using 50 W makes the energy, and so L, too large",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "c = 17 000/(0.20 × 40) = 2125 J kg⁻¹ K⁻¹",
+    "L = 40 000/0.20 = 2.0 × 10⁵ J kg⁻¹",
+    "gradient = P/(mc): 40/340 = 0.118 K s⁻¹ and 20/200 = 0.100 K s⁻¹"
+   ],
+   "why": "On a heating curve, use the time for that section only, not the time from the start."
+  },
+  {
+   "id": "apq56",
+   "style": "six-mark",
+   "topic": "5.1.2",
+   "title": "A liquid cools and freezes",
+   "stem": "A test tube of a pure liquid at 95 °C is left to cool in a room at 20 °C. The substance freezes at 65 °C. Its temperature is recorded until it reaches 30 °C.\nSketch the graph of temperature against time. Explain its shape in terms of the kinetic energy and potential energy of the particles. Then explain how the graph and one other measurement could be used to estimate the specific latent heat of fusion, if the specific heat capacity of the liquid is known.",
+   "marks": 6,
+   "answer": "The temperature falls along a curve that gets less steep, stays at 65 °C while the liquid freezes, then falls again towards 20 °C. Kinetic energy falls when the temperature falls. Potential energy falls during freezing. The rate of energy loss just before freezing is mc × gradient, and L = c × gradient × freezing time.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "Sketch: a curve falling from 95 °C, a flat section at 65 °C, then a curve falling towards 20 °C",
+     "guidance": "the curve gets less steep as it nears room temperature"
+    },
+    {
+     "code": "",
+     "point": "Energy is lost faster when the difference from room temperature is larger, so the graph is steepest at the start",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Liquid cooling: the mean kinetic energy of the particles decreases, so the temperature falls",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Freezing: the temperature and the mean kinetic energy are constant, and the potential energy decreases as bonds form",
+     "guidance": "Not \"no energy is lost\": energy is still transferred to the room"
+    },
+    {
+     "code": "",
+     "point": "Solid cooling: the mean kinetic energy decreases again",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Draw a tangent to the liquid curve just before freezing: rate of energy loss P = mc × gradient",
+     "guidance": "the substance is at 65 °C all through freezing, so P stays about the same"
+    },
+    {
+     "code": "",
+     "point": "Energy lost during freezing = P × freezing time = mL, so L = c × gradient × freezing time",
+     "guidance": "the mass cancels; measure the time from the flat section"
+    },
+    {
+     "code": "",
+     "point": "Use a data logger, and stir while it is liquid so that the temperature is even",
+     "guidance": ""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: a correct sketch, AND both kinds of energy linked to the right sections, AND a valid way to find L from the rate of energy loss.",
+    "Level 2": "3–4 marks: a mostly correct sketch with some explanation of energy, AND some attempt at finding L; or two of the three strands done well.",
+    "Level 1": "1–2 marks: a flat section shown or described with little explanation.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "Just before freezing: P = mc × (gradient)",
+    "During freezing: P × time = mL",
+    "So L = c × (gradient) × (time)"
+   ],
+   "why": "In a change of state talk about potential energy, and in a change of temperature talk about kinetic energy."
+  },
+  {
+   "id": "apq57",
+   "style": "synoptic",
+   "topic": "5.4.4",
+   "title": "A probe fired up from the Moon",
+   "stem": "A probe of mass 120 kg is fired straight up from the surface of the Moon at 1.80 km s⁻¹. The Moon has mass 7.35 × 10²² kg and radius 1.74 × 10⁶ m, and it has no atmosphere.\n(Links Module 3 energy with Module 5 gravitational fields.)",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Calculate the gravitational potential energy of the probe at the surface of the Moon.",
+     "marks": 2
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the greatest height that the probe reaches above the surface.",
+     "marks": 3
+    },
+    {
+     "label": "(c)",
+     "text": "Explain why ½mv² = mgh, with g for the surface of the Moon, gives too small a height.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) −3.38 × 10⁸ J (b) 2.35 × 10⁶ m (c) g gets smaller with height, so each metre needs less energy than mgh allows for",
+   "scheme": [
+    {
+     "code": "C1",
+     "point": "E = −GMm/r with r = 1.74 × 10⁶ m",
+     "guidance": "Not r²"
+    },
+    {
+     "code": "A1",
+     "point": "E = −3.38 × 10⁸ J",
+     "guidance": "the minus sign is needed"
+    },
+    {
+     "code": "C1",
+     "point": "½mv² = ½ × 120 × (1.80 × 10³)² = 1.94 × 10⁸ J",
+     "guidance": "allow ½v² = 1.62 × 10⁶ J kg⁻¹"
+    },
+    {
+     "code": "C1",
+     "point": "at the top E = −3.38 × 10⁸ + 1.94 × 10⁸ = −1.44 × 10⁸ J = −GMm/r, so r = 4.09 × 10⁶ m",
+     "guidance": "kinetic energy is zero at the greatest height"
+    },
+    {
+     "code": "A1",
+     "point": "height = 4.09 × 10⁶ − 1.74 × 10⁶ = 2.35 × 10⁶ m",
+     "guidance": "Not 4.09 × 10⁶ m: subtract the radius; allow 2.3 to 2.4 × 10⁶ m"
+    },
+    {
+     "code": "B1",
+     "point": "g decreases as the probe rises, so the force on it is smaller than mg and the same kinetic energy takes it further",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "GM = 6.67 × 10⁻¹¹ × 7.35 × 10²² = 4.902 × 10¹² N m² kg⁻¹",
+    "E = −4.902 × 10¹² × 120/(1.74 × 10⁶) = −3.381 × 10⁸ J",
+    "E at the top = −1.437 × 10⁸ J; r = 4.902 × 10¹² × 120/(1.437 × 10⁸) = 4.094 × 10⁶ m",
+    "height = 2.35 × 10⁶ m",
+    "With mgh: h = 1.62 × 10⁶/1.62 = 1.0 × 10⁶ m, which is less than half"
+   ],
+   "why": "Use −GMm/r whenever the height is not small compared with the radius, and remember that r is measured from the centre."
+  },
+  {
+   "id": "apq58",
+   "style": "mcq",
+   "topic": "5.4.4",
+   "title": "Moving to a higher orbit",
+   "stem": "A spacecraft on the surface of a planet of radius R has gravitational potential energy −E. It is moved from an orbit of radius 2R to an orbit of radius 4R.\nBy how much does its gravitational potential energy increase?",
+   "marks": 1,
+   "options": [
+    "A 0.13E",
+    "B 0.25E",
+    "C 0.50E",
+    "D 2.0E"
+   ],
+   "answer": "B",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "B",
+     "guidance": "at 2R it is −E/2 and at 4R it is −E/4, so the increase is E/4"
+    }
+   ],
+   "working": [
+    "GPE = −GMm/r, so it is −0.50E at 2R and −0.25E at 4R",
+    "increase = −0.25E − (−0.50E) = +0.25E"
+   ],
+   "explain": "B is right: potential energy goes as −1/r, so it rises from −0.50E to −0.25E. A is the change in total energy, which is half the change in potential energy for circular orbits. C is the size of the potential energy at 2R, not the change. D treats potential energy as if it went up in proportion to r.",
+   "why": "Write the value at each point with its minus sign, then take final minus first."
+  },
+  {
+   "id": "apq59",
+   "style": "six-mark",
+   "topic": "6.3.3",
+   "title": "A magnet dropped down a copper pipe",
+   "stem": "A small strong magnet is dropped down a long vertical copper pipe that it does not touch. It soon falls at a constant speed and takes several seconds to come out. A steel ball of the same size and mass, which is not magnetised, falls through in less than one second. When the pipe is changed for one with a slit cut along its whole length, the magnet falls faster than before.\nExplain these observations. Include the energy changes in your answer.",
+   "marks": 6,
+   "answer": "The falling magnet changes the flux linkage of each part of the pipe, so an e.m.f. is induced (Faraday). Copper conducts, so currents flow round the pipe. Their field opposes the motion of the magnet (Lenz). At constant speed the upward magnetic force equals the weight, and the lost gravitational potential energy becomes thermal energy in the pipe. The slit breaks the circular current paths, so the force is smaller.",
+   "scheme": [
+    {
+     "code": "",
+     "point": "As the magnet falls, the magnetic flux through each ring of the pipe changes",
+     "guidance": "Not \"the pipe is magnetic\": copper is not attracted to a magnet"
+    },
+    {
+     "code": "",
+     "point": "Faraday’s law: the changing flux linkage induces an e.m.f. in the pipe",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Copper is a conductor and the rings are complete circuits, so currents flow round the pipe",
+     "guidance": "an e.m.f. alone does not give a force; there must be a current"
+    },
+    {
+     "code": "",
+     "point": "Lenz’s law: the currents produce a field that opposes the change, so there is an upward force on the magnet",
+     "guidance": "attraction from above and repulsion from below"
+    },
+    {
+     "code": "",
+     "point": "A faster magnet gives a greater rate of change of flux, so a larger current and force, until the upward force equals the weight",
+     "guidance": "resultant force zero, so the speed is constant"
+    },
+    {
+     "code": "",
+     "point": "Energy: gravitational potential energy is transferred to thermal energy in the pipe by the currents, not to kinetic energy, once the speed is constant",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Steel ball: no magnetic field, so no change of flux, no current and no magnetic force; it falls almost freely",
+     "guidance": ""
+    },
+    {
+     "code": "",
+     "point": "Slit: the currents cannot flow all the way round, so they are smaller and the opposing force is smaller",
+     "guidance": "allow \"smaller currents still flow within the copper\""
+    }
+   ],
+   "levels": {
+    "Level 3": "5–6 marks: a full chain from changing flux to e.m.f. to current to opposing force, AND the constant speed explained, AND the slit or the ball explained, AND a correct energy statement.",
+    "Level 2": "3–4 marks: most of the chain, with one of the comparisons or the energy changes explained.",
+    "Level 1": "1–2 marks: Faraday’s law or Lenz’s law stated with little link to the pipe.",
+    "0": "No response or nothing creditworthy."
+   },
+   "working": [
+    "Chain: changing flux linkage → induced e.m.f. → current → opposing force",
+    "At constant speed: magnetic force = weight, and loss of GPE per second = heating power in the pipe"
+   ],
+   "why": "Build an induction answer as a chain: change in flux linkage, e.m.f., current, force, and say which law each step uses."
+  },
+  {
+   "id": "apq60",
+   "style": "synoptic",
+   "topic": "6.3.3",
+   "title": "Pulling a coil out of a field",
+   "stem": "A square coil of side 8.0 cm has 50 turns and a total resistance of 2.0 Ω. It is pulled at a constant 0.60 m s⁻¹ out of a uniform magnetic field of flux density 0.25 T. The plane of the coil is at right angles to the field.\n(Links Module 3 work and power with Module 6 electromagnetic induction.)",
+   "marks": 6,
+   "parts": [
+    {
+     "label": "(a)",
+     "text": "Explain why there is no induced e.m.f. while the whole coil is still moving inside the field.",
+     "marks": 1
+    },
+    {
+     "label": "(b)",
+     "text": "Calculate the e.m.f. induced while the coil is leaving the field.",
+     "marks": 2
+    },
+    {
+     "label": "(c)",
+     "text": "Calculate the force needed to keep the coil moving at a constant speed as it leaves the field.",
+     "marks": 2
+    },
+    {
+     "label": "(d)",
+     "text": "Show that the power supplied by this force equals the power dissipated in the coil.",
+     "marks": 1
+    }
+   ],
+   "answer": "(a) the flux linkage is not changing (b) 0.60 V (c) 0.30 N (d) both are 0.18 W",
+   "scheme": [
+    {
+     "code": "B1",
+     "point": "The field is uniform and the area in it is constant, so the flux linkage does not change",
+     "guidance": "Not \"there is no flux\""
+    },
+    {
+     "code": "C1",
+     "point": "change in flux linkage = BAN = 0.25 × 0.080² × 50 = 0.080 Wb, in a time of 0.080/0.60 = 0.133 s",
+     "guidance": "allow ε = NBLv; the coil has 50 turns; side in m"
+    },
+    {
+     "code": "A1",
+     "point": "ε = 0.080/0.133 = 0.60 V",
+     "guidance": ""
+    },
+    {
+     "code": "C1",
+     "point": "I = 0.60/2.0 = 0.30 A",
+     "guidance": "ecf from (b)"
+    },
+    {
+     "code": "A1",
+     "point": "F = NBIL = 50 × 0.25 × 0.30 × 0.080 = 0.30 N",
+     "guidance": "Not without N: each of the 50 wires feels a force"
+    },
+    {
+     "code": "B1",
+     "point": "Fv = 0.30 × 0.60 = 0.18 W and I²R = 0.30² × 2.0 = 0.18 W",
+     "guidance": ""
+    }
+   ],
+   "working": [
+    "ε = NBLv = 50 × 0.25 × 0.080 × 0.60 = 0.60 V",
+    "I = 0.30 A",
+    "F = 50 × 0.25 × 0.30 × 0.080 = 0.30 N",
+    "Fv = 0.18 W; I²R = 0.18 W"
+   ],
+   "why": "The force you must apply comes from Lenz’s law, and the work you do ends up as heating in the coil."
+  }
+ ]
+}

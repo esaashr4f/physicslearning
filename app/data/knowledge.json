@@ -96,6 +96,7 @@
    "id": "E-speed",
    "kind": "E",
    "name": "speed = distance / time",
+   "text": "Use it for average speed, or for motion at constant speed. If the speed is changing steadily, use the suvat equations.",
    "sheet": false,
    "from": []
   },
@@ -103,6 +104,7 @@
    "id": "E-suvat",
    "kind": "E",
    "name": "Equations of motion (suvat)",
+   "text": "Use them only when the acceleration is constant. List the three quantities you know and the one you want, then pick the equation that has those four.",
    "sheet": true,
    "from": [
     "P-vectors"
@@ -112,6 +114,7 @@
    "id": "E-F=ma",
    "kind": "E",
    "name": "F = ma",
+   "text": "F is the resultant force, not just one of the forces. Use it when the mass is constant.",
    "sheet": false,
    "recall": true,
    "from": [
@@ -122,6 +125,7 @@
    "id": "E-W=mg",
    "kind": "E",
    "name": "W = mg",
+   "text": "Weight is a force in newtons, and mass is in kilograms. Use g = 9.81 N kg⁻¹ near the Earth’s surface.",
    "sheet": false,
    "recall": true,
    "from": [
@@ -132,6 +136,7 @@
    "id": "E-F=dp/dt",
    "kind": "E",
    "name": "F = Δp/Δt and impulse = FΔt",
+   "text": "Use it for collisions and for jets of water or air, where momentum changes over a time. F is the average resultant force. The area under a force (y) against time (x) graph is the impulse.",
    "sheet": true,
    "from": [
     "P-newton2"
@@ -141,6 +146,7 @@
    "id": "E-p=mv",
    "kind": "E",
    "name": "p = mv",
+   "text": "Momentum is a vector, so choose a positive direction and give velocities the other way a minus sign. Unit: kg m s⁻¹ or N s.",
    "sheet": true,
    "from": []
   },
@@ -148,6 +154,7 @@
    "id": "E-moment",
    "kind": "E",
    "name": "moment = Fx; torque = Fd",
+   "text": "x is the perpendicular distance from the pivot to the line of the force. For a couple, d is the perpendicular distance between the two forces. Unit: N m.",
    "sheet": true,
    "from": [
     "P-moments"
@@ -157,6 +164,7 @@
    "id": "E-density",
    "kind": "E",
    "name": "ρ = m/V",
+   "text": "Convert cm³ to m³ by multiplying by 10⁻⁶. Density in kg m⁻³ is 1000 times the value in g cm⁻³.",
    "sheet": true,
    "from": []
   },
@@ -164,6 +172,7 @@
    "id": "E-pressure",
    "kind": "E",
    "name": "p = F/A and p = hρg",
+   "text": "Use p = hρg for the pressure due to a depth h of fluid. Add atmospheric pressure if the question asks for the total pressure.",
    "sheet": true,
    "from": []
   },
@@ -171,6 +180,7 @@
    "id": "E-upthrust",
    "kind": "E",
    "name": "Upthrust = weight of fluid displaced",
+   "text": "Upthrust = ρVg, using the density of the fluid and the volume of the object that is under the surface. A floating object has upthrust equal to its weight.",
    "sheet": false,
    "from": [
     "E-pressure"
@@ -180,6 +190,7 @@
    "id": "E-work",
    "kind": "E",
    "name": "W = Fx cos θ",
+   "text": "θ is the angle between the force and the direction of motion. A force at right angles to the motion does no work.",
    "sheet": true,
    "from": [
     "P-energy"
@@ -189,6 +200,7 @@
    "id": "E-Ek",
    "kind": "E",
    "name": "Ek = ½mv²",
+   "text": "Use it to go between speed and energy. Doubling the speed gives four times the kinetic energy.",
    "sheet": false,
    "recall": true,
    "from": [
@@ -199,6 +211,7 @@
    "id": "E-Ep",
    "kind": "E",
    "name": "Ep = mgh",
+   "text": "Use it for a change in height h in a uniform field. h is the vertical height, not the distance along a slope.",
    "sheet": false,
    "recall": true,
    "from": [
@@ -210,6 +223,7 @@
    "id": "E-power",
    "kind": "E",
    "name": "P = W/t and P = Fv",
+   "text": "Use P = Fv for an object moving at constant velocity, where F is the driving force in the direction of motion.",
    "sheet": true,
    "from": [
     "P-energy"
@@ -219,6 +233,7 @@
    "id": "E-efficiency",
    "kind": "E",
    "name": "efficiency = useful output / total input",
+   "text": "Use energies or powers, but not one of each. Multiply by 100 for a percentage. It can never be more than 100%.",
    "sheet": true,
    "from": [
     "P-energy"
@@ -228,6 +243,7 @@
    "id": "E-hooke",
    "kind": "E",
    "name": "F = kx",
+   "text": "x is the extension, not the length. It works up to the limit of proportionality. Springs in series stretch more; springs in parallel stretch less.",
    "sheet": true,
    "from": []
   },
@@ -235,6 +251,7 @@
    "id": "E-elastic",
    "kind": "E",
    "name": "E = ½Fx = ½kx² (area under F–x)",
+   "text": "Use it for the energy stored in a spring or wire that obeys Hooke’s law. If the graph is curved, find the area instead.",
    "sheet": true,
    "from": [
     "P-energy",
@@ -245,6 +262,7 @@
    "id": "E-stress-strain",
    "kind": "E",
    "name": "σ = F/A, ε = x/L, E = σ/ε",
+   "text": "Use A = πd²/4 for a wire of diameter d. Put the three together to get E = FL/(Ax). Stress and E are in Pa. Strain has no unit.",
    "sheet": true,
    "from": []
   },
@@ -252,6 +270,7 @@
    "id": "E-Q=It",
    "kind": "E",
    "name": "ΔQ = IΔt",
+   "text": "Use it for the charge that flows in a time. Time must be in seconds. Divide Q by 1.60 × 10⁻¹⁹ C to get the number of electrons.",
    "sheet": true,
    "from": []
   },
@@ -259,6 +278,7 @@
    "id": "E-Anev",
    "kind": "E",
    "name": "I = Anev",
+   "text": "Use it to find the drift velocity v. n is the number of charge carriers per m³ and A is the cross-sectional area in m².",
    "sheet": true,
    "from": [
     "E-Q=It"
@@ -268,6 +288,7 @@
    "id": "E-W=VQ",
    "kind": "E",
    "name": "W = VQ, W = εQ, W = VIt",
+   "text": "Use V for a component and ε for a source. Use W = VIt when you know the current and the time.",
    "sheet": true,
    "from": [
     "P-energy"
@@ -277,6 +298,7 @@
    "id": "E-eV",
    "kind": "E",
    "name": "eV = ½mv² for accelerated charges",
+   "text": "Use it when a charge is accelerated from rest through a p.d. V. e is the size of the charge, so the kinetic energy gained is eV.",
    "sheet": false,
    "from": [
     "E-W=VQ",
@@ -288,6 +310,7 @@
    "id": "E-R=V/I",
    "kind": "E",
    "name": "R = V/I",
+   "text": "You can use it for any component at one point on its I–V graph. It is V divided by I, not the gradient.",
    "sheet": false,
    "recall": true,
    "from": [
@@ -298,6 +321,7 @@
    "id": "E-resistivity",
    "kind": "E",
    "name": "R = ρL/A",
+   "text": "A is the cross-sectional area, so halving the diameter makes the resistance four times bigger. ρ is in Ω m.",
    "sheet": true,
    "from": []
   },
@@ -305,6 +329,7 @@
    "id": "E-elec-power",
    "kind": "E",
    "name": "P = VI = I²R = V²/R",
+   "text": "Use I²R when the current is the same in each component (series) and V²/R when the p.d. is the same (parallel).",
    "sheet": true,
    "from": [
     "E-W=VQ",
@@ -315,6 +340,7 @@
    "id": "E-kWh",
    "kind": "E",
    "name": "kW h as energy; 1 kW h = 3.6 MJ",
+   "text": "Energy in kW h is power in kW × time in hours. Multiply by 3.6 × 10⁶ to get joules.",
    "sheet": false,
    "from": [
     "E-power"
@@ -324,6 +350,7 @@
    "id": "E-series-parallel",
    "kind": "E",
    "name": "Series and parallel resistance",
+   "text": "In series, add the resistances. In parallel, 1/R = 1/R₁ + 1/R₂, and the answer is always less than the smallest resistor.",
    "sheet": true,
    "from": [
     "P-charge",
@@ -334,6 +361,7 @@
    "id": "E-emf",
    "kind": "E",
    "name": "ε = I(R + r) = V + Ir",
+   "text": "Use it whenever a source has internal resistance r. A graph of V (y) against I (x) has gradient −r and y-intercept ε.",
    "sheet": true,
    "from": [
     "P-kirchhoff2"
@@ -343,6 +371,7 @@
    "id": "E-divider",
    "kind": "E",
    "name": "Potential divider equations",
+   "text": "Use it for two resistors in series across a supply. The bigger resistance gets the bigger share of the p.d. The current is the same in both.",
    "sheet": true,
    "from": [
     "P-kirchhoff2",
@@ -353,6 +382,7 @@
    "id": "E-v=fλ",
    "kind": "E",
    "name": "v = fλ and f = 1/T",
+   "text": "Use it for any wave. For an electromagnetic wave in a vacuum, v = 3.00 × 10⁸ m s⁻¹. The frequency stays the same when a wave changes material.",
    "sheet": true,
    "from": [
     "P-waves"
@@ -362,6 +392,7 @@
    "id": "E-intensity",
    "kind": "E",
    "name": "I = P/A and intensity ∝ amplitude²",
+   "text": "Doubling the amplitude gives four times the intensity. If a source spreads equally in all directions, A = 4πr².",
    "sheet": "partly",
    "from": [
     "P-energy"
@@ -371,6 +402,7 @@
    "id": "E-phase",
    "kind": "E",
    "name": "Phase difference = (Δx/λ) × 360° or 2π",
+   "text": "Use it for two points a distance Δx apart along a progressive wave. For two times Δt apart, use Δt/T in place of Δx/λ.",
    "sheet": false,
    "from": [
     "P-waves"
@@ -380,6 +412,7 @@
    "id": "E-pathdiff",
    "kind": "E",
    "name": "Path difference nλ constructive, (n + ½)λ destructive",
+   "text": "Use it when two coherent sources start in phase. Work out the two distances, subtract them and divide by λ.",
    "sheet": false,
    "from": [
     "P-superposition"
@@ -389,6 +422,7 @@
    "id": "E-young",
    "kind": "E",
    "name": "λ = ax/D",
+   "text": "Use it for the spacing of double-slit fringes when a is much smaller than D. x is the distance between the centres of neighbouring bright fringes: measure across many and divide.",
    "sheet": true,
    "from": [
     "P-superposition"
@@ -398,6 +432,7 @@
    "id": "E-nodes",
    "kind": "E",
    "name": "Node-to-node spacing = λ/2; tube and string harmonics",
+   "text": "Draw the pattern first and count the half wavelengths. The lowest note has λ = 2L for a string or a tube open at both ends, and λ = 4L for a tube closed at one end.",
    "sheet": false,
    "from": [
     "P-superposition"
@@ -407,6 +442,7 @@
    "id": "E-refraction",
    "kind": "E",
    "name": "n = c/v, n sin θ = constant, sin C = 1/n",
+   "text": "Measure θ from the normal, not from the surface. Use sin C = 1/n when the light goes from the material towards air or a vacuum.",
    "sheet": true,
    "from": []
   },
@@ -414,6 +450,7 @@
    "id": "E-photon",
    "kind": "E",
    "name": "E = hf = hc/λ",
+   "text": "Use it for the energy of one photon. A shorter wavelength means more energy.",
    "sheet": true,
    "from": [
     "P-photon"
@@ -423,6 +460,7 @@
    "id": "E-photoelectric",
    "kind": "E",
    "name": "hf = φ + KEmax",
+   "text": "Use it for one photon and one electron. φ and hf must be in the same unit, so change eV to J first. At the threshold frequency KE_{max} = 0 and hf₀ = φ.",
    "sheet": true,
    "from": [
     "P-photon",
@@ -433,6 +471,7 @@
    "id": "E-photon-rate",
    "kind": "E",
    "name": "Photons per second = power / energy per photon",
+   "text": "Find the energy of one photon from hc/λ, then divide the power by it.",
    "sheet": false,
    "from": [
     "E-photon",
@@ -443,6 +482,7 @@
    "id": "E-debroglie",
    "kind": "E",
    "name": "λ = h/p",
+   "text": "Use p = mv for the momentum. If an electron is accelerated through a p.d. V, then p = √(2meV).",
    "sheet": true,
    "from": [
     "P-duality"
@@ -452,6 +492,7 @@
    "id": "E-eV-joule",
    "kind": "E",
    "name": "1 eV = 1.60 × 10⁻¹⁹ J",
+   "text": "Multiply by 1.60 × 10⁻¹⁹ to change eV to J. Divide to change J to eV.",
    "sheet": true,
    "from": [
     "E-W=VQ"
@@ -460,272 +501,326 @@
   {
    "id": "D-kinematics",
    "kind": "D",
-   "name": "Displacement, velocity, acceleration (vector) vs distance, speed (scalar)"
+   "name": "Displacement, velocity, acceleration (vector) vs distance, speed (scalar)",
+   "text": "Displacement, velocity and acceleration have a direction. Distance and speed do not. Velocity is the rate of change of displacement, and acceleration is the rate of change of velocity."
   },
   {
    "id": "D-graph-meaning",
    "kind": "D",
-   "name": "Gradient and area meanings of s–t, v–t, F–t and F–x graphs"
+   "name": "Gradient and area meanings of s–t, v–t, F–t and F–x graphs",
+   "text": "Gradients: displacement–time gives velocity, velocity–time gives acceleration, force–extension gives the force constant. Areas: velocity–time gives displacement, force–time gives impulse, force–extension gives work done."
   },
   {
    "id": "D-forces",
    "kind": "D",
-   "name": "Weight, tension, normal contact force, friction, upthrust, drag"
+   "name": "Weight, tension, normal contact force, friction, upthrust, drag",
+   "text": "Weight acts down through the centre of gravity. Tension pulls along a string or cable. The normal contact force acts at right angles to a surface. Friction and drag oppose motion. Upthrust acts upwards in a fluid."
   },
   {
    "id": "D-terminal",
    "kind": "D",
-   "name": "Terminal velocity"
+   "name": "Terminal velocity",
+   "text": "The constant velocity reached when the drag equals the weight, so the resultant force is zero."
   },
   {
    "id": "D-centre-gravity",
    "kind": "D",
-   "name": "Centre of mass and centre of gravity"
+   "name": "Centre of mass and centre of gravity",
+   "text": "The centre of gravity is the point at which the entire weight of an object appears to act. A force through the centre of mass moves an object without turning it. Near the Earth’s surface they are the same point."
   },
   {
    "id": "D-couple",
    "kind": "D",
-   "name": "Couple and torque"
+   "name": "Couple and torque",
+   "text": "A couple is a pair of equal and opposite parallel forces that do not act along the same line. Its torque is one force × the perpendicular distance between them."
   },
   {
    "id": "D-materials",
    "kind": "D",
-   "name": "Elastic/plastic deformation, limit of proportionality, UTS (ultimate tensile strength), ductile/brittle/polymeric"
+   "name": "Elastic/plastic deformation, limit of proportionality, UTS (ultimate tensile strength), ductile/brittle/polymeric",
+   "text": "Elastic: returns to its original shape when the force is removed. Plastic: does not. Ultimate tensile strength is the maximum stress before breaking. Ductile materials can be drawn into wires; brittle ones break with little or no plastic deformation."
   },
   {
    "id": "D-collisions",
    "kind": "D",
-   "name": "Perfectly elastic vs inelastic collisions"
+   "name": "Perfectly elastic vs inelastic collisions",
+   "text": "In a perfectly elastic collision, kinetic energy is conserved. In an inelastic one it is not. Momentum and total energy are conserved in both."
   },
   {
    "id": "D-impulse",
    "kind": "D",
-   "name": "Impulse"
+   "name": "Impulse",
+   "text": "The force multiplied by the time for which it acts. It equals the change in momentum."
   },
   {
    "id": "D-current",
    "kind": "D",
-   "name": "Current, charge carriers, conventional current, drift velocity, number density"
+   "name": "Current, charge carriers, conventional current, drift velocity, number density",
+   "text": "Current is the rate of flow of charge. Conventional current goes from + to −, opposite to the electrons. Mean drift velocity is the average velocity of the charge carriers. Number density is the number of free charge carriers per unit volume."
   },
   {
    "id": "D-emf-pd",
    "kind": "D",
-   "name": "E.m.f. vs p.d.; volt; ohm"
+   "name": "E.m.f. vs p.d.; volt; ohm",
+   "text": "Both are energy transferred per unit charge. For e.m.f. the energy goes into the electrical form. For p.d. it goes from electrical to other forms. One volt is one joule per coulomb, and one ohm is one volt per ampere."
   },
   {
    "id": "D-resistivity",
    "kind": "D",
-   "name": "Resistivity"
+   "name": "Resistivity",
+   "text": "ρ = RA/L. It is a property of the material, so it does not depend on the size or shape of the sample. Unit: Ω m."
   },
   {
    "id": "D-internal",
    "kind": "D",
-   "name": "Internal resistance, terminal p.d., lost volts"
+   "name": "Internal resistance, terminal p.d., lost volts",
+   "text": "Internal resistance is the resistance inside the source, which makes charges lose energy as they pass through it. Lost volts = Ir. The terminal p.d. is the e.m.f. minus the lost volts."
   },
   {
    "id": "D-wave-terms",
    "kind": "D",
-   "name": "Displacement, amplitude, wavelength, period, frequency, phase difference, wave speed"
+   "name": "Displacement, amplitude, wavelength, period, frequency, phase difference, wave speed",
+   "text": "Amplitude is the maximum displacement from equilibrium. Wavelength is the minimum distance between two points in phase. Period is the time for one oscillation. Frequency is the number of oscillations per unit time. Phase difference is an angle."
   },
   {
    "id": "D-transverse",
    "kind": "D",
-   "name": "Transverse vs longitudinal waves"
+   "name": "Transverse vs longitudinal waves",
+   "text": "Transverse: the oscillations are perpendicular to the direction of energy transfer. Longitudinal: they are parallel to it."
   },
   {
    "id": "D-polarisation",
    "kind": "D",
-   "name": "Plane polarisation"
+   "name": "Plane polarisation",
+   "text": "In a plane polarised wave the oscillations are in one plane only, perpendicular to the direction of energy transfer."
   },
   {
    "id": "D-coherence",
    "kind": "D",
-   "name": "Coherence (constant phase difference), path difference, interference"
+   "name": "Coherence (constant phase difference), path difference, interference",
+   "text": "Coherent waves have a constant phase difference. Path difference is the difference in the distances two waves travel to a point. Interference is the superposition of coherent waves."
   },
   {
    "id": "D-diffraction",
    "kind": "D",
-   "name": "Diffraction"
+   "name": "Diffraction",
+   "text": "The spreading out of waves as they pass through a gap or around an obstacle. It is most noticeable when the gap is about the same size as the wavelength."
   },
   {
    "id": "D-stationary",
    "kind": "D",
-   "name": "Stationary wave, node, antinode, fundamental and harmonics"
+   "name": "Stationary wave, node, antinode, fundamental and harmonics",
+   "text": "A stationary wave is formed by two waves of the same frequency travelling in opposite directions. A node has zero amplitude and an antinode has maximum amplitude. The fundamental is the lowest frequency; harmonics are whole-number multiples of it."
   },
   {
    "id": "D-refraction",
    "kind": "D",
-   "name": "Refractive index, critical angle, total internal reflection"
+   "name": "Refractive index, critical angle, total internal reflection",
+   "text": "Refractive index is the speed of light in a vacuum divided by the speed in the material. The critical angle is the angle of incidence that gives an angle of refraction of 90°. Above it, all the light is reflected."
   },
   {
    "id": "D-photon",
    "kind": "D",
-   "name": "Photon"
+   "name": "Photon",
+   "text": "A quantum of electromagnetic energy."
   },
   {
    "id": "D-workfunction",
    "kind": "D",
-   "name": "Work function and threshold frequency (minimum energy / frequency)"
+   "name": "Work function and threshold frequency (minimum energy / frequency)",
+   "text": "The work function is the minimum energy needed to remove an electron from the surface of a metal. The threshold frequency is the minimum frequency of electromagnetic radiation that will do this."
   },
   {
    "id": "D-electronvolt",
    "kind": "D",
-   "name": "The electronvolt"
+   "name": "The electronvolt",
+   "text": "The energy gained by an electron when it moves through a potential difference of one volt. 1 eV = 1.60 × 10⁻¹⁹ J."
   },
   {
    "id": "D-si",
    "kind": "D",
-   "name": "SI base quantities and units; derived units"
+   "name": "SI base quantities and units; derived units",
+   "text": "The base units you need are kg, m, s, A, K and mol. Every other unit is built from these. For example, 1 N = 1 kg m s⁻²."
   },
   {
    "id": "D-errors",
    "kind": "D",
-   "name": "Accuracy, precision, systematic/random error, zero error, uncertainty"
+   "name": "Accuracy, precision, systematic/random error, zero error, uncertainty",
+   "text": "Accuracy is how close a value is to the true value. Precision is how close repeats are to each other. A systematic error shifts every reading the same way; a zero error is one kind. A random error scatters readings about the true value."
   },
   {
    "id": "F-em-spectrum",
    "kind": "F",
-   "name": "Order and wavelength ranges of the EM spectrum; all EM waves travel at c in a vacuum"
+   "name": "Order and wavelength ranges of the EM spectrum; all EM waves travel at c in a vacuum",
+   "text": "From longest to shortest wavelength: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays. Visible light is about 400 to 700 nm. They all travel at 3.00 × 10⁸ m s⁻¹ in a vacuum."
   },
   {
    "id": "F-ldr-thermistor",
    "kind": "F",
-   "name": "LDR resistance falls with light; NTC thermistor resistance falls with temperature"
+   "name": "LDR resistance falls with light; NTC thermistor resistance falls with temperature",
+   "text": "More light: the LDR resistance goes down. Hotter: the NTC thermistor resistance goes down, because more charge carriers are freed."
   },
   {
    "id": "F-iv-curves",
    "kind": "F",
-   "name": "I–V characteristics: ohmic resistor, filament lamp, diode and LED"
+   "name": "I–V characteristics: ohmic resistor, filament lamp, diode and LED",
+   "text": "Resistor at constant temperature: straight line through the origin. Filament lamp: the curve gets less steep as it heats up. Diode and LED: almost no current until a threshold p.d., then a steep rise, and none in reverse."
   },
   {
    "id": "F-carriers",
    "kind": "F",
-   "name": "Charge carriers: electrons in metals, ions in electrolytes"
+   "name": "Charge carriers: electrons in metals, ions in electrolytes",
+   "text": "Electrons carry the current in metals. Positive and negative ions carry it in electrolytes, moving in opposite directions."
   },
   {
    "id": "F-circuit-symbols",
    "kind": "F",
-   "name": "Circuit symbols and meter placement (ammeter in series, voltmeter in parallel)"
+   "name": "Circuit symbols and meter placement (ammeter in series, voltmeter in parallel)",
+   "text": "An ammeter goes in series and an ideal one has zero resistance. A voltmeter goes in parallel and an ideal one has infinite resistance."
   },
   {
    "id": "F-stationary-patterns",
    "kind": "F",
-   "name": "Closed end = node, open end = antinode; patterns in strings and tubes"
+   "name": "Closed end = node, open end = antinode; patterns in strings and tubes",
+   "text": "A string fixed at both ends has a node at each end. A tube has a node at a closed end and an antinode at an open end. A tube closed at one end gives only odd harmonics."
   },
   {
    "id": "F-drag-factors",
    "kind": "F",
-   "name": "Drag increases with speed, area and fluid density; depends on shape"
+   "name": "Drag increases with speed, area and fluid density; depends on shape",
+   "text": "Drag increases as an object gets faster, so the resultant force on a falling object gets smaller. A streamlined shape has less drag."
   },
   {
    "id": "F-material-graphs",
    "kind": "F",
-   "name": "Shapes of force–extension and stress–strain graphs for different materials"
+   "name": "Shapes of force–extension and stress–strain graphs for different materials",
+   "text": "Brittle: a straight line that ends suddenly. Ductile: a straight line, then a long curve. Rubber: a curve that comes back along a different path, and the area between the two shows energy lost as heat."
   },
   {
    "id": "F-polarisation-waves",
    "kind": "F",
-   "name": "Only transverse waves can be polarised; sound cannot"
+   "name": "Only transverse waves can be polarised; sound cannot",
+   "text": "A longitudinal wave oscillates along its direction of travel, so there is no plane to pick out. Light and other electromagnetic waves are transverse, so they can be polarised."
   },
   {
    "id": "F-photoelectric-obs",
    "kind": "F",
-   "name": "Photoelectric observations: threshold frequency, instant emission, intensity affects rate not KEmax"
+   "name": "Photoelectric observations: threshold frequency, instant emission, intensity affects rate not KEmax",
+   "text": "Below the threshold frequency no electrons come out, however bright the light. Above it they come out at once. Brighter light gives more electrons per second, with the same KE_{max}."
   },
   {
    "id": "F-electron-diffraction",
    "kind": "F",
-   "name": "Electron diffraction through graphite shows wave nature; rings closer at higher speed"
+   "name": "Electron diffraction through graphite shows wave nature; rings closer at higher speed",
+   "text": "Thin graphite gives rings on a screen because the gaps between its atoms are about the size of the electron wavelength. Faster electrons have a shorter wavelength, so the rings get smaller."
   },
   {
    "id": "F-stopping",
    "kind": "F",
-   "name": "Thinking and braking distance factors; stopping distance = thinking + braking"
+   "name": "Thinking and braking distance factors; stopping distance = thinking + braking",
+   "text": "Thinking distance grows with speed and with reaction time (tiredness, alcohol, distraction). Braking distance grows with speed² and with mass, and with wet roads or worn brakes and tyres."
   },
   {
    "id": "F-prefixes",
    "kind": "F",
-   "name": "Prefixes from pico to tera"
+   "name": "Prefixes from pico to tera",
+   "text": "p 10⁻¹², n 10⁻⁹, μ 10⁻⁶, m 10⁻³, c 10⁻², d 10⁻¹, k 10³, M 10⁶, G 10⁹, T 10¹²."
   },
   {
    "id": "K-instruments",
    "kind": "K",
-   "name": "Choosing instruments and their resolution (micrometer, calipers, rule, light gates, data logger, oscilloscope)"
+   "name": "Choosing instruments and their resolution (micrometer, calipers, rule, light gates, data logger, oscilloscope)",
+   "text": "Pick one whose resolution is small compared with what you are measuring. Typical values: ruler 1 mm, vernier or digital calipers 0.1 mm or 0.01 mm, micrometer 0.01 mm. Use light gates or a data logger for short times."
   },
   {
    "id": "K-method",
    "kind": "K",
-   "name": "A method that works: variables, range, repeats and means, control variables"
+   "name": "A method that works: variables, range, repeats and means, control variables",
+   "text": "Say what you change, what you measure and with what, and what you keep the same. Take at least six values over a wide range, repeat each one and find a mean."
   },
   {
    "id": "K-safety",
    "kind": "K",
-   "name": "Specific risks and precautions"
+   "name": "Specific risks and precautions",
+   "text": "Name one risk from this experiment and what you would do about it. For example: the wire may snap, so wear eye protection."
   },
   {
    "id": "K-graph",
    "kind": "K",
-   "name": "Plotting, best-fit lines, gradient triangles, tangents, intercepts, areas"
+   "name": "Plotting, best-fit lines, gradient triangles, tangents, intercepts, areas",
+   "text": "Use a scale that fills more than half the grid. Draw a best-fit line with points balanced on both sides. Use a large triangle for the gradient, and a tangent for the gradient of a curve."
   },
   {
    "id": "K-linearise",
    "kind": "K",
-   "name": "Choosing what to plot to get a straight line; what the gradient and intercept mean"
+   "name": "Choosing what to plot to get a straight line; what the gradient and intercept mean",
+   "text": "Rearrange the equation into y = mx + c. Plot the part that changes on each axis, then say what the gradient and the intercept equal."
   },
   {
    "id": "K-uncertainty",
    "kind": "K",
-   "name": "Absolute and percentage uncertainty, combining, worst line, consistency"
+   "name": "Absolute and percentage uncertainty, combining, worst line, consistency",
+   "text": "For repeats, use half the range. Add percentage uncertainties when you multiply or divide. For a power, multiply the percentage by the power. For a graph, use the difference between the best and worst gradients."
   },
   {
    "id": "K-evaluate",
    "kind": "K",
-   "name": "Evaluating results: anomalies, limitations, improvements"
+   "name": "Evaluating results: anomalies, limitations, improvements",
+   "text": "Point out any anomaly and say what you did with it. Give one real limit of the method and one change that deals with it. Compare your value with the accepted one, using the uncertainty."
   },
   {
    "id": "K-pag",
    "kind": "K",
-   "name": "The standard practicals (g, terminal velocity, Young modulus, resistivity, internal resistance, I–V, speed of sound, Planck constant from LEDs, double slit, refraction)"
+   "name": "The standard practicals (g, terminal velocity, Young modulus, resistivity, internal resistance, I–V, speed of sound, Planck constant from LEDs, double slit, refraction)",
+   "text": "For each one, know the circuit or set-up, what you measure, the graph you plot, what the gradient gives you, and the largest source of uncertainty."
   },
   {
    "id": "M-rearrange",
    "kind": "M",
-   "name": "Rearranging equations, including squares and roots"
+   "name": "Rearranging equations, including squares and roots",
+   "text": "Do the same thing to both sides, one step at a time. Undo a square with a square root last. Rearrange before you put numbers in."
   },
   {
    "id": "M-units",
    "kind": "M",
-   "name": "Unit and prefix conversions; standard form"
+   "name": "Unit and prefix conversions; standard form",
+   "text": "Change every quantity to SI units before you calculate. Take care with powers: 1 mm² = 10⁻⁶ m² and 1 cm³ = 10⁻⁶ m³."
   },
   {
    "id": "M-sigfigs",
    "kind": "M",
-   "name": "Significant figures"
+   "name": "Significant figures",
+   "text": "Give your answer to the same number of significant figures as the least precise data, usually 2 or 3. Do not round until the end."
   },
   {
    "id": "M-ratio",
    "kind": "M",
-   "name": "Ratio and proportion, including squares and inverse relationships"
+   "name": "Ratio and proportion, including squares and inverse relationships",
+   "text": "Write the equation for each case and divide one by the other. Whatever stays the same cancels. If y ∝ 1/x², doubling x makes y four times smaller."
   },
   {
    "id": "M-trig",
    "kind": "M",
-   "name": "Resolving with sin, cos, tan; angles; Pythagoras"
+   "name": "Resolving with sin, cos, tan; angles; Pythagoras",
+   "text": "The component next to the angle is F cos θ. The one opposite the angle is F sin θ. For two forces at right angles, add them with Pythagoras and find the angle with tan."
   },
   {
    "id": "M-geometry",
    "kind": "M",
-   "name": "Areas and volumes (circle from diameter, cylinder, sphere)"
+   "name": "Areas and volumes (circle from diameter, cylinder, sphere)",
+   "text": "Circle: A = πr² = πd²/4. Cylinder: V = πr²L. Sphere: V = (4/3)πr³ and surface area 4πr². Check whether you were given the radius or the diameter."
   },
   {
    "id": "M-straight-line",
    "kind": "M",
-   "name": "y = mx + c"
+   "name": "y = mx + c",
+   "text": "m is the gradient and c is where the line crosses the y-axis. A line that shows direct proportion must go through the origin."
   },
   {
    "id": "M-estimate",
    "kind": "M",
-   "name": "Estimation with sensible values"
+   "name": "Estimation with sensible values",
+   "text": "Use a sensible value to one significant figure and show how you used it. For example: a person 70 kg, a car 1000 kg, a door 2 m high, walking 1.5 m s⁻¹."
   }
  ],
  "extras": [

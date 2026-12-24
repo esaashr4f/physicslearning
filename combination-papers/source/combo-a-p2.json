@@ -244,7 +244,7 @@
      "marks": 1,
      "ms": [
       {
-       "answer": "5.0(4) × 10<sup>4</sup> / 2.4 × 10<sup>4</sup> = 2.1 m s<sup>−2</sup>",
+       "answer": "5.0(4) × 10<sup>4</sup> / (2.4 × 10<sup>4</sup>) = 2.1 m s<sup>−2</sup>",
        "mark": "B1",
        "guidance": "Possible ecf from <b>(b)(i)</b><br><b>Not</b> 3.15 m s<sup>−2</sup> (mass of B used)"
       }
@@ -258,7 +258,7 @@
      "context": "Maximum deceleration of the other wagon using Newton's third law pair force.",
      "answer": "2.1 m s⁻²",
      "marking_points": [
-      "B1: a = F₀ / m(A) = 5.04 × 10⁴ / 2.4 × 10⁴ = 2.1 m s⁻²"
+      "B1: a = F₀ / m(A) = 5.04 × 10⁴ / (2.4 × 10⁴) = 2.1 m s⁻²"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -416,7 +416,7 @@
      "marks": 2,
      "ms": [
       {
-       "answer": "<i>a</i> = 950 / 4.0 × 10<sup>4</sup> (= 0.024 m s<sup>−2</sup>) <b>or</b> 950 × <i>s</i> = ½ × 4.0 × 10<sup>4</sup> × 0.66<sup>2</sup>",
+       "answer": "<i>a</i> = 950 / (4.0 × 10<sup>4</sup>) (= 0.024 m s<sup>−2</sup>) <b>or</b> 950 × <i>s</i> = ½ × 4.0 × 10<sup>4</sup> × 0.66<sup>2</sup>",
        "mark": "C1",
        "guidance": "Possible ecf from <b>(a)</b> or <b>(c)</b><br>Allow 0.02375"
       },
@@ -435,7 +435,7 @@
      "context": "Stopping distance of coupled wagons under a constant resistive force on a level track.",
      "answer": "9.2 m",
      "marking_points": [
-      "C1: a = 950 / 4.0 × 10⁴ or work done = KE",
+      "C1: a = 950 / (4.0 × 10⁴) or work done = KE",
       "A1: s = 9.2 m"
      ],
      "difficulty": 1,
@@ -669,7 +669,7 @@
      ],
      "trap": "Using the diameter 0.80 m as the radius.",
      "decode": {
-      "really": "Archimedes: upthrust = ρ_fluid V g for a fully submerged body; subtract its weight.",
+      "really": "Archimedes: upthrust = ρ_{fluid} V g for a fully submerged body; subtract its weight.",
       "cues": "'diameter 0.80 m', 'density of seawater', 'resultant of the upthrust and the weight'",
       "route": [
        "Radius = 0.40 m, V = 4/3 πr³.",
@@ -895,20 +895,20 @@
        "guidance": "<b>Not</b> diameter used as radius (gives extension 2.5 mm)"
       },
       {
-       "answer": "stress = 1660 / 1.96 × 10<sup>−5</sup> (= 8.45 × 10<sup>7</sup> Pa)",
+       "answer": "stress = 1660 / (1.96 × 10<sup>−5</sup>) (= 8.45 × 10<sup>7</sup> Pa)",
        "mark": "C1",
        "guidance": "Possible ecf from <b>(c)(i)</b><br>Allow strain = stress / <i>E</i> = 4.0 × 10<sup>−4</sup> for this mark"
       },
       {
-       "answer": "extension = 8.45 × 10<sup>7</sup> × 25.0 / 2.1 × 10<sup>11</sup> = 10 (mm)",
+       "answer": "extension = 8.45 × 10<sup>7</sup> × 25.0 / (2.1 × 10<sup>11</sup>) = 10 (mm)",
        "mark": "A1",
        "guidance": "Allow 1.0 × 10<sup>−2</sup> m written on the answer line with the unit changed<br>Note: 1530 N used gives 9.3 mm and scores 2 marks"
       }
      ],
      "working": [
       "A = π r² = π (2.5 × 10⁻³)² = 1.963 × 10⁻⁵ m²",
-      "σ = 1660 / 1.963 × 10⁻⁵ = 8.45 × 10⁷ Pa",
-      "x = σ L / E = 8.45 × 10⁷ × 25.0 / 2.1 × 10¹¹ = 0.0101 m ≈ 10 mm"
+      "σ = 1660 / (1.963 × 10⁻⁵) = 8.45 × 10⁷ Pa",
+      "x = σ L / E = 8.45 × 10⁷ × 25.0 / (2.1 × 10¹¹) = 0.0101 m ≈ 10 mm"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
@@ -1035,9 +1035,9 @@
      "context": "Plan to test T = 2π√(m/ρgA) for a bobbing test tube; plot T² against m, gradient 4π²/ρgA gives ρ.",
      "answer": "Vary m (add masses, balance), measure d (calipers) for A, time 10 oscillations; plot T² against m: straight line through origin, ρ = 4π²/(gA × gradient)",
      "marking_points": [
-      "L3 (5–6): safe method measuring m, d (A) and T from many oscillations, plus T² v m graph through origin with ρ from gradient",
-      "L2 (3–4): some method and some analysis",
-      "L1 (1–2): limited method or limited analysis"
+      "Measurements and control: Measure the mass m of the tube and its contents on a top-pan balance; change m by adding small masses (e.g. sand or ball bearings); Measure the external diameter d of the tube with vernier calipers / micrometer at several places and average; A = πd²/4; Time at least 10 oscillations with a stopwatch and divide by the number of oscillations; repeat and find the mean; Use a fiducial mark (e.g. a line on the container level with the top of the tube) to judge complete oscillations; or video the tube with a scale and use frame-by-frame analysis / a motion sensor above the tube; Small displacements so the tube moves vertically without touching the sides; wide container; Same liquid and same tube throughout (control ρ and A); tube must float upright and not sink; At least 5–6 different values of m over a wide range",
+      "Safety: Glass test tube may break: handle carefully / use a plastic tube; mop up spills of liquid; Do not use lead shot (toxic) or wash hands after handling it",
+      "Analysis: Squaring: T² = 4π²/ρgA × m; Plot a graph of T² (y-axis) against m (x-axis); Relationship is valid if the graph is a straight line through the origin; gradient = 4π²/ρgA, so ρ = 4π²/(gA × gradient); or plot T against √m: straight line through origin, gradient = 2π/√(ρgA); Draw a worst acceptable line to estimate the uncertainty in ρ"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -1162,7 +1162,7 @@
      ],
      "working": [
       "A = π (0.60 × 10⁻³)² = 1.131 × 10⁻⁶ m²",
-      "L = RA/ρ = 9.2 × 1.131 × 10⁻⁶ / 1.10 × 10⁻⁶ = 9.46 m"
+      "L = RA/ρ = 9.2 × 1.131 × 10⁻⁶ / (1.10 × 10⁻⁶) = 9.46 m"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
@@ -1317,7 +1317,7 @@
      ],
      "trap": "Treating the elements as in series, or giving the total resistance as the answer.",
      "decode": {
-      "really": "Parallel circuit: same p.d., currents (or powers) add — Kirchhoff's first law.",
+      "really": "Parallel circuit: same p.d., currents (or powers) add: Kirchhoff's first law.",
       "cues": "'both switches closed', 'total power', resistance of X already known, both elements across 230 V",
       "route": [
        "Find the total current (or the power of X).",
@@ -1780,7 +1780,7 @@
     {
      "q": "5(b)(i)",
      "pre": "<p>A second, identical loudspeaker S<sub>2</sub> is connected to the same signal generator. S<sub>1</sub> and S<sub>2</sub> are placed 3.20 m apart at one end of the hall. They emit sound of frequency 425 Hz in phase.</p><p>The student walks slowly along the line XY, which is parallel to the line joining S<sub>1</sub> and S<sub>2</sub> and 16.0 m from it, as shown in Fig. 5.2. The student hears regions of loud sound and regions of quiet sound.</p><p><b>Fig. 5.2</b></p>",
-     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"365\" viewBox=\"0 0 560 365\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"330\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"53\" y1=\"27\" x2=\"60\" y2=\"20\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"35\" x2=\"60\" y2=\"28\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"43\" x2=\"60\" y2=\"36\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"51\" x2=\"60\" y2=\"44\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"59\" x2=\"60\" y2=\"52\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"67\" x2=\"60\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"75\" x2=\"60\" y2=\"68\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"83\" x2=\"60\" y2=\"76\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"91\" x2=\"60\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"99\" x2=\"60\" y2=\"92\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"107\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"115\" x2=\"60\" y2=\"108\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"123\" x2=\"60\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"131\" x2=\"60\" y2=\"124\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"139\" x2=\"60\" y2=\"132\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"147\" x2=\"60\" y2=\"140\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"155\" x2=\"60\" y2=\"148\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"163\" x2=\"60\" y2=\"156\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"171\" x2=\"60\" y2=\"164\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"179\" x2=\"60\" y2=\"172\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"187\" x2=\"60\" y2=\"180\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"195\" x2=\"60\" y2=\"188\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"203\" x2=\"60\" y2=\"196\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"211\" x2=\"60\" y2=\"204\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"219\" x2=\"60\" y2=\"212\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"227\" x2=\"60\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"235\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"243\" x2=\"60\" y2=\"236\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"251\" x2=\"60\" y2=\"244\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"259\" x2=\"60\" y2=\"252\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"267\" x2=\"60\" y2=\"260\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"275\" x2=\"60\" y2=\"268\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"283\" x2=\"60\" y2=\"276\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"291\" x2=\"60\" y2=\"284\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"299\" x2=\"60\" y2=\"292\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"307\" x2=\"60\" y2=\"300\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"315\" x2=\"60\" y2=\"308\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"323\" x2=\"60\" y2=\"316\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"331\" x2=\"60\" y2=\"324\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"64\" y=\"116\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,122 100,112 100,148 86,138\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"110\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">1</tspan></text><rect x=\"64\" y=\"206\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,212 100,202 100,238 86,228\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"250\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">2</tspan></text><line x1=\"100\" y1=\"175\" x2=\"140\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"250\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"500\" y1=\"10\" x2=\"500\" y2=\"340\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"508\" y=\"22\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">X</text><text x=\"508\" y=\"338\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">Y</text><circle cx=\"500\" cy=\"60\" r=\"4\" fill=\"#000\" stroke-width=\"0\"/><text x=\"510\" y=\"65\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">P</text><line x1=\"100\" y1=\"130\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"220\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"130\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,130 172.96,136.34 167.04,136.34\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"220\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,220 167.04,213.66 172.96,213.66\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"100\" y1=\"130\" x2=\"176\" y2=\"130\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><line x1=\"100\" y1=\"220\" x2=\"176\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><text x=\"180\" y=\"180\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">3.20 m</text><line x1=\"100\" y1=\"300\" x2=\"500\" y2=\"300\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"500,300 493.66,302.96 493.66,297.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"100,300 106.34,297.04 106.34,302.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"300\" y=\"319\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">16.0 m</text><line x1=\"100\" y1=\"240\" x2=\"100\" y2=\"306\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"54\" y=\"350\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">end wall of hall</text><text x=\"490\" y=\"350\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">not to scale</text></svg>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"365\" viewBox=\"0 0 560 365\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"330\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"53\" y1=\"27\" x2=\"60\" y2=\"20\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"35\" x2=\"60\" y2=\"28\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"43\" x2=\"60\" y2=\"36\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"51\" x2=\"60\" y2=\"44\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"59\" x2=\"60\" y2=\"52\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"67\" x2=\"60\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"75\" x2=\"60\" y2=\"68\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"83\" x2=\"60\" y2=\"76\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"91\" x2=\"60\" y2=\"84\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"99\" x2=\"60\" y2=\"92\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"107\" x2=\"60\" y2=\"100\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"115\" x2=\"60\" y2=\"108\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"123\" x2=\"60\" y2=\"116\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"131\" x2=\"60\" y2=\"124\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"139\" x2=\"60\" y2=\"132\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"147\" x2=\"60\" y2=\"140\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"155\" x2=\"60\" y2=\"148\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"163\" x2=\"60\" y2=\"156\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"171\" x2=\"60\" y2=\"164\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"179\" x2=\"60\" y2=\"172\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"187\" x2=\"60\" y2=\"180\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"195\" x2=\"60\" y2=\"188\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"203\" x2=\"60\" y2=\"196\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"211\" x2=\"60\" y2=\"204\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"219\" x2=\"60\" y2=\"212\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"227\" x2=\"60\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"235\" x2=\"60\" y2=\"228\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"243\" x2=\"60\" y2=\"236\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"251\" x2=\"60\" y2=\"244\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"259\" x2=\"60\" y2=\"252\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"267\" x2=\"60\" y2=\"260\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"275\" x2=\"60\" y2=\"268\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"283\" x2=\"60\" y2=\"276\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"291\" x2=\"60\" y2=\"284\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"299\" x2=\"60\" y2=\"292\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"307\" x2=\"60\" y2=\"300\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"315\" x2=\"60\" y2=\"308\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"323\" x2=\"60\" y2=\"316\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"331\" x2=\"60\" y2=\"324\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"64\" y=\"116\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,122 100,112 100,148 86,138\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"110\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">1</tspan></text><rect x=\"64\" y=\"206\" width=\"22\" height=\"28\" fill=\"#fff\" stroke-width=\"1.3\"/><polygon points=\"86,212 100,202 100,238 86,228\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"104\" y=\"250\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">S<tspan baseline-shift=\"sub\" font-size=\"10\">2</tspan></text><line x1=\"100\" y1=\"175\" x2=\"140\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"250\" y1=\"175\" x2=\"500\" y2=\"175\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"6 4\"/><line x1=\"500\" y1=\"10\" x2=\"500\" y2=\"340\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"508\" y=\"22\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">X</text><text x=\"508\" y=\"338\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">Y</text><circle cx=\"500\" cy=\"60\" r=\"4\" fill=\"#000\" stroke-width=\"0\"/><text x=\"510\" y=\"65\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">P</text><line x1=\"100\" y1=\"130\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"100\" y1=\"220\" x2=\"500\" y2=\"60\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"130\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,130 172.96,136.34 167.04,136.34\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"170\" y1=\"175\" x2=\"170\" y2=\"220\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"170,220 167.04,213.66 172.96,213.66\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"100\" y1=\"130\" x2=\"176\" y2=\"130\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><line x1=\"100\" y1=\"220\" x2=\"176\" y2=\"220\" stroke=\"#000\" stroke-width=\"0.6\" stroke-dasharray=\"2 3\"/><text x=\"162\" y=\"168\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">3.20 m</text><line x1=\"100\" y1=\"300\" x2=\"500\" y2=\"300\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"500,300 493.66,302.96 493.66,297.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"100,300 106.34,297.04 106.34,302.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"300\" y=\"319\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">16.0 m</text><line x1=\"100\" y1=\"240\" x2=\"100\" y2=\"306\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"54\" y=\"350\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">end wall of hall</text><text x=\"490\" y=\"350\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">not to scale</text></svg>",
      "text": "<p>At point P on XY, the distance S<sub>1</sub>P is 16.07 m and the distance S<sub>2</sub>P is 16.67 m.</p><p>Determine the phase difference between the sound waves arriving at P from S<sub>1</sub> and S<sub>2</sub>.</p>",
      "space": {
       "kind": "calc",
@@ -2121,9 +2121,9 @@
      "context": "Explain photocell currents for red, green and violet light of given power and deduce limits on the cathode work function.",
      "answer": "Red photons 1.83 eV < φ: no emission at any power; green 2.35 eV > φ, current ∝ photon rate ∝ power; violet: fewer photons per second at same power (×0.76) so 0.61 μA; 1.83 eV < φ ≤ 2.35 eV",
      "marking_points": [
-      "L3 (5–6): all observations explained with photon energy, one-to-one interaction, work function, photon rate; φ between 1.83 and 2.35 eV",
-      "L2 (3–4): some explanation and some attempt at φ",
-      "L1 (1–2): limited explanation"
+      "Photon model: Light consists of photons, each with energy E = hf = hc/λ; One photon interacts with (and is absorbed by) one electron, giving it all its energy; An electron is emitted only if the photon energy is at least the work function φ (minimum energy needed to free an electron from the surface); KE_{max} = hf − φ; Emission is immediate because the energy is delivered in one photon, not built up over time; Vacuum so that emitted electrons are not stopped by gas molecules; positive anode collects all emitted electrons, so current ∝ number of electrons emitted per second",
+      "Observations explained: Red: photon energy below φ, so no electrons emitted however great the power (more photons, but each has too little energy); Green: photon energy above φ; 4 × power gives 4 × photons per second, so 4 × electrons per second and 4 × current (0.20 μA → 0.80 μA); Violet: each photon has more energy, so for the same power there are fewer photons per second (number ∝ λ: 405/530 = 0.76); So fewer electrons per second and a smaller current: 0.76 × 0.80 ≈ 0.61 μA (electrons have greater maximum KE but current depends on rate)",
+      "Work function: Red photon energy = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / (680 × 10⁻⁹) = 2.9 × 10⁻¹⁹ J = 1.8 eV; Green photon energy = 3.75 × 10⁻¹⁹ J = 2.3 eV (2.35 eV); Therefore 1.8 eV < φ ≤ 2.3 eV (2.9 × 10⁻¹⁹ J < φ ≤ 3.8 × 10⁻¹⁹ J)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2225,14 +2225,14 @@
        "guidance": ""
       },
       {
-       "answer": "<i>E</i> = 3.37 × 10<sup>−19</sup> / 1.60 × 10<sup>−19</sup> = 2.11 (eV)",
+       "answer": "<i>E</i> = 3.37 × 10<sup>−19</sup> / (1.60 × 10<sup>−19</sup>) = 2.11 (eV)",
        "mark": "A1",
        "guidance": "Answer must be given to at least 3 s.f. (2.107 eV)"
       }
      ],
      "working": [
-      "E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / 590 × 10⁻⁹ = 3.371 × 10⁻¹⁹ J",
-      "E = 3.371 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 2.107 eV"
+      "E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / (590 × 10⁻⁹) = 3.371 × 10⁻¹⁹ J",
+      "E = 3.371 × 10⁻¹⁹ / (1.60 × 10⁻¹⁹) = 2.107 eV"
      ],
      "type": "show-that",
      "command_word": "Show that",
@@ -2402,12 +2402,12 @@
      "marks": 3,
      "ms": [
       {
-       "answer": "photons per second = 9.0 × 10<sup>−3</sup> / 3.37 × 10<sup>−19</sup> (= 2.67 × 10<sup>16</sup> s<sup>−1</sup>)",
+       "answer": "photons per second = 9.0 × 10<sup>−3</sup> / (3.37 × 10<sup>−19</sup>) (= 2.67 × 10<sup>16</sup> s<sup>−1</sup>)",
        "mark": "C1",
        "guidance": "Possible ecf from <b>(a)</b><br><b>Not</b> 9.0 × 10<sup>−3</sup> / 2.1 (eV not converted)"
       },
       {
-       "answer": "electrons per second = 0.020 / 1.60 × 10<sup>−19</sup> (= 1.25 × 10<sup>17</sup> s<sup>−1</sup>)",
+       "answer": "electrons per second = 0.020 / (1.60 × 10<sup>−19</sup>) (= 1.25 × 10<sup>17</sup> s<sup>−1</sup>)",
        "mark": "C1",
        "guidance": ""
       },
@@ -2418,8 +2418,8 @@
       }
      ],
      "working": [
-      "n(photons) = 9.0 × 10⁻³ / 3.371 × 10⁻¹⁹ = 2.67 × 10¹⁶ s⁻¹",
-      "n(electrons) = 0.020 / 1.60 × 10⁻¹⁹ = 1.25 × 10¹⁷ s⁻¹",
+      "n(photons) = 9.0 × 10⁻³ / (3.371 × 10⁻¹⁹) = 2.67 × 10¹⁶ s⁻¹",
+      "n(electrons) = 0.020 / (1.60 × 10⁻¹⁹) = 1.25 × 10¹⁷ s⁻¹",
       "ratio = 0.214 → 21 %"
      ],
      "type": "calculation-multi-step",
@@ -2427,7 +2427,7 @@
      "context": "Fraction of electrons in an LED producing an emitted photon from light power and current.",
      "answer": "21 %",
      "marking_points": [
-      "C1: photon rate = 9.0 × 10⁻³ / 3.37 × 10⁻¹⁹ = 2.67 × 10¹⁶ s⁻¹",
+      "C1: photon rate = 9.0 × 10⁻³ / (3.37 × 10⁻¹⁹) = 2.67 × 10¹⁶ s⁻¹",
       "C1: electron rate = I/e = 1.25 × 10¹⁷ s⁻¹",
       "A1: 21 %"
      ],

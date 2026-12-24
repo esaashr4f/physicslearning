@@ -1,0 +1,1453 @@
+{
+ "examples": [
+  {
+   "type": "mcq",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "13"
+   },
+   "marks": 1,
+   "why_this_one": "One mark, two ideas: the Doppler shift first, then the grating equation. Two of the options are only 0.7° apart, so you have to calculate.",
+   "setup": "A hydrogen spectral line of wavelength 486 nm gives a first order maximum at 30.0° through a diffraction grating. The same line is then viewed, with the same grating, in light from a star moving away at 0.16c. At what angle is the first order maximum now? A 24.8°, B 30.0°, C 34.8°, D 35.5°.",
+   "spot": "“Receding” means redshift, so the wavelength gets longer. “Same grating, same order” means d and n are fixed, so sin θ is proportional to λ. Notice that it is sin θ that scales, not θ.",
+   "steps": [
+    {
+     "think": "Do the Doppler shift first. Moving away means a longer wavelength, so the angle must be bigger than 30.0°. Cross out A and B straight away.",
+     "rules": [],
+     "write": "Δλ/λ = v/c = 0.16\nλnew = 486 × 1.16 = 564 nm",
+     "mark": ""
+    },
+    {
+     "think": "Now the grating equation, d sin θ = nλ. With d and n fixed, use new ÷ old.",
+     "rules": [],
+     "write": "sin θnew / sin 30.0° = λnew / λ = 1.16\nsin θnew = 0.500 × 1.16 = 0.580",
+     "mark": ""
+    },
+    {
+     "think": "Take the inverse sine at the end, and check which option it matches. Write one letter only.",
+     "rules": [],
+     "write": "θnew = sin⁻¹(0.580) = 35.5°\nD",
+     "mark": "B1"
+    }
+   ],
+   "answer": "D (35.5°)",
+   "trap": "C (34.8°). It is what you get by multiplying the angle itself by 1.16 (30.0 × 1.16 = 34.8). The examiners’ report says the right answer and the most likely wrong one were too close together to guess between.",
+   "concepts": [
+    "c5-cosmology",
+    "c-superposition"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "mcq",
+   "source": {
+    "paper": 2,
+    "slug": "jun2023",
+    "q": "13"
+   },
+   "marks": 1,
+   "why_this_one": "An order-of-magnitude choice where the work done is a change in potential energy between two distances. A little under half of candidates got it right.",
+   "setup": "Alpha particles are fired at gold nuclei (79 protons each). One gets as close as 47.0 fm. Roughly how much work is done on it as it moves in from 53.0 fm to 47.0 fm? A 10⁻¹⁸ J, B 10⁻¹⁶ J, C 10⁻¹⁵ J, D 10⁻¹³ J.",
+   "spot": "The force changes with distance, so use energy: work done = change in electric potential energy, E = Qq/(4πε₀r). Two distances are given, so you need the difference between two values. The alpha particle’s charge is 2e, and 1 fm = 10⁻¹⁵ m.",
+   "steps": [
+    {
+     "think": "Write the potential energy at both distances and subtract. Take out the common factor so there is less to type.",
+     "rules": [],
+     "write": "W = (Qq/4πε₀) × (1/r₁ − 1/r₂)\nQ = 79e, q = 2e",
+     "mark": ""
+    },
+    {
+     "think": "Substitute in SI units.",
+     "rules": [],
+     "write": "Qq/4πε₀ = 79 × 2 × (1.60 × 10⁻¹⁹)² / (4π × 8.85 × 10⁻¹²) = 3.64 × 10⁻²⁶ J m\nW = 3.64 × 10⁻²⁶ × (1/47.0 × 10⁻¹⁵ − 1/53.0 × 10⁻¹⁵)",
+     "mark": ""
+    },
+    {
+     "think": "The options are powers of ten, so you only need the nearest one.",
+     "rules": [],
+     "write": "W = 8.8 × 10⁻¹⁴ J ≈ 10⁻¹³ J\nD",
+     "mark": "B1"
+    }
+   ],
+   "answer": "D (10⁻¹³ J)",
+   "trap": "The examiners’ report says B was the most common wrong option, though the working did not show why. One slip that lands near B is reading fm as 10⁻¹² m: that gives 9 × 10⁻¹⁷ J. A quick check is force × distance: about 16 N × 6 × 10⁻¹⁵ m ≈ 10⁻¹³ J.",
+   "concepts": [
+    "c6-efield-point",
+    "c6-nucleus-particles"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "calculation-single-step",
+   "source": {
+    "paper": 2,
+    "slug": "jun2023",
+    "q": "20(e)(i)"
+   },
+   "marks": 2,
+   "why_this_one": "The standard capacitor discharge calculation, where the only hard step is taking logs correctly.",
+   "setup": "A 1.0 µF capacitor is charged to 6.0 V and then discharges through a 10 kΩ resistor. Calculate the time for its p.d. to fall to 4.12 V.",
+   "spot": "“Discharging” and “time to reach” a given p.d. mean V = V₀e^(−t/CR), with the unknown in the power. You will need natural logs. Work out CR first with the prefixes turned into powers of ten.",
+   "steps": [
+    {
+     "think": "Find the time constant on its own line, then substitute into the decay equation. The substitution earns the first mark.",
+     "rules": [],
+     "write": "CR = 1.0 × 10⁻⁶ × 10 × 10³ = 0.010 s\n4.12 = 6.0 e^(−t/0.010)",
+     "mark": "C1"
+    },
+    {
+     "think": "Divide by 6.0 before taking logs, so there is only one log to deal with. The minus signs cancel because ln of a number below 1 is negative.",
+     "rules": [],
+     "write": "ln(4.12/6.0) = −t/0.010\n−0.376 = −t/0.010\nt = 3.8 × 10⁻³ s",
+     "mark": "A1"
+    }
+   ],
+   "answer": "t = 3.8 × 10⁻³ s (3.76 × 10⁻³ s to 3 s.f.)",
+   "trap": "The examiners’ report names two slips: dividing two logs when they should be subtracted (ln 4.12 − ln 6.0, never ln 4.12 ÷ ln 6.0), and power of ten or copying errors in C or R.",
+   "concepts": [
+    "c6-rc"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "calculation-single-step",
+   "source": {
+    "paper": 1,
+    "slug": "jun2024",
+    "q": "20(c)(ii)"
+   },
+   "marks": 2,
+   "why_this_one": "A one-line gas ratio that shows how to handle fixed volume and fixed amount of gas without ever finding n or V.",
+   "setup": "A filament lamp is filled with gas at 290 K and low pressure, then sealed. When it is lit, the gas is at 2400 K and its pressure is 120 kPa. Calculate the pressure of the gas when the lamp was filled.",
+   "spot": "The bulb is sealed and rigid, so n and V are both constant. That turns pV = nRT into p/T = constant. Both temperatures are already in kelvin, so no conversion is needed.",
+   "steps": [
+    {
+     "think": "Set the two states equal. Keep each pressure over its own temperature.",
+     "rules": [],
+     "write": "p/T = constant\n120/2400 = p/290",
+     "mark": "C1"
+    },
+    {
+     "think": "Rearrange. You can stay in kPa because the same unit is on both sides. Check: colder gas, so a lower pressure.",
+     "rules": [],
+     "write": "p = 120 × 290/2400 = 14.5 kPa",
+     "mark": "A1"
+    }
+   ],
+   "answer": "p = 14.5 kPa",
+   "trap": "The examiners’ report says most candidates did well by using pressure proportional to absolute temperature. The way to lose it is to turn the ratio upside down (120 × 2400/290 = 990 kPa), which would mean the cold gas had the higher pressure.",
+   "concepts": [
+    "c5-gas"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "calculation-multi-step",
+   "source": {
+    "paper": 1,
+    "slug": "jun2024",
+    "q": "21(b)(ii)"
+   },
+   "marks": 4,
+   "why_this_one": "Four marks, three of them for the route. It tests whether you see that starlight spreads over a sphere.",
+   "setup": "A star has luminosity 2.3 × 10²⁹ W. The previous part shows that its radiation arrives at Earth with an intensity of about 6.4 × 10⁻¹⁰ W m⁻². The radiation has spread evenly over a sphere centred on the star. Calculate the distance from the star to Earth in light years.",
+   "spot": "“Spread evenly over a sphere” tells you the area is 4πr², so intensity = L/(4πr²). “In light years” warns you of a unit change at the end, and that is where the last mark sits.",
+   "steps": [
+    {
+     "think": "Name the relationship and substitute what you know.",
+     "rules": [],
+     "write": "I = L/(4πr²)\n6.4 × 10⁻¹⁰ = 2.3 × 10²⁹/(4πr²)",
+     "mark": "C1"
+    },
+    {
+     "think": "Make r the subject. Write the square root clearly over the whole fraction.",
+     "rules": [],
+     "write": "r = √(2.3 × 10²⁹ / (4π × 6.4 × 10⁻¹⁰))",
+     "mark": "C1"
+    },
+    {
+     "think": "Work it out in metres and write this value down. It earns a mark even if the last step goes wrong.",
+     "rules": [],
+     "write": "r = 5.35 × 10¹⁸ m",
+     "mark": "C1"
+    },
+    {
+     "think": "Divide by the length of one light year from the data booklet.",
+     "rules": [],
+     "write": "r = 5.35 × 10¹⁸ / 9.5 × 10¹⁵ = 560 light years",
+     "mark": "A1"
+    }
+   ],
+   "answer": "560 light years (using the rounded 6 × 10⁻¹⁰ W m⁻² gives 580, which is also accepted)",
+   "trap": "The examiners’ report calls this a challenging multi-step question that really tests the inverse square relationship. Stopping at 5.35 × 10¹⁸ m scores 3 out of 4, because the question asks for light years.",
+   "concepts": [
+    "c5-stars",
+    "c5-cosmology"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "calculation-multi-step",
+   "source": {
+    "paper": 2,
+    "slug": "jun2024",
+    "q": "18(b)(iii)"
+   },
+   "marks": 4,
+   "why_this_one": "Faraday’s law used backwards, with a separate mark for the unit. Which number of turns to use is the whole question.",
+   "setup": "A transformer has 920 turns on its primary coil and 20 on its secondary. At one moment the output p.d. is 3.4 V, and you may treat it as constant for 1.2 ms. Calculate the change in magnetic flux through the secondary coil in that time, and state its unit.",
+   "spot": "The question asks for flux, not flux linkage, so the number of turns has to be divided out. The e.m.f. is the output of the secondary, so N is the secondary’s 20 turns. The blank for the unit is worth a mark.",
+   "steps": [
+    {
+     "think": "Write Faraday’s law and choose N. The e.m.f. is across the secondary, so only the secondary’s turns matter.",
+     "rules": [],
+     "write": "e.m.f. = NΔΦ/Δt with N = 20",
+     "mark": "C1"
+    },
+    {
+     "think": "Substitute, with the time in seconds.",
+     "rules": [],
+     "write": "3.4 = 20 × ΔΦ/(1.2 × 10⁻³)",
+     "mark": "C1"
+    },
+    {
+     "think": "Rearrange and give 2 s.f. to match the data.",
+     "rules": [],
+     "write": "ΔΦ = 3.4 × 1.2 × 10⁻³/20 = 2.0 × 10⁻⁴",
+     "mark": "A1"
+    },
+    {
+     "think": "Give the unit of flux. It has its own mark, so write it even if the number went wrong.",
+     "rules": [],
+     "write": "Wb",
+     "mark": "B1"
+    }
+   ],
+   "answer": "ΔΦ = 2.0 × 10⁻⁴ Wb",
+   "trap": "The examiners’ report lists three: using the difference in turns (920 − 20 = 900) as N, writing 2 × 10⁻⁴ to only 1 s.f., and writing W (watt) in place of Wb (weber).",
+   "concepts": [
+    "c6-induction"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "show-that",
+   "source": {
+    "paper": 2,
+    "slug": "jun2024",
+    "q": "20(c)(ii)"
+   },
+   "marks": 3,
+   "why_this_one": "Only about a third of candidates scored all 3 marks. Many wrong methods land close to the printed answer, so agreeing with it proves nothing.",
+   "setup": "A graph shows average binding energy per nucleon against nucleon number. Use it to show that fusing deuterium (²H) with tritium (³H) to make helium-4 and a neutron releases about 3 × 10⁻¹² J.",
+   "spot": "The graph gives binding energy per nucleon, so every reading must be multiplied by that nucleus’s nucleon number. “Show that” means every step must be visible. The lone neutron has no binding energy.",
+   "steps": [
+    {
+     "think": "Read the two starting nuclei: about 1.1 MeV per nucleon for ²H and 2.8 for ³H. Multiply by 2 and by 3.",
+     "rules": [],
+     "write": "Binding energy before = (2 × 1.1) + (3 × 2.8) = 10.6 MeV",
+     "mark": "C1"
+    },
+    {
+     "think": "Do the same for helium-4, which reads about 7.1 MeV per nucleon.",
+     "rules": [],
+     "write": "Binding energy after = 4 × 7.1 = 28.4 MeV",
+     "mark": "C1"
+    },
+    {
+     "think": "Energy released is the increase in binding energy. Convert MeV to J and show one more figure than the printed value.",
+     "rules": [],
+     "write": "Energy released = 28.4 − 10.6 = 17.8 MeV\n= 17.8 × 10⁶ × 1.60 × 10⁻¹⁹ = 2.85 × 10⁻¹² J ≈ 3 × 10⁻¹² J",
+     "mark": "A1"
+    }
+   ],
+   "answer": "17.8 MeV = 2.85 × 10⁻¹² J ≈ 3 × 10⁻¹² J",
+   "trap": "The examiners’ report says a fair number read the graph correctly but did not multiply by the number of nucleons. Simple wrong methods gave something near 3 × 10⁻¹² J, so those candidates thought they had finished.",
+   "concepts": [
+    "c6-nuclear-energy"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "show-that",
+   "source": {
+    "paper": 1,
+    "slug": "jun2024",
+    "q": "22(b)(ii)"
+   },
+   "marks": 2,
+   "why_this_one": "Two short marks that only work if you use the result you proved in the part before.",
+   "setup": "A 1.0 kg satellite starts at rest on the Earth’s surface, where the gravitational potential is −63 MJ kg⁻¹. It is to be put into a low circular orbit where the potential is −56 MJ kg⁻¹. Show that it must gain more than 30 MJ in total. The previous part showed that the kinetic energy in a circular orbit is half the size of the gravitational potential energy.",
+   "spot": "“Achieve and remain in orbit” means two energies: gravitational potential energy to get up there, and kinetic energy to keep moving in the circle. “Show that … more than” means you finish with a comparison.",
+   "steps": [
+    {
+     "think": "Find one of the two energy gains. Mass is 1.0 kg, so the numbers in MJ kg⁻¹ are also the energies in MJ. Subtract carefully with the negative signs.",
+     "rules": [],
+     "write": "Gain in Ep = (−56) − (−63) = 7 MJ\nEk in orbit = ½ × 56 = 28 MJ",
+     "mark": "M1"
+    },
+    {
+     "think": "Add them and compare with the 30 MJ you were given.",
+     "rules": [],
+     "write": "Total energy gained = 7 + 28 = 35 MJ, which is more than 30 MJ",
+     "mark": "A1"
+    }
+   ],
+   "answer": "7 MJ + 28 MJ = 35 MJ, which is more than 30 MJ",
+   "trap": "The examiners’ report says many found the 7 MJ, but only a small fraction used the previous part to get the 28 MJ of kinetic energy. Reaching the height is not enough: with no speed, the satellite falls straight back.",
+   "concepts": [
+    "c5-orbits",
+    "c5-gfield"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "estimate",
+   "source": {
+    "paper": 3,
+    "slug": "jun2023",
+    "q": "3(c)(ii)"
+   },
+   "marks": 3,
+   "why_this_one": "This stretched even the strongest candidates. The physics is one idea: the energy spreads over a sphere and your dish catches a tiny patch of it.",
+   "setup": "A radio telescope with a collecting area of about 3000 m² receives about 1.1 × 10⁻²⁴ J from one full rotation of a pulsar (found in the previous part). The pulsar is about 300 pc away and is assumed to emit equally in all directions. Estimate the total energy it emits in one rotation.",
+   "spot": "“Equally in all directions” means a sphere of area 4πr², with r equal to the distance. The energy per square metre is the same at the dish as everywhere else on that sphere, so energy ratio = area ratio. The data are given to you: this estimate needs no invented values.",
+   "steps": [
+    {
+     "think": "Change parsecs to metres using the data booklet value.",
+     "rules": [],
+     "write": "r = 300 × 3.1 × 10¹⁶ = 9.3 × 10¹⁸ m",
+     "mark": "C1"
+    },
+    {
+     "think": "Compare the area of the whole sphere with the area of the dish.",
+     "rules": [],
+     "write": "4πr²/3000 = 4π × (9.3 × 10¹⁸)²/3000 = 3.6 × 10³⁵",
+     "mark": "C1"
+    },
+    {
+     "think": "Scale up the received energy by that ratio. One or two s.f. is right for an estimate.",
+     "rules": [],
+     "write": "E = 3.6 × 10³⁵ × 1.1 × 10⁻²⁴ = 4.0 × 10¹¹ J",
+     "mark": "A1"
+    }
+   ],
+   "answer": "E ≈ 4 × 10¹¹ J (3.6 to 4.4 × 10¹¹ J accepted)",
+   "trap": "The examiners’ report says most converted the parsecs, but some did not use 4πr² for the sphere, even though the formula is in the booklet.",
+   "concepts": [
+    "c5-stars",
+    "c5-cosmology"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "estimate",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "19(b)(iv)"
+   },
+   "marks": 4,
+   "why_this_one": "An energy balance with a hidden second stage. Most candidates found one energy change and missed the other.",
+   "setup": "Liquid nitrogen turns to gas at constant temperature in a short length of pipe. In one hour 1.3 kg of ice at 0 °C forms on the outside from water vapour in air at 0 °C. In that hour 17 kg of nitrogen passes through (found earlier). For water, the specific latent heat of fusion is 3.34 × 10⁵ J kg⁻¹ and of vaporisation is 2.26 × 10⁶ J kg⁻¹. Estimate the specific latent heat of vaporisation of nitrogen.",
+   "spot": "Follow the water: vapour to ice is two changes of state, so both latent heats are released. No temperature change is mentioned for either substance, so there is no mcΔθ term. Two latent heats in the data list is a strong hint that you need both.",
+   "steps": [
+    {
+     "think": "State the energy balance in words. This mark is for the idea.",
+     "rules": [],
+     "write": "Energy released by the water vapour = energy absorbed by the liquid nitrogen",
+     "mark": "C1"
+    },
+    {
+     "think": "The vapour condenses and then freezes, so add the two latent heats of water. Then make nitrogen’s L the subject.",
+     "rules": [],
+     "write": "L = m(water) × (L(fusion) + L(vaporisation)) / m(nitrogen)",
+     "mark": "C1"
+    },
+    {
+     "think": "Substitute.",
+     "rules": [],
+     "write": "L = 1.3 × (3.34 × 10⁵ + 2.26 × 10⁶)/17",
+     "mark": "C1"
+    },
+    {
+     "think": "Work it out to 2 s.f. to match the 1.3 kg and 17 kg.",
+     "rules": [],
+     "write": "L = 2.0 × 10⁵ J kg⁻¹",
+     "mark": "A1"
+    }
+   ],
+   "answer": "L ≈ 2.0 × 10⁵ J kg⁻¹",
+   "trap": "The examiners’ report says most used only one of the two changes. Vaporisation alone gives 1.7 × 10⁵ and fusion alone gives 2.6 × 10⁴ J kg⁻¹, and either one scores just 1 mark out of 4.",
+   "concepts": [
+    "c5-heat"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "derivation",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "23(a)"
+   },
+   "marks": 3,
+   "why_this_one": "The most useful derivation to know by heart: gravity supplies the centripetal force, and Kepler’s third law drops out.",
+   "setup": "A planet of mass m moves in a circular orbit of radius r around a star of mass M. Use Newton’s law of gravitation and circular motion to show that T² is proportional to r³, where T is the period.",
+   "spot": "You are told both starting points: Newton’s law of gravitation and circular motion. The target contains T and r, so v (or ω) has to be swapped for T. A proportionality needs a constant, so you must say what is constant.",
+   "steps": [
+    {
+     "think": "Set the gravitational force equal to the centripetal force needed. Say so in words.",
+     "rules": [],
+     "write": "Gravitational force provides the centripetal force:\nGMm/r² = mv²/r",
+     "mark": "M1"
+    },
+    {
+     "think": "Bring in the period: one circumference in one period.",
+     "rules": [],
+     "write": "v = 2πr/T",
+     "mark": "M1"
+    },
+    {
+     "think": "Substitute, cancel m, and collect T² on one side. Finish by naming the constant.",
+     "rules": [],
+     "write": "GM/r = 4π²r²/T²\nT² = (4π²/GM) r³\n4π²/GM is constant, so T² ∝ r³",
+     "mark": "A1"
+    }
+   ],
+   "answer": "T² = (4π²/GM) r³, and 4π²/GM is constant, so T² ∝ r³",
+   "trap": "The examiners’ report says this was well remembered. The mark that is easiest to drop is the last one: the scheme wants the line T² = (4π²/GM) r³ with the bracket shown to be constant, not a jump from the first line to T² ∝ r³.",
+   "concepts": [
+    "c5-orbits",
+    "c5-circular"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "derivation",
+   "source": {
+    "paper": 3,
+    "slug": "jun2024",
+    "q": "2(a)"
+   },
+   "marks": 2,
+   "why_this_one": "A short derivation in letters that joins circuit rules to exponential decay. The scheme insists on every line of working.",
+   "setup": "N identical capacitors, each C, are in parallel. They discharge through N identical resistors, each R, in series with an ammeter. T is the time for the current to fall to half its initial value. Show that T = (ln 2)N²RC.",
+   "spot": "“Fall to half” means put ½ into the exponential decay equation. Series resistors add and parallel capacitors add, and that is where the N² comes from. The current falls, so do not use the 1 − e form for charging.",
+   "steps": [
+    {
+     "think": "Combine the components first, then write the decay equation for the current with the totals in it.",
+     "rules": [],
+     "write": "Total resistance = NR, total capacitance = NC\nI = I₀e^(−t/(NR × NC))",
+     "mark": "M1"
+    },
+    {
+     "think": "Put I = ½I₀ at t = T, take logs, and keep the minus signs correct on every line.",
+     "rules": [],
+     "write": "½ = e^(−T/N²RC)\nln ½ = −T/N²RC\n−ln 2 = −T/N²RC\nT = (ln 2)N²RC",
+     "mark": "A1"
+    }
+   ],
+   "answer": "T = (ln 2)N²RC",
+   "trap": "The mark scheme refuses the second mark if any minus sign goes wrong or a line is skipped. Do not write ln 2 = −T/N²RC and then drop the sign to reach the printed result.",
+   "concepts": [
+    "c6-rc",
+    "c6-capacitors"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "explain",
+   "source": {
+    "paper": 2,
+    "slug": "jun2022",
+    "q": "21(a)"
+   },
+   "marks": 3,
+   "why_this_one": "Explaining induction in the examiner’s words. Most people can quote Faraday’s law, but this asks you to use it on a real sequence of events.",
+   "setup": "Two separate coils share one iron rod. Coil A is in a circuit with a cell and a closed switch. Coil B is in a circuit with a lamp, which is off. When the switch is opened the lamp flashes briefly and then stays off. Explain this in terms of magnetic flux.",
+   "spot": "“In terms of magnetic flux” means the word flux must be in every sentence. Three marks and three stages: before, during and after. An e.m.f. needs a change in flux linkage, so ask at each stage whether the flux is changing.",
+   "steps": [
+    {
+     "think": "Start with the event. Opening the switch stops the current in A, so its flux collapses. Link the change to the e.m.f.",
+     "rules": [],
+     "write": "When the switch is opened, the current in A falls to zero, so the magnetic flux it produces decreases. A changing flux linkage induces an e.m.f.",
+     "mark": "B1"
+    },
+    {
+     "think": "Say how B is involved. The iron rod carries the flux, not the current.",
+     "rules": [],
+     "write": "The iron rod links this flux to coil B, so the e.m.f. is induced across B and drives a current through the lamp, which lights.",
+     "mark": "B1"
+    },
+    {
+     "think": "Explain why the lamp is off before and after. This is the mark people forget.",
+     "rules": [],
+     "write": "Before the switch is opened the flux is constant, and afterwards it stays at zero. With no change in flux linkage there is no induced e.m.f., so the lamp is off.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "The flux through B changes only while the current in A is falling, so an e.m.f. is induced, and the lamp lights, only for that moment.",
+   "trap": "The examiners’ report lists three: not realising that opening the switch is what lit the lamp, saying the iron rod conducts current to the lamp, and writing about “magnetism” with no mention of flux.",
+   "concepts": [
+    "c6-induction"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "explain",
+   "source": {
+    "paper": 1,
+    "slug": "jun2024",
+    "q": "20(c)(i)"
+   },
+   "marks": 3,
+   "why_this_one": "A steady-temperature question. The same three-part answer (energy in, energy out, rates equal) works for any object at a constant temperature.",
+   "setup": "The filament of a gas-filled lamp settles at 2400 K after it is switched on. Explain, using energy transfers, why it gets no hotter. You do not need to discuss the filament’s electrical properties.",
+   "spot": "“In terms of energy transfers” rules out gas laws and changing resistance. “Does not increase beyond” means a balance: energy in per second = energy out per second. Three marks: describe the in, describe the out, then say they are equal.",
+   "steps": [
+    {
+     "think": "Energy in: name the starting store or transfer and where it goes.",
+     "rules": [],
+     "write": "Energy is transferred electrically from the supply to the internal energy of the filament.",
+     "mark": "B1"
+    },
+    {
+     "think": "Energy out: say how it leaves and where it goes.",
+     "rules": [],
+     "write": "The hot filament transfers energy to the gas around it, by conduction and radiation.",
+     "mark": "B1"
+    },
+    {
+     "think": "Now the balance. The word “rate” does the work here.",
+     "rules": [],
+     "write": "The hotter the filament, the greater the rate of energy loss. At 2400 K the rate at which it loses energy equals the rate at which it gains energy, so its temperature stays constant.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "At 2400 K the filament loses energy to its surroundings at the same rate as it gains energy electrically, so its internal energy and temperature stop rising.",
+   "trap": "The examiners’ report says answers built on gas laws missed the point, and that many struggled to put the physics into clear words. Start from energy in = energy out in the same time, then describe each side.",
+   "concepts": [
+    "c5-heat",
+    "c5-temperature"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "define-state",
+   "source": {
+    "paper": 2,
+    "slug": "jun2024",
+    "q": "18(b)(i)"
+   },
+   "marks": 1,
+   "why_this_one": "One mark for one exact sentence. Just over half of candidates could recall it, although the specification asks for it by name.",
+   "setup": "State Faraday’s law.",
+   "spot": "“State” means one sentence and no explanation. The phrases that carry the mark are “rate of change” and “flux linkage”.",
+   "steps": [
+    {
+     "think": "Build it in three pieces: induced e.m.f., proportional to, rate of change of magnetic flux linkage. Check that “linkage” is there.",
+     "rules": [],
+     "write": "The magnitude of the induced e.m.f. is directly proportional to the rate of change of magnetic flux linkage.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "The magnitude of the induced e.m.f. is directly proportional to the rate of change of magnetic flux linkage.",
+   "trap": "The examiners’ report says most wrong answers gave the transformer (turns ratio) equation in words. The scheme also rejects “electromagnetic force” for e.m.f. and “flux density” for flux linkage.",
+   "concepts": [
+    "c6-induction"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "define-state",
+   "source": {
+    "paper": 2,
+    "slug": "jun2024",
+    "q": "20(a)"
+   },
+   "marks": 1,
+   "why_this_one": "A definition that sounds easy, yet fewer than half got it. The common answer describes the wrong thing.",
+   "setup": "Explain what is meant by the binding energy of a nucleus.",
+   "spot": "One mark, so one sentence. Although the command word is “explain”, “what is meant by” is asking for a definition. Think about pulling the nucleus apart.",
+   "steps": [
+    {
+     "think": "Say what is done to the nucleus (all its nucleons are separated completely) and that energy must be supplied to do it.",
+     "rules": [],
+     "write": "The minimum energy needed to separate a nucleus completely into its individual protons and neutrons.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "The minimum energy needed to separate a nucleus completely into its individual protons and neutrons.",
+   "trap": "The examiners’ report says many wrote that it is the energy holding the nucleus together. Others gave mass defect × c², which is true but does not say what binding energy is, so it did not score.",
+   "concepts": [
+    "c6-nuclear-energy"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "describe",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "21(c)(ii)"
+   },
+   "marks": 4,
+   "why_this_one": "A sequence question: four stages, four marks, in the right order. It shows why you choose one route and stick to it.",
+   "setup": "A nebula has a mass almost ten times that of the nebula that formed the Sun. In time it becomes a stable star. Describe how that star eventually evolves.",
+   "spot": "“Describe the eventual evolution” means start when the star leaves the main sequence. The much larger mass points to the high-mass route: red supergiant, supernova, then neutron star or black hole. Four marks means four stages.",
+   "steps": [
+    {
+     "think": "Start with what ends the stable stage.",
+     "rules": [],
+     "write": "The hydrogen fuel in the core runs out, so fusion of hydrogen in the core stops.",
+     "mark": "B1"
+    },
+    {
+     "think": "Name the next stage for a massive star.",
+     "rules": [],
+     "write": "The star expands and cools at its surface to become a red supergiant.",
+     "mark": "B1"
+    },
+    {
+     "think": "Name what happens to the core when fusion ends. The Chandrasekhar limit is about 1.4 solar masses.",
+     "rules": [],
+     "write": "The core’s mass is above the Chandrasekhar limit, so it collapses and the outer layers are blown off in a supernova.",
+     "mark": "B1"
+    },
+    {
+     "think": "Finish with what is left.",
+     "rules": [],
+     "write": "The remaining core is a neutron star or, if it is massive enough, a black hole.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "Core hydrogen runs out, then red supergiant, then supernova, then neutron star or black hole.",
+   "trap": "Mixing the two routes, or putting the stages in the wrong order, which the scheme treats as a contradiction. The examiners’ report says the red giant, planetary nebula and white dwarf route was also accepted here, as long as you picked one route and described it correctly.",
+   "concepts": [
+    "c5-stars"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "describe",
+   "source": {
+    "paper": 2,
+    "slug": "jun2022",
+    "q": "20(a)"
+   },
+   "marks": 4,
+   "why_this_one": "Naming a force scores one mark and describing it scores another, so a list of names stops at half marks.",
+   "setup": "A deuterium nucleus contains one proton and one neutron. Two forces act between them. For each one, describe its nature and its range.",
+   "spot": "“Between a proton and a neutron”: the neutron has no charge, so there is no electrostatic force. That leaves the strong nuclear force and gravity. “Nature and range” tells you what to say about each: attractive or repulsive, and how far it reaches.",
+   "steps": [
+    {
+     "think": "Name the first force.",
+     "rules": [],
+     "write": "The strong nuclear force acts between them.",
+     "mark": "M1"
+    },
+    {
+     "think": "Give its nature with distances. It changes from attractive to repulsive, so say both.",
+     "rules": [],
+     "write": "It is attractive from about 0.5 fm to 3 fm, repulsive below about 0.5 fm, and has a very short range (about 3 fm).",
+     "mark": "A1"
+    },
+    {
+     "think": "Name the second force. Both particles have mass.",
+     "rules": [],
+     "write": "The gravitational force also acts between them.",
+     "mark": "M1"
+    },
+    {
+     "think": "Give its nature and range. It obeys an inverse square law, so it never reaches zero.",
+     "rules": [],
+     "write": "It is always attractive, has an infinite range, and is negligible compared with the strong force.",
+     "mark": "A1"
+    }
+   ],
+   "answer": "Strong nuclear force: attractive from about 0.5 to 3 fm, repulsive closer in, short range. Gravitational force: always attractive, infinite range, very weak.",
+   "trap": "The examiners’ report names two: saying the strong force is only ever attractive (this loses its second mark), and claiming an electromagnetic force acts between the proton and the neutron.",
+   "concepts": [
+    "c6-nucleus-particles"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "compare-suggest",
+   "source": {
+    "paper": 2,
+    "slug": "jun2023",
+    "q": "21(c)"
+   },
+   "marks": 4,
+   "why_this_one": "Four marks for four separate physics comparisons. The report spells out which vague phrases score nothing.",
+   "setup": "Fusing 1 kg of hydrogen releases over seven times as much energy as the fission of 1 kg of uranium. Compare how practical fusion and fission are for supplying our energy.",
+   "spot": "“Practicalities” means how each works in reality, not the energy figures, which are already given. Use a heading for each comparison: technology, reaction conditions, fuel, waste, safety. You need four, and each should mention both processes.",
+   "steps": [
+    {
+     "think": "Technology: which one works now?",
+     "rules": [],
+     "write": "Fission is an established technology already used in power stations. Fusion power stations are not yet established.",
+     "mark": "B1"
+    },
+    {
+     "think": "Reaction: what does it take to keep each one going?",
+     "rules": [],
+     "write": "Once started, fission keeps itself going by a chain reaction. Fusion needs extremely high temperatures and pressures, and the plasma is difficult to contain.",
+     "mark": "B1"
+    },
+    {
+     "think": "Fuel: where does it come from and how much is there?",
+     "rules": [],
+     "write": "Uranium is a finite resource and must be enriched. Hydrogen for fusion can be obtained from sea water, so the supply is almost unlimited.",
+     "mark": "B1"
+    },
+    {
+     "think": "Waste: be exact about radioactivity and half-life.",
+     "rules": [],
+     "write": "Fission products are highly radioactive with long half-lives, so they must be stored safely for a long time. Fusion makes effectively no radioactive waste.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "Fission: established, self-sustaining, but uses finite enriched uranium and leaves long-lived radioactive waste. Fusion: not yet established and needs extreme conditions, but has plentiful fuel and almost no radioactive waste.",
+   "trap": "The examiners’ report says bare claims such as “safer”, “easier to use”, “no toxic waste” or “renewable” could not be credited, and that social and economic arguments should be avoided. Add the physics that makes the claim true.",
+   "concepts": [
+    "c6-nuclear-energy"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "compare-suggest",
+   "source": {
+    "paper": 3,
+    "slug": "jun2023",
+    "q": "4(b)(i)"
+   },
+   "marks": 2,
+   "why_this_one": "A “suggest” question where a formula you have never seen does all the work. Find which quantity differs between the two cases.",
+   "setup": "The terminal velocity of a small sphere of radius r and density ρ_{s} falling through a fluid of density ρ_{f} is v = 2gr²(ρ_{s} − ρ_{f})/9η. Raindrops fall to the ground, but the droplets in mist seem to float. Use the formula to suggest why.",
+   "spot": "“Use the formula” means quote a proportionality from it. Go through the letters: g, η and both densities are the same for rain and mist in air. Only r can differ.",
+   "steps": [
+    {
+     "think": "Turn the formula into a proportionality, holding everything else constant.",
+     "rules": [],
+     "write": "g, η, ρ_{s} and ρ_{f} are the same for both, so v ∝ r².",
+     "mark": "B1"
+    },
+    {
+     "think": "Apply it to the two cases, and name both rain and mist.",
+     "rules": [],
+     "write": "Mist droplets have a much smaller radius than raindrops, so their terminal velocity is very small and they appear to float.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "v ∝ r², and mist droplets have a much smaller radius than raindrops, so their terminal velocity is tiny.",
+   "trap": "The examiners’ report says many answers were too vague to tell water, rain, mist and air apart. Some decided that air or mist is denser than water, which would give a negative terminal velocity. That is impossible here.",
+   "concepts": [
+    "c-drag"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "sketch-draw",
+   "source": {
+    "paper": 3,
+    "slug": "jun2022",
+    "q": "6(b)(iv)"
+   },
+   "marks": 3,
+   "why_this_one": "A sketch you build from another graph. It rewards knowing that current is the gradient of a charge–time graph.",
+   "setup": "A capacitor is repeatedly charged and discharged through a resistor. A graph shows its charge rising from 2.0 to 8.0 µC between 0 and 20 ms, falling back to 2.0 µC by 40 ms, then repeating up to 80 ms. The time constant is 14 ms and the maximum current, found in the previous part, is about 6 × 10⁻⁴ A. Sketch the current in the resistor against time, with a label and scale on the vertical axis.",
+   "spot": "I = ΔQ/Δt, so the current is the gradient of the charge graph. Rising charge gives a positive current and falling charge a negative one. The gradient is steepest at the start of each section and never reaches zero.",
+   "steps": [
+    {
+     "think": "Label the axis first, with a unit and a scale on both sides of zero that fits your maximum current. This is a mark on its own.",
+     "rules": [],
+     "write": "Vertical axis: I / mA, marked from −0.6 to +0.6",
+     "mark": "B1"
+    },
+    {
+     "think": "Draw the shape inside each 20 ms section: an exponential decay that starts at the maximum value and flattens, without reaching zero.",
+     "rules": [],
+     "write": "In each section the current starts at 0.6 mA in size and falls along a curve to about 0.15 mA (a quarter of the start, just as Q falls from 8.0 to 2.0 µC).",
+     "mark": "M1"
+    },
+    {
+     "think": "Swap the sign each time the capacitor changes between charging and discharging.",
+     "rules": [],
+     "write": "0 to 20 ms: positive. 20 to 40 ms: negative. 40 to 60 ms: positive. 60 to 80 ms: negative. The line jumps at 20, 40 and 60 ms.",
+     "mark": "A1"
+    }
+   ],
+   "answer": "Four exponential decays, each starting at 0.6 mA in size, with the sign alternating every 20 ms.",
+   "trap": "The examiners’ report says most drew a smooth sine-type curve, especially in the negative sections. Others made errors changing the maximum current into mA or µA, or left the axis without a sensible label and scale.",
+   "concepts": [
+    "c6-rc",
+    "c6-capacitors"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "sketch-draw",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "20(b)(ii)2"
+   },
+   "marks": 3,
+   "why_this_one": "Three marks for three separate features of a damped oscillation: the start and period, the numbers on the axis, and the shrinking amplitude.",
+   "setup": "Water in a U-tube oscillates with simple harmonic motion and slight damping. Its period is about 1 s. At t = 0 its displacement is 5.0 cm. Sketch displacement against time and put suitable values on the time axis.",
+   "spot": "x = 5.0 cm at t = 0 means a cosine shape starting at the top, not a sine curve from zero. “Slightly damped” means the amplitude shrinks a little each cycle while the period stays the same.",
+   "steps": [
+    {
+     "think": "Mark the starting point and equal spacing. Peaks at 0, 1, 2 s; troughs at 0.5, 1.5 s.",
+     "rules": [],
+     "write": "Curve starts at (0, 5.0 cm) as a cosine, with every cycle the same width.",
+     "mark": "B1"
+    },
+    {
+     "think": "Put values on the time axis that match the period, evenly spaced.",
+     "rules": [],
+     "write": "Time axis marked 0, 1.0, 2.0, 3.0 s, with one full cycle in each second.",
+     "mark": "B1"
+    },
+    {
+     "think": "Draw at least two full oscillations with each peak lower than the last.",
+     "rules": [],
+     "write": "Peaks get smaller each time, for example 5.0, 4.5, 4.0 cm. Troughs get shallower too.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "A cosine curve from 5.0 cm with a constant period of 1.0 s and a slowly decreasing amplitude, drawn for at least two cycles.",
+   "trap": "The mark scheme gives the first mark only if the period stays the same by eye, so do not squash the cycles together as the amplitude falls. One oscillation is not enough: it wants at least two, with the second visibly smaller.",
+   "concepts": [
+    "c5-damping",
+    "c5-shm"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "level-of-response",
+   "source": {
+    "paper": 2,
+    "slug": "jun2024",
+    "q": "21(d)"
+   },
+   "marks": 6,
+   "why_this_one": "A full A level six-marker: a practical description and a calculation from a log graph. You need both halves for Level 3.",
+   "setup": "The counts from a radioactive source are measured for one minute every hour for 6 hours. A graph of ln(corrected count rate per minute) against time is a straight line from 7.81 at t = 0 to 7.51 at t = 6 hours. Describe a method for getting these data, naming the apparatus and safety precautions, and use the graph to find the half-life.",
+   "spot": "Two bullet points in the question means two halves to your answer. “Corrected” is the hint for background radiation. The vertical axis is already ln, so do not take logs again: the gradient is −λ.",
+   "steps": [
+    {
+     "think": "Name the apparatus and the timing.",
+     "rules": [],
+     "write": "Place a Geiger–Müller tube connected to a counter at a fixed distance from the source. Use a stopwatch to record the count for one minute, once an hour for 6 hours.",
+     "mark": "+1"
+    },
+    {
+     "think": "Explain “corrected”. This was often missed completely.",
+     "rules": [],
+     "write": "With the source far away, measure the background count for at least 3 minutes and find the background count per minute. Subtract it from each reading to get the corrected count rate.",
+     "mark": "+1"
+    },
+    {
+     "think": "Give specific safety steps. “Wear a lab coat” is too vague.",
+     "rules": [],
+     "write": "Handle the source with tongs, hold it at arm’s length pointing away from people, and return it to its lead-lined box when it is not in use.",
+     "mark": "+1"
+    },
+    {
+     "think": "Link the graph to the decay equation, so the examiner sees why the gradient matters.",
+     "rules": [],
+     "write": "C = C₀e^(−λt), so ln C = ln C₀ − λt\nThis has the form y = c + mx, so gradient = −λ",
+     "mark": "+1"
+    },
+    {
+     "think": "Find the gradient using the whole line, and read the scale carefully: a small misread changes the answer a lot.",
+     "rules": [],
+     "write": "gradient = (7.51 − 7.81)/(6.0 − 0) = −0.050 h⁻¹\nλ = 0.050 h⁻¹",
+     "mark": "+1"
+    },
+    {
+     "think": "Finish with the half-life. Hours are fine, so there is no need to convert.",
+     "rules": [],
+     "write": "t½ = ln 2/λ = 0.693/0.050 = 14 hours",
+     "mark": "+1"
+    }
+   ],
+   "answer": "Level 3 (6 marks): named apparatus, background correction and specific safety, then λ = 0.050 h⁻¹ from the gradient and a half-life of about 14 hours.",
+   "trap": "The examiners’ report lists: vague safety such as wearing coats, no mention of background, taking logs of values that were already logs, and going wrong when changing λ to s⁻¹, which was not needed.",
+   "concepts": [
+    "c6-radioactivity",
+    "c-measure"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "level-of-response",
+   "source": {
+    "paper": 2,
+    "slug": "jun2023",
+    "q": "21(b)"
+   },
+   "marks": 6,
+   "why_this_one": "Description plus calculation on fission. The report shows exactly where each half goes wrong.",
+   "setup": "Describe how fission is started and controlled in a nuclear reactor, and show how it releases large amounts of energy. Masses in u: uranium-235 nucleus 235.04395, barium-141 nucleus 140.91440, krypton-92 nucleus 91.92617, neutron 1.00867.",
+   "spot": "Three jobs: started, controlled, and energy released. The table of masses means a mass defect calculation is expected. The products add up to 141 + 92 = 233 nucleons, so out of 236 there must be 3 neutrons released.",
+   "steps": [
+    {
+     "think": "Started: begin with uranium-235 absorbing a neutron, not with the split.",
+     "rules": [],
+     "write": "A uranium-235 nucleus absorbs a slow (thermal) neutron and becomes unstable uranium-236. This splits into two smaller nuclei and releases fast neutrons.",
+     "mark": "+1"
+    },
+    {
+     "think": "The moderator slows neutrons. Say why that matters.",
+     "rules": [],
+     "write": "The moderator slows the fast neutrons down, because slow neutrons are much more likely to be absorbed by uranium-235. These cause more fissions: a chain reaction.",
+     "mark": "+1"
+    },
+    {
+     "think": "Controlled: the control rods absorb neutrons.",
+     "rules": [],
+     "write": "Control rods absorb excess neutrons. They are raised or lowered so that, on average, one neutron from each fission causes another fission.",
+     "mark": "+1"
+    },
+    {
+     "think": "Calculation: total the masses before and after. Count the incoming neutron before and 3 neutrons after.",
+     "rules": [],
+     "write": "Before: 235.04395 + 1.00867 = 236.05262 u\nAfter: 140.91440 + 91.92617 + (3 × 1.00867) = 235.86658 u",
+     "mark": "+1"
+    },
+    {
+     "think": "Find the mass difference and change it to kg.",
+     "rules": [],
+     "write": "Δm = 236.05262 − 235.86658 = 0.18604 u\n= 0.18604 × 1.661 × 10⁻²⁷ = 3.09 × 10⁻²⁸ kg",
+     "mark": "+1"
+    },
+    {
+     "think": "Use E = Δmc² and say why this is a lot of energy.",
+     "rules": [],
+     "write": "E = 3.09 × 10⁻²⁸ × (3.00 × 10⁸)² = 2.8 × 10⁻¹¹ J per fission\nA kilogram of uranium contains a huge number of nuclei, so the total energy released is very large.",
+     "mark": "+1"
+    }
+   ],
+   "answer": "Level 3 (6 marks): neutron absorption, moderator and control rods each explained, and an energy of 2.8 × 10⁻¹¹ J (174 MeV) per fission.",
+   "trap": "The examiners’ report names: leaving out the mass of the incoming neutron, saying the moderator “controls the reaction”, not knowing why slow neutrons are needed, and starting at the split with no mention of uranium-235 absorbing a neutron.",
+   "concepts": [
+    "c6-nuclear-energy"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "practical-method",
+   "source": {
+    "paper": 1,
+    "slug": "jun2022",
+    "q": "16(a)"
+   },
+   "marks": 4,
+   "why_this_one": "The cleanest four-strand method on recent papers: what you vary, what you measure, what you plot, and what the gradient means.",
+   "setup": "Describe an experiment to find the force constant of an elastic cord by plotting a suitable graph. Assume that the cord obeys Hooke’s law.",
+   "spot": "“By plotting a suitable graph” means two of the four marks are for the graph and its gradient. Hooke’s law, F = kx, already has the form y = mx, so plotting F against x gives gradient k.",
+   "steps": [
+    {
+     "think": "What you vary, and how you know its value.",
+     "rules": [],
+     "write": "Clamp the cord at the top and hang known masses from it, adding 0.10 kg at a time. The force is the weight, F = mg.",
+     "mark": "B1"
+    },
+    {
+     "think": "What you measure, and how you get the extension from it.",
+     "rules": [],
+     "write": "Measure the cord’s length with a ruler before loading and for each load. Extension x = length − original length.",
+     "mark": "B1"
+    },
+    {
+     "think": "Say exactly what goes on each axis.",
+     "rules": [],
+     "write": "Plot a graph of force F (y-axis) against extension x (x-axis) and draw a straight best-fit line.",
+     "mark": "B1"
+    },
+    {
+     "think": "Say how the graph gives the answer.",
+     "rules": [],
+     "write": "F = kx, so the force constant k is the gradient of the line.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "Hang known weights, measure the extension for each one, plot F against x, and k = gradient.",
+   "trap": "The examiners’ report says this was answered very well. The mark scheme has one warning: with extension on the y-axis the gradient is 1/k, so you must then write k = 1/gradient or lose the last mark.",
+   "concepts": [
+    "c-springs",
+    "c-materials"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "practical-method",
+   "source": {
+    "paper": 2,
+    "slug": "jun2023",
+    "q": "20(d)"
+   },
+   "marks": 1,
+   "why_this_one": "One mark, but it tests the most common A level practical upgrade: what to use when something changes too fast to read by hand.",
+   "setup": "A 1.0 µF capacitor charges and discharges through a 10 kΩ resistor, and a voltmeter reads the p.d. across it. An earlier part showed that this happens too quickly to follow with a stopwatch. State how the experiment can be changed to measure how the p.d. varies with time as the capacitor charges.",
+   "spot": "The time constant is CR = 0.010 s, so the change is over in a few hundredths of a second. “Modify this experiment” means change how you measure, and keep the same C and R.",
+   "steps": [
+    {
+     "think": "Replace the human and the voltmeter with something that records many readings each second.",
+     "rules": [],
+     "write": "Replace the voltmeter with an oscilloscope, or a data-logger with a voltage sensor, connected across the capacitor to record p.d. against time.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "Connect an oscilloscope, or a data-logger with a voltage sensor, across the capacitor.",
+   "trap": "The examiners’ report says many wanted a larger resistor or capacitor to slow the charging down. That changes the experiment itself, so it was not credited.",
+   "concepts": [
+    "c6-rc",
+    "c-measure"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "practical-evaluate",
+   "source": {
+    "paper": 3,
+    "slug": "jun2022",
+    "q": "2(b)(v)"
+   },
+   "marks": 2,
+   "why_this_one": "It teaches what “accurate” means at A level: compare the percentage difference with the percentage uncertainty.",
+   "setup": "A student finds g = 9.97 m s⁻² from an experiment on an oscillating rod. In the previous part the percentage uncertainty in g was found to be about 10%. The true value is 9.81 m s⁻². Use a calculation to evaluate the accuracy of the student’s result.",
+   "spot": "“Evaluate the accuracy” with a true value given means find the percentage difference and compare it with the percentage uncertainty. If the difference is smaller than the uncertainty, the true value lies in your range.",
+   "steps": [
+    {
+     "think": "Work out the percentage difference. Divide by the true value.",
+     "rules": [],
+     "write": "% difference = (9.97 − 9.81)/9.81 × 100 = 1.6%",
+     "mark": "M1"
+    },
+    {
+     "think": "Compare it with your own uncertainty from the previous part and draw the conclusion that follows.",
+     "rules": [],
+     "write": "The percentage uncertainty is about 10%. Since 1.6% is less than 10%, 9.81 m s⁻² lies within the uncertainty range, so the result is accurate.",
+     "mark": "A1"
+    }
+   ],
+   "answer": "1.6% difference is less than the 10% uncertainty, so the value of g is accurate.",
+   "trap": "The examiners’ report describes the common misconception: that a small 1.6% difference is enough to prove accuracy. If the uncertainty had been only 1%, the same result would not be accurate. Many also called 1.6% the percentage uncertainty.",
+   "concepts": [
+    "c-measure",
+    "c5-shm"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "practical-evaluate",
+   "source": {
+    "paper": 1,
+    "slug": "jun2023",
+    "q": "21(b)(i)"
+   },
+   "marks": 2,
+   "why_this_one": "Checking a results table is quick to learn: look at the headings for units, then down each column for significant figures.",
+   "setup": "A glider on springs oscillates, and a table lists its mass m / kg, the time for 20 oscillations 20T / s, then T and T². The 20T values are all to 3 s.f. The T column reads 0.61, 0.68, 0.78, 0.88, 0.945, 1 and the T² column ends in 1. Describe two different errors in the table.",
+   "spot": "“Two different errors” means two types of error, not two examples of one type. Check the headings first, then compare the number of figures down each column.",
+   "steps": [
+    {
+     "think": "Look at the headings. The first two have units and the last two do not.",
+     "rules": [],
+     "write": "The units are missing from the headings of the T and T² columns (they should be T / s and T² / s²).",
+     "mark": "B1"
+    },
+    {
+     "think": "Look at the figures. A calculated value should match the data it came from, and be consistent down the column.",
+     "rules": [],
+     "write": "The significant figures are inconsistent. For example, T is given to 1, 2 or 3 s.f., although every value of 20T has 3 s.f.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "Units are missing from T and T², and the number of significant figures is inconsistent.",
+   "trap": "The examiners’ report says most candidates spotted both. The way to lose a mark is to give two examples of the same error, such as “T has no unit” and “T² has no unit”.",
+   "concepts": [
+    "c-measure",
+    "c5-shm"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "uncertainty-error",
+   "source": {
+    "paper": 2,
+    "slug": "jun2022",
+    "q": "21(b)(iii)"
+   },
+   "marks": 4,
+   "why_this_one": "The full uncertainty routine in one question: value, percentage uncertainties, absolute uncertainty, then matching figures.",
+   "setup": "A search coil experiment gives a straight-line graph with gradient KI₀ANf = (0.62 ± 0.03) V. Here K = 4.0 × 10⁻³ V A⁻¹ m⁻² s, I₀ = (8.0 ± 0.2) A, A = (7.8 ± 0.1) × 10⁻⁵ m² and N = 5000. Find the frequency f with its absolute uncertainty. Give f to 2 s.f.",
+   "spot": "The quantities are multiplied and divided, so add percentage uncertainties. K and N have no uncertainty, so leave them out. “Absolute uncertainty” means change back from a percentage at the end.",
+   "steps": [
+    {
+     "think": "Find the value first. Keep the 10⁻⁵ in the area and hold the full calculator value.",
+     "rules": [],
+     "write": "f = gradient/(KI₀AN)\n= 0.62/(4.0 × 10⁻³ × 8.0 × 7.8 × 10⁻⁵ × 5000) = 49.7 Hz",
+     "mark": "C1"
+    },
+    {
+     "think": "Find the percentage uncertainty in each measured quantity.",
+     "rules": [],
+     "write": "I₀: 0.2/8.0 = 2.5%\nA: 0.1/7.8 = 1.3%\ngradient: 0.03/0.62 = 4.8%",
+     "mark": "C1"
+    },
+    {
+     "think": "Add them, then turn the total back into hertz.",
+     "rules": [],
+     "write": "total = 2.5 + 1.3 + 4.8 = 8.6%\nΔf = 0.086 × 49.7 = 4.3 Hz",
+     "mark": "C1"
+    },
+    {
+     "think": "Round f to 2 s.f. That is to the nearest 1 Hz, so round the uncertainty to the nearest 1 Hz too.",
+     "rules": [],
+     "write": "f = 50 ± 4 Hz",
+     "mark": "A1"
+    }
+   ],
+   "answer": "f = 50 ± 4 Hz",
+   "trap": "The examiners’ report says better candidates often wrote ±4.3 when it should be ±4. Weaker answers added the raw uncertainties (0.2 + 0.1 + 0.03 = 0.33), or lost the factor of 10⁻⁵.",
+   "concepts": [
+    "c-measure",
+    "c6-induction"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "uncertainty-error",
+   "source": {
+    "paper": 3,
+    "slug": "jun2022",
+    "q": "2(b)(iv)"
+   },
+   "marks": 3,
+   "why_this_one": "The worst-line method, start to finish. It appears again and again in Paper 3 data questions.",
+   "setup": "A graph of T² against L for an oscillating rod has error bars on every point. The best-fit gradient is 2.64 s² m⁻¹, which gives g = 9.97 m s⁻² from gradient = 8π²/3g. You have drawn a line of worst fit through all the error bars. Use it to find the percentage uncertainty in g.",
+   "spot": "“Use your line of worst fit” means find its gradient, get a worst value of g, and compare it with the best value. The best value goes on the bottom of the fraction.",
+   "steps": [
+    {
+     "think": "Draw a large triangle and write down both read-offs. The steepest line goes from the bottom of the first error bar, (0.08, 0.21), to the top of the last, (0.20, 0.56).",
+     "rules": [],
+     "write": "worst gradient = (0.56 − 0.21)/(0.20 − 0.08) = 2.92 s² m⁻¹",
+     "mark": "B1"
+    },
+    {
+     "think": "Turn that gradient into a worst value of g, then write out the percentage calculation in full.",
+     "rules": [],
+     "write": "worst g = 8π²/(3 × 2.92) = 9.0 m s⁻²\n% uncertainty = (9.97 − 9.0)/9.97 × 100",
+     "mark": "M1"
+    },
+    {
+     "think": "Work it out. One or two s.f. is enough for an uncertainty.",
+     "rules": [],
+     "write": "% uncertainty ≈ 10%",
+     "mark": "A1"
+    }
+   ],
+   "answer": "About 10% with the steepest line (about 27% with the shallowest line is also accepted)",
+   "trap": "The examiners’ report says to divide by the best value, 9.97, not by the worst value. It also asks you to draw the large triangle and write down the read-offs, because the first mark depends on seeing them.",
+   "concepts": [
+    "c-measure",
+    "c5-shm"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-read",
+   "source": {
+    "paper": 3,
+    "slug": "jun2022",
+    "q": "6(b)(ii)"
+   },
+   "marks": 2,
+   "why_this_one": "Reading a time constant from a decay curve that does not start at t = 0. The 37% rule makes it quick.",
+   "setup": "A graph shows the charge on a capacitor as it is repeatedly charged and discharged. In one discharging section the charge falls from 8.0 µC at t = 20 ms to 2.0 µC at t = 40 ms. Use a discharging section to find the time constant in ms.",
+   "spot": "“Discharging section” means the falling part only. The time constant is the time to fall to 1/e, about 37%, of any starting value. The section starts at 20 ms, so you must subtract that.",
+   "steps": [
+    {
+     "think": "Choose an easy starting value and find 37% of it.",
+     "rules": [],
+     "write": "Q₀ = 8.0 µC at t = 20 ms\nQ₀/e = 8.0/e = 2.9 µC",
+     "mark": "C1"
+    },
+    {
+     "think": "Draw lines on the graph across from 2.9 µC and down to the time axis. Then subtract the start time.",
+     "rules": [],
+     "write": "The curve reads 2.9 µC at t = 34 ms\ntime constant = 34 − 20 = 14 ms",
+     "mark": "A1"
+    }
+   ],
+   "answer": "14 ms (13 to 15 ms accepted)",
+   "trap": "The examiners’ report says some used the charging section, which is much harder. Others used Q = Q₀e^(−t/CR) correctly but made a power of ten error when giving the answer in ms.",
+   "concepts": [
+    "c6-rc"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-read",
+   "source": {
+    "paper": 2,
+    "slug": "jun2022",
+    "q": "24(b)(i)"
+   },
+   "marks": 2,
+   "why_this_one": "Two readings and one exponential equation. The order of the two intensities decides the second mark.",
+   "setup": "A graph shows X-ray intensity falling along a curve with depth x in tissue. It reads 3.0 × 10³ W m⁻² at x = 0 and 1.3 × 10³ W m⁻² at x = 1.0 cm. Find the attenuation coefficient of the tissue in cm⁻¹.",
+   "spot": "“Attenuation coefficient” means I = I₀e^(−μx). I₀ is the larger intensity, before the tissue. The answer is wanted in cm⁻¹, so leave x in cm. The 10³ appears in both intensities and cancels.",
+   "steps": [
+    {
+     "think": "Pick two points that sit on clear grid lines, as far apart as possible, and write the readings down.",
+     "rules": [],
+     "write": "x = 0: I₀ = 3.0 × 10³ W m⁻²\nx = 1.0 cm: I = 1.3 × 10³ W m⁻²",
+     "mark": "C1"
+    },
+    {
+     "think": "Substitute with the smaller value on the left, then take logs.",
+     "rules": [],
+     "write": "1.3 = 3.0 e^(−μ × 1.0)\nln(1.3/3.0) = −1.0μ\nμ = 0.84 cm⁻¹",
+     "mark": "A1"
+    }
+   ],
+   "answer": "μ = 0.84 cm⁻¹",
+   "trap": "The examiners’ report says that swapping I and I₀ gives a negative μ, and quietly dropping the minus sign loses the second mark. Several others gave only 1 s.f. (0.8) after doing everything right.",
+   "concepts": [
+    "c6-xray-nuclear-imaging"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-gradient",
+   "source": {
+    "paper": 2,
+    "slug": "jun2022",
+    "q": "22(b)(ii)1"
+   },
+   "marks": 3,
+   "why_this_one": "Axes that do not start at zero, a mega prefix, and a gradient that is not quite the answer: every gradient trap in one place.",
+   "setup": "A capacitor C discharges through different resistors. T is the time for the p.d. to halve, and an earlier part shows that a graph of T against R has gradient C ln 2. Five points with error bars are plotted, with R from 10 to 20 MΩ and T from 0.06 to 0.12 s. Draw the best-fit line and use its gradient to find C.",
+   "spot": "Read the axis labels before anything else: R is in MΩ, and neither axis starts at zero. “Use the gradient to determine C” means C is not the gradient itself. You must divide by ln 2.",
+   "steps": [
+    {
+     "think": "Draw one thin ruled line that passes through every error bar, right across the grid.",
+     "rules": [],
+     "write": "Best-fit line drawn, for example from (10 MΩ, 0.060 s) to (20 MΩ, 0.114 s)",
+     "mark": "B1"
+    },
+    {
+     "think": "Use two points on the line that are far apart. Put the 10⁶ in now.",
+     "rules": [],
+     "write": "gradient = (0.114 − 0.060)/((20 − 10) × 10⁶) = 5.4 × 10⁻⁹ s Ω⁻¹",
+     "mark": "B1"
+    },
+    {
+     "think": "Link the gradient to C.",
+     "rules": [],
+     "write": "gradient = C ln 2\nC = 5.4 × 10⁻⁹/0.693 = 7.8 × 10⁻⁹ F",
+     "mark": "B1"
+    }
+   ],
+   "answer": "C = 7.8 × 10⁻⁹ F",
+   "trap": "The examiners’ report lists: assuming the horizontal scale starts at zero, missing out the 10⁶ from MΩ, and giving the gradient itself as C.",
+   "concepts": [
+    "c6-rc",
+    "c-measure"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-gradient",
+   "source": {
+    "paper": 3,
+    "slug": "jun2022",
+    "q": "6(b)(iii)"
+   },
+   "marks": 2,
+   "why_this_one": "The tangent version of a gradient question. You have to choose where to draw it, and that choice is the first mark.",
+   "setup": "A graph shows the charge on a capacitor against time as it charges and discharges through a resistor. The charge starts to fall from 8.0 µC at t = 20 ms. Draw a suitable tangent and find the maximum current in the resistor.",
+   "spot": "Current is the rate of flow of charge, so it is the gradient of a charge–time graph. “Maximum” current means the steepest place on the curve, which is the very start of a charging or discharging section.",
+   "steps": [
+    {
+     "think": "Put your ruler on the curve at t = 20 ms, just as it starts to fall. Draw the tangent long enough to reach the time axis.",
+     "rules": [],
+     "write": "Tangent drawn at (20 ms, 8.0 µC), reaching the time axis at about 34 ms",
+     "mark": "M1"
+    },
+    {
+     "think": "Find its gradient with both prefixes included. The sign only shows the direction of the current.",
+     "rules": [],
+     "write": "I = ΔQ/Δt = 8.0 × 10⁻⁶/((34 − 20) × 10⁻³) = 5.7 × 10⁻⁴ A",
+     "mark": "A1"
+    }
+   ],
+   "answer": "I ≈ 5.7 × 10⁻⁴ A (5.0 to 7.0 × 10⁻⁴ A accepted)",
+   "trap": "The examiners’ report says many lost marks because they did not realise that they needed the steepest possible tangent. A tangent halfway down the curve gives a current that is too small.",
+   "concepts": [
+    "c6-rc",
+    "c-current"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-plot",
+   "source": {
+    "paper": 3,
+    "slug": "jun2024",
+    "q": "2(d)(i)"
+   },
+   "marks": 4,
+   "why_this_one": "Four marks for careful, ordinary work: label, scale, x values, y values. N has to be squared before you plot.",
+   "setup": "A circuit of N resistors and N capacitors is timed, and T is the mean time for the current to halve. The values are N = 1, 2, 3, 4, 5, 6 with T = 14.4, 50.0, 126.0, 224.9, 352.0, 504.2 s. A grid is given with N² already marked from 0 to 40 along the x-axis. Finish the T axis and plot all six points.",
+   "spot": "The x-axis is N², not N, so square each value first. The y-axis is blank, so the label, the unit and the scale are all yours to add. The largest T is 504 s, which sets the scale.",
+   "steps": [
+    {
+     "think": "Label the axis with the quantity and its unit.",
+     "rules": [],
+     "write": "T / s",
+     "mark": "B1"
+    },
+    {
+     "think": "Choose a scale in steps that are easy to read. The grid has six large squares, so 100 s each fits 504 s with room to spare.",
+     "rules": [],
+     "write": "0, 100, 200, 300, 400, 500 s, one step for each large (2 cm) square",
+     "mark": "B1"
+    },
+    {
+     "think": "Square N and mark the six x positions before you worry about heights.",
+     "rules": [],
+     "write": "N² = 1, 4, 9, 16, 25, 36",
+     "mark": "M1"
+    },
+    {
+     "think": "Plot each T as a small sharp cross. One small square is 10 s, so you need to be within 5 s.",
+     "rules": [],
+     "write": "(1, 14.4) (4, 50.0) (9, 126.0) (16, 224.9) (25, 352.0) (36, 504.2)",
+     "mark": "A1"
+    }
+   ],
+   "answer": "T / s axis going up in steps of 100 s, with six crosses at N² = 1, 4, 9, 16, 25 and 36.",
+   "trap": "The examiners’ report says some forgot the unit on the time axis, and that the first point, (1, 14.4), was the one most often misplaced.",
+   "concepts": [
+    "c-measure",
+    "c6-rc"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-plot",
+   "source": {
+    "paper": 1,
+    "slug": "jun2023",
+    "q": "21(b)(ii)"
+   },
+   "marks": 2,
+   "why_this_one": "Two quick marks, and a clear example of when a best-fit line should not be forced through the origin.",
+   "setup": "A glider on springs is timed with different masses. A graph of T² (s²) against m (kg) has five points already plotted, between (0.300, 0.462) and (0.700, 1.000). Plot the missing point, (0.200, 0.372), and draw the best-fit line.",
+   "spot": "Both axes start at 0, which tempts you to use the origin. The best-fit line is judged only by the points: a balanced number either side, at fair distances.",
+   "steps": [
+    {
+     "think": "Work out the value of one small square (0.01 on both axes), then plot the point as a small cross.",
+     "rules": [],
+     "write": "Cross at (0.200, 0.372), just above the 0.37 grid line",
+     "mark": "B1"
+    },
+    {
+     "think": "Use a clear ruler. Balance the points above and below along the whole length, and let the line miss the origin if it wants to.",
+     "rules": [],
+     "write": "One ruled straight line with the six points balanced either side. It would cross the T² axis a little above zero.",
+     "mark": "B1"
+    }
+   ],
+   "answer": "The point (0.200, 0.372) plotted to within half a small square, with one balanced straight line through all six points.",
+   "trap": "The examiners’ report says a minority insisted that the line should go through the origin. That leaves the points on one side at one end and on the other side at the other end, which is not a best fit.",
+   "concepts": [
+    "c-measure",
+    "c5-shm"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-area",
+   "source": {
+    "paper": 3,
+    "slug": "jun2023",
+    "q": "3(c)(i)"
+   },
+   "marks": 2,
+   "why_this_one": "The area under a curve with powers of ten on both axes. Counting squares beat every clever method.",
+   "setup": "A graph shows the power received by a radio telescope from one rotation of a pulsar. The power axis is in 10⁻²² W and the time axis in 10⁻³ s. The curve rises to a peak of about 5.2 at 2.3 and falls to zero at about 6.0. Estimate the total energy received.",
+   "spot": "Power × time = energy, so the area is the energy. The shape is curved, so count squares. Both axes carry a power of ten, and both must go into the value of one square.",
+   "steps": [
+    {
+     "think": "Count the large squares under the curve. Count a square that is more than half covered as one, and ignore smaller pieces.",
+     "rules": [],
+     "write": "About 11 large squares",
+     "mark": "C1"
+    },
+    {
+     "think": "Find the energy that one large square stands for, then multiply.",
+     "rules": [],
+     "write": "one square = 1.0 × 10⁻²² W × 1.0 × 10⁻³ s = 1.0 × 10⁻²⁵ J\nenergy = 11 × 1.0 × 10⁻²⁵ = 1.1 × 10⁻²⁴ J",
+     "mark": "A1"
+    }
+   ],
+   "answer": "1.1 × 10⁻²⁴ J (1.0 to 1.2 × 10⁻²⁴ J accepted)",
+   "trap": "The examiners’ report says candidates who counted squares almost always landed in the accepted range. Those who split the area into trapeziums or other shapes were usually less successful.",
+   "concepts": [
+    "c5-stars",
+    "c-measure"
+   ],
+   "clash": ""
+  },
+  {
+   "type": "graph-area",
+   "source": {
+    "paper": 1,
+    "slug": "nov2021",
+    "q": "16(b)(ii)"
+   },
+   "marks": 3,
+   "why_this_one": "The area gives the change in momentum, not the final momentum. Direction decides whether you get 3 marks or 2.",
+   "setup": "A ball falls onto a trapdoor and has a momentum of 0.22 kg m s⁻¹ downwards just before it hits. The force on the ball against time is a triangle: it rises from 0 to 30 N and falls back to 0 in a total of 20 × 10⁻³ s. Find the size of the ball’s momentum just after the collision.",
+   "spot": "The area under a force–time graph is the impulse, which equals the change in momentum. The trapdoor pushes the ball upwards, against its motion, so the impulse is negative if down is positive.",
+   "steps": [
+    {
+     "think": "Find the area of the triangle, with the time in seconds.",
+     "rules": [],
+     "write": "impulse = ½ × 30 × 20 × 10⁻³ = 0.30 kg m s⁻¹",
+     "mark": "C1"
+    },
+    {
+     "think": "Write impulse = final − initial momentum, with a sign for direction. Take down as positive.",
+     "rules": [],
+     "write": "−0.30 = p₂ − 0.22",
+     "mark": "C1"
+    },
+    {
+     "think": "Solve. The minus sign means the ball rebounds upwards. The question asks only for the size.",
+     "rules": [],
+     "write": "p₂ = 0.22 − 0.30 = −0.08\nsize = 0.08 kg m s⁻¹",
+     "mark": "A1"
+    }
+   ],
+   "answer": "0.08 kg m s⁻¹ (upwards)",
+   "trap": "Adding 0.30 to 0.22 to get 0.52 kg m s⁻¹. The mark scheme gives this 2 marks out of 3: the area is right but the direction of the force has been ignored.",
+   "concepts": [
+    "c-momentum"
+   ],
+   "clash": ""
+  }
+ ],
+ "rules": {}
+}

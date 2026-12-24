@@ -1,0 +1,344 @@
+{
+ "mcq": {
+  "model": [
+   "g = GM/r². Mass ×2 and radius ×2 → g × 2 ÷ 2² = g/2 → B",
+   "Isolated capacitor, so Q is constant. Plate separation ×3 → C ÷ 3. E = Q²/2C → E × 3 → D"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 3,
+    "old": "Cross out any option that matches a classic slip (diameter used as radius, unsquared ratio, vectors added as numbers).",
+    "new": "Cross out any option that matches a classic slip (diameter used as radius, unsquared ratio, vectors added as numbers, height used where distance from the centre is needed, °C used for kelvin, amount decayed mixed up with amount left).",
+    "why": "The list of slips only covers Modules 1 to 4.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "calculation-single-step": {
+  "model": [
+   "E = V/d\nE = 1500 / (6.0 × 10⁻³)\nE = 2.5 × 10⁵ V m⁻¹",
+   "pV = nRT with T = 20 + 273 = 293 K\nn = pV/RT = (1.2 × 10⁵ × 0.030) / (8.31 × 293)\nn = 1.5 mol"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "Substitute every value in SI units (convert prefixes first).",
+    "new": "Substitute every value in SI units (convert prefixes first, and change °C to kelvin in any gas, r.m.s. speed or star equation).",
+    "why": "Temperature in kelvin is an A level step that the AS advice never needed.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "calculation-multi-step": {
+  "model": [
+   "A satellite orbits 800 km above the Earth (radius 6.37 × 10⁶ m, mass 5.97 × 10²⁴ kg).\nOrbital radius: r = 6.37 × 10⁶ + 0.80 × 10⁶ = 7.17 × 10⁶ m\nSpeed: GMm/r² = mv²/r, so v = √(GM/r) = √(6.67 × 10⁻¹¹ × 5.97 × 10²⁴ / 7.17 × 10⁶) = 7.45 × 10³ m s⁻¹\nPeriod: T = 2πr/v = 2π × 7.17 × 10⁶ / 7.45 × 10³ = 6.0 × 10³ s"
+  ],
+  "as_only": []
+ },
+ "explain": {
+  "model": [
+   "A bar magnet falls through a copper tube and soon reaches a constant speed.\nAs the magnet falls, the magnetic flux linking each part of the tube changes.\nThis changing flux linkage induces an e.m.f., which drives currents round the copper (Faraday’s law).\nThe currents produce a magnetic field that opposes the motion of the magnet (Lenz’s law), so there is an upward force on it.\nA faster magnet gives a larger induced current and a larger force. When this force equals the weight, the resultant force is zero and the speed is constant."
+  ],
+  "as_only": []
+ },
+ "define-state": {
+  "model": [
+   "Gravitational field strength at a point: the gravitational force per unit mass on a small object placed at that point.",
+   "Half-life: the average time taken for half of the active nuclei in a sample to decay."
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "Include the qualifier that carries the mark: minimum, per unit, constant, in phase, about any point.",
+    "new": "Include the qualifier that carries the mark: minimum, per unit, per unit positive charge, per unit mass, rate of change, flux linkage, average.",
+    "why": "The examples of qualifiers all come from Modules 1 to 4.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "show-that": {
+  "model": [
+   "Show that the decay constant of an isotope with a half-life of 8.0 days is about 1 × 10⁻⁶ s⁻¹.\nλt½ = ln 2, so λ = ln 2 / t½\nt½ = 8.0 × 24 × 3600 = 6.91 × 10⁵ s\nλ = 0.693 / (6.91 × 10⁵)\nλ = 1.003 × 10⁻⁶ s⁻¹ ≈ 1 × 10⁻⁶ s⁻¹"
+  ],
+  "as_only": []
+ },
+ "practical-method": {
+  "model": [
+   "Finding the capacitance of a capacitor from its discharge.\nCharge the capacitor to about 12 V, then discharge it through a known 150 kΩ resistor.\nConnect a high-resistance voltmeter across the capacitor. Start a stopwatch as the discharge begins and record V every 10 s for 60 s.\nRepeat three times and average V at each time. Keep the same resistor and starting p.d.\nPlot ln V against t: a straight line with gradient −1/CR, so C = −1/(gradient × R)."
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "Independent variable: what you change and over what range (at least 5 or 6 values).",
+    "new": "Independent variable: what you change and over what range (at least 5 or 6 values). In a decay experiment this is time, so say how often you take readings, or use a data-logger if it is too fast.",
+    "why": "In capacitor and radioactive decay experiments you do not set the values of a component.",
+    "kind": "incomplete at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 4,
+    "old": "Repeat and average; then the graph you plot and how it gives the answer.",
+    "new": "Repeat and average; then the straight-line graph you plot and how it gives the answer. For an exponential, plot ln y against x. For an unknown power, plot lg y against lg x.",
+    "why": "A level methods often need a log graph, which AS does not.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "sketch-draw": {
+  "model": [
+   "Kinetic energy against displacement for simple harmonic motion of amplitude A:\nkinetic energy is zero at x = −A and x = +A\nmaximum of ½mω²A² at x = 0\na smooth upside-down parabola between them, symmetrical about x = 0\nOn the same axes, the total energy is a horizontal line at ½mω²A².",
+   "Electric field strength E against distance r from the centre of a positively charged sphere, outside it: a curve falling as 1/r². At twice the distance E is one quarter. It gets close to the r-axis but never touches it."
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 0,
+    "old": "Label both axes with quantity (and unit if drawing).",
+    "new": "Label both axes with quantity and unit. If the axis is blank, or the question gives values, add a sensible scale too.",
+    "why": "Sketches can carry marks for scale and unit: Paper 3 June 2022 Q6(b)(iv) and Paper 1 June 2022 Q20(b)(ii)2 both do.",
+    "kind": "not true at A level"
+   }
+  ]
+ },
+ "level-of-response": {
+  "model": [
+   "Explain why fission of heavy nuclei and fusion of light nuclei both release energy, and why fusion needs a very high temperature. Binding energy per nucleon in MeV: ²H 1.1, ³He 2.6, ⁴He 7.1, ²³⁵U 7.6, mid-mass nuclei 8.5.\n\nIdea: The binding energy of a nucleus is the minimum energy needed to separate it completely into protons and neutrons. If the products have a greater total binding energy, the difference is released.\nThe curve: Binding energy per nucleon rises steeply for light nuclei, peaks near iron-56, then falls slowly. So splitting a heavy nucleus and joining light nuclei both move towards the peak.\nFission: 235 × (8.5 − 7.6) ≈ 210 MeV released, about 3.4 × 10⁻¹¹ J per fission.\nFusion: ²H + ³He → ⁴He + ¹H. Before: (2 × 1.1) + (3 × 2.6) = 10.0 MeV. After: 4 × 7.1 = 28.4 MeV. Released: 18.4 MeV, about 2.9 × 10⁻¹² J.\nCompare: Fission releases more energy per reaction, but per nucleon fusion releases more: 18.4/5 = 3.7 MeV against about 0.9 MeV.\nConditions: Nuclei are positively charged and repel. At a very high temperature they have enough kinetic energy to get within about 3 fm, where the strong nuclear force attracts them.",
+   "For an experiment:\nDiagram (labelled)\nMethod: vary …, measure … with …, keep … constant\nAnalysis: ln V = ln V₀ − t/CR, so plot ln V against t; gradient = −1/CR, so C = −1/(gradient × R)\nAccuracy: repeat and average; compare the best-fit and worst-fit gradients"
+  ],
+  "as_only": [
+   {
+    "field": "cmd",
+    "index": null,
+    "old": [
+     "Describe and explain",
+     "Plan"
+    ],
+    "new": [
+     "Describe",
+     "Explain",
+     "Evaluate",
+     "Plan"
+    ],
+    "why": "In the 60 A level six-markers the command word is Describe 26 times and Explain 10 times. “Describe and explain” and “Plan” appear twice each.",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "Write in labelled blocks: Diagram · Method · Measurements · Analysis · Safety or accuracy.",
+    "new": "Write in labelled blocks, one for each thing the question asks for. For an experiment: Diagram · Method · Measurements · Analysis · Safety or accuracy. For an explanation: Idea · Evidence or data · Calculation · Conclusion.",
+    "why": "Only about half of the A level six-markers are experiments. The rest explain, calculate, compare or evaluate (stars, fission, density of nuclei, scanning).",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 2,
+    "old": "Method: vary, measure, control, with named instruments.",
+    "new": "For an experiment, method: vary, measure, control, with named instruments. For an explanation: one linked point per line, using the correct terms and the data you were given.",
+    "why": "Not every A level six-marker has a method.",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 3,
+    "old": "Analysis: the straight-line graph you plot and how the gradient or intercept gives the answer.",
+    "new": "Analysis: for an experiment, the straight-line graph you plot (often ln or lg) and what its gradient or intercept gives. For anything else, finish the calculation and say what it shows.",
+    "why": "Many A level six-markers end in a calculation from given data, not in planning a graph.",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 4,
+    "old": "For six-mark answers: Level 3 (the top band) needs every part the question asks for, with the analysis finished. A strong method with no analysis can't get above Level 2.",
+    "new": "For six-mark answers: Level 3 (the top band) needs every part the question asks for, finished. If there is a description and a calculation, doing only one of them can’t get above Level 2.",
+    "why": "The missing half is often the calculation, not the graph analysis: see Paper 2 June 2023 Q21(b) and June 2024 Q21(d).",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "graph-read": {
+  "model": [
+   "Time constant from a discharge curve: the p.d. starts at 12.0 V. 37% of 12.0 V is 4.4 V.\nThe curve reads 4.4 V at t = 22 s (construction lines drawn), so CR = 22 s."
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 3,
+    "old": "Then use the value in the equation the question needs.",
+    "new": "Then use the value in the equation the question needs. If an axis is ln or lg, undo the log first: a reading of ln V = 2.48 means V = e^(2.48) = 12 V.",
+    "why": "Log axes only appear in the A level papers.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "graph-gradient": {
+  "model": [
+   "Capacitor discharge through R = 150 kΩ: ln V plotted against t gives a straight line, because ln V = ln V₀ − t/CR.\nPoints on the line: (0, 2.48) and (50, 0.98)\ngradient = (0.98 − 2.48) / (50 − 0) = −0.030 s⁻¹\ngradient = −1/CR, so CR = 1/0.030 = 33 s\nC = 33.3 / (150 × 10³) = 2.2 × 10⁻⁴ F\nIntercept = ln V₀ = 2.48, so V₀ = e^(2.48) = 12 V"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 0,
+    "old": "Draw a large triangle covering at least half the line.",
+    "new": "Draw a large triangle covering at least half the line. On a curve, first draw a long tangent at the point you need, then use the tangent.",
+    "why": "Rates such as current from a Q–t graph, or e.m.f. from a flux linkage graph, need a tangent.",
+    "kind": "incomplete at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 3,
+    "old": "Say what the gradient represents and use it (e.g. gradient = 1/R, so R = 1/gradient).",
+    "new": "Say what the gradient represents and use it. Compare your equation with y = mx + c: for ln V against t the gradient is −1/CR, for ln A against t it is −λ, and for lg y against lg x it is the power.",
+    "why": "The only example given is an AS one, and A level gradients often come from a log graph.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "compare-suggest": {
+  "model": [
+   "Compare a CAT scan with a single X-ray image.\nA CAT scan gives a three-dimensional image, but a single X-ray gives a flat image in which structures overlap.\nA CAT scan gives the patient a larger dose of ionising radiation, because many X-ray images are taken from different angles."
+  ],
+  "as_only": []
+ },
+ "uncertainty-error": {
+  "model": [
+   "g from a pendulum: g = 4π²L/T², with L = 0.500 m ± 0.5% and 20 swings timed as 28.4 ± 0.2 s.\n%T = 0.2/28.4 × 100 = 0.7%\n%g = %L + 2 × %T = 0.5 + 1.4 = 1.9%\ng = 9.79 m s⁻², so Δg = 0.019 × 9.79 = 0.2\ng = 9.8 ± 0.2 m s⁻²",
+   "From a graph: best-fit gradient −0.0300 s⁻¹, worst acceptable gradient −0.0325 s⁻¹\n% uncertainty = 0.0025/0.0300 × 100 = 8%"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 4,
+    "old": "From a graph: compare the gradients of the best-fit and worst acceptable lines.",
+    "new": "From a graph: % uncertainty = (worst gradient − best gradient) ÷ best gradient × 100. Always divide by the best value. The worst line is the steepest or shallowest one that still passes through every error bar.",
+    "why": "This is a full 3-mark routine in Paper 3 (June 2022 Q2(b)(iv)), so it needs the actual calculation.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "practical-evaluate": {
+  "model": [
+   "Finding C from a discharge with a voltmeter that has a low resistance: some charge also flows through the voltmeter, so the capacitor discharges faster. The time constant, and so the value of C, comes out too small. Use a voltmeter or data-logger with a much higher resistance.",
+   "Judging accuracy: g = 9.6 m s⁻² with a 4% uncertainty.\n% difference = (9.81 − 9.6)/9.81 × 100 = 2.1%\n2.1% is less than 4%, so 9.81 m s⁻² lies in the range and the result is accurate."
+  ],
+  "as_only": [
+   {
+    "field": "cmd",
+    "index": null,
+    "old": [
+     "Evaluate",
+     "Suggest an improvement"
+    ],
+    "new": [
+     "Suggest",
+     "Discuss",
+     "Evaluate"
+    ],
+    "why": "In the 18 A level parts of this type the command word is Suggest 5 times, Discuss 4 and Evaluate 3.",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 2,
+    "old": "Give a specific improvement that fixes that problem (an instrument, a technique, a range).",
+    "new": "If it asks for an improvement, give a specific one that fixes that problem (an instrument, a technique, a range). If it asks whether a result is accurate, compare % difference with % uncertainty. If it asks whether data are precise, quote the spread of the repeats.",
+    "why": "A level evaluate questions often want a judgement backed by numbers, with no improvement asked for: see Paper 3 June 2022 Q2(b)(v) and June 2024 Q2(b).",
+    "kind": "not true at A level"
+   }
+  ]
+ },
+ "graph-plot": {
+  "model": [
+   "Capacitor discharge: x-axis: t / s (0 to 60, 10 s for each large square); y-axis: ln (V / V) (0 to 3.0). Work out ln V for each reading first. Seven small crosses, then one ruled best-fit line with a negative gradient."
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 0,
+    "old": "Axes labelled quantity / unit, the right way round (independent variable on x).",
+    "new": "Axes labelled quantity / unit, with the quantities the question names (often ln y against x, or T² against L). A log has no unit of its own, so write ln (V / V).",
+    "why": "Log and squared axes are normal at A level, and the question usually tells you which quantity goes on which axis.",
+    "kind": "incomplete at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 3,
+    "old": "One best-fit line with points balanced either side; never join the dots.",
+    "new": "One best-fit line with points balanced either side; never join the dots. With error bars, the line must pass through all of them. A worst-fit line is the steepest or shallowest line that still does.",
+    "why": "Paper 3 also asks for worst-fit lines and points with error bars.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "describe": {
+  "model": [
+   "Lightly damped oscillation: the mass moves to and fro about its equilibrium position. Its amplitude gets smaller with each cycle, by the same fraction each time, while its period stays almost the same. In the end it comes to rest at the equilibrium position."
+  ],
+  "as_only": []
+ },
+ "derivation": {
+  "model": [
+   "Total energy of a satellite of mass m in a circular orbit of radius r:\nGravitational force provides the centripetal force: GMm/r² = mv²/r\nMultiply by r/2: Ek = ½mv² = GMm/2r\nGravitational potential energy: Ep = −GMm/r\nTotal energy = Ek + Ep = GMm/2r − GMm/r = −GMm/2r"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "One line per step, saying what you equate or substitute.",
+    "new": "One line per step, saying what you equate or substitute. With exponentials, take logs on both sides and keep every minus sign: ln ½ = −ln 2.",
+    "why": "Exponential derivations are A level only, and the scheme for Paper 3 June 2024 Q2(a) refuses the last mark for a sign error.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "graph-area": {
+  "model": [
+   "Energy stored by a capacitor = area under a graph of V against Q (a triangle)\n= ½ × 2.0 × 10⁻³ C × 9.0 V = 9.0 × 10⁻³ J"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 0,
+    "old": "Say what the area represents: displacement (v–t), work (F–x), impulse (F–t).",
+    "new": "Say what the area represents: displacement (v–t), work (F–x), impulse (F–t), charge (I–t), energy (P–t), energy stored by a capacitor (V–Q), work done moving a mass or charge in a field (F–r).",
+    "why": "The list leaves out every graph from Modules 5 and 6.",
+    "kind": "incomplete at A level"
+   }
+  ]
+ },
+ "estimate": {
+  "model": [
+   "Number of air molecules in a classroom.\nAssume the room is 5 m × 4 m × 2.5 m = 50 m³, pressure 1.0 × 10⁵ Pa and temperature 293 K.\npV = NkT, so N = pV/kT\nN = (1.0 × 10⁵ × 50) / (1.38 × 10⁻²³ × 293) ≈ 1 × 10²⁷"
+  ],
+  "as_only": [
+   {
+    "field": "tpl",
+    "index": 0,
+    "old": "State each assumed value with its unit (an adult's mass is about 70 kg).",
+    "new": "First check what you are given: most A level estimates supply the data and want a full calculation. If a value is missing, state the one you assume, with its unit.",
+    "why": "Examples with all the data supplied: Paper 1 June 2022 Q19(b)(iv) and Paper 3 June 2023 Q3(c)(ii).",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 1,
+    "old": "Do one simple calculation.",
+    "new": "Do the calculation one step per line. It can take several steps, and most of the marks are for them.",
+    "why": "Of the 13 A level estimates, 7 carry 3 or 4 marks.",
+    "kind": "not true at A level"
+   },
+   {
+    "field": "tpl",
+    "index": 2,
+    "old": "Answer to 1 or 2 s.f. with a unit; an order of magnitude is enough.",
+    "new": "Answer to 1 or 2 s.f. with a unit. If the data are given, your answer must land in the accepted range, so the right power of ten alone is not enough.",
+    "why": "For example Paper 3 June 2023 Q3(c)(ii) accepts only 3.6 to 4.4 × 10¹¹ J.",
+    "kind": "not true at A level"
+   }
+  ]
+ }
+}

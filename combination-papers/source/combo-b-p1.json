@@ -102,7 +102,8 @@
        "match the power of s (and check m)"
       ],
       "family": "Base units and homogeneity of an equation"
-     }
+     },
+     "why": "C is right: a watt is kg m² s⁻³, and ρAvⁿ has units kg m^(n−1) s^(−n). Matching the seconds gives n = 3, and the metres agree because n − 1 = 2. B comes from matching n to the m² in the watt without counting the other metres."
     }
    ]
   },
@@ -203,7 +204,8 @@
        "% = 2/35 × 100"
       ],
       "family": "Combining uncertainties"
-     }
+     },
+     "why": "D is right: the extension is 87 − 52 = 35 mm, and the absolute uncertainties add to give ±2 mm. That is 2/35 = 5.7%. C adds the percentage uncertainties of the two lengths, which is wrong for a subtraction. B uses only ±1 mm."
     }
    ]
   },
@@ -224,7 +226,7 @@
      "marks": 1,
      "ms": [
       {
-       "answer": "D",
+       "answer": "B",
        "mark": "B1",
        "guidance": ""
       }
@@ -232,13 +234,13 @@
      "working": [
       "constant acceleration −g: s = ut − ½gt² is a parabola",
       "s starts at 0, rises with decreasing gradient, maximum when v = 0, returns to 0",
-      "A is linear (constant speed); B is a speed–time shape; C is a velocity–time shape → D"
+      "A is made of straight lines (constant speeds); C is a speed–time shape; D is a velocity–time shape. So B."
      ],
      "type": "mcq",
      "command_word": "Which/What",
-     "answer": "D",
+     "answer": "B",
      "marking_points": [
-      "B1: D"
+      "B1: B"
      ],
      "scaffolded": false,
      "context": "displacement–time graph shape for a ball thrown vertically upwards and caught at launch height",
@@ -277,7 +279,7 @@
        "q": "14"
       }
      ],
-     "trap": "Picking the v–t or speed–t shape because it 'looks like' the motion.",
+     "trap": "Picking the velocity–time shape (D) or the speed–time shape (C) because it looks like the motion.",
      "decode": {
       "really": "graph shape: gradient of s–t is velocity, which decreases uniformly through zero",
       "cues": "'displacement', 'upward positive', 'caught at the same height'",
@@ -287,7 +289,8 @@
        "so a smooth curve (parabola), not straight lines"
       ],
       "family": "Choosing the correct motion graph"
-     }
+     },
+     "why": "B is right: the ball starts at zero, rises more and more slowly, stops for an instant and returns to zero. That is a curved graph with one maximum. D is the shape of the velocity–time graph and C is the speed–time graph. The question asks for displacement."
     }
    ]
   },
@@ -387,7 +390,8 @@
        "s = ½gt²"
       ],
       "family": "Projectile launched horizontally"
-     }
+     },
+     "why": "B is right: the time to reach the board is 2.4/12 = 0.20 s, and the dart falls ½ × 9.81 × 0.20² = 0.20 m. C leaves out the ½. D forgets to square the time."
     }
    ]
   },
@@ -486,7 +490,8 @@
        "torque = 15 × 0.38"
       ],
       "family": "Moments and couples"
-     }
+     },
+     "why": "B is right: the torque of a couple is one force times the perpendicular distance between the two forces, 15 × 0.38 = 5.7 N m. C uses both forces and the full diameter, which counts the turning effect twice. A uses the radius with one force."
     }
    ]
   },
@@ -586,7 +591,8 @@
        "swap the bodies: friction, magnet on door"
       ],
       "family": "Newton's third law pairs"
-     }
+     },
+     "why": "A is right: a third law pair is the same type of force, acting on the other body. The door pushes the magnet up by friction, so the magnet pushes the door down by friction. B is tempting because the weight balances the friction, but both of those act on the magnet."
     }
    ]
   },
@@ -688,7 +694,8 @@
        "input = useful/0.30"
       ],
       "family": "Efficiency and power"
-     }
+     },
+     "why": "D is right: the useful power is 12 × 9.81 × 4.0 = 471 W, and the input must be larger, 471/0.30 = 1.6 kW. A multiplies by the efficiency instead of dividing. B leaves out g."
     }
    ]
   },
@@ -734,7 +741,7 @@
      "working": [
       "E = p²/2m so p = √(2mE)",
       "same E: p ∝ √m",
-      "p_Y/p_X = √(1/4) = ½ → A"
+      "p_{Y}/p_{X} = √(1/4) = ½ → A"
      ],
      "type": "mcq",
      "command_word": "Which/What",
@@ -791,7 +798,8 @@
        "check which way up the ratio is"
       ],
       "family": "Ratio and scaling"
-     }
+     },
+     "why": "A is right: E = p²/2m, so for the same energy p is proportional to √m. Y has a quarter of the mass, so it has half the momentum. C has the ratio upside down."
     }
    ]
   },
@@ -891,7 +899,8 @@
        "x ×½"
       ],
       "family": "Ratio and scaling"
-     }
+     },
+     "why": "B is right: x = FL/(EA). Twice the length doubles x, and twice the diameter gives 4 times the area, which divides x by 4. Overall x halves. C treats area as proportional to diameter."
     }
    ]
   },
@@ -992,7 +1001,8 @@
        "Q = It"
       ],
       "family": "Charge and current"
-     }
+     },
+     "why": "C is right: 4000 mA h is 4.0 A for 3600 s, and Q = It = 1.4 × 10⁴ C. D leaves the current in mA. B uses 60 s for an hour."
     }
    ]
   },
@@ -1095,7 +1105,8 @@
        "I = ΔQ/Δt"
       ],
       "family": "Charge carriers and current"
-     }
+     },
+     "why": "C is right: negative ions moving left carry current to the right, so both flows add. The charge passing is 5.0 × 10¹⁸ × 1.60 × 10⁻¹⁹ = 0.80 C in 2.0 s, which is 0.40 A. A subtracts the flows because the ions move in opposite directions. D forgets to divide by the time."
     }
    ]
   },
@@ -1207,7 +1218,8 @@
        "v = I/(Ane) so v larger"
       ],
       "family": "Mean drift velocity"
-     }
+     },
+     "why": "B is right: a semiconductor has far fewer free charge carriers per cubic metre. In I = Anev the current and area are the same, so the smaller n needs a greater v. A is tempting if you think fewer carriers must mean slower carriers."
     }
    ]
   },
@@ -1252,7 +1264,7 @@
      ],
      "working": [
       "A = 0.40 × 10⁻³ × 35 × 10⁻⁶ = 1.4 × 10⁻⁸ m²",
-      "R = ρL/A = 1.7 × 10⁻⁸ × 0.050 / 1.4 × 10⁻⁸ = 0.061 Ω → C"
+      "R = ρL/A = 1.7 × 10⁻⁸ × 0.050 / (1.4 × 10⁻⁸) = 0.061 Ω → C"
      ],
      "type": "mcq",
      "command_word": "Which/What",
@@ -1309,7 +1321,8 @@
        "R = ρL/A"
       ],
       "family": "Resistivity"
-     }
+     },
+     "why": "C is right: A = 0.40 × 10⁻³ × 35 × 10⁻⁶ = 1.4 × 10⁻⁸ m², and R = ρL/A = 0.061 Ω. B treats 35 μm as 35 mm. D leaves the length in mm."
     }
    ]
   },
@@ -1420,7 +1433,8 @@
        "graph flattens: gradient falls"
       ],
       "family": "I–V characteristics"
-     }
+     },
+     "why": "A is right: a larger current heats the filament, so its resistance rises. The I–V curve bends towards the V axis, so its gradient falls. B is tempting if you think the gradient of an I–V graph is the resistance."
     }
    ]
   },
@@ -1523,7 +1537,8 @@
        "P = (E − V)I"
       ],
       "family": "E.m.f. and internal resistance"
-     }
+     },
+     "why": "A is right: the lost volts are 9.0 − 7.8 = 1.2 V, and the power lost inside is 1.2 × 0.60 = 0.72 W. B is the lost volts, not a power. C is the power delivered to the external circuit and D is the total power."
     }
    ]
   },
@@ -1626,7 +1641,8 @@
        "subtract"
       ],
       "family": "Potential divider"
-     }
+     },
+     "why": "B is right: the left junction is 8.0 V above the bottom rail and the right junction is 3.0 V above it. The voltmeter reads the difference, 5.0 V. C gives one junction only, and D adds the two potentials."
     }
    ]
   },
@@ -1721,7 +1737,7 @@
        "q": "17"
       }
      ],
-     "trap": "Counting 11 lines as 11 wavelengths, or ignoring the magnification.",
+     "trap": "Ignoring the magnification (0.18 m s⁻¹), multiplying by it (0.27 m s⁻¹), or counting nine wavelengths (0.13 m s⁻¹).",
      "decode": {
       "really": "v = fλ after finding the real wavelength from a counted, magnified pattern",
       "cues": "'first to eleventh', '1.5 times larger', frequency of bar",
@@ -1731,7 +1747,8 @@
        "v = fλ"
       ],
       "family": "Wave equation"
-     }
+     },
+     "why": "A is right: the first to the eleventh line is ten wavelengths, so λ on the screen is 1.5 cm. The real pattern is 1.5 times smaller, so λ = 1.0 cm and v = 12 × 0.010 = 0.12 m s⁻¹. C forgets the magnification. D multiplies by it instead of dividing."
     }
    ]
   },
@@ -1828,7 +1845,8 @@
        "amplitude = √(¼) = ½"
       ],
       "family": "Intensity and amplitude"
-     }
+     },
+     "why": "C is right: at twice the distance the intensity is a quarter, and intensity is proportional to amplitude squared. So the amplitude is a half. B uses the inverse square law for the amplitude itself."
     }
    ]
   },
@@ -1927,7 +1945,8 @@
        "sin C = 1.33/1.52"
       ],
       "family": "Refraction and total internal reflection"
-     }
+     },
+     "why": "D is right: sin C = 1.33/1.52 = 0.875, so C = 61°. B is the critical angle for glass in air, from sin C = 1/1.52. C is for water in air."
     }
    ]
   },
@@ -2038,7 +2057,8 @@
        "N = P/E"
       ],
       "family": "Photons and power"
-     }
+     },
+     "why": "D is right: E = hc/λ, so half the wavelength means twice the photon energy. The power is fixed, so half as many photons leave each second. C is tempting, but the same number of photons with twice the energy would double the power."
     }
    ]
   },
@@ -2046,7 +2066,7 @@
    "n": 21,
    "section": "B",
    "lor": false,
-   "stem": "<p>A spotlight of mass 18 kg hangs above a stage. It is supported by two cables, P and Q, attached to a horizontal lighting rig.</p><p>Each cable is 2.4 m long and has negligible mass. The spotlight is in equilibrium.</p><p>The diagram shows the angles that the cables make with the vertical.</p>",
+   "stem": "<p>A spotlight of mass 18 kg hangs above a stage. It is supported by two cables, P and Q, attached to a horizontal lighting rig.</p><p>The cables have negligible mass. The spotlight is in equilibrium.</p><p>The diagram shows the angles that the cables make with the vertical.</p>",
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"580\" height=\"300\" viewBox=\"0 0 580 300\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"40\" y1=\"30\" x2=\"560\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"40\" y1=\"30\" x2=\"47\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"48\" y1=\"30\" x2=\"55\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"56\" y1=\"30\" x2=\"63\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"64\" y1=\"30\" x2=\"71\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"30\" x2=\"79\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"80\" y1=\"30\" x2=\"87\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"88\" y1=\"30\" x2=\"95\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"96\" y1=\"30\" x2=\"103\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"104\" y1=\"30\" x2=\"111\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"112\" y1=\"30\" x2=\"119\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"30\" x2=\"127\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"128\" y1=\"30\" x2=\"135\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"136\" y1=\"30\" x2=\"143\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"144\" y1=\"30\" x2=\"151\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"152\" y1=\"30\" x2=\"159\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"30\" x2=\"167\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"168\" y1=\"30\" x2=\"175\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"176\" y1=\"30\" x2=\"183\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"184\" y1=\"30\" x2=\"191\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"192\" y1=\"30\" x2=\"199\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"200\" y1=\"30\" x2=\"207\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"208\" y1=\"30\" x2=\"215\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"30\" x2=\"223\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"224\" y1=\"30\" x2=\"231\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"232\" y1=\"30\" x2=\"239\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"240\" y1=\"30\" x2=\"247\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"248\" y1=\"30\" x2=\"255\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"256\" y1=\"30\" x2=\"263\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"264\" y1=\"30\" x2=\"271\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"272\" y1=\"30\" x2=\"279\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"280\" y1=\"30\" x2=\"287\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"288\" y1=\"30\" x2=\"295\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"296\" y1=\"30\" x2=\"303\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"304\" y1=\"30\" x2=\"311\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"312\" y1=\"30\" x2=\"319\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"320\" y1=\"30\" x2=\"327\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"328\" y1=\"30\" x2=\"335\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"336\" y1=\"30\" x2=\"343\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"344\" y1=\"30\" x2=\"351\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"352\" y1=\"30\" x2=\"359\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"360\" y1=\"30\" x2=\"367\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"368\" y1=\"30\" x2=\"375\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"376\" y1=\"30\" x2=\"383\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"384\" y1=\"30\" x2=\"391\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"392\" y1=\"30\" x2=\"399\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"400\" y1=\"30\" x2=\"407\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"408\" y1=\"30\" x2=\"415\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"416\" y1=\"30\" x2=\"423\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"424\" y1=\"30\" x2=\"431\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"432\" y1=\"30\" x2=\"439\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"440\" y1=\"30\" x2=\"447\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"448\" y1=\"30\" x2=\"455\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"456\" y1=\"30\" x2=\"463\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"464\" y1=\"30\" x2=\"471\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"472\" y1=\"30\" x2=\"479\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"480\" y1=\"30\" x2=\"487\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"488\" y1=\"30\" x2=\"495\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"496\" y1=\"30\" x2=\"503\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"504\" y1=\"30\" x2=\"511\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"512\" y1=\"30\" x2=\"519\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"520\" y1=\"30\" x2=\"527\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"528\" y1=\"30\" x2=\"535\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"536\" y1=\"30\" x2=\"543\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"544\" y1=\"30\" x2=\"551\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"552\" y1=\"30\" x2=\"559\" y2=\"23\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"560\" y=\"18\" text-anchor=\"end\" font-size=\"13.5\" fill=\"#000\" stroke=\"none\">lighting rig</text><line x1=\"300\" y1=\"210\" x2=\"196.08\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"210\" x2=\"514.52\" y2=\"30\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"210\" x2=\"300\" y2=\"70\" stroke=\"#000\" stroke-width=\"0.9\" stroke-dasharray=\"4 4\"/><path d=\"M300,164 A46,46 0 0 0 277,170.16\" fill=\"none\" stroke-width=\"1\"/><text x=\"283.44\" y=\"153.18\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">30°</text><path d=\"M330.64,184.29 A40,40 0 0 0 300,170\" fill=\"none\" stroke-width=\"1\"/><text x=\"325.36\" y=\"160.62\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">50°</text><text x=\"212\" y=\"85\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">cable P</text><text x=\"470\" y=\"85\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">cable Q</text><line x1=\"300\" y1=\"210\" x2=\"300\" y2=\"228\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"210\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><polygon points=\"278,228 322,228 334,276 266,276\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"348\" y=\"260\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">spotlight</text></svg>",
    "parts": [
     {
@@ -2156,20 +2176,20 @@
       {
        "answer": "<i>T</i><sub>P</sub> = 140 (N) <b>and</b> <i>T</i><sub>Q</sub> = 90 (N)",
        "mark": "A1",
-       "guidance": "Allow 137 (N) and 89.7 (N)<br>Allow scale drawing answers ± 5 N<br><b>Note</b> values for P and Q swapped scores max 2<br><b>Note</b> 115 N and 155 N (sin and cos interchanged in both equations) scores zero<br>Ignore the cable length (not needed)"
+       "guidance": "Allow 137 (N) and 89.7 (N)<br>Allow scale drawing answers ± 5 N<br><b>Note</b> values for P and Q swapped scores max 2<br><b>Note</b> 115 N and 155 N (sin and cos interchanged in both equations) scores zero<br>"
       }
      ],
      "working": [
       "W = 18 × 9.81 = 176.6 N",
-      "horizontal: T_P sin30 = T_Q sin50",
-      "vertical: T_P cos30 + T_Q cos50 = 176.6",
-      "solving simultaneously (or sine rule on the triangle of forces: angles 50°, 30°, 100° opposite T_P, T_Q, W): T_P = W sin50°/sin100°, T_Q = W sin30°/sin100°",
-      "T_P = 176.6 × 0.766/0.985 = 137 N; T_Q = 176.6 × 0.500/0.985 = 89.7 N"
+      "horizontal: T_{P} sin30 = T_{Q} sin50",
+      "vertical: T_{P} cos30 + T_{Q} cos50 = 176.6",
+      "solving simultaneously (or sine rule on the triangle of forces: angles 50°, 30°, 100° opposite T_{P}, T_{Q}, W): T_{P} = W sin50°/sin100°, T_{Q} = W sin30°/sin100°",
+      "T_{P} = 176.6 × 0.766/0.985 = 137 N; T_{Q} = 176.6 × 0.500/0.985 = 89.7 N"
      ],
      "type": "calculation-multi-step",
      "command_word": "Determine",
      "context": "tensions in two cables at 30° and 50° to the vertical holding an 18 kg spotlight",
-     "answer": "T_P = 137 N (≈ 140 N), T_Q = 89.7 N (≈ 90 N)",
+     "answer": "T_{P} = 137 N (≈ 140 N), T_{Q} = 89.7 N (≈ 90 N)",
      "marking_points": [
       "C1: horizontal components equal",
       "C1: vertical components sum to 177 N",
@@ -2224,10 +2244,10 @@
        "q": "2"
       }
      ],
-     "trap": "Angles given to the vertical: swapping sin and cos; cable length is irrelevant.",
+     "trap": "Angles given to the vertical: swapping sin and cos.",
      "decode": {
       "really": "three-force equilibrium: resolve horizontally and vertically (or triangle of forces)",
-      "cues": "'in equilibrium', two cable angles, mass of spotlight; cable length is a distractor",
+      "cues": "'in equilibrium', two cable angles, mass of spotlight",
       "route": [
        "W = mg",
        "horizontal components equal and opposite",
@@ -2240,7 +2260,7 @@
     {
      "q": "21(b)(i)",
      "pre": "<p>The spotlight is moved and hung from a wall bracket.</p><p>The bracket is a uniform horizontal beam of length 1.20 m and weight 40 N. One end of the beam is attached to a vertical wall by a hinge. A support cable joins the other end of the beam to the wall, making an angle of 30° with the beam.</p><p>The spotlight hangs from the beam 0.90 m from the hinge, as shown in the diagram.</p>",
-     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"400\" viewBox=\"0 0 480 400\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"25\" x2=\"60\" y2=\"300\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"53\" y1=\"32\" x2=\"60\" y2=\"25\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"40\" x2=\"60\" y2=\"33\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"48\" x2=\"60\" y2=\"41\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"56\" x2=\"60\" y2=\"49\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"64\" x2=\"60\" y2=\"57\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"72\" x2=\"60\" y2=\"65\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"80\" x2=\"60\" y2=\"73\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"88\" x2=\"60\" y2=\"81\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"96\" x2=\"60\" y2=\"89\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"104\" x2=\"60\" y2=\"97\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"112\" x2=\"60\" y2=\"105\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"120\" x2=\"60\" y2=\"113\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"128\" x2=\"60\" y2=\"121\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"136\" x2=\"60\" y2=\"129\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"144\" x2=\"60\" y2=\"137\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"152\" x2=\"60\" y2=\"145\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"160\" x2=\"60\" y2=\"153\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"168\" x2=\"60\" y2=\"161\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"176\" x2=\"60\" y2=\"169\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"184\" x2=\"60\" y2=\"177\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"192\" x2=\"60\" y2=\"185\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"200\" x2=\"60\" y2=\"193\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"208\" x2=\"60\" y2=\"201\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"216\" x2=\"60\" y2=\"209\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"224\" x2=\"60\" y2=\"217\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"232\" x2=\"60\" y2=\"225\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"240\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"248\" x2=\"60\" y2=\"241\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"256\" x2=\"60\" y2=\"249\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"264\" x2=\"60\" y2=\"257\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"272\" x2=\"60\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"280\" x2=\"60\" y2=\"273\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"288\" x2=\"60\" y2=\"281\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"296\" x2=\"60\" y2=\"289\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"304\" x2=\"60\" y2=\"297\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"60\" y=\"243\" width=\"360\" height=\"14\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><circle cx=\"65\" cy=\"250\" r=\"4.5\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"74\" y=\"284\" text-anchor=\"start\" font-size=\"13.5\" fill=\"#000\" stroke=\"none\">hinge</text><line x1=\"416\" y1=\"243\" x2=\"60\" y2=\"42.15\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"258\" y=\"128.08\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">support cable</text><path d=\"M364.04,213 A60,60 0 0 0 356,243\" fill=\"none\" stroke-width=\"1\"/><text x=\"336.79\" y=\"226.78\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">30°</text><line x1=\"330\" y1=\"257\" x2=\"330\" y2=\"284\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"312,284 348,284 358,322 302,322\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"294\" y=\"314\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">spotlight</text><line x1=\"60\" y1=\"342\" x2=\"330\" y2=\"342\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"330,342 323.66,344.96 323.66,339.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,342 66.34,339.04 66.34,344.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"195\" y=\"361\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0.90 m</text><line x1=\"60\" y1=\"378\" x2=\"420\" y2=\"378\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"420,378 413.66,380.96 413.66,375.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,378 66.34,375.04 66.34,380.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"240\" y=\"397\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">1.20 m</text><line x1=\"330\" y1=\"322\" x2=\"330\" y2=\"348\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><line x1=\"420\" y1=\"257\" x2=\"420\" y2=\"384\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"280\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#000\" stroke=\"none\">beam</text></svg>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"400\" viewBox=\"0 0 480 400\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"60\" y1=\"25\" x2=\"60\" y2=\"300\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"53\" y1=\"32\" x2=\"60\" y2=\"25\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"40\" x2=\"60\" y2=\"33\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"48\" x2=\"60\" y2=\"41\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"56\" x2=\"60\" y2=\"49\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"64\" x2=\"60\" y2=\"57\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"72\" x2=\"60\" y2=\"65\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"80\" x2=\"60\" y2=\"73\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"88\" x2=\"60\" y2=\"81\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"96\" x2=\"60\" y2=\"89\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"104\" x2=\"60\" y2=\"97\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"112\" x2=\"60\" y2=\"105\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"120\" x2=\"60\" y2=\"113\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"128\" x2=\"60\" y2=\"121\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"136\" x2=\"60\" y2=\"129\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"144\" x2=\"60\" y2=\"137\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"152\" x2=\"60\" y2=\"145\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"160\" x2=\"60\" y2=\"153\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"168\" x2=\"60\" y2=\"161\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"176\" x2=\"60\" y2=\"169\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"184\" x2=\"60\" y2=\"177\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"192\" x2=\"60\" y2=\"185\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"200\" x2=\"60\" y2=\"193\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"208\" x2=\"60\" y2=\"201\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"216\" x2=\"60\" y2=\"209\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"224\" x2=\"60\" y2=\"217\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"232\" x2=\"60\" y2=\"225\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"240\" x2=\"60\" y2=\"233\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"248\" x2=\"60\" y2=\"241\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"256\" x2=\"60\" y2=\"249\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"264\" x2=\"60\" y2=\"257\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"272\" x2=\"60\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"280\" x2=\"60\" y2=\"273\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"288\" x2=\"60\" y2=\"281\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"296\" x2=\"60\" y2=\"289\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"53\" y1=\"304\" x2=\"60\" y2=\"297\" stroke=\"#000\" stroke-width=\"0.8\"/><rect x=\"60\" y=\"243\" width=\"360\" height=\"14\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><circle cx=\"65\" cy=\"250\" r=\"4.5\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"74\" y=\"284\" text-anchor=\"start\" font-size=\"13.5\" fill=\"#000\" stroke=\"none\">hinge</text><line x1=\"416\" y1=\"243\" x2=\"60\" y2=\"42.15\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"272\" y=\"122\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">support cable</text><path d=\"M364.04,213 A60,60 0 0 0 356,243\" fill=\"none\" stroke-width=\"1\"/><text x=\"336.79\" y=\"226.78\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">30°</text><line x1=\"330\" y1=\"257\" x2=\"330\" y2=\"284\" stroke=\"#000\" stroke-width=\"1.5\"/><polygon points=\"312,284 348,284 358,322 302,322\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"294\" y=\"314\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">spotlight</text><line x1=\"60\" y1=\"342\" x2=\"330\" y2=\"342\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"330,342 323.66,344.96 323.66,339.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,342 66.34,339.04 66.34,344.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"195\" y=\"361\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0.90 m</text><line x1=\"60\" y1=\"378\" x2=\"420\" y2=\"378\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"420,378 413.66,380.96 413.66,375.04\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"60,378 66.34,375.04 66.34,380.96\" fill=\"#000\" stroke-width=\"1\"/><text x=\"240\" y=\"397\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">1.20 m</text><line x1=\"330\" y1=\"322\" x2=\"330\" y2=\"348\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><line x1=\"420\" y1=\"257\" x2=\"420\" y2=\"384\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><text x=\"180\" y=\"280\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#000\" stroke=\"none\">beam</text></svg>",
      "text": "<p>Calculate the tension in the support cable.</p>",
      "space": {
       "kind": "calc",
@@ -2739,7 +2759,7 @@
      ],
      "working": [
       "at terminal velocity resultant force = 0 so D = mg = 235.4 N",
-      "v_t = 5.0 m s⁻¹ from graph",
+      "v_{t} = 5.0 m s⁻¹ from graph",
       "P = Dv = 235.4 × 5.0 = 1177 W ≈ 1.2 kW"
      ],
      "type": "calculation-single-step",
@@ -2797,7 +2817,7 @@
       "cues": "'terminal velocity', 'rate at which work is done'",
       "route": [
        "D = mg",
-       "read v_t from graph",
+       "read v_{t} from graph",
        "P = Fv"
       ],
       "family": "Power and terminal velocity"
@@ -2893,8 +2913,8 @@
       "really": "conservation of momentum, objects stick together",
       "cues": "'couple together', masses and one velocity, 'friction is negligible'",
       "route": [
-       "p before = m_A u_A",
-       "p after = (m_A + m_B)v",
+       "p before = m_{A} u_{A}",
+       "p after = (m_{A} + m_{B})v",
        "equate"
       ],
       "family": "Conservation of momentum in a collision"
@@ -3196,7 +3216,7 @@
       }
      ],
      "working": [
-      "from graph: R_th(0 °C) = 6.0 kΩ",
+      "from graph: R_{th}(0 °C) = 6.0 kΩ",
       "V across variable resistor = 6.0 − 4.0 = 2.0 V",
       "same current: R/6.0 = 2.0/4.0 → R = 3.0 kΩ"
      ],
@@ -3205,7 +3225,7 @@
      "context": "variable resistor setting so a thermistor potential divider gives 4.0 V at 0 °C, using an R–θ graph",
      "answer": "3.0 kΩ",
      "marking_points": [
-      "B1: R_th = 6.0 kΩ from graph",
+      "B1: R_{th} = 6.0 kΩ from graph",
       "C1: divider ratio",
       "A1: 3.0 kΩ"
      ],
@@ -3231,7 +3251,7 @@
       "F-ldr-thermistor",
       "K-graph"
      ],
-     "assumed": "In a series divider the p.d.s are in the ratio of the resistances; V_out is across the thermistor.",
+     "assumed": "In a series divider the p.d.s are in the ratio of the resistances; V_{out} is across the thermistor.",
      "scaffolded": false,
      "steps": 4,
      "transfers": [
@@ -3261,7 +3281,7 @@
       "really": "potential divider ratio with a sensor value read from a graph",
       "cues": "'output p.d. across the thermistor', 'reaches 4.0 V', R–θ graph",
       "route": [
-       "read R_th at 0 °C",
+       "read R_{th} at 0 °C",
        "p.d. across the other resistor = 6.0 − 4.0",
        "ratio of resistances = ratio of p.d.s"
       ],
@@ -3289,8 +3309,8 @@
       }
      ],
      "working": [
-      "NTC: higher θ → lower R_th",
-      "V_out = 4.0 V requires R_th/R = 2 → R must be lower (e.g. at 5 °C, R_th ≈ 4.8 kΩ, R = 2.4 kΩ)"
+      "NTC: higher θ → lower R_{th}",
+      "V_{out} = 4.0 V requires R_{th}/R = 2 → R must be lower (e.g. at 5 °C, R_{th} ≈ 4.8 kΩ, R = 2.4 kΩ)"
      ],
      "type": "explain",
      "command_word": "Explain",
@@ -3341,11 +3361,11 @@
      ],
      "trap": "Increasing the variable resistance because 'higher temperature needs a higher setting'.",
      "decode": {
-      "really": "potential divider ratio reasoning: keep R_th : R fixed at the new trigger temperature",
+      "really": "potential divider ratio reasoning: keep R_{th} : R fixed at the new trigger temperature",
       "cues": "'higher temperature', 'variable resistor', NTC thermistor",
       "route": [
-       "NTC: R_th falls at higher θ",
-       "trigger needs R_th : R = 2 : 1",
+       "NTC: R_{th} falls at higher θ",
+       "trigger needs R_{th} : R = 2 : 1",
        "so R must fall"
       ],
       "family": "Potential divider with a sensor"
@@ -3379,7 +3399,7 @@
      ],
      "working": [
       "total resistance = 6.0 + 3.0 = 9.0 kΩ; I = 6.0/9000 = 6.67 × 10⁻⁴ A",
-      "t = Q/I = 8600/6.67 × 10⁻⁴ = 1.29 × 10⁷ s",
+      "t = Q/I = 8600/(6.67 × 10⁻⁴) = 1.29 × 10⁷ s",
       "÷ 86 400 = 149 days ≈ 150 days"
      ],
      "type": "calculation-multi-step",
@@ -3560,7 +3580,7 @@
       }
      ],
      "working": [
-      "λ = c/f = 3.00 × 10⁸/18 × 10⁹ = 0.0167 m"
+      "λ = c/f = 3.00 × 10⁸/(18 × 10⁹) = 0.0167 m"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
@@ -3732,7 +3752,7 @@
      ],
      "working": [
       "I = P/A = 0.50/(π × 6.0²) = 4.42 × 10⁻³ W m⁻²",
-      "P_received = I × π × 0.30² = 1.25 × 10⁻³ W",
+      "P_{received} = I × π × 0.30² = 1.25 × 10⁻³ W",
       "or ratio: 0.50 × (0.30/6.0)² = 1.25 × 10⁻³ W"
      ],
      "type": "calculation-multi-step",
@@ -3789,7 +3809,7 @@
       "route": [
        "beam area π(6.0)²",
        "I = P/A",
-       "P_dish = I × π(0.30)² (or area ratio shortcut)"
+       "P_{dish} = I × π(0.30)² (or area ratio shortcut)"
       ],
       "family": "Intensity"
      }
@@ -3938,7 +3958,7 @@
       }
      ],
      "working": [
-      "E = hc/λ = 6.63e-34 × 3.00e8 / 250e-9 = 7.956 × 10⁻¹⁹ J",
+      "E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ /(250 × 10⁻⁹) = 7.956 × 10⁻¹⁹ J",
       "÷ 1.60 × 10⁻¹⁹ = 4.97 eV ≈ 5 eV"
      ],
      "type": "show-that",
@@ -4022,7 +4042,7 @@
       }
      ],
      "working": [
-      "KE_max = hf − φ = 4.97 − 4.5 = 0.47 eV"
+      "KE_{max} = hf − φ = 4.97 − 4.5 = 0.47 eV"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
@@ -4203,9 +4223,9 @@
       }
      ],
      "working": [
-      "photons s⁻¹ = P/E = 4.0e-6/7.956e-19 = 5.03 × 10¹² s⁻¹",
-      "electrons s⁻¹ = I/e = 8.0e-8/1.60e-19 = 5.0 × 10¹¹ s⁻¹",
-      "fraction = 5.0e11/5.03e12 = 0.0994 → 9.9% ≈ 10%"
+      "photons s⁻¹ = P/E = 4.0 × 10⁻⁶/(7.956 × 10⁻¹⁹) = 5.03 × 10¹² s⁻¹",
+      "electrons s⁻¹ = I/e = 8.0 × 10⁻⁸/(1.60 × 10⁻¹⁹) = 5.0 × 10¹¹ s⁻¹",
+      "fraction = 5.0 × 10¹¹/(5.03 × 10¹²) = 0.0994 → 9.9% ≈ 10%"
      ],
      "type": "calculation-multi-step",
      "command_word": "Determine",

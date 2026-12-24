@@ -104,7 +104,8 @@
        "multiply by m"
       ],
       "family": "Base units of a derived quantity"
-     }
+     },
+     "why": "A is right: an ohm is a volt per ampere, which is kg m² s⁻³ A⁻². Multiply by the extra metre to get kg m³ s⁻³ A⁻². B is the ohm on its own. D uses the base units of the volt and forgets to divide by the ampere."
     }
    ]
   },
@@ -203,7 +204,8 @@
        "double it"
       ],
       "family": "Combining uncertainties with powers"
-     }
+     },
+     "why": "C is right: the uncertainty in d is 0.01/0.50 = 2%, and area depends on d², so the uncertainty in area is 4%. B is the uncertainty in the diameter only."
     }
    ]
   },
@@ -306,7 +308,8 @@
        "scale each separately"
       ],
       "family": "Thinking and braking distance"
-     }
+     },
+     "why": "B is right: treat the two distances separately. Thinking distance halves, from 14 m to 7 m. Braking distance depends on speed squared, so it falls to a quarter, from 40 m to 10 m. D halves the whole 54 m and A quarters it."
     }
    ]
   },
@@ -404,7 +407,8 @@
        "acceleration comes from other forces"
       ],
       "family": "Newton's third law pairs"
-     }
+     },
+     "why": "D is right: these two forces are a Newton's third law pair, so they are equal and opposite whether or not the car accelerates. A is tempting, but the caravan accelerates because the pull on it is greater than the resistance on it. C fails because the two forces act on different bodies."
     }
    ]
   },
@@ -508,7 +512,8 @@
        "p = mv"
       ],
       "family": "Energy conservation then momentum"
-     }
+     },
+     "why": "C is right: mgh = ½mv² gives v = √(2 × 9.81 × 1.6) = 5.6 m s⁻¹, so p = 0.80 × 5.6 = 4.5 kg m s⁻¹. D loses the 2 in v² = 2gh. B is the energy mgh in joules, not a momentum."
     }
    ]
   },
@@ -609,7 +614,8 @@
        "downward velocity decreases"
       ],
       "family": "Terminal velocity and drag"
-     }
+     },
+     "why": "D is right: above terminal velocity the drag is larger than it would be at terminal velocity, so the total upward force is greater than the weight. The ball slows down while still moving down. C is the common mistake: an upward resultant force does not mean upward motion."
     }
    ]
   },
@@ -708,7 +714,8 @@
        "subtract E"
       ],
       "family": "Elastic potential energy scaling"
-     }
+     },
+     "why": "C is right: energy is proportional to extension squared, so at 2x the spring stores 4E. The extra energy is 4E − E = 3E. D is the total energy stored, not the extra."
     }
    ]
   },
@@ -812,7 +819,8 @@
        "÷ input power"
       ],
       "family": "Efficiency of a lifting machine"
-     }
+     },
+     "why": "B is right: the useful power is (90/60) × 9.81 × 12 = 177 W, and 177/250 = 71%. A leaves out g. C divides the wrong way up. An efficiency over 100% should warn you that something is wrong."
     }
    ]
   },
@@ -913,7 +921,8 @@
        "drift = river speed × t"
       ],
       "family": "Relative velocity / vector components"
-     }
+     },
+     "why": "C is right: only the 1.2 m s⁻¹ across the river gets her to the other side, so the time is 36/1.2 = 30 s. She drifts 0.50 × 30 = 15 m. D uses the resultant speed of 1.3 m s⁻¹ with the 36 m width. B is her total distance travelled."
     }
    ]
   },
@@ -940,7 +949,7 @@
      ],
      "working": [
       "Q per second = 2.4 × 10⁻⁶ C",
-      "N = 2.4 × 10⁻⁶ / 1.60 × 10⁻¹⁹ = 1.5 × 10¹³ → B"
+      "N = 2.4 × 10⁻⁶ / (1.60 × 10⁻¹⁹) = 1.5 × 10¹³ → B"
      ],
      "options": [
       [
@@ -1005,7 +1014,7 @@
        "q": "20"
       }
      ],
-     "trap": "A ignores the micro prefix; C multiplies by e instead of dividing.",
+     "trap": "A ignores the micro prefix; C divides the wrong way up; D multiplies by e instead of dividing.",
      "decode": {
       "really": "Current = rate of flow of charge; number per second = I/e.",
       "cues": "current in μA, 'each second'",
@@ -1014,7 +1023,8 @@
        "÷ e"
       ],
       "family": "Charge and number of carriers"
-     }
+     },
+     "why": "B is right: 2.4 μA is 2.4 × 10⁻⁶ C each second, and dividing by e gives 1.5 × 10¹³ electrons. A ignores the micro prefix. C divides the wrong way up, and D multiplies by e."
     }
    ]
   },
@@ -1040,7 +1050,7 @@
       }
      ],
      "working": [
-      "Kirchhoff's first law: 3.0 in = 1.2 + I_Z → I_Z = 1.8 A conventional away from J",
+      "Kirchhoff's first law: 3.0 in = 1.2 + I_{Z} → I_{Z} = 1.8 A conventional away from J",
       "electrons flow opposite to conventional current → towards J → B"
      ],
      "options_table": {
@@ -1127,7 +1137,8 @@
        "electrons opposite"
       ],
       "family": "Kirchhoff's first law / conventional current"
-     }
+     },
+     "why": "B is right: 3.0 A in must equal 1.2 A out plus the current in Z, so Z carries 1.8 A away from J. Electrons flow the opposite way to conventional current, so they move towards J. A gives the direction of the conventional current instead."
     }
    ]
   },
@@ -1237,7 +1248,8 @@
        "I = V/R up"
       ],
       "family": "Thermistor behaviour"
-     }
+     },
+     "why": "A is right: heating a semiconductor frees more charge carriers, so its resistance falls and the current rises. C is tempting because the current is right, but a constant number density describes a metal, where the resistance would rise."
     }
    ]
   },
@@ -1263,9 +1275,9 @@
       }
      ],
      "working": [
-      "R ∝ L/d²: R_Y/R_X = 3/1.5² = 1.33",
+      "R ∝ L/d²: R_{Y}/R_{X} = 3/1.5² = 1.33",
       "series → same I, P = I²R ∝ R",
-      "P_X/P_Y = 1/1.33 = 0.75 → C"
+      "P_{X}/P_{Y} = 1/1.33 = 0.75 → C"
      ],
      "options": [
       [
@@ -1337,12 +1349,13 @@
       "really": "Resistance ratio from R = ρL/A, then P = I²R because the current is shared.",
       "cues": "'same metal', 'in series', ratio of powers",
       "route": [
-       "R_Y/R_X = (L ratio)/(d ratio)²",
+       "R_{Y}/R_{X} = (L ratio)/(d ratio)²",
        "series: P ∝ R",
        "invert for X/Y"
       ],
       "family": "Resistivity + power ratio"
-     }
+     },
+     "why": "C is right: R is proportional to L/d², so Y has 3/1.5² = 1.33 times the resistance of X. In series the current is the same, so P = I²R and the ratio X to Y is 1/1.33 = 0.75. B uses V²/R as if the p.d. were the same across both."
     }
    ]
   },
@@ -1444,7 +1457,8 @@
        "divider ratio"
       ],
       "family": "Potential divider / loading"
-     }
+     },
+     "why": "A is right: the voltmeter is in parallel with one resistor, and two 10 kΩ in parallel make 5.0 kΩ. The reading is 6.0 × 5.0/15.0 = 2.0 V. B treats the voltmeter as ideal. C is the p.d. across the other resistor."
     }
    ]
   },
@@ -1472,7 +1486,7 @@
      "working": [
       "light power = 0.25 × 2.0 × 0.020 = 0.010 W",
       "E = hc/λ = 3.16 × 10⁻¹⁹ J",
-      "N = 0.010 / 3.16 × 10⁻¹⁹ = 3.2 × 10¹⁶ s⁻¹ → B"
+      "N = 0.010 / (3.16 × 10⁻¹⁹) = 3.2 × 10¹⁶ s⁻¹ → B"
      ],
      "options": [
       [
@@ -1549,7 +1563,8 @@
        "÷ hc/λ"
       ],
       "family": "Photon rate from electrical power"
-     }
+     },
+     "why": "B is right: the light power is 25% of 2.0 × 0.020, which is 0.010 W. Each photon has 3.16 × 10⁻¹⁹ J, so there are 3.2 × 10¹⁶ per second. C leaves out the 25%. D leaves the current in mA."
     }
    ]
   },
@@ -1655,7 +1670,8 @@
        "v = fλ in m s⁻¹"
       ],
       "family": "Ripple tank / wave equation"
-     }
+     },
+     "why": "A is right: ten wavefronts have nine gaps, so λ = 15/9 = 1.67 cm. The highest freezing frequency is the wave frequency, so v = 12 × 0.0167 = 0.20 m s⁻¹. B divides by ten instead of nine."
     }
    ]
   },
@@ -1756,7 +1772,8 @@
        "× 360°"
       ],
       "family": "Phase difference on a progressive wave"
-     }
+     },
+     "why": "D is right: λ = 340/250 = 1.36 m, and the two points are 0.51/1.36 of a wavelength apart. That fraction of 360° is 135°. C stops at the fraction 0.38. A uses f/v for the wavelength."
     }
    ]
   },
@@ -1856,7 +1873,8 @@
        "sound/ultrasound is longitudinal"
       ],
       "family": "Polarisation and wave type"
-     }
+     },
+     "why": "D is right: only transverse waves can be plane polarised, and ultrasound is a longitudinal sound wave. X-rays are tempting because you never see them polarised, but every electromagnetic wave is transverse."
     }
    ]
   },
@@ -1883,7 +1901,7 @@
      ],
      "working": [
       "KEmax = 4.8 − 2.3 = 2.5 eV = 4.0 × 10⁻¹⁹ J",
-      "v = √(2 × 4.0 × 10⁻¹⁹ / 9.11 × 10⁻³¹) = 9.4 × 10⁵ m s⁻¹ → A"
+      "v = √(2 × 4.0 × 10⁻¹⁹ / (9.11 × 10⁻³¹)) = 9.4 × 10⁵ m s⁻¹ → A"
      ],
      "options": [
       [
@@ -1962,7 +1980,8 @@
        "v = √(2KE/m)"
       ],
       "family": "Photoelectric equation"
-     }
+     },
+     "why": "A is right: the maximum kinetic energy is 4.8 − 2.3 = 2.5 eV = 4.0 × 10⁻¹⁹ J, and v = √(2E/m) = 9.4 × 10⁵ m s⁻¹. B forgets to subtract the work function. D forgets to change eV to J."
     }
    ]
   },
@@ -2063,7 +2082,8 @@
        "sort options into wave / particle effects"
       ],
       "family": "Wave–particle evidence"
-     }
+     },
+     "why": "D is right: a threshold frequency that does not depend on intensity only makes sense if one photon gives all its energy to one electron. A, B and C are diffraction, interference and polarisation, and a wave model explains all three."
     }
    ]
   },
@@ -2150,9 +2170,9 @@
       "cues": "v–t graph, tension 'at 28°', two masses given",
       "route": [
        "a = gradient of v–t graph",
-       "add masses; F_res = ma",
+       "add masses; F_{res} = ma",
        "resolve tension horizontally",
-       "friction = component − F_res"
+       "friction = component − F_{res}"
       ],
       "family": "Pulling at an angle with friction (F = ma + resolving)"
      },
@@ -2179,7 +2199,7 @@
       }
      ],
      "marking_points": [
-      "C1: acceleration = 1.83.0 = 0.60 (m s−2) and resultant force = 32 × 0.60 = 19(.2) (N)",
+      "C1: acceleration = 1.8/3.0 = 0.60 (m s⁻²) and resultant force = 32 × 0.60 = 19(.2) (N)",
       "C1: horizontal component of tension = 75 cos 28° (= 66.2 N)",
       "A1: 47 (N)"
      ]
@@ -2360,7 +2380,7 @@
       }
      ],
      "marking_points": [
-      "C1: deceleration = 4732 = 1.47 (m s−2)",
+      "C1: deceleration = 47/32 = 1.47 (m s⁻²)",
       "A1: 1.1 (m)"
      ]
     },
@@ -2529,7 +2549,7 @@
      ],
      "marking_points": [
       "C1: 2T sin 8.0° = 690",
-      "A1: 2.5 × 103 (N)"
+      "A1: 2.5 × 10³ (N)"
      ]
     },
     {
@@ -2568,7 +2588,7 @@
      "working": [
       "linear section: F = 3.2 kN at x = 40 mm → k = 3200/0.040 = 8.0 × 10⁴ N m⁻¹",
       "A = 0.0250 × 0.00160 = 4.0 × 10⁻⁵ m²",
-      "E = kL/A = 8.0 × 10⁴ × 1.50 / 4.0 × 10⁻⁵ = 3.0 × 10⁹ Pa"
+      "E = kL/A = 8.0 × 10⁴ × 1.50 / (4.0 × 10⁻⁵) = 3.0 × 10⁹ Pa"
      ],
      "type": "graph-gradient",
      "command_word": "Determine",
@@ -2636,9 +2656,9 @@
       }
      ],
      "marking_points": [
-      "C1: gradient of straight section = 3.2 × 1030.040 = 8.0 × 104 (N m−1)",
-      "C1: A = 25.0 × 10−3 × 1.60 × 10−3 = 4.0 × 10−5 (m2)",
-      "A1: 3.0 × 109 (Pa)"
+      "C1: gradient of straight section = (3.2 × 10³)/0.040 = 8.0 × 10⁴ (N m⁻¹)",
+      "C1: A = 25.0 × 10⁻³ × 1.60 × 10⁻³ = 4.0 × 10⁻⁵ (m²)",
+      "A1: 3.0 × 10⁹ (Pa)"
      ]
     },
     {
@@ -2707,7 +2727,7 @@
       "route": [
        "strain = σ/E",
        "x = strain × 15.0 m",
-       "E_el = ½ T x"
+       "E_{el} = ½ T x"
       ],
       "family": "Elastic energy via Young modulus"
      },
@@ -2734,7 +2754,7 @@
       }
      ],
      "marking_points": [
-      "C1: extension = TLEA = 2480 × 15.03.0 × 109 × 4.0 × 10−5 = 0.31 (m)",
+      "C1: extension = TL/EA = (2480 × 15.0)/(3.0 × 10⁹ × 4.0 × 10⁻⁵) = 0.31 (m)",
       "A1: 380 (J)"
      ]
     },
@@ -2823,7 +2843,7 @@
      ],
      "marking_points": [
       "C1: % uncertainty in A = 2.0 + 3.1 = 5.1 (%)",
-      "A1: 0.15 × 109 (Pa)"
+      "A1: 0.15 × 10⁹ (Pa)"
      ]
     }
    ]
@@ -2939,7 +2959,7 @@
      "working": [
       "h = 120 sin 12° = 24.9 m; ΔGPE = 72 × 9.81 × 24.9 = 1.76 × 10⁴ J",
       "KE = ½ × 72 × 15² = 8100 J",
-      "W_res = 9.52 × 10³ J → F = 9520/120 = 79 N",
+      "W_{res} = 9.52 × 10³ J → F = 9520/120 = 79 N",
       "(suvat: a = 225/240 = 0.9375; mg sin 12° − F = ma → F = 146.9 − 67.5 = 79 N)"
      ],
      "type": "calculation-multi-step",
@@ -3008,8 +3028,8 @@
       }
      ],
      "marking_points": [
-      "C1: loss of GPE = 72 × 9.81 × 120 sin 12° = 1.76 × 104 (J)",
-      "C1: gain in KE = ½ × 72 × 152 = 8100 (J) and work done against resistive force = 9.5 × 103 (J)",
+      "C1: loss of GPE = 72 × 9.81 × 120 sin 12° = 1.76 × 10⁴ (J)",
+      "C1: gain in KE = ½ × 72 × 15² = 8100 (J) and work done against resistive force = 9.5 × 10³ (J)",
       "A1: 79 (N)"
      ]
     },
@@ -3137,7 +3157,7 @@
      ],
      "working": [
       "useful output = 36 × 455 = 1.64 × 10⁴ W",
-      "efficiency = 1.64 × 10⁴ / 3.0 × 10⁴ = 0.55 (55%)"
+      "efficiency = 1.64 × 10⁴ / (3.0 × 10⁴) = 0.55 (55%)"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
@@ -3192,7 +3212,7 @@
       }
      ],
      "marking_points": [
-      "C1: useful power = 36 × 455 = 1.64 × 104 (W)",
+      "C1: useful power = 36 × 455 = 1.64 × 10⁴ (W)",
       "A1: 0.55 or 55%"
      ]
     }
@@ -3239,7 +3259,7 @@
      "working": [
       "each strip carries 22/10 = 2.2 A at 12 V → R = 5.45 Ω",
       "A = ρL/R = 9.0 × 10⁻⁸ × 1.10 / 5.45 = 1.82 × 10⁻⁸ m²",
-      "thickness = A / width = 1.82 × 10⁻⁸ / 1.2 × 10⁻³ = 1.5 × 10⁻⁵ m (15 μm)"
+      "thickness = A / width = 1.82 × 10⁻⁸ / (1.2 × 10⁻³) = 1.5 × 10⁻⁵ m (15 μm)"
      ],
      "type": "calculation-multi-step",
      "command_word": "Determine",
@@ -3307,9 +3327,9 @@
       }
      ],
      "marking_points": [
-      "C1: resistance of one strip = 10 × 1222 = 5.5 (Ω)",
-      "C1: A = ρLR = 9.0 × 10−8 × 1.105.45 (= 1.8 × 10−8 m2)",
-      "A1: 1.5 × 10−5 (m)"
+      "C1: resistance of one strip = 10 × 12/22 = 5.5 (Ω)",
+      "C1: A = ρL/R = (9.0 × 10⁻⁸ × 1.10)/5.45 (= 1.8 × 10⁻⁸ m²)",
+      "A1: 1.5 × 10⁻⁵ (m)"
      ]
     },
     {
@@ -3393,7 +3413,7 @@
      ],
      "marking_points": [
       "C1: power = 12 × 22 = 264 (W)",
-      "A1: power per unit area = 2640.77 = 340 (W m−2) which is more than 300 W m−2 so it meets the requirement"
+      "A1: power per unit area = 264/0.77 = 340 (W m⁻²) which is more than 300 W m⁻² so it meets the requirement"
      ]
     },
     {
@@ -3424,7 +3444,7 @@
      ],
      "working": [
       "v = I/(nAe)",
-      "ratio = (I_s/I_c)(n_c/n_s)(A_c/A_s) = (0.1)(8.5/5.9)(2.5 × 10⁻⁶/1.82 × 10⁻⁸) = 0.1 × 1.44 × 138 = 20"
+      "ratio = (I_{s}/I_{c})(n_{c}/n_{s})(A_{c}/A_{s}) = (0.1)(8.5/5.9)(2.5 × 10⁻⁶/(1.82 × 10⁻⁸)) = 0.1 × 1.44 × 138 = 20"
      ],
      "type": "calculation-multi-step",
      "command_word": "Determine",
@@ -3458,7 +3478,7 @@
       "really": "I = Anev for each conductor; current, n and A all differ, so take a ratio.",
       "cues": "two values of n, two areas, cable 'carries the total current'",
       "route": [
-       "I_strip = I_total/10",
+       "I_{strip} = I_{total}/10",
        "v ∝ I/(nA)",
        "divide and insert numbers (mm² → m²)"
       ],
@@ -3487,7 +3507,7 @@
       }
      ],
      "marking_points": [
-      "C1: ratio = IstripIcable × nCunstrip × AcableAstrip = 110 × 8.55.9 × 2.5 × 10−61.8 × 10−8",
+      "C1: ratio = I_{strip}/I_{cable} × n_{Cu}/n_{strip} × A_{cable}/A_{strip} = 1/10 × 8.5/5.9 × (2.5 × 10⁻⁶)/(1.8 × 10⁻⁸)",
       "A1: 20"
      ]
     },
@@ -3737,7 +3757,7 @@
       }
      ],
      "marking_points": [
-      "C1: sin C = 1.481.52",
+      "C1: sin C = 1.48/1.52",
       "A1: 77 (°)"
      ]
     },
@@ -3874,8 +3894,8 @@
      "working": [
       "E = hc/λ = 4.32 × 10⁻¹⁹ J",
       "A = π(4.0 × 10⁻³)² = 5.03 × 10⁻⁵ m²",
-      "I = 0.75/5.03 × 10⁻⁵ = 1.49 × 10⁴ W m⁻²",
-      "photons m⁻² s⁻¹ = 1.49 × 10⁴ / 4.32 × 10⁻¹⁹ = 3.5 × 10²²"
+      "I = 0.75/(5.03 × 10⁻⁵) = 1.49 × 10⁴ W m⁻²",
+      "photons m⁻² s⁻¹ = 1.49 × 10⁴ / (4.32 × 10⁻¹⁹) = 3.5 × 10²²"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
@@ -3939,8 +3959,8 @@
       }
      ],
      "marking_points": [
-      "C1: E = 6.63 × 10−34 × 3.00 × 108460 × 10−9 (= 4.32 × 10−19 J) and A = π(4.0 × 10−3)2 (= 5.0 × 10−5 m2)",
-      "A1: 3.5 × 1022"
+      "C1: E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸)/(460 × 10⁻⁹) (= 4.32 × 10⁻¹⁹ J) and A = π(4.0 × 10⁻³)² (= 5.0 × 10⁻⁵ m²)",
+      "A1: 3.5 × 10²²"
      ]
     }
    ]
@@ -4198,7 +4218,7 @@
       }
      ],
      "marking_points": [
-      "C1: gradient = −ΔVΔI from a large triangle on the line, e.g. 4.8 − 1.21.5",
+      "C1: gradient = −ΔV/ΔI from a large triangle on the line, e.g. (4.8 − 1.2)/1.5",
       "A1: 2.4 (Ω)"
      ]
     },
@@ -4218,25 +4238,25 @@
      "marks": 2,
      "ms": [
       {
-       "answer": "worst acceptable line drawn through all the error bars <b>and</b> its gradient determined, e.g. 2.6 or 2.2 (Ω)",
+       "answer": "worst acceptable line drawn through <b>all</b> the error bars <b>and</b> its gradient determined, e.g. 2.56 or 2.27 (Ω)",
        "mark": "C1",
-       "guidance": "Steepest line: top of first bar to bottom of last bar (gradient ≈ −2.6)<br>Shallowest line: bottom of first to top of last (gradient ≈ −2.2)"
+       "guidance": "Steepest line that crosses every bar: gradient ≈ −2.56<br>Shallowest line that crosses every bar: gradient ≈ −2.27<br>Joining opposite ends of the first and last bars gives a line that misses a bar in between"
       },
       {
-       "answer": "0.2 (Ω)",
+       "answer": "0.15 (Ω)",
        "mark": "A1",
        "guidance": "Allow 0.1 to 0.3 (Ω)<br>ecf difference between best and worst gradients"
       }
      ],
      "working": [
-      "steepest line (0.20, 4.40) to (1.35, 1.42): gradient = −2.59",
-      "shallowest (0.20, 4.20) to (1.35, 1.62): gradient = −2.24",
-      "uncertainty ≈ |2.6 − 2.4| = 0.2 Ω"
+      "steepest line that still crosses every error bar: gradient ≈ −2.56",
+      "shallowest line that still crosses every error bar: gradient ≈ −2.27",
+      "best gradient ≈ −2.4, so uncertainty ≈ 0.15 Ω"
      ],
      "type": "uncertainty-error",
      "command_word": "Determine",
      "context": "uncertainty in internal resistance from a worst-fit line through error bars",
-     "answer": "± 0.2 Ω",
+     "answer": "± 0.15 Ω (0.1 to 0.3 allowed)",
      "difficulty": 2,
      "spec_points": [
       "2.2.1(d)",
@@ -4262,7 +4282,7 @@
       "really": "Uncertainty = |worst gradient − best gradient|.",
       "cues": "'worst acceptable line', 'absolute uncertainty'",
       "route": [
-       "line through extreme ends of first and last bars",
+       "steepest or shallowest line that still crosses every bar",
        "gradient",
        "subtract best gradient"
       ],
@@ -4286,8 +4306,8 @@
       }
      ],
      "marking_points": [
-      "C1: worst acceptable line drawn through all the error bars and its gradient determined, e.g. 2.6 or 2.2 (Ω)",
-      "A1: 0.2 (Ω)"
+      "C1: worst acceptable line drawn through all the error bars and its gradient determined, e.g. 2.56 or 2.27 (Ω)",
+      "A1: 0.15 (Ω); allow 0.1 to 0.3"
      ]
     },
     {

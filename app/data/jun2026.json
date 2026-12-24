@@ -49,7 +49,8 @@
   "sub": [
    "D4"
   ],
-  "subdetail": "coulomb = ampere × second, so derived; kg, m, s are base units"
+  "subdetail": "coulomb = ampere × second, so derived; kg, m, s are base units",
+  "why": "The coulomb is derived: 1 C = 1 A s. The kilogram, metre and second are base units. The kilogram is tempting because of its prefix, but it is the base unit of mass."
  },
  {
   "q": "2",
@@ -66,9 +67,9 @@
   ],
   "command_word": "Which/What",
   "context": "Typical order of magnitude of X-ray wavelength, options in nanometres.",
-  "answer": "A (10^0 nm)",
+  "answer": "A (10⁰ nm)",
   "marking_points": [
-   "B1: A (10^0 nm)"
+   "B1: A (10⁰ nm)"
   ],
   "allow_reject_ignore": [],
   "pitfalls": [
@@ -90,12 +91,12 @@
   ],
   "scaffolded": false,
   "steps": 1,
-  "moves_why": "Recall X-ray wavelengths near 10^-9 m and convert to nm.",
+  "moves_why": "Recall X-ray wavelengths near 10⁻⁹ m and convert to nm.",
   "needs": [
    "F-em-spectrum",
    "F-prefixes"
   ],
-  "assumed": "X-rays have wavelengths of roughly 10^-8 to 10^-13 m; 1 nm = 10^-9 m.",
+  "assumed": "X-rays have wavelengths of roughly 10⁻⁸ to 10⁻¹³ m; 1 nm = 10⁻⁹ m.",
   "kgiven": [],
   "knew": [],
   "reasonable": false,
@@ -103,7 +104,8 @@
    "F7",
    "M1"
   ],
-  "subdetail": "1 nm = 10⁻⁹ m is in the X-ray range; 10³ nm infrared, 10⁶ nm microwave, 10⁹ nm radio"
+  "subdetail": "1 nm = 10⁻⁹ m is in the X-ray range; 10³ nm infrared, 10⁶ nm microwave, 10⁹ nm radio",
+  "why": "10⁰ nm = 1 nm = 10⁻⁹ m, which is in the X-ray range. B (10³ nm = 10⁻⁶ m) is infra-red, C (10⁶ nm = 1 mm) is a microwave and D (10⁹ nm = 1 m) is a radio wave. Change the nanometres to metres before you compare."
  },
  {
   "q": "3",
@@ -157,7 +159,8 @@
   "sub": [
    "D5"
   ],
-  "subdetail": "two straight sections: negative gradient then equal positive gradient"
+  "subdetail": "two straight sections: negative gradient then equal positive gradient",
+  "why": "Velocity is the gradient of the displacement–time graph, which is constant and negative, then constant and positive: D. C is the same graph the wrong way up. A and B change every time the displacement crosses zero, but crossing zero does not change the velocity."
  },
  {
   "q": "4",
@@ -211,7 +214,8 @@
    "P1",
    "M25"
   ],
-  "subdetail": "net momentum is in M’s direction; heavy mass barely slowed, light mass bounces back faster"
+  "subdetail": "net momentum is in M’s direction; heavy mass barely slowed, light mass bounces back faster",
+  "why": "M is much heavier, so it has nearly all the momentum and hardly slows down: it keeps moving to the right. The light particle is thrown back to the right as well: C. B is tempting, but both particles reverse only if their momenta are about equal."
  },
  {
   "q": "5",
@@ -261,7 +265,8 @@
   "sub": [
    "F2"
   ],
-  "subdetail": "filters aligned at start; rotate 90° to cross them"
+  "subdetail": "filters aligned at start; rotate 90° to cross them",
+  "why": "At first the filters are lined up, because B lets through all the light that A does. The minimum is when they are crossed, at 90° to each other. C (180°) lines them up again, so the light is back to full intensity."
  },
  {
   "q": "6",
@@ -311,7 +316,8 @@
   "sub": [
    "F3"
   ],
-  "subdetail": "between adjacent nodes all in phase; neighbouring loops in antiphase"
+  "subdetail": "between adjacent nodes all in phase; neighbouring loops in antiphase",
+  "why": "Between two neighbouring nodes every point moves up and down together, so they are in phase. B is tempting, but the amplitude changes from zero at a node to a maximum at the antinode. C is wrong because neighbouring loops are in antiphase."
  },
  {
   "q": "7",
@@ -369,7 +375,8 @@
    "E3",
    "E4"
   ],
-  "subdetail": "10 ∥ 10 = 5 Ω; + 20 = 25 Ω; I = 6/25 = 0.24 A"
+  "subdetail": "10 ∥ 10 = 5 Ω; + 20 = 25 Ω; I = 6/25 = 0.24 A",
+  "why": "The two 10 Ω resistors in parallel make 5 Ω, so the total is 5 + 20 = 25 Ω and I = 6/25 = 0.24 A. A (0.12 A) is the current in just one of the 10 Ω resistors. B (0.15 A) adds all three in series."
  },
  {
   "q": "8",
@@ -425,7 +432,8 @@
    "P4",
    "F2"
   ],
-  "subdetail": "speed up → drag up → resultant down → acceleration down (like terminal velocity, upwards)"
+  "subdetail": "speed up → drag up → resultant down → acceleration down (like terminal velocity, upwards)",
+  "why": "As the bubble speeds up, the drag grows. The upthrust and weight stay the same, so the resultant force falls and so does the acceleration. D is tempting, but the bubble gets faster by smaller and smaller amounts."
  },
  {
   "q": "9",
@@ -479,7 +487,8 @@
    "M10",
    "E1"
   ],
-  "subdetail": "(2h × 1000)/(h × 14 000) = 0.143"
+  "subdetail": "(2h × 1000)/(h × 14 000) = 0.143",
+  "why": "p = hρg, so the ratio is 2 × 1000/14 000 = 0.14, and the pressure is 0.14P. A (0.036P) halves the depth instead of doubling it. C (7P) has the ratio upside down."
  },
  {
   "q": "10",
@@ -503,11 +512,11 @@
   "allow_reject_ignore": [],
   "pitfalls": [
    "Using the longest wavelength (1.8 eV).",
-   "Forgetting to convert joules to eV (5.0 from 5.0 × 10^-19 J)."
+   "Forgetting to convert joules to eV (5.0 from 5.0 × 10⁻¹⁹ J)."
   ],
   "equations": [
    "E = hc/λ",
-   "1 eV = 1.60 × 10^-19 J"
+   "1 eV = 1.60 × 10⁻¹⁹ J"
   ],
   "skills": [
    "units"
@@ -531,7 +540,7 @@
    "E-eV-joule",
    "P-photon"
   ],
-  "assumed": "E = hc/λ is largest for the smallest λ; divide joules by 1.60 × 10^-19 for eV.",
+  "assumed": "E = hc/λ is largest for the smallest λ; divide joules by 1.60 × 10⁻¹⁹ for eV.",
   "kgiven": [],
   "knew": [],
   "reasonable": true,
@@ -540,7 +549,8 @@
    "M4",
    "M5"
   ],
-  "subdetail": "hc/4.0 × 10⁻⁷ = 4.97 × 10⁻¹⁹ J = 3.1 eV"
+  "subdetail": "hc/4.0 × 10⁻⁷ = 4.97 × 10⁻¹⁹ J = 3.1 eV",
+  "why": "The highest energy goes with the shortest wavelength: E = hc/(4.0 × 10⁻⁷) = 4.97 × 10⁻¹⁹ J, and dividing by 1.60 × 10⁻¹⁹ gives 3.1 eV. A (1.8 eV) uses the longest wavelength. D (5.0) is the energy in units of 10⁻¹⁹ J, not in eV."
  },
  {
   "q": "11",
@@ -598,7 +608,8 @@
    "M25",
    "P4"
   ],
-  "subdetail": "Δp = 0.70 × (2.2 + 1.8) = 2.8 N s up on ball, so down on ground"
+  "subdetail": "Δp = 0.70 × (2.2 + 1.8) = 2.8 N s up on ball, so down on ground",
+  "why": "The ball's momentum changes by 0.70 × (2.2 + 1.8) = 2.8 N s upwards. By Newton's third law the ground gets the same impulse downwards. D is the impulse on the ball."
  },
  {
   "q": "12",
@@ -650,7 +661,8 @@
   "sub": [
    "F3"
   ],
-  "subdetail": "refracted ray closer to normal in Y, so n_Y > n_X and light slows"
+  "subdetail": "refracted ray closer to normal in Y, so n_Y > n_X and light slows",
+  "why": "The ray bends towards the normal as it enters Y, so it slows down, and Y has the larger refractive index. D is tempting, but n = c/v, so a larger n always means a slower speed."
  },
  {
   "q": "13",
@@ -703,7 +715,8 @@
   "sub": [
    "F1"
   ],
-  "subdetail": "current rises but the I-V curve flattens (resistance increases)"
+  "subdetail": "current rises but the I-V curve flattens (resistance increases)",
+  "why": "As the p.d. rises, the current rises, the filament gets hotter and its resistance goes up. So the current still grows, but by less and less: C. A is tempting if you think that more resistance must mean less current, but the p.d. has gone up too."
  },
  {
   "q": "14",
@@ -758,7 +771,8 @@
    "D5",
    "F3"
   ],
-  "subdetail": "left of B displaced right, right of B displaced left, so particles crowd at B"
+  "subdetail": "left of B displaced right, right of B displaced left, so particles crowd at B",
+  "why": "In a compression the particles on both sides have moved towards the point. Just before B they are displaced to the right, and just after B to the left, so they crowd together at B. At D they have moved apart, so D is a rarefaction."
  },
  {
   "q": "15",
@@ -775,9 +789,9 @@
   ],
   "command_word": "Which/What",
   "context": "Speed of a ball dropped from 2.5 m on landing.",
-  "answer": "C (7.0 m s^-1)",
+  "answer": "C (7.0 m s⁻¹)",
   "marking_points": [
-   "B1: C (7.0 m s^-1)"
+   "B1: C (7.0 m s⁻¹)"
   ],
   "allow_reject_ignore": [],
   "pitfalls": [
@@ -785,7 +799,7 @@
    "Misplacing the ½ (3.5)."
   ],
   "equations": [
-   "v^2 = u^2 + 2as"
+   "v² = u² + 2as"
   ],
   "skills": [],
   "difficulty": 1,
@@ -813,7 +827,8 @@
    "E3",
    "M8"
   ],
-  "subdetail": "v = √(2 × 9.81 × 2.5) = 7.0 m s⁻¹"
+  "subdetail": "v = √(2 × 9.81 × 2.5) = 7.0 m s⁻¹",
+  "why": "v = √(2gh) = √(2 × 9.81 × 2.5) = 7.0 m s⁻¹. D (49) forgets the square root."
  },
  {
   "q": "16",
@@ -865,7 +880,8 @@
    "E1",
    "D3"
   ],
-  "subdetail": "15 × 0.80 = 12 N m"
+  "subdetail": "15 × 0.80 = 12 N m",
+  "why": "Torque of a couple = one force × the perpendicular distance between them = 15 × 0.80 = 12 N m. D (24) counts both forces with the full distance. Each force has a moment of 6 N m about the centre, and the two add up to 12."
  },
  {
   "q": "17",
@@ -891,7 +907,7 @@
    "Adding intensities (2I) instead of amplitudes."
   ],
   "equations": [
-   "I ∝ A^2"
+   "I ∝ A²"
   ],
   "skills": [],
   "difficulty": 2,
@@ -920,7 +936,8 @@
    "P6",
    "M11"
   ],
-  "subdetail": "amplitude doubles → intensity × 2² = 4I"
+  "subdetail": "amplitude doubles → intensity × 2² = 4I",
+  "why": "In phase, the amplitudes add to 2A. Intensity is proportional to amplitude squared, so it is 2² = 4 times bigger: 4I. C (2I) adds the intensities, but it is the displacements that add."
  },
  {
   "q": "18",
@@ -974,7 +991,8 @@
    "M15",
    "F2"
   ],
-  "subdetail": "C_violet = 23.99°, C_red = 24.52°; θ must lie between, so 24°"
+  "subdetail": "C_violet = 23.99°, C_red = 24.52°; θ must lie between, so 24°",
+  "why": "Some red light gets out, so θ is less than red's critical angle, sin⁻¹(1/2.41) = 24.5°. No violet gets out, so θ is greater than violet's, sin⁻¹(1/2.46) = 23.99°. At 25° both colours would be totally reflected, and at 22° or 23° both would get out."
  },
  {
   "q": "19",
@@ -1002,7 +1020,7 @@
    "Multiplying P by R (42)."
   ],
   "equations": [
-   "P = I^2R"
+   "P = I²R"
   ],
   "skills": [
    "graph"
@@ -1035,7 +1053,8 @@
    "M8",
    "E5"
   ],
-  "subdetail": "I = √(52.5/0.8) = 8.1 A"
+  "subdetail": "I = √(52.5/0.8) = 8.1 A",
+  "why": "The peak is about 52.5 W at 0.80 Ω, so I = √(P/R) = √(52.5/0.80) = 8.1 A. D (66 A) forgets the square root, and C (42) multiplies P by R."
  },
  {
   "q": "20",
@@ -1087,7 +1106,8 @@
   "sub": [
    "M11"
   ],
-  "subdetail": "highest ρ (5.6 × 10⁻⁸) with smallest A (0.75 mm²)"
+  "subdetail": "highest ρ (5.6 × 10⁻⁸) with smallest A (0.75 mm²)",
+  "why": "R = ρL/A, and the lengths are the same, so you want the largest ρ and the smallest A: C, with R = 5.6 × 10⁻⁸ × 2.00/(0.75 × 10⁻⁶) = 0.15 Ω. D has the same resistivity, but it is thicker, so its resistance is lower."
  },
  {
   "q": "21(a)(i)",
@@ -1224,16 +1244,16 @@
   "type": "calculation-single-step",
   "secondary_types": [],
   "command_word": "Calculate",
-  "context": "Area of a piston pushed with 500 N by oil at 1.2 × 10^7 Pa.",
-  "answer": "4.2 × 10^-5 m^2",
+  "context": "Area of a piston pushed with 500 N by oil at 1.2 × 10⁷ Pa.",
+  "answer": "4.2 × 10⁻⁵ m²",
   "marking_points": [
-   "A1: A = 500/1.2 × 10^7 = 4.2 × 10^-5 m^2"
+   "A1: A = 500/1.2 × 10⁷ = 4.2 × 10⁻⁵ m²"
   ],
   "allow_reject_ignore": [
-   "Any number of s.f. accepted (4.1666… × 10^-5)."
+   "Any number of s.f. accepted (4.1666… × 10⁻⁵)."
   ],
   "pitfalls": [
-   "Inverting to p/F (2.4 × 10^4)."
+   "Inverting to p/F (2.4 × 10⁴)."
   ],
   "equations": [
    "p = F/A"
@@ -1281,7 +1301,7 @@
   "context": "Power from oil pushing 500 N while the platform rises steadily at 420 cm per minute.",
   "answer": "35 W",
   "marking_points": [
-   "C1: 420 cm min^-1 = 0.070 m s^-1",
+   "C1: 420 cm min⁻¹ = 0.070 m s⁻¹",
    "A1: P = 500 × 0.070 = 35 W"
   ],
   "allow_reject_ignore": [
@@ -1395,15 +1415,15 @@
   "secondary_types": [],
   "command_word": "Calculate",
   "context": "Spring constant when 75 N gives an extension of 110 cm.",
-  "answer": "68 N m^-1",
+  "answer": "68 N m⁻¹",
   "marking_points": [
-   "A1: k = 75/1.1 = 68 N m^-1"
+   "A1: k = 75/1.1 = 68 N m⁻¹"
   ],
   "allow_reject_ignore": [
-   "Allow 70 N m^-1."
+   "Allow 70 N m⁻¹."
   ],
   "pitfalls": [
-   "Using 110 instead of 1.10 m (0.68 N m^-1)."
+   "Using 110 instead of 1.10 m (0.68 N m⁻¹)."
   ],
   "equations": [
    "F = kx"
@@ -1468,7 +1488,7 @@
    "Not dividing by 60 s."
   ],
   "equations": [
-   "E = ½kx^2",
+   "E = ½kx²",
    "P = W/t"
   ],
   "skills": [],
@@ -1512,10 +1532,10 @@
   "type": "calculation-single-step",
   "secondary_types": [],
   "command_word": "Calculate",
-  "context": "Total pull needed to extend two parallel 240 N m^-1 springs by 0.55 m each.",
+  "context": "Total pull needed to extend two parallel 240 N m⁻¹ springs by 0.55 m each.",
   "answer": "264 N",
   "marking_points": [
-   "C1: parallel springs: effective constant 2k = 480 N m^-1 (or force in one spring × 2)",
+   "C1: parallel springs: effective constant 2k = 480 N m⁻¹ (or force in one spring × 2)",
    "A1: F = 480 × 0.55 = 264 N"
   ],
   "allow_reject_ignore": [
@@ -1627,14 +1647,14 @@
   "secondary_types": [],
   "command_word": "Calculate",
   "context": "Resistance of a copper track 28 squares long and 35 μm thick.",
-  "answer": "1.3 × 10^-2 Ω",
+  "answer": "1.3 × 10⁻² Ω",
   "marking_points": [
-   "C1: R = 28 × ρ/d = 28 × 1.68 × 10^-8/3.5 × 10^-5",
-   "A1: 1.3(44) × 10^-2 Ω"
+   "C1: R = 28 × ρ/d = 28 × 1.68 × 10⁻⁸/3.5 × 10⁻⁵",
+   "A1: 1.3(44) × 10⁻² Ω"
   ],
   "allow_reject_ignore": [],
   "pitfalls": [
-   "Leaving out the 28 (4.8 × 10^-4 Ω).",
+   "Leaving out the 28 (4.8 × 10⁻⁴ Ω).",
    "Dividing by 28 instead of multiplying.",
    "μm conversion error."
   ],
@@ -1709,7 +1729,8 @@
   "slug": "jun2026",
   "spec_points": [
    "4.2.4(a)(i)",
-   "4.3.1(e)"
+   "4.3.1(e)",
+   "4.3.1(b)"
   ],
   "moves": [
    "explain-chain"
@@ -1994,8 +2015,8 @@
    "Saying energy is lost without linking to distance."
   ],
   "equations": [
-   "I = P/4πr^2",
-   "I ∝ A^2"
+   "I = P/4πr²",
+   "I ∝ A²"
   ],
   "skills": [],
   "difficulty": 2,
@@ -2161,7 +2182,7 @@
   "context": "Wavelength in nm from slit separation 0.10 mm, screen at 4.00 m and fringe spacing 19 mm.",
   "answer": "475 nm",
   "marking_points": [
-   "C1: λ = ax/D = 1.0 × 10^-4 × 19 × 10^-3/4.00 = 4.75 × 10^-7 m",
+   "C1: λ = ax/D = 1.0 × 10⁻⁴ × 19 × 10⁻³/4.00 = 4.75 × 10⁻⁷ m",
    "A1: 475 nm"
   ],
   "allow_reject_ignore": [
@@ -2337,17 +2358,17 @@
   "secondary_types": [],
   "command_word": "Calculate",
   "context": "De Broglie wavelength of electrons at one tenth of light speed, to 2 s.f.",
-  "answer": "2.4 × 10^-11 m",
+  "answer": "2.4 × 10⁻¹¹ m",
   "marking_points": [
-   "C1: v = 3.0 × 10^7 m s^-1",
-   "A1: λ = 6.63 × 10^-34/(9.11 × 10^-31 × 3.0 × 10^7) = 2.43 × 10^-11 m",
-   "B1: 2.4 × 10^-11 m (2 s.f.)"
+   "C1: v = 3.0 × 10⁷ m s⁻¹",
+   "A1: λ = 6.63 × 10⁻³⁴/(9.11 × 10⁻³¹ × 3.0 × 10⁷) = 2.43 × 10⁻¹¹ m",
+   "B1: 2.4 × 10⁻¹¹ m (2 s.f.)"
   ],
   "allow_reject_ignore": [
    "S.f. mark allowed for a wrong value correctly rounded to 2 s.f. with working."
   ],
   "pitfalls": [
-   "Using c instead of 0.1c (2.4 × 10^-12 m).",
+   "Using c instead of 0.1c (2.4 × 10⁻¹² m).",
    "Giving 3 s.f."
   ],
   "equations": [
@@ -2397,7 +2418,7 @@
   "secondary_types": [],
   "command_word": "Explain",
   "context": "Why slits 0.10 mm apart cannot show interference with these electrons.",
-  "answer": "Interference needs a slit separation comparable to the wavelength; 2.4 × 10^-11 m is far smaller than 1.0 × 10^-4 m (over a million times smaller).",
+  "answer": "Interference needs a slit separation comparable to the wavelength; 2.4 × 10⁻¹¹ m is far smaller than 1.0 × 10⁻⁴ m (over a million times smaller).",
   "marking_points": [
    "B1: separation/slit width must be of the same order of magnitude as the wavelength",
    "B1: electron wavelength is much smaller than the separation"

@@ -94,7 +94,14 @@ const PX2PT = 0.75;
 
 async function main() {
   const [inp, outdir] = process.argv.slice(2);
-  const data = JSON.parse(fs.readFileSync(inp, 'utf8'));
+  const NB = '\u00a0';   // keep numbers with their units and powers of ten on one line (outside diagrams)
+  const glue = s => s.split(/(<svg.*?<\/svg>)/s).map((t, i) => i % 2 ? t : t
+    .replace(/(\d) × (?=10)/g, '$1' + NB + '×' + NB)
+    .replace(/(\d) (?=\d{3}(?!\d))/g, '$1' + NB)
+    .replace(/\b(Fig\.|Table) (?=\d)/g, '$1' + NB).replace(/(± )/g, '±' + NB).replace(/(<i>[A-Za-z]<\/i>) = (?=\d)/g, '$1' + NB + '=' + NB)
+    .replace(/(\d|\d<\/sup>) (?=(?:[mckMGµμnp]?(?:V|A|W|J|N|Pa|Hz|Ω|m|s|g|eV|C|F|T|Bq)|°C|K|u|ly|pc|rad|mol|years?|hours?|minutes?|days?)(?![A-Za-z]))/g, '$1' + NB)).join('');
+  const walk = v => typeof v === 'string' ? glue(v) : Array.isArray(v) ? v.map(walk) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, walk(x)])) : v;
+  const data = walk(JSON.parse(fs.readFileSync(inp, 'utf8')));
   fs.mkdirSync(outdir, { recursive: true });
   const meta = { ...META[data.paper], ...(data.meta || {}) };
   const b = await chromium.launch();
@@ -133,7 +140,8 @@ async function main() {
     let seenB = false;
     for (const q of qs) {
       if (!isA(q) && !seenB && qs.some(isA)) { seenB = true; blocks.push({ html: `<div><p class="sec">SECTION B</p><p class="secsub">Answer <b>all</b> the questions.</p></div>`, keepNext: true, newPage: true }); }
-      const qlab = q.n + (q.lor ? '*' : '');
+      const isLor = p => p.space && p.space.kind === 'lor';
+      const qlab = q.n + (q.parts.length === 1 && isLor(q.parts[0]) && !/\(/.test(q.parts[0].q) ? '*' : '');   // the asterisk goes on the six-mark part's own label
       let first = true, prevLetter = null;
       if (q.stem || q.figure) {
         blocks.push({ html: `<div class="blk"><span class="qn">${qlab}</span>${q.stem || ''}${q.figure ? `<div class="fig">${q.figure}</div>` : ''}</div>`, keepNext: true, qhead: true, preOf: q.parts[0].q });
@@ -143,6 +151,7 @@ async function main() {
         const m = String(p.q).match(/^(\d+)((?:\([^)]+\))*)/); const segs = m[2].match(/\([^)]+\)/g) || [];
         const letter = segs[0] && !/^\((i|ii|iii|iv|v|vi)\)$/.test(segs[0]) ? segs[0] : null;
         const roman = letter ? segs[1] || null : segs[0] || null;
+        const star = isLor(p) && segs.length ? '*' : '', LTX = letter && !roman ? letter + star : letter, RTX = roman ? roman + star : roman;
         let lab = '';
         if (first) lab += `<span class="qn">${qlab}</span>`;
         let pre = '';
@@ -162,13 +171,13 @@ async function main() {
           const body = `${p.text || ''}${p.figure ? `<div class="fig">${p.figure}</div>` : ''}${longLines ? '' : space(p.space, p.marks)}`;
           p._long = longLines;
           const nudge = first && !pre;   // number and (a) on the same line: "21 (a) ..."
-          const LT = newLetter ? `<span class="pl" style="left:${nudge ? 0 : -33}px">${letter}</span>` : '';
+          const LT = newLetter ? `<span class="pl" style="left:${nudge ? 0 : -33}px">${LTX}</span>` : '';
           const pad0 = nudge && letter ? 40 : 0;
           if (pre) {
             blocks.push({ html: `<div class="blk">${first ? lab : ''}<div style="position:relative">${LT}${pre}</div></div>`, keepNext: true, preOf: p.q });
-            if (roman) html = `<div class="blk"><div style="position:relative; padding-left:40px"><span class="pl" style="left:0">${roman}</span>${body}</div></div>`;
+            if (roman) html = `<div class="blk"><div style="position:relative; padding-left:40px"><span class="pl" style="left:0">${RTX}</span>${body}</div></div>`;
             else html = `<div class="blk"><div style="position:relative">${body}</div></div>`;
-          } else if (roman) html = `<div class="blk">${first ? lab : ''}<div style="position:relative; padding-left:${pad0}px">${LT}<div style="position:relative; padding-left:40px"><span class="pl" style="left:0">${roman}</span>${body}</div></div></div>`;
+          } else if (roman) html = `<div class="blk">${first ? lab : ''}<div style="position:relative; padding-left:${pad0}px">${LT}<div style="position:relative; padding-left:40px"><span class="pl" style="left:0">${RTX}</span>${body}</div></div></div>`;
           else html = `<div class="blk">${first ? lab : ''}<div style="position:relative; padding-left:${pad0}px">${LT}${body}</div></div>`;
         }
         blocks.push({ html, label: p.q, firstOfQ: first, keepNext: !!p._long });
@@ -246,7 +255,8 @@ async function main() {
       <tr><td><b>C</b> marks</td><td>Compensatory method marks: scored by correct working even if the final answer is wrong, or implied by a correct answer.</td></tr>
       <tr><td><b>B</b> marks</td><td>Independent marks that do not depend on other marks.</td></tr>
       <tr><td>ecf</td><td>error carried forward</td></tr><tr><td>AW</td><td>alternative wording</td></tr><tr><td>ORA</td><td>or reverse argument</td></tr>
-      <tr><td>POT</td><td>powers of ten error: penalise once only</td></tr><tr><td>SF</td><td>If data are to 2 s.f., allow answers to 2 or more s.f. Penalise an answer given to fewer than 2 s.f. once only.</td></tr></table></div>`, newPage: false });
+      <tr><td>POT</td><td>powers of ten error: penalise once only</td></tr><tr><td>SF</td><td>If data are to 2 s.f., allow answers to 2 or more s.f. Penalise an answer given to fewer than 2 s.f. once only.</td></tr>
+      <tr><td>XP</td><td>wrong physics: no marks for this part</td></tr></table></div>`, newPage: false });
     if (A.length) {
       blocks.push({ html: `<div><p class="mtitle" style="margin-top:6px">SECTION A</p><table class="ms"><colgroup><col style="width:9%"><col style="width:38%"><col style="width:7%"><col style="width:46%"></colgroup><tr><th>Question</th><th>Answer</th><th>Marks</th><th>Guidance</th></tr>${A.map(q => { const p = q.parts[0]; return `<tr><td class="c">${q.n}</td><td class="c">${p.answer}</td><td class="c">1</td><td>${(p.ms && p.ms[0] && p.ms[0].guidance) || ''}</td></tr>`; }).join('')}<tr><td></td><td style="text-align:right"><b>Total</b></td><td class="c">${A.reduce((t, q) => t + q.parts.reduce((u, p) => u + (+p.marks || 0), 0), 0)}</td><td></td></tr></table></div>`, newPage: true });
     }

@@ -26,7 +26,7 @@
      "y against x",
      "k",
      "0 (through origin)",
-     "Hooke's law F = kx: F against x, gradient k"
+     "Hooke's law F = kx: F against x, gradient k; R = ρL/A: R against L, gradient ρ/A"
     ],
     [
      "y = mx + c",
@@ -61,14 +61,7 @@
      "y against x",
      "m",
      "−c",
-     "KEmax = hf − φ: KEmax against f, gradient h, y-intercept −φ, x-intercept f₀"
-    ],
-    [
-     "Quantity ∝ product",
-     "the varied quantity on x",
-     "product of constants",
-     "0",
-     "R = ρL/A: R against L, gradient ρ/A"
+     "KE_{max} = hf − φ: KE_{max} against f, gradient h, y-intercept −φ, x-intercept f₀"
     ]
    ],
    "example": {
@@ -77,7 +70,7 @@
      "Start from E = stress / strain = (F/A) / (x/L), so F = (EA/L) × x.",
      "This has the form y = mx: plot F (y-axis) against x (x-axis). It should be a straight line through the origin.",
      "Gradient = EA/L, so E = gradient × L / A.",
-     "E = 1.25 × 10⁴ × 2.40 / 2.0 × 10⁻⁷ = 1.5 × 10¹¹ Pa."
+     "E = 1.25 × 10⁴ × 2.40/(2.0 × 10⁻⁷) = 1.5 × 10¹¹ Pa."
     ],
     "answer": "Plot F against x; E = gradient × L/A = 1.5 × 10¹¹ Pa"
    },
@@ -112,7 +105,7 @@
     "solution": [
      "Target P. P = V²/R needs R. R = ρL/A needs A. A = πd²/4 uses the diameter.",
      "A = π × (0.40 × 10⁻³)² / 4 = 1.257 × 10⁻⁷ m²",
-     "R = 4.9 × 10⁻⁷ × 1.50 / 1.257 × 10⁻⁷ = 5.85 Ω",
+     "R = 4.9 × 10⁻⁷ × 1.50/(1.257 × 10⁻⁷) = 5.85 Ω",
      "P = 3.0² / 5.85 = 1.54 W"
     ],
     "answer": "1.5 W"
@@ -238,7 +231,7 @@
     "problem": "A wire is stretched to twice its length. Its volume and resistivity don't change. By what factor does its resistance change?",
     "solution": [
      "R = ρL/A. Volume constant means A × L constant, so doubling L halves A.",
-     "R_new / R_old = (2L / ½A) / (L / A) = 4."
+     "R_{new} / R_{old} = (2L / ½A) / (L / A) = 4."
     ],
     "answer": "×4"
    },
@@ -398,9 +391,9 @@
    "example": {
     "problem": "An electron is accelerated from rest through 150 V. Find its de Broglie wavelength. (e = 1.60 × 10⁻¹⁹ C, m = 9.11 × 10⁻³¹ kg, h = 6.63 × 10⁻³⁴ J s)",
     "solution": [
-     "eV = ½mv²: v = √(2eV/m) = √(2 × 1.60 × 10⁻¹⁹ × 150 / 9.11 × 10⁻³¹) = 7.26 × 10⁶ m s⁻¹",
+     "eV = ½mv²: v = √(2eV/m) = √(2 × 1.60 × 10⁻¹⁹ × 150/(9.11 × 10⁻³¹)) = 7.26 × 10⁶ m s⁻¹",
      "p = mv = 9.11 × 10⁻³¹ × 7.26 × 10⁶ = 6.61 × 10⁻²⁴ kg m s⁻¹",
-     "λ = h/p = 6.63 × 10⁻³⁴ / 6.61 × 10⁻²⁴ = 1.0 × 10⁻¹⁰ m"
+     "λ = h/p = 6.63 × 10⁻³⁴/(6.61 × 10⁻²⁴) = 1.0 × 10⁻¹⁰ m"
     ],
     "answer": "1.0 × 10⁻¹⁰ m"
    },
@@ -426,7 +419,7 @@
    "example": {
     "problem": "Show that the resistance of a 2.0 m wire of cross-sectional area 3.1 × 10⁻⁷ m² and resistivity 1.7 × 10⁻⁸ Ω m is about 0.11 Ω.",
     "solution": [
-     "R = ρL/A = 1.7 × 10⁻⁸ × 2.0 / 3.1 × 10⁻⁷",
+     "R = ρL/A = 1.7 × 10⁻⁸ × 2.0/(3.1 × 10⁻⁷)",
      "R = 0.1097 Ω, which is about 0.11 Ω"
     ],
     "answer": "0.1097 Ω"
@@ -544,53 +537,12 @@
    ]
   }
  ],
- "checks": [
-  {
-   "claim": "Harder question parts need more moves on the same physics",
-   "verdict": "Holds",
-   "detail": "From easy to standard to hard, written parts need 0.9 → 1.4 → 2.0 moves and 1.3 → 2.2 → 3.4 reasoning steps on average."
-  },
-  {
-   "claim": "This app's easy / standard / hard ratings match how students actually did",
-   "verdict": "Holds",
-   "detail": "Examiners said 14% of easy parts were poorly answered, 32% of standard and 46% of hard; parts they called 'well answered' fall from 57% to 2%."
-  },
-  {
-   "claim": "Linking equations together is what makes a part hard",
-   "verdict": "Holds, smaller",
-   "detail": "It is in 4% → 15% → 25% of question parts (easy → standard → hard), not the 8% → 51% that a first search for key words suggested."
-  },
-  {
-   "claim": "Choosing what to plot is the biggest step up",
-   "verdict": "Revised",
-   "detail": "It does rise (1% → 15%) but appears in only about 30 question parts. Explanations, linking equations, planning and formulas given in the question are bigger signs of a hard part."
-  },
-  {
-   "claim": "Explanations are most common in standard parts",
-   "verdict": "Wrong",
-   "detail": "Cause → effect explanations rise steadily to 26% of hard parts, making them the most common move in hard parts."
-  },
-  {
-   "claim": "Hard parts come after part (a)",
-   "verdict": "Mostly",
-   "detail": "51 of 72 hard parts are (b) onwards or whole six-mark questions, but 15 are an (a)."
-  },
-  {
-   "claim": "Circuits hold the hardest marks",
-   "verdict": "Partly",
-   "detail": "True for this app's difficulty ratings, but examiners report more poor answers on evaluating experiments, drag, Newton's laws, moments and refraction."
-  },
-  {
-   "claim": "Show-that working is where the marks are",
-   "verdict": "Holds",
-   "detail": "Show-that parts are the best-answered move (only 8% poorly answered), yet 33 notes on answers that just missed the mark say the final value alone scores nothing."
-  }
- ],
+ "checks": [],
  "examiner_view": [
-  "Ratio and scaling is the move examiners most often call poorly answered (48% of the parts they commented on), even though this app rated many of those parts as standard.",
-  "Planning (41%), uncertainty (40%), explanations and judging data (36% each) come next.",
-  "Show-that (8%), rearranging (18%), reading graphs (19%) and choosing what to plot (20%) are handled best: once students know the move, they usually manage it.",
-  "Best-answered topics: resistance, wave–particle duality, density and pressure, photons, collisions and kinematics graphs."
+  "In ratio questions, write the equation first, then the factor for each quantity with its power. This is the move examiners most often call poorly answered.",
+  "In plans, name the instrument for each measurement and finish with the graph and what its gradient gives.",
+  "In explanations, write one linked statement for each mark.",
+  "In show-that questions, the working earns the marks, so show every step."
  ],
  "anatomy": {
   "layers": [
@@ -650,7 +602,7 @@
    ],
    [
     "Multi-step calculation",
-    "C1 C1 A1: two method marks, then an answer mark (51 of 91)",
+    "C1 C1 A1: two method marks, then an answer mark (53 of 91)",
     "Two of three marks are for working, so show each step."
    ],
    [
@@ -713,7 +665,7 @@
     ],
     [
      "Marking points",
-     "C1 (method mark): A = π(0.50 × 10⁻³)²/4 = 1.96 × 10⁻⁷ m² and R = 1.7 × 10⁻⁸ × 2.4 / 1.96 × 10⁻⁷ = 0.208 Ω. C1 (method mark): P = I²R = 2.0² × 0.208. A1 (answer mark): 0.83 W."
+     "C1 (method mark): A = π(0.50 × 10⁻³)²/4 = 1.96 × 10⁻⁷ m² and R = 1.7 × 10⁻⁸ × 2.4/(1.96 × 10⁻⁷) = 0.208 Ω. C1 (method mark): P = I²R = 2.0² × 0.208. A1 (answer mark): 0.83 W."
     ]
    ]
   },

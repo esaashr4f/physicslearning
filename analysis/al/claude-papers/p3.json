@@ -10,169 +10,97 @@
    "parts": [
     {
      "q": "1(a)(i)",
-     "text": "<p>The peak in the intensity–wavelength graph for the radiation from Star S is at a wavelength of 420 nm.</p><p>The Sun has a surface temperature of 5800 K. Its peak wavelength is 500 nm.</p><p>Calculate the surface temperature <i>T</i> of Star S.</p>",
+     "text": "<p>Calculate the wavelength of the light at the dark line.</p>",
      "space": {
       "kind": "calc",
-      "h": 90,
+      "h": 120,
       "answers": [
        [
-        "<i>T</i> = ",
-        "K"
-       ]
-      ]
-     },
-     "marks": 2,
-     "ms": [
-      {
-       "answer": "<i>λ</i><sub>max</sub> ∝ 1/<i>T</i> <b>or</b> <i>λ</i><sub>max</sub><i>T</i> = constant <b>or</b> <i>T</i> = 5800 × 500/420",
-       "mark": "C1",
-       "guidance": ""
-      },
-      {
-       "answer": "<i>T</i> = 6900 (K)",
-       "mark": "A1",
-       "guidance": "Allow 6905 (K)<br><b>Not</b> 4870 K (ratio inverted)"
-      }
-     ],
-     "working": [
-      "λmax T = constant",
-      "T = 5800 × 500/420 = 6905 K ≈ 6900 K"
-     ],
-     "type": "calculation-single-step",
-     "command_word": "Calculate",
-     "context": "Wien’s law ratio comparing a star’s peak wavelength with the Sun’s to find its surface temperature.",
-     "answer": "6900 K",
-     "marking_points": [
-      "C1: λmax ∝ 1/T or λmaxT = constant or T = 5800 × 500/420",
-      "A1: T = 6900 (K)"
-     ],
-     "difficulty": 1,
-     "spec_points": [
-      "5.5.2(i)"
-     ],
-     "moves": [
-      "ratio",
-      "recall-fact"
-     ],
-     "sub": [
-      "M10",
-      "M11",
-      "E3"
-     ],
-     "needs": [
-      "E-wien",
-      "M-ratio"
-     ],
-     "assumed": "Wien’s displacement law: peak wavelength is inversely proportional to surface temperature.",
-     "scaffolded": false,
-     "steps": 2,
-     "transfers": [
-      {
-       "paper": 1,
-       "slug": "jun2018",
-       "q": "19(b)(i)"
-      },
-      {
-       "paper": 3,
-       "slug": "specimen",
-       "q": "6(c)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2022",
-       "q": "4(b)(i)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2017",
-       "q": "7"
-      }
-     ],
-     "trap": "Ratio inverted: multiplying 5800 by 420/500 gives a cooler star."
-    },
-    {
-     "q": "1(a)(ii)",
-     "text": "<p>The luminosity of Star S is 1.15 × 10<sup>27</sup> W.</p><p>Calculate the radius of Star S.</p>",
-     "space": {
-      "kind": "calc",
-      "h": 100,
-      "answers": [
-       [
-        "radius = ",
+        "wavelength = ",
         "m"
        ]
       ]
      },
-     "marks": 2,
+     "marks": 3,
      "ms": [
       {
-       "answer": "1.15 × 10<sup>27</sup> = 4π<i>r</i><sup>2</sup> × 5.67 × 10<sup>−8</sup> × 6900<sup>4</sup>",
+       "answer": "<i>d</i> = 1/(600 × 10<sup>3</sup>) = 1.67 × 10<sup>−6</sup> (m)",
        "mark": "C1",
-       "guidance": "Allow ecf from (a)(i)"
+       "guidance": "Allow use of 6.00 × 10<sup>5</sup> (lines m<sup>−1</sup>) in the correct place"
       },
       {
-       "answer": "<i>r</i> = 8.4 × 10<sup>8</sup> (m)",
+       "answer": "<i>θ</i> = 35.7° <b>and</b> 1.67 × 10<sup>−6</sup> × sin 35.7° = 2<i>λ</i>",
+       "mark": "C1",
+       "guidance": "<b>Not</b> <i>θ</i> = 71.4° (gives 7.9 × 10<sup>−7</sup> m): max 1 mark<br><b>Not</b> <i>n</i> = 1 (gives 9.7 × 10<sup>−7</sup> m): max 1 mark"
+      },
+      {
+       "answer": "<i>λ</i> = 4.9 × 10<sup>−7</sup> (m)",
        "mark": "A1",
-       "guidance": "Note: 7.1 × 10<sup>17</sup> m scores 1 mark (square root not taken)<br><b>Not</b> diameter 1.7 × 10<sup>9</sup> m"
+       "guidance": "Allow 4.86 × 10<sup>−7</sup> m"
       }
      ],
      "working": [
-      "L = 4πr²σT⁴",
-      "r = √(1.15e27 / (4π × 5.67e-8 × 6900⁴)) = 8.44 × 10⁸ m"
+      "d = 1/(600 × 10³) = 1.667 × 10⁻⁶ m",
+      "The angle between the two images is 2θ, so θ = 71.4°/2 = 35.7°",
+      "d sin θ = nλ with n = 2",
+      "λ = (1.667 × 10⁻⁶ × sin 35.7°)/2 = 4.86 × 10⁻⁷ m"
      ],
-     "type": "calculation-single-step",
+     "type": "calculation-multi-step",
      "command_word": "Calculate",
-     "context": "Stefan’s law with the luminosity and the surface temperature found to give the radius of the star.",
-     "answer": "8.4 × 10⁸ m",
-     "marking_points": [
-      "C1: 1.15 × 1027 = 4πr2 × 5.67 × 10−8 × 69004",
-      "A1: r = 8.4 × 108 (m)"
-     ],
+     "context": "Wavelength of a dark line in a star’s spectrum from the angle between its two second-order images through a grating.",
+     "answer": "4.9 × 10⁻⁷ m",
      "difficulty": 2,
      "spec_points": [
-      "5.5.2(j)",
-      "5.5.2(k)"
+      "5.5.2(h)",
+      "5.5.2(g)",
+      "5.5.2(f)",
+      "4.4.3(g)(ii)"
      ],
      "moves": [
-      "rearrange"
+      "chain",
+      "units"
      ],
      "sub": [
-      "M8",
-      "E1",
-      "M5"
+      "E3",
+      "M15",
+      "M1"
      ],
      "needs": [
-      "E-stefan"
+      "E-grating",
+      "M-trig",
+      "F-prefixes"
      ],
-     "assumed": "L = 4πr²σT⁴ with σ from the data booklet.",
+     "assumed": "d sin θ = nλ, with θ measured from the straight-through direction.",
      "scaffolded": false,
-     "steps": 2,
+     "steps": 3,
+     "trap": "The angle given is between the two images, so it is 2θ.",
+     "pre": "<p>Light from Star S is incident normally on a diffraction grating with 600 lines per mm. The spectrum of the star contains a dark line.</p><p>The diagram shows the directions of the two second-order images of this dark line. The angle between these directions is 71.4°.</p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"600\" height=\"268\" viewBox=\"0 0 600 268\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"30\" y1=\"130\" x2=\"130\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"130,130 121.84,133.8 121.84,126.2\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"130\" y1=\"130\" x2=\"230\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"110\" y=\"104\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">light from</text><text x=\"110\" y=\"121\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">Star S</text><line x1=\"230\" y1=\"74\" x2=\"230\" y2=\"78.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"81\" x2=\"230\" y2=\"85.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"88\" x2=\"230\" y2=\"92.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"95\" x2=\"230\" y2=\"99.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"102\" x2=\"230\" y2=\"106.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"109\" x2=\"230\" y2=\"113.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"116\" x2=\"230\" y2=\"120.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"123\" x2=\"230\" y2=\"127.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"130\" x2=\"230\" y2=\"134.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"137\" x2=\"230\" y2=\"141.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"144\" x2=\"230\" y2=\"148.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"151\" x2=\"230\" y2=\"155.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"158\" x2=\"230\" y2=\"162.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"165\" x2=\"230\" y2=\"169.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"172\" x2=\"230\" y2=\"176.5\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"230\" y1=\"179\" x2=\"230\" y2=\"183.5\" stroke=\"#000\" stroke-width=\"2.4\"/><text x=\"230\" y=\"206\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">grating</text><text x=\"230\" y=\"223\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">(600 lines per mm)</text><line x1=\"230\" y1=\"130\" x2=\"460\" y2=\"130\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"230\" y1=\"130\" x2=\"388.36\" y2=\"16.21\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"388.36,16.21 383.95,24.06 379.51,17.88\" fill=\"#000\" stroke-width=\"1\"/><line x1=\"230\" y1=\"130\" x2=\"388.36\" y2=\"243.79\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"388.36,243.79 379.51,242.12 383.95,235.94\" fill=\"#000\" stroke-width=\"1\"/><text x=\"409\" y=\"12\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">to second-order dark line</text><text x=\"409\" y=\"256\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">to second-order dark line</text><path d=\"M299.84,180.18 A86,86 0 0 0 299.84,79.82\" fill=\"none\" stroke-width=\"1\"/><text x=\"324\" y=\"120\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">71.4°</text></svg>",
      "transfers": [
       {
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "24(b)(i)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2025",
+       "q": "11"
+      },
+      {
        "paper": 3,
-       "slug": "nov2020",
-       "q": "3(a)(ii)"
-      },
-      {
-       "paper": 1,
-       "slug": "nov2020",
-       "q": "24(b)(ii)"
-      },
-      {
-       "paper": 1,
-       "slug": "nov2021",
-       "q": "23(b)(ii)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2024",
-       "q": "21(a)(ii)"
+       "slug": "specimen",
+       "q": "6(a)"
       }
      ],
-     "trap": "Forgetting the square root, or using T⁴ as 4T."
+     "marking_points": [
+      "C1: d = 1/(600 × 10³) = 1.67 × 10⁻⁶ (m)",
+      "C1: θ = 35.7° and 1.67 × 10⁻⁶ × sin 35.7° = 2λ",
+      "A1: λ = 4.9 × 10⁻⁷ (m)"
+     ]
     },
     {
-     "q": "1(a)(iii)",
+     "q": "1(a)(ii)",
      "text": "<p>The parallax angle of Star S is 0.0480 seconds of arc.</p><p>Calculate the distance from the Earth to Star S in metres.</p>",
      "space": {
       "kind": "calc",
@@ -201,7 +129,7 @@
      "context": "Stellar parallax angle converted to a distance in parsecs and then in metres.",
      "answer": "6.4 × 10¹⁷ m",
      "marking_points": [
-      "B1: d = 1/0.0480 = 20.8 pc = 6.4 × 1017 (m)"
+      "B1: d = 1/0.0480 = 20.8 pc = 6.4 × 10¹⁷ (m)"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -227,18 +155,8 @@
      "transfers": [
       {
        "paper": 1,
-       "slug": "specimen",
-       "q": "23(a)"
-      },
-      {
-       "paper": 1,
        "slug": "jun2019",
        "q": "24(a)(ii)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2023",
-       "q": "23(a)(i)"
       },
       {
        "paper": 1,
@@ -247,73 +165,6 @@
       }
      ],
      "trap": "Leaving the answer in parsecs."
-    },
-    {
-     "q": "1(a)(iv)",
-     "text": "<p>The mass of Star S is about 1.3 times the mass of the Sun.</p><p>State what Star S will finally become at the end of its life.</p>",
-     "space": {
-      "kind": "lines",
-      "n": 1
-     },
-     "marks": 1,
-     "ms": [
-      {
-       "answer": "a white dwarf (after a red giant phase, losing its outer layers as a planetary nebula)",
-       "mark": "B1",
-       "guidance": "<b>Not</b> neutron star or black hole<br>Ignore red giant on its own as the final stage"
-      }
-     ],
-     "working": [
-      "Mass is low (core will be below the Chandrasekhar limit of 1.4 solar masses), so red giant → planetary nebula → white dwarf."
-     ],
-     "type": "define-state",
-     "command_word": "State",
-     "context": "End point of the evolution of a low-mass main-sequence star.",
-     "answer": "white dwarf",
-     "marking_points": [
-      "B1: a white dwarf (after a red giant phase, losing its outer layers as a planetary nebula)"
-     ],
-     "difficulty": 1,
-     "spec_points": [
-      "5.5.1(c)",
-      "5.5.1(d)"
-     ],
-     "moves": [
-      "recall-fact"
-     ],
-     "sub": [
-      "F5"
-     ],
-     "needs": [
-      "F-low-mass-star",
-      "D-white-dwarf-terms"
-     ],
-     "assumed": "Stars below about 8 solar masses end as white dwarfs; the remnant core is below the Chandrasekhar limit.",
-     "scaffolded": false,
-     "steps": 1,
-     "transfers": [
-      {
-       "paper": 1,
-       "slug": "nov2020",
-       "q": "24(a)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2023",
-       "q": "3(a)(ii)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2019",
-       "q": "14"
-      },
-      {
-       "paper": 1,
-       "slug": "nov2020",
-       "q": "24(c)"
-      }
-     ],
-     "trap": "Answering neutron star because the star is more massive than the Sun."
     },
     {
      "q": "1(b)(i)",
@@ -347,7 +198,7 @@
      "context": "Derive Kepler’s third law by equating gravitational and centripetal force for a circular orbit.",
      "answer": "GMm/r² = m(2π/T)²r rearranged",
      "marking_points": [
-      "M1: gravitational force provides centripetal force: GMm/r2 = mv2/r or GMm/r2 = mω2r",
+      "M1: gravitational force provides centripetal force: GMm/r² = mv²/r or GMm/r² = mω²r",
       "A1: v = 2πr/T or ω = 2π/T substituted and rearranged to give the expression"
      ],
      "difficulty": 2,
@@ -379,23 +230,13 @@
      "transfers": [
       {
        "paper": 1,
-       "slug": "jun2018",
-       "q": "17(a)(iii)"
-      },
-      {
-       "paper": 1,
        "slug": "jun2022",
        "q": "23(a)"
       },
       {
-       "paper": 3,
-       "slug": "jun2025",
-       "q": "6(b)(ii)"
-      },
-      {
        "paper": 1,
-       "slug": "specimen",
-       "q": "22(b)(iii)"
+       "slug": "jun2019",
+       "q": "23(b)(i)"
       }
      ],
      "trap": "Writing m on both sides as different masses and failing to cancel the planet’s mass."
@@ -435,17 +276,17 @@
      "working": [
       "lg T = 1.5 lg r + 0.5 lg(4π²/GM)",
       "At lg r = 10.60, lg T = 6.58: 0.5 lg(4π²/GM) = 6.58 − 15.90 = −9.32",
-      "4π²/GM = 10^−18.64 = 2.29 × 10⁻¹⁹",
-      "M = 4π²/(6.67e-11 × 2.29e-19) = 2.6 × 10³⁰ kg"
+      "4π²/GM = 10^(−18.64) = 2.29 × 10⁻¹⁹",
+      "M = 4π²/(6.67 × 10⁻¹¹ × 2.29 × 10⁻¹⁹) = 2.6 × 10³⁰ kg"
      ],
      "type": "graph-read",
      "command_word": "Determine",
      "context": "Log–log graph of period against orbital radius; use the line and the gradient 1.5 to find the star’s mass.",
      "answer": "2.6 × 10³⁰ kg",
      "marking_points": [
-      "C1: lg T = 1.5 lg r + ½ lg(4π2/GM) or gradient = 1.5",
+      "C1: lg T = 1.5 lg r + ½ lg(4π²/GM) or gradient = 1.5",
       "C1: correct point read from the line, e.g. lg r = 10.60, lg T = 6.58, and substituted",
-      "A1: M = 2.6 × 1030 (kg)"
+      "A1: M = 2.6 × 10³⁰ (kg)"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -480,19 +321,9 @@
        "q": "20(b)"
       },
       {
-       "paper": 3,
-       "slug": "nov2020",
-       "q": "2(b)(i)"
-      },
-      {
-       "paper": 3,
-       "slug": "specimen",
-       "q": "2(c)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2023",
-       "q": "2(b)(ii)1"
+       "paper": 1,
+       "slug": "jun2022",
+       "q": "22(b)"
       }
      ],
      "trap": "Intercept is off the axes; reading the y-axis value at lg r = 9.7 as the intercept."
@@ -524,15 +355,15 @@
       }
      ],
      "working": [
-      "v = √(2GM/R) = √(2 × 6.67e-11 × 3.2e25 / 2.4e7) = 1.33 × 10⁴ m s⁻¹"
+      "v = √(2GM/R) = √(2 × 6.67 × 10⁻¹¹ × 3.2 × 10²⁵ /(2.4 × 10⁷)) = 1.33 × 10⁴ m s⁻¹"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
      "context": "Escape velocity from the surface of an exoplanet from its mass and radius.",
      "answer": "1.3 × 10⁴ m s⁻¹",
      "marking_points": [
-      "C1: ½mv2 = GMm/R or v = √(2GM/R)",
-      "A1: v = 1.3 × 104 (m s−1)"
+      "C1: ½mv² = GMm/R or v = √(2GM/R)",
+      "A1: v = 1.3 × 10⁴ (m s⁻¹)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -564,18 +395,8 @@
        "q": "23(b)(i)"
       },
       {
-       "paper": 3,
-       "slug": "nov2021",
-       "q": "3(b)(iii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2025",
-       "q": "6(b)(ii)"
-      },
-      {
        "paper": 1,
-       "slug": "jun2023",
+       "slug": "jun2017",
        "q": "23(b)(ii)"
       }
      ],
@@ -588,7 +409,7 @@
    "section": "B",
    "lor": false,
    "stem": "<p>A large tropical fish tank contains water warmed by an electric heater. A thermistor probe monitors the temperature of the water. An air pump releases bubbles from an outlet near the bottom of the tank.</p>",
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"235\" viewBox=\"0 0 460 235\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"320\" height=\"190\" fill=\"none\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"200\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">water surface</text><rect x=\"70\" y=\"80\" width=\"16\" height=\"110\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"78\" y1=\"80\" x2=\"78\" y2=\"20\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"95\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">heater</text><polyline points=\"300,20 300,165\" stroke-width=\"1.3\"/><polyline points=\"306,20 306,165\" stroke-width=\"1.3\"/><circle cx=\"303\" cy=\"172\" r=\"7\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"303\" y=\"198\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">air outlet</text><circle cx=\"303\" cy=\"150\" r=\"3\" fill=\"none\" stroke-width=\"1.3\"/><circle cx=\"303\" cy=\"125\" r=\"3.5\" fill=\"none\" stroke-width=\"1.3\"/><circle cx=\"304\" cy=\"98\" r=\"4\" fill=\"none\" stroke-width=\"1.3\"/><line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"172\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"250,172 247.04,165.66 252.96,165.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"250,60 252.96,66.34 247.04,66.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"264\" y=\"121\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"></text><text x=\"244\" y=\"121\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.45 m</text><line x1=\"244\" y1=\"172\" x2=\"296\" y2=\"172\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><rect x=\"150\" y=\"120\" width=\"30\" height=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><polyline points=\"165,120 165,20\" stroke-width=\"1.3\"/><text x=\"172\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">thermistor probe</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"235\" viewBox=\"0 0 460 235\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"40\" y=\"30\" width=\"320\" height=\"190\" fill=\"none\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"255\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">water surface</text><rect x=\"70\" y=\"80\" width=\"16\" height=\"110\" fill=\"#fff\" stroke-width=\"1.3\"/><line x1=\"78\" y1=\"80\" x2=\"78\" y2=\"20\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"95\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">heater</text><polyline points=\"338,20 338,169 309,169\" stroke-width=\"1.3\"/><polyline points=\"344,20 344,175 309,175\" stroke-width=\"1.3\"/><circle cx=\"303\" cy=\"172\" r=\"7\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"303\" y=\"198\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">air outlet</text><circle cx=\"303\" cy=\"150\" r=\"3\" fill=\"none\" stroke-width=\"1.3\"/><circle cx=\"303\" cy=\"125\" r=\"3.5\" fill=\"none\" stroke-width=\"1.3\"/><circle cx=\"304\" cy=\"98\" r=\"4\" fill=\"none\" stroke-width=\"1.3\"/><line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"172\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"250,172 247.04,165.66 252.96,165.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"250,60 252.96,66.34 247.04,66.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"264\" y=\"121\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"></text><text x=\"244\" y=\"121\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.45 m</text><line x1=\"244\" y1=\"172\" x2=\"296\" y2=\"172\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><rect x=\"150\" y=\"120\" width=\"30\" height=\"10\" fill=\"#fff\" stroke-width=\"1.3\"/><polyline points=\"165,120 165,20\" stroke-width=\"1.3\"/><text x=\"172\" y=\"18\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">thermistor probe</text></svg>",
    "parts": [
     {
      "q": "2(a)(i)",
@@ -619,14 +440,14 @@
      "working": [
       "R = V²/P = 230²/150 = 352.7 Ω",
       "A = π(0.095 × 10⁻³)² = 2.835 × 10⁻⁸ m²",
-      "L = RA/ρ = 352.7 × 2.835e-8 / 1.10e-6 = 9.09 m"
+      "L = RA/ρ = 352.7 × 2.835 × 10⁻⁸ /(1.10 × 10⁻⁶) = 9.09 m"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "Length of a heater’s nichrome element from its power rating, the mains p.d., wire diameter and resistivity.",
      "answer": "9.1 m",
      "marking_points": [
-      "C1: R = 2302/150 = 353 (Ω) and A = π(0.095 × 10−3)2 = 2.84 × 10−8 (m2)",
+      "C1: R = 230²/150 = 353 (Ω) and A = π(0.095 × 10⁻³)² = 2.84 × 10⁻⁸ (m²)",
       "A1: L = RA/ρ = 9.1 (m)"
      ],
      "difficulty": 2,
@@ -655,11 +476,6 @@
      "steps": 3,
      "transfers": [
       {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "18(b)"
-      },
-      {
        "paper": 3,
        "slug": "jun2018",
        "q": "1(b)(ii)"
@@ -668,11 +484,6 @@
        "paper": 3,
        "slug": "jun2018",
        "q": "1(b)(iii)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "18(c)(iii)"
       }
      ],
      "trap": "Diameter used as radius (gives 36 m)."
@@ -706,15 +517,15 @@
      "working": [
       "E = mcΔθ = 80 × 4180 × 9 = 3.01 × 10⁶ J",
       "useful power = 0.90 × 150 = 135 W",
-      "t = 3.01e6/135 = 2.23 × 10⁴ s"
+      "t = 3.01 × 10⁶/135 = 2.23 × 10⁴ s"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "Time for a heater of known efficiency to warm the water in a fish tank by 9 °C.",
      "answer": "2.2 × 10⁴ s",
      "marking_points": [
-      "C1: E = 80 × 4180 × 9 = 3.01 × 106 (J)",
-      "A1: t = 3.01 × 106/(0.90 × 150) = 2.2 × 104 (s)"
+      "C1: E = 80 × 4180 × 9 = 3.01 × 10⁶ (J)",
+      "A1: t = 3.01 × 10⁶/(0.90 × 150) = 2.2 × 10⁴ (s)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -744,11 +555,6 @@
      "steps": 3,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "jun2023",
-       "q": "6(b)(iii)"
-      },
-      {
        "paper": 1,
        "slug": "nov2020",
        "q": "17(a)(ii)"
@@ -757,11 +563,6 @@
        "paper": 1,
        "slug": "jun2025",
        "q": "2"
-      },
-      {
-       "paper": 3,
-       "slug": "specimen",
-       "q": "1(b)"
       }
      ],
      "trap": "Multiplying the input power by 1/0.90 or the energy by 0.90 instead of dividing."
@@ -794,17 +595,17 @@
       }
      ],
      "working": [
-      "p₁ = p₀ + hρg = 1.01e5 + 4415 = 1.054 × 10⁵ Pa",
+      "p₁ = p₀ + hρg = 1.01 × 10⁵ + 4415 = 1.054 × 10⁵ Pa",
       "pV = nRT with n and T constant: p₁V₁ = p₂V₂",
-      "V₂ = 2.0e-8 × 1.054e5/1.01e5 = 2.09 × 10⁻⁸ m³"
+      "V₂ = 2.0 × 10⁻⁸ × 1.054 × 10⁵/(1.01 × 10⁵) = 2.09 × 10⁻⁸ m³"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
      "context": "Pressure at depth (atmospheric plus hρg) then Boyle’s law for a bubble rising to the surface at constant temperature.",
      "answer": "2.1 × 10⁻⁸ m³",
      "marking_points": [
-      "C1: p at outlet = 1.01 × 105 + 0.45 × 1000 × 9.81 = 1.054 × 105 (Pa) and p1V1 = p2V2",
-      "A1: V2 = 2.0 × 10−8 × 1.054/1.01 = 2.1 × 10−8 (m3)"
+      "C1: p at outlet = 1.01 × 10⁵ + 0.45 × 1000 × 9.81 = 1.054 × 10⁵ (Pa) and p₁V₁ = p₂V₂",
+      "A1: V₂ = 2.0 × 10⁻⁸ × 1.054/1.01 = 2.1 × 10⁻⁸ (m³)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -833,24 +634,9 @@
      "steps": 3,
      "transfers": [
       {
-       "paper": 1,
-       "slug": "jun2023",
-       "q": "20(b)(iv)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2023",
-       "q": "20(a)"
-      },
-      {
        "paper": 3,
        "slug": "jun2019",
-       "q": "1(a)"
-      },
-      {
-       "paper": 1,
-       "slug": "nov2020",
-       "q": "21(b)(iii)"
+       "q": "1(b)"
       }
      ],
      "trap": "Leaving out atmospheric pressure, or inverting the pressure ratio."
@@ -913,107 +699,101 @@
      "steps": 2,
      "transfers": [
       {
-       "paper": 1,
-       "slug": "jun2017",
-       "q": "18(c)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2024",
-       "q": "3(a)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2019",
-       "q": "1(d)"
-      },
-      {
        "paper": 3,
        "slug": "jun2023",
        "q": "4(a)"
+      },
+      {
+       "paper": 1,
+       "slug": "jun2019",
+       "q": "2"
       }
      ],
      "trap": "Writing weight = drag and forgetting upthrust."
     },
     {
      "q": "2(d)",
-     "text": "<p>The thermistor probe is part of the potential divider circuit shown below. The output p.d. <i>V</i><sub>out</sub> is used to switch the heater off.</p><p>Explain why <i>V</i><sub>out</sub> increases as the temperature of the water rises.</p>",
-     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"235\" viewBox=\"0 0 360 235\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"60,30 220,30\" stroke-width=\"1.3\"/><polyline points=\"60,210 220,210\" stroke-width=\"1.3\"/><text x=\"50\" y=\"35\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">+12 V</text><text x=\"50\" y=\"215\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0 V</text><circle cx=\"60\" cy=\"30\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><circle cx=\"60\" cy=\"210\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><line x1=\"140\" y1=\"60\" x2=\"140\" y2=\"62\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"140\" y1=\"98\" x2=\"140\" y2=\"100\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"147,62 147,98 133,98 133,62\" fill=\"#fff\" stroke-width=\"1.3\"/><polyline points=\"127,60 127,68 153,96\" stroke-width=\"1\"/><polyline points=\"140,30 140,60\" stroke-width=\"1.3\"/><polyline points=\"140,100 140,130\" stroke-width=\"1.3\"/><line x1=\"140\" y1=\"150\" x2=\"140\" y2=\"152\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"140\" y1=\"188\" x2=\"140\" y2=\"190\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"147,152 147,188 133,188 133,152\" fill=\"#fff\" stroke-width=\"1.3\"/><polyline points=\"140,150 140,130\" stroke-width=\"1.3\"/><polyline points=\"140,190 140,210\" stroke-width=\"1.3\"/><text x=\"175\" y=\"175\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">4.7 kΩ</text><circle cx=\"140\" cy=\"130\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><polyline points=\"140,130 250,130\" stroke-width=\"1.3\"/><circle cx=\"254\" cy=\"130\" r=\"3.5\" fill=\"#fff\" stroke-width=\"1.3\"/><circle cx=\"254\" cy=\"210\" r=\"3.5\" fill=\"#fff\" stroke-width=\"1.3\"/><polyline points=\"220,210 250,210\" stroke-width=\"1.3\"/><line x1=\"290\" y1=\"200\" x2=\"290\" y2=\"140\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"290,140 292.96,146.34 287.04,146.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"300\" y=\"175\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">V</tspan><tspan baseline-shift=\"sub\" font-size=\"10\">out</tspan></text></svg>",
+     "pre": "<p>A back-up battery keeps the air pump working if the mains supply fails. The diagram shows the battery being charged while the pump is in use. The charger has an e.m.f. of 14.0 V and negligible internal resistance. The battery has an e.m.f. of 12.0 V and an internal resistance of 0.80 Ω.</p>",
+     "pre_figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"660\" height=\"220\" viewBox=\"0 0 660 220\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polyline points=\"70,40 470,40\" stroke-width=\"1.3\"/><polyline points=\"70,200 470,200\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"40\" x2=\"70\" y2=\"95\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"145\" x2=\"70\" y2=\"200\" stroke=\"#000\" stroke-width=\"1.3\"/><rect x=\"36\" y=\"95\" width=\"68\" height=\"50\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"70\" y=\"117\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">charger</text><text x=\"70\" y=\"135\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">14.0 V</text><text x=\"79\" y=\"90\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">+</text><text x=\"80\" y=\"158\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">−</text><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"200\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"300\" y1=\"100\" x2=\"300\" y2=\"107\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"300\" y1=\"133\" x2=\"300\" y2=\"140\" stroke=\"#000\" stroke-width=\"1.3\"/><circle cx=\"300\" cy=\"120\" r=\"13\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"300\" y=\"125.5\" text-anchor=\"middle\" font-size=\"15\" fill=\"#000\" stroke=\"none\">M</text><text x=\"278\" y=\"116\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">air</text><text x=\"278\" y=\"133\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">pump</text><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"84\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"300,84 296.2,75.84 303.8,75.84\" fill=\"#000\" stroke-width=\"1\"/><text x=\"310\" y=\"77\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">0.35 A</text><line x1=\"470\" y1=\"40\" x2=\"470\" y2=\"200\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"470\" y1=\"58\" x2=\"470\" y2=\"60\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"470\" y1=\"96\" x2=\"470\" y2=\"98\" stroke=\"#000\" stroke-width=\"1.3\"/><polygon points=\"477,60 477,96 463,96 463,60\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"488\" y=\"83\" text-anchor=\"start\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\">4.2 Ω</text><rect x=\"440\" y=\"112\" width=\"60\" height=\"76\" fill=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"470\" y1=\"112\" x2=\"470\" y2=\"188\" stroke=\"#000\" stroke-width=\"1.3\"/><rect x=\"454\" y=\"125\" width=\"32\" height=\"9\" fill=\"#fff\" stroke-width=\"0\"/><line x1=\"456\" y1=\"125\" x2=\"484\" y2=\"125\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"463\" y1=\"133\" x2=\"477\" y2=\"133\" stroke=\"#000\" stroke-width=\"3.2\"/><rect x=\"463\" y=\"146\" width=\"14\" height=\"32\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"450\" y=\"126\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">+</text><text x=\"510\" y=\"140\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">back-up battery</text><text x=\"510\" y=\"157\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">e.m.f. 12.0 V</text><text x=\"510\" y=\"174\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">internal resistance 0.80 Ω</text><circle cx=\"300\" cy=\"40\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/><circle cx=\"300\" cy=\"200\" r=\"3\" fill=\"#000\" stroke-width=\"0\"/></svg>",
+     "text": "<p>The current in the pump is 0.35 A. Calculate the current in the charger.</p>",
      "space": {
-      "kind": "lines",
-      "n": 4
+      "kind": "calc",
+      "h": 100,
+      "answers": [
+       [
+        "current = ",
+        "A"
+       ]
+      ]
      },
      "marks": 2,
      "ms": [
       {
-       "answer": "resistance of (NTC) thermistor decreases as temperature increases",
-       "mark": "B1",
-       "guidance": "<b>Not</b> ‘resistance changes’"
+       "answer": "14.0 − 12.0 = <i>I</i>(4.2 + 0.80) <b>or</b> <i>I</i> = 0.40 (A) in the battery",
+       "mark": "C1",
+       "guidance": "<b>Not</b> 14.0 + 12.0 (gives 5.2 A): the battery is being charged, so the e.m.f.s oppose"
       },
       {
-       "answer": "so the thermistor has a smaller share of the 12 V <b>or</b> <i>V</i><sub>out</sub> = 12 × 4.7/(4.7 + <i>R</i><sub>T</sub>) increases",
-       "mark": "B1",
-       "guidance": "Allow current increases so p.d. across 4.7 kΩ resistor increases"
+       "answer": "current in charger = 0.40 + 0.35 = 0.75 (A)",
+       "mark": "A1",
+       "guidance": "ecf incorrect battery current + 0.35 only if the 5.0 Ω total resistance is used"
       }
      ],
      "working": [
-      "NTC thermistor: R falls as θ rises.",
-      "Vout = 12 × 4.7 kΩ/(4.7 kΩ + R_T), so Vout rises as R_T falls."
+      "Loop through the charger and the battery (Kirchhoff’s second law): 14.0 − 12.0 = I(4.2 + 0.80)",
+      "I = 2.0/5.0 = 0.40 A into the battery",
+      "Junction (Kirchhoff’s first law): current in charger = 0.40 + 0.35 = 0.75 A"
      ],
-     "type": "explain",
-     "command_word": "Explain",
-     "context": "Thermistor and fixed resistor potential divider used as a temperature sensor for a heater control.",
-     "answer": "Thermistor resistance falls, so p.d. across fixed resistor rises",
-     "marking_points": [
-      "B1: resistance of (NTC) thermistor decreases as temperature increases",
-      "B1: so the thermistor has a smaller share of the 12 V or Vout = 12 × 4.7/(4.7 + RT) increases"
-     ],
-     "difficulty": 2,
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Charger supplying a pump and a battery on charge; Kirchhoff’s second law with opposing e.m.f.s, then the first law.",
+     "answer": "0.75 A",
+     "difficulty": 3,
      "spec_points": [
-      "4.3.3(b)",
-      "4.3.3(c)(i)",
-      "4.2.4(c)",
-      "4.2.3(c)(i)",
-      "4.2.1(b)"
+      "4.3.1(b)",
+      "4.3.1(f)",
+      "4.3.1(a)",
+      "4.1.1(g)",
+      "4.3.2(c)(i)"
      ],
      "moves": [
-      "explain-chain"
+      "chain"
      ],
      "sub": [
-      "F1",
-      "P2",
-      "K6"
+      "E4",
+      "P3",
+      "P1"
      ],
      "needs": [
-      "E-divider",
-      "F-ldr-thermistor"
+      "P-kirchhoff2",
+      "P-charge",
+      "E-emf"
      ],
-     "assumed": "An NTC thermistor’s resistance falls as temperature rises; p.d. shares in proportion to resistance.",
+     "assumed": "The sum of e.m.f.s round a loop equals the sum of p.d.s; the charging e.m.f.s act in opposite directions.",
      "scaffolded": false,
-     "steps": 2,
+     "steps": 3,
+     "trap": "Adding the two e.m.f.s, or stopping at the battery current of 0.40 A.",
      "transfers": [
       {
-       "paper": 3,
+       "paper": 2,
        "slug": "jun2017",
-       "q": "4(b)(ii)1"
-      },
-      {
-       "paper": 3,
-       "slug": "nov2021",
-       "q": "2(a)(ii)"
+       "q": "18(a)(i)"
       },
       {
        "paper": 2,
-       "slug": "jun2017",
-       "q": "4"
+       "slug": "jun2024",
+       "q": "14"
       },
       {
        "paper": 2,
-       "slug": "nov2020",
-       "q": "17(c)(i)"
+       "slug": "jun2019",
+       "q": "19(b)"
       }
      ],
-     "trap": "Stating that the thermistor’s resistance increases with temperature."
+     "marking_points": [
+      "C1: 14.0 − 12.0 = I(4.2 + 0.80) or I = 0.40 (A) in the battery",
+      "A1: current in charger = 0.40 + 0.35 = 0.75 (A)"
+     ]
     }
    ]
   },
@@ -1026,7 +806,7 @@
    "parts": [
     {
      "q": "3(a)",
-     "text": "<p>Am-241 is made in nuclear reactors. It forms when a nucleus of plutonium-241 (<sup>241</sup><sub>94</sub>Pu) decays by β<sup>−</sup> emission.</p><p>State the change in the quark composition of a nucleon during this decay.</p>",
+     "text": "<p>Explain why the α-particles emitted inside a smoke detector are not a hazard to a person in the same room.</p>",
      "space": {
       "kind": "lines",
       "n": 2
@@ -1034,64 +814,49 @@
      "marks": 1,
      "ms": [
       {
-       "answer": "(neutron to proton) udd → uud <b>or</b> a down quark changes into an up quark",
+       "answer": "α-particles are absorbed by the plastic case <b>or</b> by a few cm of air (so they do not reach the person)",
        "mark": "B1",
-       "guidance": "Allow d → u + e<sup>−</sup> + <span class=\"ov\">ν</span><sub>e</sub>"
+       "guidance": "Allow (outer layer of) skin stops α-particles<br><b>Not</b> ‘α-particles are weak’ or ‘α-particles are not ionising’<br>Ignore ‘short range’ on its own"
       }
      ],
      "working": [
-      "β⁻ decay: n → p + e⁻ + antineutrino; udd → uud; d → u"
+      "α-particles are strongly ionising, so they lose their energy quickly.",
+      "A few centimetres of air or a thin sheet of plastic absorbs them, so none reach a person outside the case."
      ],
-     "type": "define-state",
-     "command_word": "State",
-     "context": "Quark change when plutonium-241 undergoes beta-minus decay to form americium-241.",
-     "answer": "d → u (udd → uud)",
-     "marking_points": [
-      "B1: (neutron to proton) udd → uud or a down quark changes into an up quark"
-     ],
+     "type": "explain",
+     "command_word": "Explain",
+     "context": "Why alpha-particles from a smoke detector source do not reach a person outside the case.",
+     "answer": "Absorbed by the case or a few cm of air",
      "difficulty": 1,
      "spec_points": [
-      "6.4.2(i)",
-      "6.4.2(f)",
-      "6.4.2(h)"
+      "6.4.3(b)(i)",
+      "6.4.3(b)(ii)"
      ],
      "moves": [
       "recall-fact"
      ],
      "sub": [
-      "F2",
-      "P10"
+      "F5",
+      "P2"
      ],
      "needs": [
-      "F-quarks",
-      "F-beta-decay"
+      "F-radiations",
+      "K-radiation-absorption"
      ],
-     "assumed": "In β⁻ decay a neutron (udd) becomes a proton (uud).",
+     "assumed": "α-particles are stopped by paper, thin plastic or a few cm of air.",
      "scaffolded": false,
      "steps": 1,
+     "trap": "Saying α-particles are only weakly ionising; they are the most strongly ionising of the three.",
      "transfers": [
-      {
-       "paper": 2,
-       "slug": "jun2017",
-       "q": "23(b)(ii)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "20(b)(i)"
-      },
       {
        "paper": 3,
        "slug": "jun2022",
-       "q": "3(a)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2024",
-       "q": "20(e)"
+       "q": "3(b)"
       }
      ],
-     "trap": "Writing u → d (that is β⁺ decay)."
+     "marking_points": [
+      "B1: α-particles are absorbed by the plastic case or by a few cm of air (so they do not reach the person)"
+     ]
     },
     {
      "q": "3(b)",
@@ -1115,7 +880,7 @@
      "context": "Balancing the alpha-decay equation for americium-241 to neptunium-237.",
      "answer": "²³⁷₉₃Np + ⁴₂He",
      "marking_points": [
-      "B1: 23793Np + 42He"
+      "B1: ²³⁷₉₃Np + ⁴₂He"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1140,23 +905,13 @@
      "transfers": [
       {
        "paper": 2,
-       "slug": "jun2017",
-       "q": "12"
-      },
-      {
-       "paper": 2,
-       "slug": "specimen",
-       "q": "12"
+       "slug": "jun2018",
+       "q": "24(a)(i)"
       },
       {
        "paper": 3,
        "slug": "jun2017",
        "q": "1(c)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2018",
-       "q": "24(a)(i)"
       }
      ],
      "trap": "Writing the α-particle as ⁴₁He or forgetting to reduce Z by 2."
@@ -1189,17 +944,17 @@
      ],
      "working": [
       "Δm = 241.004674 − 236.997116 − 4.001506 = 0.006052 u",
-      "Δm = 0.006052 × 1.661e-27 = 1.005 × 10⁻²⁹ kg",
-      "E = Δmc² = 1.005e-29 × (3.00e8)² = 9.05 × 10⁻¹³ J",
-      "E = 9.05e-13/1.60e-13 = 5.65 MeV"
+      "Δm = 0.006052 × 1.661 × 10⁻²⁷ = 1.005 × 10⁻²⁹ kg",
+      "E = Δmc² = 1.005 × 10⁻²⁹ × (3.00 × 10⁸)² = 9.05 × 10⁻¹³ J",
+      "E = 9.05 × 10⁻¹³/(1.60 × 10⁻¹³) = 5.65 MeV"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "Energy released in alpha decay from the mass difference of nuclei, converted from joules to MeV.",
      "answer": "5.65 MeV",
      "marking_points": [
-      "C1: Δm = 0.006052 u or 1.005 × 10−29 kg",
-      "A1: E = Δmc2 = 9.05 × 10−13 J = 5.65 (MeV)"
+      "C1: Δm = 0.006052 u or 1.005 × 10⁻²⁹ kg",
+      "A1: E = Δmc² = 9.05 × 10⁻¹³ J = 5.65 (MeV)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1227,34 +982,24 @@
      "steps": 4,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "jun2023",
-       "q": "5(c)"
-      },
-      {
        "paper": 2,
        "slug": "nov2020",
        "q": "10"
       },
       {
        "paper": 2,
-       "slug": "jun2017",
-       "q": "24(c)"
-      },
-      {
-       "paper": 2,
        "slug": "jun2023",
-       "q": "22(b)"
+       "q": "21(b)"
       }
      ],
      "trap": "Rounding the masses before subtracting, which loses the mass difference."
     },
     {
      "q": "3(d)",
-     "text": "<p>The Am-241 nucleus is at rest before it decays.</p><p>Explain why the α-particle has most of the kinetic energy released, and calculate its kinetic energy.</p>",
+     "text": "<p>The Am-241 nucleus is at rest before it decays.</p><p>Explain why the α-particle has most of the kinetic energy released, and calculate the kinetic energy of the α-particle.</p>",
      "space": {
       "kind": "lines-calc",
-      "n": 2,
+      "n": 4,
       "h": 70,
       "answers": [
        [
@@ -1263,32 +1008,33 @@
        ]
       ]
      },
-     "marks": 2,
+     "marks": 3,
      "ms": [
       {
-       "answer": "momentum is conserved so the α-particle and Np nucleus have equal and opposite momenta; <i>E</i><sub>k</sub> = <i>p</i><sup>2</sup>/2<i>m</i> so the less massive α-particle has more kinetic energy",
+       "answer": "(total momentum is zero so) the α-particle and the Np nucleus have momenta that are equal in size and opposite in direction",
        "mark": "B1",
-       "guidance": "Allow the α-particle has a much greater speed (and ½<i>mv</i><sup>2</sup> depends on <i>v</i><sup>2</sup>)"
+       "guidance": "Allow ‘momentum is conserved’ with initial momentum = 0"
+      },
+      {
+       "answer": "<i>E</i><sub>k</sub> = <i>p</i><sup>2</sup>/2<i>m</i> so the α-particle, with the smaller mass, has more kinetic energy",
+       "mark": "B1",
+       "guidance": "Allow the α-particle has a much greater speed, and <i>E</i><sub>k</sub> depends on <i>v</i><sup>2</sup><br><b>Not</b> ‘it is lighter so it moves faster’ on its own"
       },
       {
        "answer": "<i>E</i><sub>α</sub> = 5.65 × 237/241 = 5.56 (MeV)",
        "mark": "B1",
-       "guidance": "Allow ecf from (c)<br>Allow 5.5 or 5.6 MeV"
+       "guidance": "Allow 5.5 or 5.6 MeV<br>Allow ecf from (c)<br><b>Not</b> 5.65 MeV"
       }
      ],
      "working": [
-      "Total momentum zero: p_α = p_Np",
-      "Ek = p²/2m, so E_α/E_Np = m_Np/m_α = 237/4",
-      "E_α = 5.65 × 237/241 = 5.56 MeV"
+      "Total momentum zero: p_{α} = p_{Np}",
+      "Ek = p²/2m, so E_{α}/E_{Np} = m_{Np}/m_{α} = 237/4",
+      "E_{α} = 5.65 × 237/241 = 5.56 MeV"
      ],
      "type": "explain",
      "command_word": "Explain",
      "context": "Conservation of momentum in alpha decay decides how the released energy is shared between alpha and recoiling nucleus.",
      "answer": "Equal and opposite momenta; Ek = p²/2m; 5.56 MeV",
-     "marking_points": [
-      "B1: momentum is conserved so the α-particle and Np nucleus have equal and opposite momenta; Ek = p2/2m so the less massive α",
-      "B1: Eα = 5.65 × 237/241 = 5.56 (MeV)"
-     ],
      "difficulty": 3,
      "spec_points": [
       "3.5.2(a)",
@@ -1317,114 +1063,104 @@
      "transfers": [
       {
        "paper": 3,
-       "slug": "nov2020",
-       "q": "6(d)(ii)"
-      },
-      {
-       "paper": 3,
        "slug": "jun2017",
        "q": "1(b)"
       },
       {
-       "paper": 3,
-       "slug": "nov2020",
-       "q": "6(c)"
-      },
-      {
-       "paper": 3,
-       "slug": "nov2020",
-       "q": "6(d)(i)"
+       "paper": 1,
+       "slug": "jun2018",
+       "q": "20(a)"
       }
      ],
-     "trap": "Sharing the energy equally, or giving the heavier nucleus the larger share."
+     "trap": "Sharing the energy equally, or giving the heavier nucleus the larger share.",
+     "marking_points": [
+      "B1: (total momentum is zero so) the α-particle and the Np nucleus have momenta that are equal in size and opposite in direction",
+      "B1: E_{k} = p²/2m so the α-particle, with the smaller mass, has more kinetic energy",
+      "B1: E_{α} = 5.65 × 237/241 = 5.56 (MeV)"
+     ]
     },
     {
      "q": "3(e)",
-     "text": "<p>α-particles of kinetic energy 5.5 MeV were used in experiments to scatter α-particles from gold nuclei. Gold has proton number 79 and nucleon number 197.</p><p>Show that an α-particle travelling head-on towards a gold nucleus stops at a distance from the centre of the nucleus that is more than five times the radius of the nucleus.</p><p><i>r</i><sub>0</sub> = 1.2 fm</p>",
+     "text": "<p>α-particles of kinetic energy 5.5 MeV were used in experiments in which α-particles were scattered by gold nuclei. The proton number of gold is 79.</p><p>An α-particle travels head-on towards a gold nucleus. The gold nucleus does not move.</p><p>Calculate the distance between the centre of the α-particle and the centre of the gold nucleus when the α-particle stops.</p>",
      "space": {
       "kind": "calc",
-      "h": 130,
-      "answers": []
+      "h": 140,
+      "answers": [
+       [
+        "distance = ",
+        "m"
+       ]
+      ]
      },
-     "marks": 2,
+     "marks": 3,
      "ms": [
       {
-       "answer": "5.5 × 10<sup>6</sup> × 1.6 × 10<sup>−19</sup> = (2 × 79)(1.6 × 10<sup>−19</sup>)<sup>2</sup>/4π<i>ε</i><sub>0</sub><i>d</i> so <i>d</i> = 4.1 × 10<sup>−14</sup> (m)",
-       "mark": "B1",
-       "guidance": "<b>Not</b> charges of 1<i>e</i> or 79<i>e</i> alone"
+       "answer": "kinetic energy = 5.5 × 10<sup>6</sup> × 1.60 × 10<sup>−19</sup> = 8.8 × 10<sup>−13</sup> (J)",
+       "mark": "C1",
+       "guidance": ""
       },
       {
-       "answer": "<i>R</i> = 1.2 × 10<sup>−15</sup> × 197<sup>1/3</sup> = 7.0 × 10<sup>−15</sup> (m) and <i>d</i>/<i>R</i> = 5.9 (&gt; 5)",
-       "mark": "B1",
-       "guidance": "Allow comparison stated as <i>d</i> &gt; 5<i>R</i> = 3.5 × 10<sup>−14</sup> m"
+       "answer": "8.8 × 10<sup>−13</sup> = (2 × 1.60 × 10<sup>−19</sup>)(79 × 1.60 × 10<sup>−19</sup>)/(4π<i>ε</i><sub>0</sub><i>d</i>)",
+       "mark": "C1",
+       "guidance": "Allow any subject<br><b>Not</b> <i>d</i><sup>2</sup> (this is the force equation)"
+      },
+      {
+       "answer": "<i>d</i> = 4.1 × 10<sup>−14</sup> (m)",
+       "mark": "A1",
+       "guidance": "Allow 4.13 × 10<sup>−14</sup> m<br>Note: 2.1 × 10<sup>−14</sup> m (charge of 1<i>e</i> for the α-particle) scores 2 marks"
       }
      ],
      "working": [
-      "At closest approach Ek = electric potential energy = Qq/4πε₀d",
-      "d = (2e)(79e)/(4πε₀ × 5.5 MeV) = 4.13 × 10⁻¹⁴ m",
-      "R = r₀A^(1/3) = 1.2 fm × 5.82 = 6.98 × 10⁻¹⁵ m",
-      "d/R = 5.9"
+      "Ek = 5.5 × 10⁶ × 1.60 × 10⁻¹⁹ = 8.8 × 10⁻¹³ J",
+      "At the closest point all the kinetic energy has become electric potential energy: Ek = Qq/(4πε₀d)",
+      "d = (2 × 79 × (1.60 × 10⁻¹⁹)²)/(4π × 8.85 × 10⁻¹² × 8.8 × 10⁻¹³) = 4.13 × 10⁻¹⁴ m"
      ],
-     "type": "show-that",
-     "command_word": "Show",
-     "context": "Distance of closest approach of an alpha-particle to a gold nucleus compared with the nuclear radius from r₀A^⅓.",
-     "answer": "d = 4.1 × 10⁻¹⁴ m; R = 7.0 × 10⁻¹⁵ m; ratio 5.9",
-     "marking_points": [
-      "B1: 5.5 × 106 × 1.6 × 10−19 = (2 × 79)(1.6 × 10−19)2/4πε0d so d = 4.1 × 10−14 (m)",
-      "B1: R = 1.2 × 10−15 × 1971/3 = 7.0 × 10−15 (m) and d/R = 5.9 (&gt; 5)"
-     ],
+     "type": "calculation-multi-step",
+     "command_word": "Calculate",
+     "context": "Distance of closest approach of a 5.5 MeV alpha-particle travelling head-on towards a gold nucleus.",
+     "answer": "4.1 × 10⁻¹⁴ m",
      "difficulty": 3,
      "spec_points": [
       "6.2.4(e)",
-      "6.2.2(a)",
+      "6.2.4(b)",
       "6.2.1(b)",
       "6.4.1(a)",
-      "6.4.1(f)",
-      "6.4.1(c)",
-      "3.3.1(c)"
+      "3.3.1(c)",
+      "4.5.1(d)"
      ],
      "moves": [
       "energy",
-      "show-that",
-      "chain"
+      "chain",
+      "units"
      ],
      "sub": [
       "P1",
       "E4",
-      "M30"
+      "M4"
      ],
      "needs": [
       "E-Vq",
-      "E-coulomb",
-      "E-nuclear-radius",
+      "E-V-point",
+      "P-energy",
+      "E-eV-joule",
       "F-rutherford"
      ],
      "assumed": "All the α-particle’s kinetic energy becomes electric potential energy at closest approach.",
      "scaffolded": false,
-     "steps": 4,
+     "steps": 3,
      "transfers": [
       {
        "paper": 2,
-       "slug": "jun2023",
-       "q": "13"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "2"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2024",
-       "q": "22(b)(ii)"
-      },
-      {
-       "paper": 3,
        "slug": "jun2018",
-       "q": "4(a)"
+       "q": "23(b)(ii)"
       }
      ],
-     "trap": "Using the charge of one proton for the nucleus or 1e for the α-particle."
+     "trap": "Using the force equation with d², or a charge of 1e for the α-particle.",
+     "marking_points": [
+      "C1: kinetic energy = 5.5 × 10⁶ × 1.60 × 10⁻¹⁹ = 8.8 × 10⁻¹³ (J)",
+      "C1: 8.8 × 10⁻¹³ = (2 × 1.60 × 10⁻¹⁹)(79 × 1.60 × 10⁻¹⁹)/(4πε₀d)",
+      "A1: d = 4.1 × 10⁻¹⁴ (m)"
+     ]
     },
     {
      "q": "3(f)",
@@ -1453,8 +1189,8 @@
       }
      ],
      "working": [
-      "ion pairs per α = 5.5e6/35 = 1.57 × 10⁵",
-      "charge per second = 33e3 × 1.57e5 × 1.6e-19",
+      "ion pairs per α = 5.5 × 10⁶/35 = 1.57 × 10⁵",
+      "charge per second = 33 × 10³ × 1.57 × 10⁵ × 1.6 × 10⁻¹⁹",
       "I = 8.3 × 10⁻¹⁰ A"
      ],
      "type": "estimate",
@@ -1462,8 +1198,8 @@
      "context": "Ionisation current in a smoke detector from the activity of the alpha source and energy per ion pair.",
      "answer": "8.3 × 10⁻¹⁰ A",
      "marking_points": [
-      "C1: number of ion pairs per α-particle = 5.5 × 106/35 = 1.6 × 105",
-      "A1: I = 33 × 103 × 1.57 × 105 × 1.6 × 10−19 = 8.3 × 10−10 (A)"
+      "C1: number of ion pairs per α-particle = 5.5 × 10⁶/35 = 1.6 × 10⁵",
+      "A1: I = 33 × 10³ × 1.57 × 10⁵ × 1.6 × 10⁻¹⁹ = 8.3 × 10⁻¹⁰ (A)"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -1492,24 +1228,14 @@
      "steps": 3,
      "transfers": [
       {
+       "paper": 2,
+       "slug": "jun2024",
+       "q": "19(b)(iii)"
+      },
+      {
        "paper": 3,
        "slug": "jun2018",
        "q": "6(c)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2022",
-       "q": "4(b)(iii)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2019",
-       "q": "24(b)(i)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "3"
       }
      ],
      "trap": "Forgetting the kBq prefix or not converting MeV and eV consistently."
@@ -1564,7 +1290,7 @@
      "context": "Light gate and card give a trolley’s speed; percentage uncertainties added for a quotient.",
      "answer": "0.610 m s⁻¹ ± 2.2%",
      "marking_points": [
-      "B1: v = 0.0500/0.0820 = 0.610 (m s−1)",
+      "B1: v = 0.0500/0.0820 = 0.610 (m s⁻¹)",
       "B1: 1.0% + 1.2% = 2.2 (%)"
      ],
      "difficulty": 1,
@@ -1593,31 +1319,21 @@
      "steps": 3,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "jun2019",
-       "q": "2(b)(ii)2"
-      },
-      {
-       "paper": 3,
-       "slug": "specimen",
-       "q": "6(b)(i)"
-      },
-      {
        "paper": 1,
-       "slug": "nov2021",
-       "q": "17(a)"
+       "slug": "jun2018",
+       "q": "21(b)"
       },
       {
        "paper": 1,
        "slug": "jun2024",
-       "q": "21(c)"
+       "q": "4"
       }
      ],
      "trap": "Not converting mm to m, or adding absolute uncertainties of different quantities."
     },
     {
      "q": "4(b)",
-     "text": "<p>The graph shows how the force <i>F</i> exerted on the trolley by the spring varies with time <i>t</i> during the collision.</p>",
+     "text": "<p>The graph shows how the force <i>F</i> exerted on the trolley by the spring varies with time <i>t</i> during the collision.</p><p>The trolley rebounds from the spring.</p><p>Use the graph and your answer to (a) to calculate the speed of the trolley immediately after the collision.</p>",
      "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"320\" viewBox=\"0 0 520 320\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"80.5\" y1=\"25\" x2=\"80.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"91\" y1=\"25\" x2=\"91\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"101.5\" y1=\"25\" x2=\"101.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"112\" y1=\"25\" x2=\"112\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"122.5\" y1=\"25\" x2=\"122.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"133\" y1=\"25\" x2=\"133\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"143.5\" y1=\"25\" x2=\"143.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"154\" y1=\"25\" x2=\"154\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"164.5\" y1=\"25\" x2=\"164.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"175\" y1=\"25\" x2=\"175\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"185.5\" y1=\"25\" x2=\"185.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"196\" y1=\"25\" x2=\"196\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"206.5\" y1=\"25\" x2=\"206.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"217\" y1=\"25\" x2=\"217\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"227.5\" y1=\"25\" x2=\"227.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"238\" y1=\"25\" x2=\"238\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"248.5\" y1=\"25\" x2=\"248.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"259\" y1=\"25\" x2=\"259\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"269.5\" y1=\"25\" x2=\"269.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"280\" y1=\"25\" x2=\"280\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"290.5\" y1=\"25\" x2=\"290.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"301\" y1=\"25\" x2=\"301\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"311.5\" y1=\"25\" x2=\"311.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"322\" y1=\"25\" x2=\"322\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"332.5\" y1=\"25\" x2=\"332.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"343\" y1=\"25\" x2=\"343\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"353.5\" y1=\"25\" x2=\"353.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"364\" y1=\"25\" x2=\"364\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"374.5\" y1=\"25\" x2=\"374.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"385\" y1=\"25\" x2=\"385\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"395.5\" y1=\"25\" x2=\"395.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"406\" y1=\"25\" x2=\"406\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"416.5\" y1=\"25\" x2=\"416.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"427\" y1=\"25\" x2=\"427\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"437.5\" y1=\"25\" x2=\"437.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"448\" y1=\"25\" x2=\"448\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"458.5\" y1=\"25\" x2=\"458.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"469\" y1=\"25\" x2=\"469\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"479.5\" y1=\"25\" x2=\"479.5\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"490\" y1=\"25\" x2=\"490\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"25\" x2=\"490\" y2=\"25\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"34.6\" x2=\"490\" y2=\"34.6\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"44.2\" x2=\"490\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"53.8\" x2=\"490\" y2=\"53.8\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"63.4\" x2=\"490\" y2=\"63.4\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"73\" x2=\"490\" y2=\"73\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"82.6\" x2=\"490\" y2=\"82.6\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"92.2\" x2=\"490\" y2=\"92.2\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"101.8\" x2=\"490\" y2=\"101.8\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"111.4\" x2=\"490\" y2=\"111.4\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"121\" x2=\"490\" y2=\"121\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"130.6\" x2=\"490\" y2=\"130.6\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"140.2\" x2=\"490\" y2=\"140.2\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"149.8\" x2=\"490\" y2=\"149.8\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"159.4\" x2=\"490\" y2=\"159.4\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"169\" x2=\"490\" y2=\"169\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"178.6\" x2=\"490\" y2=\"178.6\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"188.2\" x2=\"490\" y2=\"188.2\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"197.8\" x2=\"490\" y2=\"197.8\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"207.4\" x2=\"490\" y2=\"207.4\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"217\" x2=\"490\" y2=\"217\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"226.6\" x2=\"490\" y2=\"226.6\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"236.2\" x2=\"490\" y2=\"236.2\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"245.8\" x2=\"490\" y2=\"245.8\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"255.4\" x2=\"490\" y2=\"255.4\" stroke=\"#000\" stroke-width=\"0.3\"/><line x1=\"70\" y1=\"265\" x2=\"490\" y2=\"265\" stroke=\"#000\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"265\" x2=\"490\" y2=\"265\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"25\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"70\" y1=\"265\" x2=\"70\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"70\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"122.5\" y1=\"265\" x2=\"122.5\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"122.5\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.05</text><line x1=\"175\" y1=\"265\" x2=\"175\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"175\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.1</text><line x1=\"227.5\" y1=\"265\" x2=\"227.5\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"227.5\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.15</text><line x1=\"280\" y1=\"265\" x2=\"280\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"280\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.2</text><line x1=\"332.5\" y1=\"265\" x2=\"332.5\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"332.5\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.25</text><line x1=\"385\" y1=\"265\" x2=\"385\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"385\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.3</text><line x1=\"437.5\" y1=\"265\" x2=\"437.5\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"437.5\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.35</text><line x1=\"490\" y1=\"265\" x2=\"490\" y2=\"270\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"490\" y=\"285\" text-anchor=\"middle\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0.4</text><line x1=\"65\" y1=\"265\" x2=\"70\" y2=\"265\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"269.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">0</text><line x1=\"65\" y1=\"217\" x2=\"70\" y2=\"217\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"221.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">1</text><line x1=\"65\" y1=\"169\" x2=\"70\" y2=\"169\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"173.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">2</text><line x1=\"65\" y1=\"121\" x2=\"70\" y2=\"121\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"125.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">3</text><line x1=\"65\" y1=\"73\" x2=\"70\" y2=\"73\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"77.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">4</text><line x1=\"65\" y1=\"25\" x2=\"70\" y2=\"25\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"61\" y=\"29.5\" text-anchor=\"end\" font-size=\"13\" fill=\"#000\" stroke=\"none\">5</text><text x=\"490\" y=\"305\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">t</tspan> / s</text><text x=\"58\" y=\"15\" text-anchor=\"end\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\"><tspan font-style=\"italic\">F</tspan> / N</text><polyline points=\"70,265 71.84,261.98 73.67,258.97 75.51,255.96 77.35,252.94 79.19,249.94 81.03,246.93 82.86,243.93 84.7,240.94 86.54,237.95 88.38,234.96 90.21,231.99 92.05,229.02 93.89,226.06 95.72,223.12 97.56,220.18 99.4,217.25 101.24,214.34 103.08,211.43 104.91,208.54 106.75,205.67 108.59,202.81 110.42,199.96 112.26,197.13 114.1,194.32 115.94,191.52 117.78,188.75 119.61,185.99 121.45,183.25 123.29,180.53 125.12,177.83 126.96,175.16 128.8,172.5 130.64,169.87 132.47,167.26 134.31,164.68 136.15,162.12 137.99,159.59 139.82,157.08 141.66,154.6 143.5,152.15 145.34,149.72 147.17,147.32 149.01,144.95 150.85,142.61 152.69,140.31 154.52,138.03 156.36,135.78 158.2,133.57 160.04,131.38 161.88,129.24 163.71,127.12 165.55,125.04 167.39,122.99 169.22,120.98 171.06,119 172.9,117.06 174.74,115.16 176.57,113.29 178.41,111.46 180.25,109.67 182.09,107.92 183.93,106.2 185.76,104.52 187.6,102.89 189.44,101.29 191.27,99.74 193.11,98.22 194.95,96.75 196.79,95.32 198.62,93.93 200.46,92.58 202.3,91.27 204.14,90.01 205.97,88.79 207.81,87.62 209.65,86.48 211.49,85.39 213.32,84.35 215.16,83.35 217,82.4 218.84,81.49 220.67,80.62 222.51,79.8 224.35,79.03 226.19,78.3 228.02,77.62 229.86,76.99 231.7,76.4 233.54,75.86 235.37,75.36 237.21,74.92 239.05,74.51 240.89,74.16 242.72,73.85 244.56,73.59 246.4,73.38 248.24,73.21 250.07,73.09 251.91,73.02 253.75,73 255.59,73.02 257.42,73.09 259.26,73.21 261.1,73.38 262.94,73.59 264.77,73.85 266.61,74.16 268.45,74.51 270.29,74.92 272.12,75.36 273.96,75.86 275.8,76.4 277.64,76.99 279.47,77.62 281.31,78.3 283.15,79.03 284.99,79.8 286.82,80.62 288.66,81.49 290.5,82.4 292.34,83.35 294.17,84.35 296.01,85.39 297.85,86.48 299.69,87.62 301.52,88.79 303.36,90.01 305.2,91.27 307.04,92.58 308.88,93.93 310.71,95.32 312.55,96.75 314.39,98.22 316.22,99.74 318.06,101.29 319.9,102.89 321.74,104.52 323.57,106.2 325.41,107.92 327.25,109.67 329.09,111.46 330.92,113.29 332.76,115.16 334.6,117.06 336.44,119 338.27,120.98 340.11,122.99 341.95,125.04 343.79,127.12 345.62,129.24 347.46,131.38 349.3,133.57 351.14,135.78 352.97,138.03 354.81,140.31 356.65,142.61 358.49,144.95 360.32,147.32 362.16,149.72 364,152.15 365.84,154.6 367.67,157.08 369.51,159.59 371.35,162.12 373.19,164.68 375.02,167.26 376.86,169.87 378.7,172.5 380.54,175.16 382.37,177.83 384.21,180.53 386.05,183.25 387.89,185.99 389.72,188.75 391.56,191.52 393.4,194.32 395.24,197.13 397.07,199.96 398.91,202.81 400.75,205.67 402.59,208.54 404.43,211.43 406.26,214.34 408.1,217.25 409.94,220.18 411.77,223.12 413.61,226.06 415.45,229.02 417.29,231.99 419.12,234.96 420.96,237.95 422.8,240.94 424.64,243.93 426.47,246.93 428.31,249.94 430.15,252.94 431.99,255.96 433.82,258.97 435.66,261.98 437.5,265\" fill=\"none\" stroke-width=\"1.6\"/><line x1=\"437.5\" y1=\"265\" x2=\"490\" y2=\"265\" stroke=\"#000\" stroke-width=\"1.6\"/></svg>",
      "space": {
       "kind": "calc",
@@ -1660,7 +1376,7 @@
      "marking_points": [
       "C1: impulse = area under graph = 0.89 (N s)",
       "C1: 0.89 = 0.750(v + 0.610) or Δp = m(v − (−0.610)) with direction change shown",
-      "A1: v = 0.58 (m s−1)"
+      "A1: v = 0.58 (m s⁻¹)"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -1698,16 +1414,6 @@
        "paper": 1,
        "slug": "specimen",
        "q": "19(a)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2017",
-       "q": "6(c)"
-      },
-      {
-       "paper": 3,
-       "slug": "nov2020",
-       "q": "6(d)(i)"
       }
      ],
      "trap": "Treating the rebound velocity as the same sign, so the speed comes out negative or tiny."
@@ -1748,7 +1454,7 @@
      "answer": "60 N m⁻¹",
      "marking_points": [
       "C1: contact time = 0.35 s = T/2 so T = 0.70 (s)",
-      "A1: k = 4π2 × 0.750/0.702 = 60 (N m−1)"
+      "A1: k = 4π² × 0.750/0.70² = 60 (N m⁻¹)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1778,23 +1484,13 @@
      "transfers": [
       {
        "paper": 1,
-       "slug": "jun2025",
-       "q": "18(b)(i)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2023",
-       "q": "21(a)(ii)"
-      },
-      {
-       "paper": 1,
        "slug": "jun2023",
        "q": "21(b)(iii)"
       },
       {
-       "paper": 3,
-       "slug": "jun2018",
-       "q": "2(a)"
+       "paper": 1,
+       "slug": "nov2021",
+       "q": "21(a)"
       }
      ],
      "trap": "Taking the contact time as the full period."
@@ -1838,7 +1534,7 @@
      "answer": "0.13 J vs 0.14 J: some energy dissipated",
      "marking_points": [
       "B1: x = 4.0/60 = 0.066 (m) and E = ½ × 4.0 × 0.066 = 0.13 (J)",
-      "B1: Ek = ½ × 0.750 × 0.6102 = 0.14 (J); so the stored energy is slightly less: some energy is dissipated as thermal energy/s"
+      "B1: E_{k} = ½ × 0.750 × 0.610² = 0.14 (J); so the stored energy is slightly less: some energy is dissipated as thermal energy/sound (the motion is damped)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1870,24 +1566,14 @@
      "steps": 3,
      "transfers": [
       {
-       "paper": 1,
-       "slug": "jun2022",
-       "q": "10"
-      },
-      {
        "paper": 3,
        "slug": "jun2018",
        "q": "2(c)(ii)"
       },
       {
        "paper": 1,
-       "slug": "jun2019",
-       "q": "18(b)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2023",
-       "q": "21(c)"
+       "slug": "nov2021",
+       "q": "21(b)(i)"
       }
      ],
      "trap": "Using E = Fx without the ½."
@@ -1923,14 +1609,14 @@
       }
      ],
      "working": [
-      "W = ½CV² = 0.5 × 470e-6 × 36 = 8.46 × 10⁻³ J"
+      "W = ½CV² = 0.5 × 470 × 10⁻⁶ × 36 = 8.46 × 10⁻³ J"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
      "context": "Energy stored in a charged capacitor from its capacitance and p.d.",
      "answer": "8.5 × 10⁻³ J",
      "marking_points": [
-      "B1: W = ½ × 470 × 10−6 × 6.002 = 8.5 × 10−3 (J)"
+      "B1: W = ½ × 470 × 10⁻⁶ × 6.00² = 8.5 × 10⁻³ (J)"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1955,18 +1641,8 @@
      "transfers": [
       {
        "paper": 2,
-       "slug": "jun2017",
-       "q": "7"
-      },
-      {
-       "paper": 2,
        "slug": "specimen",
        "q": "20(b)"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2025",
-       "q": "22(a)"
       },
       {
        "paper": 3,
@@ -2032,17 +1708,7 @@
       },
       {
        "paper": 3,
-       "slug": "jun2018",
-       "q": "4(c)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2022",
-       "q": "2(b)(iv)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2023",
+       "slug": "jun2019",
        "q": "2(b)(ii)2"
       }
      ],
@@ -2105,23 +1771,13 @@
      "transfers": [
       {
        "paper": 3,
-       "slug": "specimen",
-       "q": "2(c)(i)"
+       "slug": "jun2017",
+       "q": "3(b)(ii)"
       },
       {
        "paper": 3,
        "slug": "jun2019",
        "q": "2(b)(ii)3"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2025",
-       "q": "2(c)(i)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2017",
-       "q": "3(b)(ii)"
       }
      ],
      "trap": "Drawing a worst line that misses some error bars."
@@ -2163,16 +1819,16 @@
       "C = 1/(47 000 × 0.0453) = 4.70 × 10⁻⁴ F",
       "worst gradient −0.0444: % = 2.0%",
       "total % = 2.0 + 5 = 7.0%",
-      "ΔC = 0.070 × 4.70e-4 = 0.33 × 10⁻⁴ F ≈ 0.3–0.4 × 10⁻⁴ F"
+      "ΔC = 0.070 × 4.70 × 10⁻⁴ = 0.33 × 10⁻⁴ F ≈ 0.3–0.4 × 10⁻⁴ F"
      ],
      "type": "graph-gradient",
      "command_word": "Determine",
      "context": "Gradient of ln V–t graph gives −1/CR; uncertainty in C combines worst-line gradient and resistor tolerance.",
      "answer": "(4.7 ± 0.4) × 10⁻⁴ F",
      "marking_points": [
-      "C1: gradient = −1/CR; gradient of best-fit line = −0.0453 (s−1)",
-      "C1: C = 1/(47.0 × 103 × 0.0453) = 4.7 × 10−4 (F)",
-      "A1: % uncertainty in gradient (≈ 2–3%) + 5% gives absolute uncertainty ≈ ± 0.4 × 10−4 (F)"
+      "C1: gradient = −1/CR; gradient of best-fit line = −0.0453 (s⁻¹)",
+      "C1: C = 1/(47.0 × 10³ × 0.0453) = 4.7 × 10⁻⁴ (F)",
+      "A1: % uncertainty in gradient (≈ 2–3%) + 5% gives absolute uncertainty ≈ ± 0.4 × 10⁻⁴ (F)"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -2213,18 +1869,8 @@
       },
       {
        "paper": 3,
-       "slug": "jun2022",
-       "q": "2(b)(iv)"
-      },
-      {
-       "paper": 3,
        "slug": "jun2024",
        "q": "2(d)(iv)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2025",
-       "q": "2(c)(ii)"
       }
      ],
      "trap": "Forgetting the 5% resistor tolerance, or using kΩ without converting."
@@ -2250,7 +1896,7 @@
       }
      ],
      "working": [
-      "1/R_T = 1/47 kΩ + 1/10 MΩ → R_T = 46.78 kΩ",
+      "1/R_{T} = 1/47 kΩ + 1/10 MΩ → R_{T} = 46.78 kΩ",
       "Actual time constant = C × 46.78 kΩ; using 47.0 kΩ gives C too small by 0.47%",
       "0.47% ≪ 5%: not significant"
      ],
@@ -2259,7 +1905,7 @@
      "context": "Systematic effect of a voltmeter’s finite resistance in parallel with the discharge resistor on the capacitance found.",
      "answer": "Parallel resistance lower, C slightly too small by ~0.5%: insignificant vs 5%",
      "marking_points": [
-      "B1: voltmeter is in parallel with the resistor so the total resistance is less than 47.0 kΩ (46.8 kΩ); the capacitor dischar",
+      "B1: voltmeter is in parallel with the resistor so the total resistance is less than 47.0 kΩ (46.8 kΩ); the capacitor discharges faster so C calculated is (slightly) too small",
       "B1: the effect is about 0.5%, much less than the 5% uncertainty in R, so it is not significant"
      ],
      "difficulty": 3,
@@ -2294,16 +1940,6 @@
        "q": "4(d)"
       },
       {
-       "paper": 2,
-       "slug": "jun2018",
-       "q": "20(a)(iv)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2024",
-       "q": "18(b)"
-      },
-      {
        "paper": 3,
        "slug": "specimen",
        "q": "2(d)"
@@ -2318,7 +1954,7 @@
    "section": "B",
    "lor": true,
    "stem": "<p>A student drops a small bar magnet down a vertical plastic tube. A coil is wound around the tube and connected to a data-logger. The magnet is released from rest at a height <i>h</i> above the top of the coil.</p>",
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"295\" viewBox=\"0 0 420 295\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><rect x=\"158\" y=\"50\" width=\"24\" height=\"30\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><text x=\"166\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#000\" stroke=\"none\">N</text><text x=\"176\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#000\" stroke=\"none\"></text><text x=\"205\" y=\"70\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">magnet</text><path d=\"M140,160 C150,155 190,155 200,160\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,166 C150,161 190,161 200,166\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,172 C150,167 190,167 200,172\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,178 C150,173 190,173 200,178\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,184 C150,179 190,179 200,184\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,190 C150,185 190,185 200,190\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,196 C150,191 190,191 200,196\" fill=\"none\" stroke-width=\"1.2\"/><text x=\"212\" y=\"185\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">coil</text><polyline points=\"140,196 120,196 120,262 270,262\" stroke-width=\"1.3\"/><polyline points=\"200,190 240,190 240,248 270,248\" stroke-width=\"1.3\"/><rect x=\"270\" y=\"235\" width=\"100\" height=\"40\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"320\" y=\"260\" text-anchor=\"middle\" font-size=\"12\" fill=\"#000\" stroke=\"none\">data-logger</text><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"160\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"110,160 107.04,153.66 112.96,153.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"110,80 112.96,86.34 107.04,86.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"124\" y=\"125\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-style=\"italic\"><tspan font-style=\"italic\">h</tspan></text><line x1=\"104\" y1=\"80\" x2=\"158\" y2=\"80\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><line x1=\"104\" y1=\"160\" x2=\"140\" y2=\"160\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"295\" viewBox=\"0 0 420 295\" font-family=\"Liberation Sans, Arial, Helvetica, sans-serif\" font-size=\"14.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"190\" y1=\"30\" x2=\"190\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.3\"/><rect x=\"158\" y=\"50\" width=\"24\" height=\"30\" fill=\"#d9d9d9\" stroke-width=\"1.3\"/><line x1=\"158\" y1=\"65\" x2=\"182\" y2=\"65\" stroke=\"#000\" stroke-width=\"0.8\"/><text x=\"170\" y=\"62\" text-anchor=\"middle\" font-size=\"11\" fill=\"#000\" stroke=\"none\">S</text><text x=\"170\" y=\"77\" text-anchor=\"middle\" font-size=\"11\" fill=\"#000\" stroke=\"none\">N</text><text x=\"205\" y=\"70\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">magnet</text><path d=\"M140,160 C150,155 190,155 200,160\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,166 C150,161 190,161 200,166\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,172 C150,167 190,167 200,172\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,178 C150,173 190,173 200,178\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,184 C150,179 190,179 200,184\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,190 C150,185 190,185 200,190\" fill=\"none\" stroke-width=\"1.2\"/><path d=\"M140,196 C150,191 190,191 200,196\" fill=\"none\" stroke-width=\"1.2\"/><text x=\"212\" y=\"185\" text-anchor=\"start\" font-size=\"13\" fill=\"#000\" stroke=\"none\">coil</text><polyline points=\"140,196 120,196 120,262 270,262\" stroke-width=\"1.3\"/><polyline points=\"200,190 240,190 240,248 270,248\" stroke-width=\"1.3\"/><rect x=\"270\" y=\"235\" width=\"100\" height=\"40\" fill=\"#fff\" stroke-width=\"1.3\"/><text x=\"320\" y=\"260\" text-anchor=\"middle\" font-size=\"12\" fill=\"#000\" stroke=\"none\">data-logger</text><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"160\" stroke=\"#000\" stroke-width=\"1\"/><polygon points=\"110,160 107.04,153.66 112.96,153.66\" fill=\"#000\" stroke-width=\"1\"/><polygon points=\"110,80 112.96,86.34 107.04,86.34\" fill=\"#000\" stroke-width=\"1\"/><text x=\"124\" y=\"125\" text-anchor=\"middle\" font-size=\"14.5\" fill=\"#000\" stroke=\"none\" font-style=\"italic\"><tspan font-style=\"italic\">h</tspan></text><line x1=\"104\" y1=\"80\" x2=\"158\" y2=\"80\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/><line x1=\"104\" y1=\"160\" x2=\"140\" y2=\"160\" stroke=\"#000\" stroke-width=\"0.8\" stroke-dasharray=\"3 3\"/></svg>",
    "parts": [
     {
      "q": "6(a)",
@@ -2350,7 +1986,7 @@
      "context": "Speed of a magnet falling freely from rest through a height of 0.25 m.",
      "answer": "2.2 m s⁻¹",
      "marking_points": [
-      "B1: v = √(2 × 9.81 × 0.25) = 2.2 (m s−1)"
+      "B1: v = √(2 × 9.81 × 0.25) = 2.2 (m s⁻¹)"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -2375,24 +2011,9 @@
      "steps": 1,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "jun2018",
-       "q": "4(a)"
-      },
-      {
        "paper": 1,
        "slug": "jun2017",
        "q": "18(b)"
-      },
-      {
-       "paper": 1,
-       "slug": "jun2018",
-       "q": "20(b)(iii)1"
-      },
-      {
-       "paper": 3,
-       "slug": "specimen",
-       "q": "2(a)"
       }
      ],
      "trap": "Using v = gh or forgetting the square root."
@@ -2427,8 +2048,8 @@
      "context": "Shape of the e.m.f.–time graph for a magnet falling through a coil, using Faraday’s and Lenz’s laws.",
      "answer": "Flux linkage rises then falls; magnet faster when leaving",
      "marking_points": [
-      "B1: flux linkage increases as the magnet enters and decreases as it leaves, so the rate of change of flux linkage (and induc",
-      "B1: the magnet is accelerating so it is moving faster as it leaves; the rate of change of flux linkage is greater so the e.m"
+      "B1: flux linkage increases as the magnet enters and decreases as it leaves, so the rate of change of flux linkage (and induced e.m.f.) changes sign",
+      "B1: the magnet is accelerating so it is moving faster as it leaves; the rate of change of flux linkage is greater so the e.m.f. is larger (and the pulse is shorter)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2457,23 +2078,13 @@
      "transfers": [
       {
        "paper": 3,
-       "slug": "jun2024",
-       "q": "4(c)(i)"
-      },
-      {
-       "paper": 3,
-       "slug": "nov2021",
-       "q": "4(b)(ii)"
+       "slug": "jun2019",
+       "q": "3(a)"
       },
       {
        "paper": 3,
        "slug": "specimen",
        "q": "5(b)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2019",
-       "q": "3(a)"
       }
      ],
      "trap": "Saying the magnet changes direction, or that the second peak is larger because the flux is larger."
@@ -2500,7 +2111,7 @@
        "release from rest each time (e.g. hold with a clamp or fingertips and let go without pushing)",
        "data-logger with a high sampling rate (e.g. ≥ 1 kHz) records <i>ε</i> against <i>t</i>; read peak of Y from the trace",
        "control: same magnet, same coil (number of turns), same tube, same orientation (N pole down), coil position fixed",
-       "range of <i>h</i>, e.g. 0.05 m to 0.80 m, at least six values"
+       "range of <i>h</i>, e.g. 0.20 m to 1.00 m, at least six values"
       ],
       "Analysis": [
        "lg <i>ε</i><sub>0</sub> = <i>n</i> lg <i>h</i> + lg <i>k</i>",
@@ -2514,7 +2125,8 @@
        "tube vertical (check with a plumb line or spirit level)",
        "keep the coil far from steel objects",
        "small <i>h</i> gives small <i>ε</i><sub>0</sub>: use many turns or a strong magnet so readings are not limited by resolution",
-       "air resistance/friction with the tube walls may reduce speed at large <i>h</i>; use a smooth, wide tube"
+       "air resistance/friction with the tube walls may reduce speed at large <i>h</i>; use a smooth, wide tube",
+       "Y peaks as the magnet leaves the coil, so use a short coil with <i>h</i> much larger than its length (or measure <i>h</i> to the bottom of the coil)"
       ]
      },
      "working": [
@@ -2526,10 +2138,9 @@
      "context": "Plan an experiment to test whether peak induced e.m.f. varies as a power of drop height, using a log–log graph.",
      "answer": "Vary h, data-logger peak emf, repeats, controls; plot lg ε₀ vs lg h, gradient n ≈ 0.5",
      "marking_points": [
-      "Level 3 (5–6): full plan/explanation, clear and logical",
-      "Level 2 (3–4): most points, some omissions",
-      "Level 1 (1–2): limited points",
-      "See indicative points"
+      "Method: independent variable h; dependent variable peak e.m.f. of pulse Y; measure h with a metre rule from the bottom of the magnet to the top of the coil, using a set square or eye level to avoid parallax; release from rest each time (e.g. hold with a clamp or fingertips and let go without pushing); data-logger with a high sampling rate (e.g. ≥ 1 kHz) records ε against t; read peak of Y from the trace; control: same magnet, same coil (number of turns), same tube, same orientation (N pole down), coil position fixed; range of h, e.g. 0.20 m to 1.00 m, at least six values",
+      "Analysis: lg ε₀ = n lg h + lg k; plot lg ε₀ (y) against lg h (x); straight line confirms the power law; gradient = n; y-intercept = lg k; suggestion supported if gradient is 0.5 within its uncertainty (use error bars and worst-fit line); alternatively, plot ε₀ against √h: straight line through origin if n = 0.5",
+      "Accuracy: repeat each height and average the peak e.m.f.; discard anomalies; tube vertical (check with a plumb line or spirit level); keep the coil far from steel objects; small h gives small ε₀: use many turns or a strong magnet so readings are not limited by resolution; air resistance/friction with the tube walls may reduce speed at large h; use a smooth, wide tube; Y peaks as the magnet leaves the coil, so use a short coil with h much larger than its length (or measure h to the bottom of the coil)"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -2567,24 +2178,19 @@
      "steps": 6,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "nov2021",
-       "q": "2(b)"
-      },
-      {
        "paper": 1,
        "slug": "nov2020",
        "q": "19"
       },
       {
        "paper": 2,
-       "slug": "jun2024",
-       "q": "18(a)"
+       "slug": "nov2020",
+       "q": "18"
       },
       {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "22(c)"
+       "paper": 3,
+       "slug": "nov2021",
+       "q": "2(b)"
       }
      ],
      "trap": "Plotting ε₀ against h and expecting a straight line; not explaining how n is found."
@@ -2648,10 +2254,10 @@
      "context": "Two methods for the wavelength of microwaves: stationary waves from a reflector and two-slit interference; compare precision.",
      "answer": "Node spacing λ/2 across many nodes; λ = ax/D; stationary-wave method more precise",
      "marking_points": [
-      "Level 3 (5–6): full plan/explanation, clear and logical",
-      "Level 2 (3–4): most points, some omissions",
-      "Level 1 (1–2): limited points",
-      "See indicative points"
+      "Stationary waves: transmitter faces a metal sheet (reflector); reflected and incident waves superpose; receiver moved along the line between them; meter shows maxima (antinodes) and minima (nodes); distance between adjacent nodes = λ/2; measure the distance across many (e.g. 10) nodes with the metre rule and divide, to reduce % uncertainty",
+      "Two-source interference: metal sheets form two slits (separation a) in front of the transmitter, so the two sources are coherent; receiver moved along a line a distance D from the slits; maxima and minima detected; measure fringe separation x (across several fringes), a and D; λ = ax/D (valid if a ≪ D) or path difference = nλ at the nth maximum",
+      "Precision: stationary-wave method needs one length only; nodes are sharp minima so positions are precise; interference method: three lengths, each with uncertainty; a ≪ D is hard to meet with few-cm wavelengths so the formula is approximate; fringes are broad and few, so x has a large % uncertainty; conclusion: stationary-wave method likely more precise (AW with a valid reason)",
+      "General: receiver aerial aligned with the transmitter (same plane of polarisation) for maximum signal; frequency from f = c/λ with c = 3.00 × 10⁸ m s⁻¹; avoid reflections from nearby objects/the body; keep transmitter output constant"
      ],
      "difficulty": 3,
      "spec_points": [
@@ -2701,16 +2307,6 @@
        "paper": 3,
        "slug": "jun2017",
        "q": "5(b)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2022",
-       "q": "5(b)(i)"
-      },
-      {
-       "paper": 3,
-       "slug": "jun2019",
-       "q": "3(c)"
       }
      ],
      "trap": "Taking node separation as λ, or describing light (lasers) instead of microwaves."
@@ -2743,8 +2339,8 @@
       }
      ],
      "working": [
-      "Max photon energy = eV = 1.60e-19 × 25e3 = 4.0 × 10⁻¹⁵ J",
-      "λ = hc/E = 6.63e-34 × 3.00e8 / 4.0e-15 = 4.97 × 10⁻¹¹ m"
+      "Max photon energy = eV = 1.60 × 10⁻¹⁹ × 25 × 10³ = 4.0 × 10⁻¹⁵ J",
+      "λ = hc/E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ /(4.0 × 10⁻¹⁵) = 4.97 × 10⁻¹¹ m"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
@@ -2752,7 +2348,7 @@
      "answer": "5.0 × 10⁻¹¹ m",
      "marking_points": [
       "C1: eV = hc/λ",
-      "A1: λ = 6.63 × 10−34 × 3.00 × 108/(1.60 × 10−19 × 25 × 103) = 5.0 × 10−11 (m)"
+      "A1: λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸/(1.60 × 10⁻¹⁹ × 25 × 10³) = 5.0 × 10⁻¹¹ (m)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2781,11 +2377,6 @@
      "steps": 2,
      "transfers": [
       {
-       "paper": 3,
-       "slug": "jun2025",
-       "q": "1(b)"
-      },
-      {
        "paper": 2,
        "slug": "jun2025",
        "q": "18(d)"
@@ -2794,11 +2385,6 @@
        "paper": 2,
        "slug": "specimen",
        "q": "13"
-      },
-      {
-       "paper": 2,
-       "slug": "jun2019",
-       "q": "23(a)"
       }
      ],
      "trap": "Using 25 V instead of 25 kV."
@@ -2831,15 +2417,15 @@
      ],
      "working": [
       "½mv² = eV → p = √(2meV) = 8.54 × 10⁻²³ kg m s⁻¹",
-      "λ = h/p = 6.63e-34/8.54e-23 = 7.77 × 10⁻¹² m"
+      "λ = h/p = 6.63 × 10⁻³⁴/(8.54 × 10⁻²³) = 7.77 × 10⁻¹² m"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "De Broglie wavelength of electrons accelerated through 25 kV, using eV = ½mv² and λ = h/p.",
      "answer": "7.8 × 10⁻¹² m",
      "marking_points": [
-      "C1: p = √(2meV) = √(2 × 9.11 × 10−31 × 1.60 × 10−19 × 25 × 103) = 8.5 × 10−23 (kg m s−1)",
-      "A1: λ = h/p = 7.8 × 10−12 (m)"
+      "C1: p = √(2meV) = √(2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × 25 × 10³) = 8.5 × 10⁻²³ (kg m s⁻¹)",
+      "A1: λ = h/p = 7.8 × 10⁻¹² (m)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2874,16 +2460,6 @@
        "paper": 2,
        "slug": "nov2020",
        "q": "19(b)(i)"
-      },
-      {
-       "paper": 2,
-       "slug": "nov2021",
-       "q": "17(b)(ii)"
-      },
-      {
-       "paper": 3,
-       "slug": "nov2020",
-       "q": "6(c)"
       }
      ],
      "trap": "Using λ = hc/E for the electron (treating it as a photon)."

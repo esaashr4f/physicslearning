@@ -261,9 +261,9 @@
      "context": "expressing the volt in SI base units starting from energy transferred equals p.d. times charge",
      "answer": "kg m² s⁻³ A⁻¹",
      "marking_points": [
-      "C1: J = N m = kg m s−2 × m = kg m2 s−2",
+      "C1: J = N m = kg m s⁻² × m = kg m² s⁻²",
       "C1: C = A s",
-      "A1: V = J C−1 = kg m2 s−2 / A s = kg m2 s−3 A−1"
+      "A1: V = J C⁻¹ = kg m² s⁻² / A s = kg m² s⁻³ A⁻¹"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -347,8 +347,8 @@
      "context": "base units of the ohm from R = V/I, then of the ohm metre for resistivity",
      "answer": "Ω = kg m² s⁻³ A⁻²; Ω m = kg m³ s⁻³ A⁻²",
      "marking_points": [
-      "B1: Ω = V A−1 = kg m2 s−3 A−2",
-      "B1: Ω m = kg m3 s−3 A−2"
+      "B1: Ω = V A⁻¹ = kg m² s⁻³ A⁻²",
+      "B1: Ω m = kg m³ s⁻³ A⁻²"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -429,7 +429,7 @@
      "context": "SI base units of the density of air in a wind-turbine power formula",
      "answer": "kg m⁻³",
      "marking_points": [
-      "B1: kg m−3"
+      "B1: kg m⁻³"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -495,8 +495,8 @@
      "context": "showing the constant in turbine power = k × density × area × speed cubed has no unit",
      "answer": "ρAv³ and P both have base units kg m² s⁻³, so k is dimensionless.",
      "marking_points": [
-      "M1: units of ρAv3: kg m−3 × m2 × m3 s−3 = kg m2 s−3",
-      "A1: W = J s−1 = kg m2 s−2 × s−1 = kg m2 s−3 so units are the same on both sides and k has no unit"
+      "M1: units of ρAv³: kg m⁻³ × m² × m³ s⁻³ = kg m² s⁻³",
+      "A1: W = J s⁻¹ = kg m² s⁻² × s⁻¹ = kg m² s⁻³ so units are the same on both sides and k has no unit"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -636,8 +636,8 @@
      "context": "base units of a damping constant b in force = b × speed",
      "answer": "kg s⁻¹",
      "marking_points": [
-      "C1: b = F / v = kg m s−2 / m s−1",
-      "A1: kg s−1"
+      "C1: b = F / v = kg m s⁻² / m s⁻¹",
+      "A1: kg s⁻¹"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -714,15 +714,15 @@
      "working": [
       "N = kg m s⁻²",
       "N s = kg m s⁻¹",
-      "p = mv: kg m s⁻¹ — same"
+      "p = mv: kg m s⁻¹: same"
      ],
      "type": "show-that",
      "command_word": "Show",
      "context": "newton in base units, then showing newton second equals the base unit of momentum",
      "answer": "N = kg m s⁻²; N s = kg m s⁻¹ = unit of momentum.",
      "marking_points": [
-      "B1: N = kg m s−2 (from F = ma)",
-      "B1: N s = kg m s−2 × s = kg m s−1 and momentum: kg × m s−1 = kg m s−1"
+      "B1: N = kg m s⁻² (from F = ma)",
+      "B1: N s = kg m s⁻² × s = kg m s⁻¹ and momentum: kg × m s⁻¹ = kg m s⁻¹"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -804,7 +804,7 @@
      "context": "work done and moment of a force share N m base units but are different quantities",
      "answer": "Both kg m² s⁻²; work uses distance moved along the force, moment uses perpendicular distance from a pivot.",
      "marking_points": [
-      "B1: both are force × distance so both are N m = kg m2 s−2",
+      "B1: both are force × distance so both are N m = kg m² s⁻²",
       "B1: work done uses the distance moved in the direction of the force (energy transferred) but a moment uses the perpendicular distance from the pivot (no energy transferred), so a moment is not given in joules"
      ],
      "difficulty": 2,
@@ -873,7 +873,7 @@
      "context": "pascal in base units, shared by pressure and stress",
      "answer": "kg m⁻¹ s⁻²",
      "marking_points": [
-      "B1: Pa = N m−2 = kg m s−2 / m2 = kg m−1 s−2"
+      "B1: Pa = N m⁻² = kg m s⁻² / m² = kg m⁻¹ s⁻²"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -943,7 +943,7 @@
      "context": "base units of a spring force constant from F = kx",
      "answer": "kg s⁻²",
      "marking_points": [
-      "B1: N m−1 = kg m s−2 / m = kg s−2"
+      "B1: N m⁻¹ = kg m s⁻² / m = kg s⁻²"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1043,12 +1043,12 @@
      "context": "converting prefixed values µm, MHz, GHz, kΩ, MΩ and µA into SI units in standard form",
      "answer": "7.5 × 10⁻⁵ m; 9.85 × 10⁷ Hz; 5.0 × 10⁹ Hz; 4.7 × 10³ Ω; 2.2 × 10⁶ Ω; 4.5 × 10⁻⁵ A",
      "marking_points": [
-      "B1: diameter of a human hair: 7.5 × 10−5 m",
-      "B1: frequency of a radio station: 9.85 × 107 Hz",
-      "B1: frequency of a wireless router: 5.0 × 109 Hz",
-      "B1: resistance of a fixed resistor: 4.7 × 103 Ω",
-      "B1: resistance of an LDR in the dark: 2.2 × 106 Ω",
-      "B1: current in a smoke alarm: 4.5 × 10−5 A"
+      "B1: diameter of a human hair: 7.5 × 10⁻⁵ m",
+      "B1: frequency of a radio station: 9.85 × 10⁷ Hz",
+      "B1: frequency of a wireless router: 5.0 × 10⁹ Hz",
+      "B1: resistance of a fixed resistor: 4.7 × 10³ Ω",
+      "B1: resistance of an LDR in the dark: 2.2 × 10⁶ Ω",
+      "B1: current in a smoke alarm: 4.5 × 10⁻⁵ A"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1145,11 +1145,11 @@
      "context": "converting squared and cubed units: mm², cm², cm³, g cm⁻³ and N mm⁻² into SI units",
      "answer": "5.0 × 10⁻⁷ m²; 4.0 × 10⁻⁴ m²; 3.5 × 10⁻⁵ m³; 2.70 × 10³ kg m⁻³; 4.5 × 10⁸ Pa",
      "marking_points": [
-      "B1: cross-sectional area of a wire: 5.0 × 10−7 m2",
-      "B1: area of a glass cover slip: 4.0 × 10−4 m2",
-      "B1: volume of a pebble: 3.5 × 10−5 m3",
-      "B1: density of aluminium: 2.70 × 103 kg m−3",
-      "B1: breaking stress of a fishing line: 4.5 × 108 Pa (= 450 MPa)"
+      "B1: cross-sectional area of a wire: 5.0 × 10⁻⁷ m²",
+      "B1: area of a glass cover slip: 4.0 × 10⁻⁴ m²",
+      "B1: volume of a pebble: 3.5 × 10⁻⁵ m³",
+      "B1: density of aluminium: 2.70 × 10³ kg m⁻³",
+      "B1: breaking stress of a fishing line: 4.5 × 10⁸ Pa (= 450 MPa)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1246,7 +1246,7 @@
      "context": "converting a motorway speed of 110 km/h into metres per second",
      "answer": "30.6 m s⁻¹",
      "marking_points": [
-      "B1: 110 × 1000 / 3600 = 30.6 (m s−1)"
+      "B1: 110 × 1000 / 3600 = 30.6 (m s⁻¹)"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1317,7 +1317,7 @@
      "answer": "33 km",
      "marking_points": [
       "C1: t = 18 × 60 = 1080 s",
-      "A1: distance = 30.6 × 1080 = 3.3 × 104 m = 33 km"
+      "A1: distance = 30.6 × 1080 = 3.3 × 10⁴ m = 33 km"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1463,7 +1463,7 @@
        "guidance": "Allow 1 kW h = 1000 W × 3600 s = 3.6 MJ used<br>Allow kW h route: 40.7 kW h / 150 kW = 0.271 h for this mark<br>ecf (c)"
       },
       {
-       "answer": "<i>t</i> = 1.47 × 10<sup>8</sup> / 1.5 × 10<sup>5</sup> = 977 s = 16 minutes",
+       "answer": "<i>t</i> = 1.47 × 10<sup>8</sup> / (1.5 × 10<sup>5</sup>) = 977 s = 16 minutes",
        "mark": "A1",
        "guidance": "Allow 16.3 minutes<br><b>Not</b> 977 (seconds not converted) / 0.27 (hours)"
       }
@@ -1478,8 +1478,8 @@
      "context": "charging time in minutes for the same energy from a 0.15 MW rapid charger, via 1 kW h = 3.6 MJ",
      "answer": "16 minutes",
      "marking_points": [
-      "C1: energy = 40.7 × 3.6 × 106 = 1.47 × 108 J and power = 1.5 × 105 W",
-      "A1: t = 1.47 × 108 / 1.5 × 105 = 977 s = 16 minutes"
+      "C1: energy = 40.7 × 3.6 × 10⁶ = 1.47 × 10⁸ J and power = 1.5 × 10⁵ W",
+      "A1: t = 1.47 × 10⁸ / (1.5 × 10⁵) = 977 s = 16 minutes"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1549,20 +1549,20 @@
      "marks": 1,
      "ms": [
       {
-       "answer": "<i>f</i> = 3.00 × 10<sup>8</sup> / 405 × 10<sup>−9</sup> = 7.41 × 10<sup>14</sup> Hz = 741 THz",
+       "answer": "<i>f</i> = 3.00 × 10<sup>8</sup> / (405 × 10<sup>−9</sup>) = 7.41 × 10<sup>14</sup> Hz = 741 THz",
        "mark": "B1",
        "guidance": "Allow 740 THz<br><b>Not</b> 7.41 × 10<sup>14</sup> THz / 0.741 / 7.41 × 10<sup>5</sup> (POT)"
       }
      ],
      "working": [
-      "f = 3.00e8 / 405e-9 = 7.41 × 10¹⁴ Hz = 741 THz"
+      "f = 3.00 × 10⁸ /(405 × 10⁻⁹) = 7.41 × 10¹⁴ Hz = 741 THz"
      ],
      "type": "calculation-single-step",
      "command_word": "Calculate",
      "context": "frequency in THz of 405 nm violet laser light",
      "answer": "741 THz",
      "marking_points": [
-      "B1: f = 3.00 × 108 / 405 × 10−9 = 7.41 × 1014 Hz = 741 THz"
+      "B1: f = 3.00 × 10⁸ / (405 × 10⁻⁹) = 7.41 × 10¹⁴ Hz = 741 THz"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1613,27 +1613,27 @@
      "marks": 2,
      "ms": [
       {
-       "answer": "<i>E</i> = <i>hc</i>/<i>λ</i> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / 405 × 10<sup>−9</sup> = 4.91 × 10<sup>−19</sup> (J)",
+       "answer": "<i>E</i> = <i>hc</i>/<i>λ</i> = 6.63 × 10<sup>−34</sup> × 3.00 × 10<sup>8</sup> / (405 × 10<sup>−9</sup>) = 4.91 × 10<sup>−19</sup> (J)",
        "mark": "C1",
        "guidance": "Allow <i>hf</i> with ecf (a)<br><b>Not</b> λ = 405 (nm not converted)"
       },
       {
-       "answer": "4.91 × 10<sup>−19</sup> / 1.60 × 10<sup>−19</sup> = 3.07 (eV)",
+       "answer": "4.91 × 10<sup>−19</sup> / (1.60 × 10<sup>−19</sup>) = 3.07 (eV)",
        "mark": "A1",
        "guidance": "Allow 3.1<br><b>Not</b> 7.9 × 10<sup>−38</sup> (multiplied by <i>e</i> instead of dividing)"
       }
      ],
      "working": [
-      "E = 6.63e-34 × 3.00e8 / 405e-9 = 4.91 × 10⁻¹⁹ J",
-      "4.91e-19 / 1.60e-19 = 3.07 eV"
+      "E = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ /(405 × 10⁻⁹) = 4.91 × 10⁻¹⁹ J",
+      "4.91 × 10⁻¹⁹ /(1.60 × 10⁻¹⁹) = 3.07 eV"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "photon energy in electronvolts for 405 nm light",
      "answer": "3.07 eV",
      "marking_points": [
-      "C1: E = hc/λ = 6.63 × 10−34 × 3.00 × 108 / 405 × 10−9 = 4.91 × 10−19 (J)",
-      "A1: 4.91 × 10−19 / 1.60 × 10−19 = 3.07 (eV)"
+      "C1: E = hc/λ = 6.63 × 10⁻³⁴ × 3.00 × 10⁸ / (405 × 10⁻⁹) = 4.91 × 10⁻¹⁹ (J)",
+      "A1: 4.91 × 10⁻¹⁹ / (1.60 × 10⁻¹⁹) = 3.07 (eV)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1708,16 +1708,16 @@
       }
      ],
      "working": [
-      "φ = 2.3 × 1.60e-19 = 3.68 × 10⁻¹⁹ J",
-      "KE = 4.91e-19 − 3.68e-19 = 1.23 × 10⁻¹⁹ J"
+      "φ = 2.3 × 1.60 × 10⁻¹⁹ = 3.68 × 10⁻¹⁹ J",
+      "KE = 4.91 × 10⁻¹⁹ − 3.68 × 10⁻¹⁹ = 1.23 × 10⁻¹⁹ J"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "maximum kinetic energy in joules for 405 nm light on a metal of work function 2.3 eV",
      "answer": "1.2 × 10⁻¹⁹ J",
      "marking_points": [
-      "C1: φ = 2.3 × 1.60 × 10−19 = 3.68 × 10−19 J",
-      "A1: KEmax = 4.91 × 10−19 − 3.68 × 10−19 = 1.2 × 10−19 J"
+      "C1: φ = 2.3 × 1.60 × 10⁻¹⁹ = 3.68 × 10⁻¹⁹ J",
+      "A1: KE_{max} = 4.91 × 10⁻¹⁹ − 3.68 × 10⁻¹⁹ = 1.2 × 10⁻¹⁹ J"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1800,15 +1800,15 @@
      ],
      "working": [
       "r = 1.4 × 10⁻⁴ m",
-      "A = π(1.4e-4)² = 6.16 × 10⁻⁸ m²"
+      "A = π(1.4 × 10⁻⁴)² = 6.16 × 10⁻⁸ m²"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
      "context": "cross-sectional area in m² of a copper wire of diameter 0.28 mm",
      "answer": "6.2 × 10⁻⁸ m²",
      "marking_points": [
-      "C1: r = 0.14 mm = 1.4 × 10−4 m",
-      "A1: A = π × (1.4 × 10−4)2 = 6.2 × 10−8 m2"
+      "C1: r = 0.14 mm = 1.4 × 10⁻⁴ m",
+      "A1: A = π × (1.4 × 10⁻⁴)² = 6.2 × 10⁻⁸ m²"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -1871,7 +1871,7 @@
      ],
      "working": [
       "F = 0.500 × 9.81 = 4.905 N",
-      "σ = 4.905 / 6.16e-8 = 7.97e+07 Pa → enter 79.7"
+      "σ = 4.905 /(6.16 × 10⁻⁸) = 7.97 × 10⁷ Pa → enter 79.7"
      ],
      "type": "calculation-single-step",
      "command_word": "Complete",
@@ -1879,7 +1879,7 @@
      "answer": "force 4.91 N; stress 79.7 (× 10⁶ Pa)",
      "marking_points": [
       "B1: force = 4.91 (N)",
-      "B1: stress = 79.7 (in the 106 Pa column)"
+      "B1: stress = 79.7 (in the 10⁶ Pa column)"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -1954,7 +1954,7 @@
      "context": "reading a stress back from a table column headed stress / 10⁶ Pa",
      "answer": "1.12 × 10⁸ Pa",
      "marking_points": [
-      "B1: 1.12 × 108 Pa"
+      "B1: 1.12 × 10⁸ Pa"
      ],
      "difficulty": 1,
      "spec_points": [
@@ -2025,7 +2025,7 @@
      "context": "Young modulus in GPa from a gradient read on axes labelled stress / 10⁶ Pa and strain / 10⁻³",
      "answer": "120 GPa",
      "marking_points": [
-      "C1: E = 120 × 106 / 10−3 = 1.2 × 1011 Pa",
+      "C1: E = 120 × 10⁶ / 10⁻³ = 1.2 × 10¹¹ Pa",
       "A1: 120 GPa"
      ],
      "difficulty": 3,
@@ -2118,8 +2118,8 @@
      "context": "force constant in N/m from a force–extension gradient of 2.4 N per mm, with unit",
      "answer": "2.4 × 10³ N m⁻¹",
      "marking_points": [
-      "B1: 2.4 × 1000 = 2.4 × 103",
-      "B1: N m−1"
+      "B1: 2.4 × 1000 = 2.4 × 10³",
+      "B1: N m⁻¹"
      ],
      "difficulty": 2,
      "spec_points": [
@@ -2203,7 +2203,7 @@
      "context": "impulse from an average force of 450 N for 12 ms, with unit",
      "answer": "5.4 N s",
      "marking_points": [
-      "B1: 450 × 12 × 10−3 = 5.4",
+      "B1: 450 × 12 × 10⁻³ = 5.4",
       "B1: N s"
      ],
      "difficulty": 1,
@@ -2290,7 +2290,7 @@
      "working": [
       "R = 1.10 / 0.300 = 3.67 Ω",
       "A = 2.0 × 10⁻⁷ m²",
-      "ρ = 3.67 × 2.0e-7 / 1.50 = 4.89 × 10⁻⁷ Ω m"
+      "ρ = 3.67 × 2.0 × 10⁻⁷ / 1.50 = 4.89 × 10⁻⁷ Ω m"
      ],
      "type": "calculation-multi-step",
      "command_word": "Calculate",
@@ -2298,8 +2298,8 @@
      "answer": "4.9 × 10⁻⁷ Ω m",
      "marking_points": [
       "C1: R = 1.10 / 0.300 = 3.67 (Ω)",
-      "C1: A = 0.20 × 10−6 = 2.0 × 10−7 (m2)",
-      "A1: ρ = 3.67 × 2.0 × 10−7 / 1.50 = 4.9 × 10−7",
+      "C1: A = 0.20 × 10⁻⁶ = 2.0 × 10⁻⁷ (m²)",
+      "A1: ρ = 3.67 × 2.0 × 10⁻⁷ / 1.50 = 4.9 × 10⁻⁷",
       "B1: Ω m"
      ],
      "difficulty": 2,
