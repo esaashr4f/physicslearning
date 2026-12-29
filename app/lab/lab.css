@@ -79,3 +79,6 @@
 .lab-askh { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .lab-ask .lab-askh button { background: none; padding: 6px 8px; margin: -6px -8px; font-size: 14px; font-weight: 600; color: var(--accent); }
 .lab-ask.small { width: auto; padding: 13px 17px; animation: none; } .lab-ask.small > :not(.lab-askh) { display: none; }
+@media (min-width: 901px) { .lab-coach { left: 14px; bottom: 14px; max-width: calc(100% - 240px); text-align: left; transform: translateY(6px); } .lab-coach.on { transform: none; } }
+@media (max-width: 860px) { .lab-hands { max-height: 27dvh; } }
+.plab .lab-tab th, .plab .lab-tab td, .plab .lab-tab td input { min-width: 66px; }

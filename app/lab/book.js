@@ -13,7 +13,7 @@ const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', plain = t => String(t ?? '').replace(
 export const num = t => { const s = plain(t).trim().replace(/,/g, '').replace(/[−–]/g, '-').replace(/\s*[x×*]\s*10\s*\^?\s*\(?(-?\d+)\)?/i, 'e$1'); return s === '' || !isFinite(+s) ? null : +s; };
 export const decimals = t => { const m = /\.(\d+)/.exec(String(t)); return m ? m[1].length : 0; };
 export const sigfigs = t => { const s = plain(t).replace(/\s*(e|[x×*]\s*10).*$/i, '').replace(/[^\d.]/g, '').replace(/^0+(?=\d)/, ''); return s.includes('.') ? s.replace('.', '').replace(/^0+/, '').length : s.replace(/^0+/, '').length; };
-export const toSf = (v, n) => { if (!isFinite(v)) return ''; if (v === 0) return '0'; const e = Math.floor(Math.log10(Math.abs(v)) + 1e-12); if (e >= 6 || e < -4) { const [a, b] = v.toExponential(n - 1).split('e'); return `${a}×10^${+b}`; } return v.toFixed(Math.max(0, n - 1 - e)); };
+export const toSf = (v, n) => { if (!isFinite(v)) return ''; if (Math.abs(v) < 1e-13 && Math.abs(v) !== 0 && String(v).length > 12) v = 0; /* what is left over when two equal numbers are subtracted */ if (v === 0) return '0'; const e = Math.floor(Math.log10(Math.abs(v)) + 1e-12); if (e >= 6 || e < -4) { const [a, b] = v.toExponential(n - 1).split('e'); return `${a}×10^${+b}`; } return v.toFixed(Math.max(0, n - 1 - e)); };
 const sup = t => { const m = /^(.*)×10\^(-?\d+)$/.exec(t); return m ? [m[1] + ' × 10', h('sup', null, m[2].replace('-', '−'))] : t; };
 export const fit = P => { const n = P.length, mx = P.reduce((s, p) => s + p[0], 0) / n, my = P.reduce((s, p) => s + p[1], 0) / n, sxx = P.reduce((s, p) => s + (p[0] - mx) ** 2, 0), m = P.reduce((s, p) => s + (p[0] - mx) * (p[1] - my), 0) / sxx; return { m, c: my - m * mx }; };
 
