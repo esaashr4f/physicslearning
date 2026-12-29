@@ -39,7 +39,7 @@ export class Lab {
   log(k) { this.d.log.push([Math.round((Date.now() - this.d.t0) / 1000), k]); if (this.d.log.length > 400) this.d.log.shift(); }
   did(k) { return this.d.log.some(l => l[1] === k); }
   /* record something wrong. In practice the teacher says it at once; in a test it waits for the notes. cpac 1–5 is where it counts. */
-  flag(id, text, cpac = 3) { const F = this.d.flags, first = !F[id]; (F[id] ||= { n: 0, text, cpac }).n++; if (first || (this.d.mode === 'practice' && Date.now() - (this._said?.[id] || 0) > 25000)) { (this._said ||= {})[id] = Date.now(); if (this.d.mode === 'practice') this.say(text, 'warn'); } this.save(); }
+  flag(id, text, cpac = 3) { const F = this.d.flags, first = !F[id], T = (this._flagAt ||= {}), now = Date.now(); F[id] ||= { n: 0, text, cpac }; if (now - (T[id] || 0) > 4000) F[id].n++; T[id] = now; /* one mistake that lasts is one mistake */ if (first || (this.d.mode === 'practice' && Date.now() - (this._said?.[id] || 0) > 25000)) { (this._said ||= {})[id] = Date.now(); if (this.d.mode === 'practice') this.say(text, 'warn'); } this.save(); }
   good(id) { this.d.goods[id] = (this.d.goods[id] || 0) + 1; this.save(); }
   hint(id, text) { if (this.d.mode === 'practice' && !this.d.asked['h-' + id]) { this.d.asked['h-' + id] = 1; this.say(text); } }
   say(text, tone = '') { clearTimeout(this._st); this.speech.replaceChildren(h('p', null, h('b', null, 'Teacher'), text), h('button.x', { 'aria-label': 'Close', onClick: () => this.hush() }, '×')); this.speech.className = 'lab-say on ' + tone; this._st = setTimeout(() => this.hush(), 5000 + text.length * 70); }
