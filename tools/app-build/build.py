@@ -152,6 +152,6 @@ css=re.sub(r'[^{}]+\{[^{}]*\}',rule,css); css=re.sub(r'"?(Literata|Newsreader|Je
 rep('<span class="eyebrow">OCR A · ${AL ? "H556" : "H156"} specification · ${leafs.length} learning outcomes</span>','')
 h=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com[^>]+>','<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap">',h,count=1)
 rep('</style>\n\n<div id="root">',S('style.css')+'</style>\n\n<div id="root">')
-i=h.index('</title>')+8; h=h[:i]+'\n<meta name="claude:search" content="Revision app for OCR Physics A, AS level (H156) and A level (H556). Past paper questions with mark schemes and marking, questions by topic, timed mocks, topic pages with worked examples and simulations, definitions, exam technique, paper analysis and saved results.">'+h[i:]
+i=h.index('</title>')+8; h=h[:i]+'\n<meta name="claude:search" content="Revision app for OCR Physics A, AS level (H156) and A level (H556). Past paper questions with mark schemes and marking, questions by topic, timed mocks, topic pages with worked examples and simulations, definitions, a realistic practical lab with 13 practicals to rehearse and be graded on, exam technique, paper analysis and saved results.">'+h[i:]
 open(B+'../../app/index.html','w',encoding='utf8').write(h)
 js=h[h.index('<script>\n(() => {')+9:h.rindex('</script>')]; open(B+'app.check.js','w').write(js); print(len(h))
