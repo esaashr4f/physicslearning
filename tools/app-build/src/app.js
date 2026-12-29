@@ -19,6 +19,17 @@ function PaperPicker({ sel, setSel, grid }) {
 }
 /* the saved set, if this question is where it had got to */
 const queueAt = q => { const Q = q && savedSet(), it = Q?.list[Q.i]; return it && it.paper === q.paper && it.slug === q.slug && qnum(it.parts[0]) === qnum(q.q) ? Q : null; };
+/* the practical lab is its own set of files, loaded only when opened */
+function LabHost({ data, item, nav, start }) {
+  const ref = useRef(null), lab = useRef(null), cur = useRef({}); cur.current = { data, nav, start, item }; const [bad, setBad] = useState(false);
+  useEffect(() => {
+    let off = false; if (!document.querySelector("link[data-lab]")) { const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "lab/lab.css"; l.dataset.lab = "1"; document.head.append(l); }
+    import(new URL("lab/lab.js", document.baseURI).href).then(m => { if (off) return; lab.current = m.mount(ref.current, { item: cur.current.item, store, nav: (p, i) => cur.current.nav(p, i), start: (q, t) => cur.current.start(q, t), questions: () => cur.current.data.all }); }, () => setBad(true));
+    return () => { off = true; lab.current?.destroy(); lab.current = null; };
+  }, []);
+  useEffect(() => { lab.current?.show(item); }, [item]);
+  return html`<div class="ins lab-ins">${bad ? html`<div class="empty-card"><b>The lab did not load</b><p>Check your connection, then try again.</p><button class="btn go" onClick=${() => location.reload()}>Try again</button></div>` : html`<div ref=${ref}></div>`}</div>`;
+}
 function App() {
   const [data, setData] = useState({ all: [], byPaper: {}, ins: {}, regions: {}, ready: false }), [fail, setFail] = useState(false);
   const init = store.get("sel", { paper: 1, slug: "jun2024" });
@@ -90,6 +101,7 @@ function App() {
     : v === "givens" ? sheet("givens", "The Givens", "The rules of the exam world: what you can assume, what a question can switch off, and which rule wins when two clash. Choose a past paper reference to open that question." + asNote)
     : v === "cheatsheet" ? html`<${CheatSheet} />`
     : v === "traps" ? sheet("traps", "Traps and misconceptions", "The tempting wrong ideas and the slips mark schemes punish, topic by topic. Read a topic before you practise it and again after marking." + asNote)
+    : v === "lab" ? html`<${LabHost} data=${data} item=${route.item} nav=${nav} start=${start} />`
     : v === "mock" ? html`<${Page}><${MockExam} data=${data} nav=${nav} /></${Page}>`
     : v === "practice" ? html`<${Page} narrow=${true}><${PracticeSet} data=${data} item=${route.item} /></${Page}>`
     : v === "progress" ? html`<${Page}><${Progress} data=${data} goTech=${goTech} open=${open} nav=${nav} /></${Page}>`
