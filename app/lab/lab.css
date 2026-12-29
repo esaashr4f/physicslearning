@@ -76,3 +76,6 @@
 .lab-stage { user-select: none; -webkit-user-select: none; }
 .lab-stage.near .lab-say { top: auto; bottom: 66px; }
 @media (min-width: 901px) { .lab-hands { min-height: 134px; } }
+.lab-askh { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.lab-ask .lab-askh button { background: none; padding: 6px 8px; margin: -6px -8px; font-size: 14px; font-weight: 600; color: var(--accent); }
+.lab-ask.small { width: auto; padding: 13px 17px; animation: none; } .lab-ask.small > :not(.lab-askh) { display: none; }
