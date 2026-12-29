@@ -71,3 +71,4 @@
 .lab-cover.plainc, .lab-cover.plainc > div { min-height: 230px; } .lab-cover.plainc { background: linear-gradient(115deg, #1d2742, #2c4a6e 60%, #4a7a8c); }
 .lab-coach { box-sizing: border-box; position: absolute; left: 50%; bottom: 62px; z-index: 1; width: max-content; max-width: calc(100% - 28px); padding: 10px 17px; border-radius: 13px; background: rgba(18,20,24,.84); color: #fff; font-size: 14.5px; font-weight: 550; line-height: 1.35; text-align: center; text-wrap: balance; pointer-events: none; opacity: 0; visibility: hidden; transform: translate(-50%, 6px); transition: opacity .2s var(--out), transform .2s var(--out), visibility 0s .2s; } .lab-coach.on { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; } .lab-ask.on ~ .lab-coach { opacity: 0; }
 @media (prefers-reduced-motion: reduce) { .lab-coach { transform: translate(-50%, 0); transition: none; } }
+@media (max-width: 900px) { .lab-say.on ~ .lab-coach { opacity: 0; } }
