@@ -121,7 +121,7 @@ export class Lab {
   aim(it) { const f = it.focus || {}; if (f.at) return f.at(new T.Vector3()); const p = it.obj.getWorldPosition(new T.Vector3()); if (f.off) p.add(new T.Vector3(...f.off).applyEuler(it.obj.rotation)); if (f.up) p.y += f.up; return p; }
   /* lean in to an item (or its named focus), or null for the whole bench */
   look(it, now) { if (typeof it === 'string') it = this.items.get(it); const a = { t: this.view.t.clone(), az: this.view.az, pol: this.view.pol, d: this.view.d }; let b; if (!it) { const V = this.def.view || {}; b = { t: new T.Vector3(...(V.t || [0, .08, 0])), az: V.az || 0, pol: V.pol || .98, d: (V.d || 1.2) * Math.max(1, 1.5 / this.cam.aspect) }; this.follow = null; } else { const f = it.focus || {}, dir = new T.Vector3(...(f.dir || [0, .8, .7])).normalize(); b = { t: this.aim(it), pol: Math.max(.02, Math.acos(dir.y)), az: Math.atan2(dir.x, dir.z) + (it.obj.rotation.y || 0) * (f.noTurn ? 0 : 1), d: (f.dist || .35) * Math.max(1, 1.2 / this.cam.aspect) }; this.follow = f.at ? it : null; }
-    b.az = a.az + Math.atan2(Math.sin(b.az - a.az), Math.cos(b.az - a.az)); if (now || reduced) { Object.assign(this.view, { az: b.az, pol: b.pol, d: b.d }); this.view.t.copy(b.t); this.go = null; } else this.go = { k: 0, a, b }; this.near = it || null; this.dirty(); }
+    b.az = a.az + Math.atan2(Math.sin(b.az - a.az), Math.cos(b.az - a.az)); if (now || reduced) { Object.assign(this.view, { az: b.az, pol: b.pol, d: b.d }); this.view.t.copy(b.t); this.go = null; } else this.go = { k: 0, a, b }; this.near = it || null; if (this.d && this.tipEl) this.coach(); this.dirty(); }
   zoom(k) { this.go = null; this.view.d = clamp(this.view.d * k, .035, 2.4); this.dirty(); }
 
   /* ---------- things ---------- */
@@ -151,7 +151,7 @@ export class Lab {
   learned(k) { const L = this.store.get('lab-learned', {}); if (L[k]) return; L[k] = 1; this.store.set('lab-learned', L); if (this.d) this.coach(); }
   coach() {
     const L = this.store.get('lab-learned', {}), it = this.sel, any = [...this.items.values()], sock = it?.obj && [...this.terms.values()].some(t => this.owner(t.obj) === it), touch = matchMedia('(pointer: coarse)').matches, tap = touch ? 'Tap' : 'Click';
-    const t = this.from ? '' : sock && !L.wire ? `To join two things, ${tap.toLowerCase()} a socket on one, then a socket on the other.` : it?.slide && !L.slide ? 'Drag it along to move it.' : !L.take && any.some(i => i.tray && !i.in()) ? `${tap} something in the tray to put it on the bench.` : !L.look ? touch ? 'Drag the bench to look round. Pinch to move closer.' : 'Drag the bench to look round. Scroll to move closer.' : !L.near ? `${tap} a thing on the bench twice to look at it closely.` : '';
+    const t = this.from || this.near ? '' : sock && !L.wire ? `To join two things, ${tap.toLowerCase()} a socket on one, then a socket on the other.` : it?.slide && !L.slide ? 'Drag it along to move it.' : !L.take && any.some(i => i.tray && !i.in()) ? `${tap} something in the tray to put it on the bench.` : !L.look ? touch ? 'Drag the bench to look round. Pinch to move closer.' : 'Drag the bench to look round. Scroll to move closer.' : !L.near ? `${tap} a thing on the bench twice to look at it closely.` : '';
     if (t !== this._ct) { this._ct = t; if (t) this.tipEl.textContent = t; this.tipEl.classList.toggle('on', !!t); }
   }
   /* remember what every instrument showed lately, so a typed reading can be compared with it */
