@@ -8,6 +8,8 @@ import { home, expect, papers } from './pages.js';
 import { research } from './research.js';
 
 export function h(tag, p, ...k) { const [t, ...c] = tag.split('.'), e = document.createElement(t || 'div'); if (c.length) e.className = c.join(' '); for (const [a, v] of Object.entries(p || {})) { if (v == null || v === false) continue; if (a.startsWith('on')) e.addEventListener(a.slice(2).toLowerCase(), v); else if (a === 'html') e.innerHTML = v; else if (a in e && a !== 'list' && a !== 'form') e[a] = v; else e.setAttribute(a, v === true ? a.startsWith('aria-') ? 'true' : '' : v); } e.append(...k.flat(9).filter(x => x != null && x !== false)); return e; }
+/* like replaceChildren, but leaves out anything that is null or false */
+export const fill = (e, ...k) => { e.replaceChildren(...k.flat(9).filter(x => x != null && x !== false)); return e; };
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export function mount(root, o) {
